@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "shigyou-seido-kaisetsu-kiji",
  "ok": true,
- "date": "2026-10-25",
+ "date": "2026-11-29",
  "questions": [
   "士業 制度 解説 記事 集客について教えてください",
   "士業 制度 解説 記事 集客について、「士業の制度解説記事は集客につながるのか」を教えてください",
@@ -11,10 +11,9 @@
   "士業 制度 解説 記事 集客について、「制度解説記事から相談につなぐページのつなぎ方」を教えてください"
  ],
  "engines": [
-  "ChatGPT",
-  "Gemini"
+  "ChatGPT"
  ],
- "answers": 10,
+ "answers": 5,
  "topics": [
   {
    "topic": "制度の質問でAIが出典に選ぶのは事務所・公的機関・事業会社",
@@ -23,8 +22,8 @@
     "事業会社",
     "事務所"
    ],
-   "hits": 8,
-   "of": 8
+   "hits": 4,
+   "of": 4
   },
   {
    "topic": "公的機関の説明と並んでも選ばれる制度記事に足す4つの要素",
@@ -33,8 +32,8 @@
     "説明",
     "要素"
    ],
-   "hits": 8,
-   "of": 8
+   "hits": 4,
+   "of": 4
   },
   {
    "topic": "制度解説記事から相談につなぐページのつなぎ方",
@@ -42,16 +41,16 @@
     "ページ",
     "相談"
    ],
-   "hits": 8,
-   "of": 8
+   "hits": 4,
+   "of": 4
   },
   {
    "topic": "制度解説記事で起きる3つのNGと避け方",
    "words": [
     "NG"
    ],
-   "hits": 8,
-   "of": 10
+   "hits": 3,
+   "of": 5
   },
   {
    "topic": "制度解説記事を先に書く事務所・後回しにする事務所",
@@ -59,50 +58,43 @@
     "事務所",
     "事務所"
    ],
-   "hits": 9,
-   "of": 10
+   "hits": 4,
+   "of": 5
   },
   {
    "topic": "制度が変わるたびに回す運用の手順",
    "words": [
     "運用"
    ],
-   "hits": 1,
-   "of": 10
+   "hits": 0,
+   "of": 5
   }
  ],
+ "official": [],
  "sources": {
-  "atelier-tsunagi.com": "peer",
-  "coplus-one.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "atk.jp": "peer",
+  "caa.go.jp": "public",
   "developers.google.com": "peer",
-  "kanautech.jp": "peer",
-  "niben.jp": "public",
-  "nngroup.com": "peer",
-  "note.com": "video",
-  "nta.go.jp": "public",
-  "pascaljp.com": "media",
-  "pokerface.co.jp": "peer",
-  "pro-marketing.jp": "media",
-  "prtimes.jp": "media",
-  "relyne-kaikei.com": "peer",
-  "school.kijiraku.com": "peer",
-  "search-engine-pirates.co.jp": "peer",
-  "sensei-biz.com": "peer",
-  "sider-pro.com": "peer",
-  "support.freee.co.jp": "peer",
-  "tax.jusnet.co.jp": "peer"
+  "ilc.gr.jp": "peer",
+  "inshow.co.jp": "peer",
+  "laboz.jp": "media",
+  "nichizeiren.or.jp": "public",
+  "support.google.com": "peer",
+  "toben.or.jp": "public"
  },
  "dims": {
   "費用の金額（◯円）": 0,
   "期間（◯か月・◯日など）": 1,
-  "注意点・失敗・リスク": 6,
-  "進め方の手順": 4,
-  "専門家への相談": 9
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 2,
+  "専門家への相談": 4
  },
- "chars": 19279,
+ "chars": 8194,
  "claims": [
-  "当社調べでは2026年10月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『運用』に触れたものは1件でした。",
-  "当社調べでは2026年10月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は1件、進め方の手順は4件でした。",
-  "当社調べでは2026年10月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは19件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが3件、動画・SNS・ブログが1件でした。"
+  "当社調べでは2026年11月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え5件のうち、『運用』に触れたものは0件でした。",
+  "当社調べでは2026年11月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え5件のうち、『NG』に触れたものは3件でした。",
+  "当社調べでは2026年11月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は1件、進め方の手順は2件でした。",
+  "当社調べでは2026年11月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは10件で、公的機関・学会・業界団体が3件、ニュース・メディア・まとめが1件でした。"
  ]
 }

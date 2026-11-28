@@ -732,8 +732,12 @@
 "modified": "2026-11-26"
 },
 "seo-taisaku-hiyou-kanjoukamoku": {
-"hash": "59856d82234821ce2e9d6b77777d40b6",
+"hash": "8296d0d90ee491fc550dbf7211c45598",
 "modified": "2026-11-28"
+},
+"seo-taisaku-hiyou-seika-houshu": {
+"hash": "f861a7b2ffa60a7a9c6d0da2e59d260c",
+"modified": "2026-11-29"
 },
 "seo-taisaku-kaisha-erabikata": {
 "hash": "67984085b02899391959489c9de84026",
@@ -760,7 +764,7 @@
 "modified": "2026-10-21"
 },
 "shigyou-seido-kaisetsu-kiji": {
-"hash": "0af43bb03469da13ecdb9dc3074dd410",
+"hash": "777f1d5b3aa8807cbf0e36e34198082e",
 "modified": "2026-10-25"
 },
 "shigyou-seo-taisaku": {
