@@ -43,6 +43,25 @@ def _link_patterns():
     return internal_re, domains
 
 
+def _flat(s):
+    s = re.sub(r"<[^>]+>", "", str(s)).replace("**", "")
+    s = s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
+    return re.sub(r"\s+", "", s)
+
+
+def faq_mismatch(faq, body):
+    """本文に同じ文が無い FAQ の問い・答え（L0014: 構造化データと本文は一字一句同じ）"""
+    flat = _flat(body)
+    out = []
+    for f in faq or []:
+        if not isinstance(f, dict):
+            continue
+        for k in ("q", "a"):
+            if f.get(k) and _flat(f[k]) not in flat:
+                out.append(f"{k}: {str(f[k])[:24]}")
+    return out
+
+
 def internal_links(body):
     """内部リンク先の集合。相対・絶対URL・末尾スラッシュ無し・#付きは同じ1本"""
     return {u.split("#")[0].rstrip("/") for u in _link_patterns()[0].findall(body)}
@@ -391,6 +410,9 @@ def run(slug, path=None):
     add("FAQ回答が40〜60字目安（許容30〜75）", not bad_a, "、".join(bad_a[:3]))
     body_faq = body.count("<details>")
     add("本文FAQとfrontmatter数が一致", body_faq == len(faq), f"本文{body_faq} / meta{len(faq)}")
+    # 数だけ比べていたので、片側だけ言い直した記事が公開され、公開後の門で落ちていた（2026-11-29）
+    bad_faq = faq_mismatch(faq, body)
+    add("本文FAQとfrontmatterの文が一致", not bad_faq, "、".join(bad_faq[:2]))
 
     # --- リンク ---
     own_domains = _link_patterns()[1]

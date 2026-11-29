@@ -65,27 +65,15 @@ def _draw():
 
 
 # ── L0014: FAQ はフロントマターと本文で一字一句同じ（2026-08 の修正ループで片側だけ直した）──
-def _flat(s):
-    s = re.sub(r"<[^>]+>", "", str(s)).replace("**", "")
-    s = s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
-    return re.sub(r"\s+", "", s)
-
-
-def faq_mismatch(faq, body):
-    """本文に同じ文が無い FAQ の問い・答え"""
-    flat = _flat(body)
-    out = []
-    for f in faq or []:
-        if not isinstance(f, dict):
-            continue
-        for k in ("q", "a"):
-            if f.get(k) and _flat(f[k]) not in flat:
-                out.append(f"{k}: {str(f[k])[:24]}")
-    return out
-
-
 def test_hist_lessons_faq_matches_body():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from score_check import faq_mismatch
     print("\n■ 学びL0014: FAQ の問いと答えが、フロントマター（構造化データ）と本文で同じ")
+    import inspect
+    import score_check
+    # 2026-11-29: 公開前の検査が数だけ比べ、文の違う記事が公開されて公開後の門で落ちた
+    check("公開前の検査（score_check）が文の一致を見る",
+          "faq_mismatch(faq, body)" in inspect.getsource(score_check), True)
     body = '<details><summary>費用は？</summary><p class="faq-a">月10万円からです。</p></details>'
     check("検出器: 本文だけ直した答えを拾う",
           faq_mismatch([{"q": "費用は？", "a": "月99万円からです。"}], body), ["a: 月99万円からです。"])

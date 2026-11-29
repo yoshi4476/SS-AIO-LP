@@ -50,6 +50,9 @@ AMT = re.compile(r"十数万|数千円|数万|[0-9][0-9,.]*\s*万|[0-9][0-9,]{3,
                  r"|(?<![0-9,.])[0-9][0-9,.]*(?=\s*[〜~～\-－]\s*[0-9][0-9,.]*\s*万)")
 OWN = re.compile(r"当社|弊社|私たち|AI集客ラボ|セブンセンス|Seven Senses", re.I)
 OWN_AMT = re.compile(rf"(?<![0-9.,]){OWN_PRICE_MAN}\s*万")
+# 記事に書いてよい相場（運用者が許した data/price_ranges.json の range）。当社の額と同じ数字を含む相場がある
+ALLOWED_RANGES = [r["range"] for r in PRICE["ranges"] if re.search(r"[0-9]", r["range"])]
+OWN_PRICE_SUBJ = re.compile(r"(?:当社|弊社|AI集客ラボ|セブンセンス)(?:の|での)?(?:料金|価格|費用|月額|プラン)")
 ZEN = str.maketrans("０１２３４５６７８９，．〜", "0123456789,.〜")
 
 
@@ -149,6 +152,12 @@ def own_price(text):
             a = max(line.rfind(c, 0, m.start()) for c in "。！？") + 1
             b = min([x for x in (line.find(c, m.end()) for c in "。！？") if x >= 0] or [len(line)])
             if OTHER.search(line[a:b]) and not OWN.search(line[a:b]):
+                continue
+            # 許した相場をそのまま書いた額（例: 一括の外部委託の「月◯万円以上」）は、当社の料金を主語にした文でなければ相場。
+            # 相場の下限と当社の額が同じ数字のため、相場を書いた記事が当社の語の近くで次々に隔離されていた（2026-11-29）
+            if not OWN_PRICE_SUBJ.search(line[a:b]) and any(
+                    p <= m.start() and m.end() <= p + len(r)
+                    for r in ALLOWED_RANGES for p in (x.start() for x in re.finditer(re.escape(r), line))):
                 continue
             if OWN.search(line[max(0, m.start() - 40):m.end() + 40]):
                 out.append((i, line[max(0, m.start() - 30):m.end() + 20]))
