@@ -231,6 +231,15 @@ def redirects_file(cfg, dest: Path):
     return Path(dest) / "_redirects"
 
 
+def missing_redirect_lines(cur, src, dst):
+    """Cloudflare Pages の _redirects に足す行。末尾の「/」の有無は別の URL として扱われるので、両方の形を送る。
+    「/」付きの行だけを書いていた間、「/」なしの旧URL（コーポレートの正式な形）が404になり、統合した記事の評価が
+    統合先へ渡っていなかった（2026-11-29。コーポレート4本・補助金26本）"""
+    have = {ln.split()[0] for ln in cur.splitlines() if ln.strip() and not ln.lstrip().startswith("#")}
+    forms = dict.fromkeys((src, src.rstrip("/") or "/", src.rstrip("/") + "/"))
+    return [f"{s} {dst} 301" for s in forms if s not in have]
+
+
 def add_redirect(cfg, dest, src, dst, note, write=True):
     """src（同じサイトのパス）を dst へ 301 で送る行を、配信先のホストが読む形で足す。触ったファイルを返す（無ければ None）"""
     dest = Path(dest)
@@ -277,10 +286,10 @@ def add_redirect(cfg, dest, src, dst, note, write=True):
     else:
         f = redirects_file(cfg, dest)
         cur = f.read_text(encoding="utf-8") if f.is_file() else "# Cloudflare Pages のリダイレクト定義\n"
-        line = f"{src} {dst} 301"
-        if line in cur:
+        add = missing_redirect_lines(cur, src, dst)
+        if not add:
             return None
-        text = cur.rstrip("\n") + f"\n# {note}\n{line}\n"
+        text = cur.rstrip("\n") + f"\n# {note}\n" + "".join(x + "\n" for x in add)
     if write:
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(text, encoding="utf-8", newline="\n")

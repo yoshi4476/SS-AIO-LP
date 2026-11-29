@@ -464,24 +464,24 @@
    "cells": {
     "self-static": {
      "status": "ok",
-     "evidence": "scripts/auto_merge.py:442",
+     "evidence": "scripts/auto_merge.py:443",
      "anchor": "rd = SITE / \"_redirects\""
     },
     "external-md": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:234",
+     "evidence": "scripts/site_files.py:243",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },
     "external-html": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:234",
+     "evidence": "scripts/site_files.py:243",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },
     "nextjs-json": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:234",
+     "evidence": "scripts/site_files.py:243",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },

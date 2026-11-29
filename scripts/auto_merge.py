@@ -55,6 +55,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import auto_rewrite as AR  # noqa: E402  検算の部品（数字・出典・警告・kw_guard・build）を共有する
+import site_files  # noqa: E402
 
 ARTICLES = ROOT / "articles"
 MERGED = ARTICLES / "_merged"        # 吸収した原稿の置き場。build.py は直下しか見ない
@@ -440,10 +441,11 @@ def apply(pair, why):
         if stale.exists():
             shutil.rmtree(stale)
         rd = SITE / "_redirects"
-        line = f"{from_url}  {to_url}  301"
         cur = rd.read_text(encoding="utf-8") if rd.is_file() else ""
-        if line not in cur:
-            rd.write_text(cur.rstrip("\n") + f"\n# 統合（{today}）: {l} → {s}\n{line}\n", encoding="utf-8", newline="\n")
+        add = site_files.missing_redirect_lines(cur, from_url, to_url)
+        if add:
+            rd.write_text(cur.rstrip("\n") + f"\n# 統合（{today}）: {l} → {s}\n" + "".join(x + "\n" for x in add),
+                          encoding="utf-8", newline="\n")
         llms = SITE / "llms.txt"
         if llms.is_file():
             keep = [x for x in llms.read_text(encoding="utf-8").splitlines() if from_url not in x]
