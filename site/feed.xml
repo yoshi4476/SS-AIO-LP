@@ -4,14 +4,28 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-11-29T00:00:00+09:00</updated>
+  <updated>2026-11-30T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>SEO対策の外注費用で損する頼み方3つ｜任せる作業と社内に残す作業</title>
+    <link href="https://ai.7senses.co.jp/seo/seo-taisaku-gaichuu-hiyou/"/>
+    <id>https://ai.7senses.co.jp/seo/seo-taisaku-gaichuu-hiyou/</id>
+    <updated>2026-11-30T00:00:00+09:00</updated>
+    <summary>SEO対策の外注費用は任せる作業の範囲で決まり、語の設計から運用まで一括の外部委託なら月20万円以上が相場です。外注しても更新の権限と記事の材料は社内に残ります。当社が支援して伸びなかった7件のうち6件は、この2つが原因でした。</summary>
+  </entry>
   <entry>
     <title>SEO対策の成果報酬型は費用が膨らむ？課金3方式の落とし穴と試算</title>
     <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-seika-houshu/"/>
     <id>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-seika-houshu/</id>
     <updated>2026-11-29T00:00:00+09:00</updated>
     <summary>SEO対策の成果報酬型の費用は、日額課金・月額達成・固定費＋成果の3方式で1年の総額が変わります。上位に入った後も払い続けるため、上限額の無い契約は膨らみます。支援先では順位が3位前後のまま、クリック率が3.0%から1.8%に下がりました。</summary>
+  </entry>
+  <entry>
+    <title>SEO対策費用の勘定科目は広告宣伝費？例外になる3つの支払い</title>
+    <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/"/>
+    <id>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/</id>
+    <updated>2026-11-28T00:00:00+09:00</updated>
+    <summary>SEO対策費用の勘定科目は、月額の運用費と記事の費用なら広告宣伝費か支払手数料が目安です。科目の違いで税額は変わりません。予約などのプログラムを作る改修、1年を超える年払い、個人ライターへの原稿料の3つは扱いが変わるので、払う前に確かめてください。</summary>
   </entry>
   <entry>
     <title>SEOコンサルティング費用が無駄になる3条件｜助言型と運用型の分け方</title>
@@ -131,19 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/biyoushitsu-shukyaku-consul/</id>
     <updated>2026-11-11T00:00:00+09:00</updated>
     <summary>美容室の集客コンサルは、初回面談の5つの質問で、助言だけの型か運用まで担う型かを見極めます。3つのAIの出典767件の調査では、料金や悩みを調べる質問の回答の87.5%が美容室の公式サイトを出典にしていました。見送る答えと、面談の前にそろえる数字も示します。</summary>
-  </entry>
-  <entry>
-    <title>税理士の集客コンサルは助言だけで足りる？分かれ目は3つ</title>
-    <link href="https://ai.7senses.co.jp/aio/zeirishi-shukyaku-consul/"/>
-    <id>https://ai.7senses.co.jp/aio/zeirishi-shukyaku-consul/</id>
-    <updated>2026-11-10T00:00:00+09:00</updated>
-    <summary>税理士の集客コンサルは、事務所が記事を書く時間を取れるなら助言型で足り、取れないなら運用まで任せる型が向きます。分かれ目は執筆の時間・監修の担い手・測る人の3つです。当社の受託件数とAIの出典の調査をもとに、面談で聞く質問と失敗の避け方を解説します。</summary>
-  </entry>
-  <entry>
-    <title>美容室の集客代行は契約でつまずく｜確かめる4つの条項</title>
-    <link href="https://ai.7senses.co.jp/aio/biyoushitsu-shukyaku-daikou/"/>
-    <id>https://ai.7senses.co.jp/aio/biyoushitsu-shukyaku-daikou/</id>
-    <updated>2026-11-09T00:00:00+09:00</updated>
-    <summary>美容室の集客代行は、業者の種類より先に、契約書の4つの条項で選びます。名義・解約・成果の定義・報告の中身です。3つのAIの出典767件の調査では、美容室を探す質問の出典の53.3%が予約・口コミサイトでした。代行の種類ごとの向き不向きも整理します。</summary>
   </entry>
 </feed>
