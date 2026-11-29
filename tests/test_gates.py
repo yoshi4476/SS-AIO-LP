@@ -3439,7 +3439,10 @@ def test_score_is_audited_and_cta_is_enforced():
         print("  NG  採点が公開HTMLを読む形になっていません（点数に引きずられます）")
         FAIL.append("score_audited")
         return
-    if '"--allowedTools", "Read"' not in sa:
+    # 2026-11-30 から採点し直しは公開前と同じ quality_loop.score を使う。読むだけの制限はその呼び方（scorer_args）にある
+    import quality_loop as QL
+    qa = QL.scorer_args()
+    if "QL.score(" not in sa or qa[qa.index("--allowedTools") + 1] != "Read" or "Edit" not in QL.scorer_settings():
         print("  NG  採点工程が書き換えられる状態です（Readだけに絞ってください）")
         FAIL.append("score_audited")
         return

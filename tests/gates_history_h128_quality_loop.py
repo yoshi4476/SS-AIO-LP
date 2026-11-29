@@ -141,7 +141,8 @@ def test_pass_after_one_improvement():
         check("1回直して届いた", (res, e.calls["improve"]), ({"passed": 1}, 1))
         check("回数は2（採点→直し→採点）", m.get("quality_attempts"), 2)
         rows = [json.loads(x) for x in e.log.read_text(encoding="utf-8").splitlines()]
-        check("直した記録が残る", [r["action"] for r in rows], ["score", "improve", "score", "pass"])
+        # 直して届いた版は、選ぶのに使っていない採点で確かめてから合格にする（2026-11-30。門 h223）
+        check("直した記録が残る", [r["action"] for r in rows], ["score", "improve", "score", "confirm", "pass"])
 
 
 def test_still_failing_after_two_rounds_stays_unpublished():
@@ -337,7 +338,10 @@ def test_writer_brief_shows_rubric_and_facts_rule():
     check("一次情報を2つ以上・出典と時点", "2つ以上。文言・数字を変えず、出典と時点を添えて入れる" in s, True)
     t = R.criteria_text()
     check("基準の文に3軸と目安の点", all(a["name"] in t for a in R.AXES) and "80点" in t, True)
-    check("公開後の採点（score_audit）も同じ文を使う", R.criteria_text() in R.prompt_for("x.html"), True)
+    import inspect
+    import score_audit as SA
+    check("公開後の採点（score_audit）も公開前と同じ採点を使う（2026-11-30 から。門 h222）",
+          "QL.score(" in inspect.getsource(SA.audit_one), True)
 
 
 def test_prescore_check_only_for_named_unscored_article():

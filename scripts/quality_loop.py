@@ -941,6 +941,7 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
     # 点が下がった直しは捨て、最高点の版を残す（2026-10-21 の試しで 80→87→80 と下がった版が残った）
     best_text, best = read(slug), sc
     first_total = sc["total"]
+    selected = prior > 0        # 採点できた版を2つ以上比べたか（前の回に直した記事も、届くまで採点を重ねている）
     # 公開できる点（85）に届いても、目標（90）未満なら回数の残りで直し続ける。点が下がった版は捨てる（PDCA。2026-10-21）
     while (not sc["ok"] or sc["total"] < R.TARGET) and done < rounds and tries < rounds + RETRY_EXTRA \
             and budget.ok(IMPROVE_MIN):
@@ -973,6 +974,7 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
             record({**base, "action": "score", "state": "error", "why": why2[:200]})
             record({**base, "action": "revert", "round": prior + tries, "kept": best["total"]})
             break
+        selected = True
         if sc2["total"] > sc["total"] and done >= rounds and rounds < MAX_ROUNDS and not sc2["ok"] \
                 and NEAR_MISS[0] <= sc2["total"] <= NEAR_MISS[1]:
             # 2回直して80〜84点で、まだ上がっているなら3回目を直す（2026-11-18 運用者の承認）
@@ -990,6 +992,20 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
                 "ok": sc["ok"], "double": sc["double"], "state": "passed" if sc["ok"] else "scoring",
                 "weak": sc.get("weak", {})})
         print(f"     採点し直し: 総合{sc['total']}（" + "・".join(f"{AXIS_NAME[k]}{sc['axes'][k]}" for k in AXIS_KEYS) + "）")
+    if sc["ok"] and selected:
+        # 直しと採点を繰り返して一番高い版・届いた回で止めると、採点の揺れの高い側を選ぶので、その回の点は高めに出る
+        # （2026-11-30 の切り分け: 合格の後に本文が変わっていない記事でも、採点し直すと 89→84.7点。8本の平均で3.5点）。
+        # 選ぶのに使っていない採点をもう1回取り、その点で合否を決めて記録する。採点できた版が1つだけなら選んでいないので取らない
+        conf, why = score(slug)
+        if not conf:
+            print(f"要対応: {name} の確かめの採点ができませんでした（{why}）。"
+                  + ("公開のまま次の回に採点し直します" if published else "改善中のまま次の回が採点し直します"))
+            record({**base, "action": "score", "state": "error", "why": why[:200]})
+            return "error"
+        record({**base, "action": "confirm", "selected": sc["total"], "axes": conf["axes"], "total": conf["total"],
+                "ok": conf["ok"], "double": conf["double"]})
+        print(f"     確かめの採点: 総合{conf['total']}（選んだ回は{sc['total']}点）")
+        sc = conf
     if sc["ok"]:
         old_day = str(meta_of(read(slug)).get("date") or "")[:10]
         write_pass(slug, sc, attempts=prior + tries + 1,

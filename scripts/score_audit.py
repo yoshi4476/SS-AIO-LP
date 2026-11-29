@@ -9,7 +9,7 @@
 
 ここでは採点だけを行う別の工程を作る。
 
-  読むのは**公開HTML**（原稿ではない）   … 点数がどこにも書かれていないので引きずられない
+  採点は公開前と同じ quality_loop.score   … 物差しを1つにする。点の欄は外してから読ませる（2026-11-30）
   道具は Read だけ                      … 書き換えられない。採点しかできない
   結果は data/score_audit.json へ        … 元の点数と並べて差を見る
 
@@ -97,28 +97,25 @@ def published(limit=0, seed=0, first=()):
 
 
 def audit_one(slug, html_path):
-    """1本を採点し直す。書き換えはできない（Read だけ）。
+    """1本を採点し直す。採点は公開前と同じ quality_loop.score（同じ指示・同じモデルの指定・引用の照らし合わせ・
+    境目の2回採点）で、原稿（articles/<slug>.md。無ければ渡されたファイル）を読む。点の欄は採点に渡す前に外す。
 
-    基準は rubric.py（3軸×100点）。機械で数えられることは採点させない。
-    証拠を書かせたうえで、最後の1行だけを機械が読む。
+    ここだけ別の指示・自由な形・モデルの指定なしで採点していたので、同じ記事が公開前より平均10点低く出ていた
+    （2026-11-30 の切り分け 8本: モデルの違い 2.2点・指示と回答の形の違い 4.5点・公開前の点が高い回で残る分 3.5点）。
+    採点の物差しを1つにして、公開前と公開後の点を比べられるようにする。
     """
-    import auto_rewrite as A
+    import quality_loop as QL
     import rubric as R
-    rel = html_path.relative_to(ROOT).as_posix()
-    prompt = R.prompt_for(rel)
-    r = A.sh([A.claude_bin(), "-p", "--max-turns", "12", "--allowedTools", "Read"],
-             timeout=900, stdin_text=prompt)
-    text = (r.stdout or "")
-    m = re.search(r"SCORES\s+originality=(\d+)\s+extractability=(\d+)\s+"
-                  r"decision=(\d+)", text)
-    if not m:
-        return None, text[-200:] if text else "応答がありません"
-    sc = {"originality": int(m.group(1)), "extractability": int(m.group(2)),
-          "decision": int(m.group(3))}
-    got = R.judge(sc)
+    src = ROOT / "articles" / f"{slug}.md"
+    src = src if src.is_file() else Path(html_path)
+    got, why = QL.score(slug, text=src.read_text(encoding="utf-8-sig", errors="ignore"))
+    if not got:
+        return None, why or "応答がありません"
+    sc = dict(got["axes"])
     # 証拠（採点者が書いた弱い点）も残す。点数だけでは直せない
-    reason = text[:1800]
-    return {"axes": sc, **got, "reason": reason}, ""
+    reason = "\n".join(f"{QL.AXIS_NAME[k]} {sc[k]}: 「{got['quotes'][k][:80]}」 " + " / ".join(got["weak"][k])
+                       for k in QL.AXIS_KEYS)[:1800]
+    return {"axes": sc, **R.judge(sc), "reason": reason, "double": got.get("double", False)}, ""
 
 
 def load():
