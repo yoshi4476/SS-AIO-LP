@@ -2,7 +2,9 @@
 """2026-11-29 公開の判定が、点の基準を見ずに「85点以上か」だけを見ていた。公開中536本のうち390本は、前の基準（旧6観点）か
 内訳の無い点（書いた AI の自己採点）で、別工程が今の基準で採点し直すと92〜97点の記事が60点前後だった。
 運用者の決定: 前の基準の点で公開してよいのは既に公開した記事だけ（採点し直すまで公開を続け、quality_loop --rescore が
-先に採点し直す。今の基準で直しても届かない状態が続いたら改善中にして外す）。新しい記事は今の基準の点が無いと公開しない"""
+先に採点し直す）。新しい記事は今の基準の点が無いと公開しない。
+2026-11-30 追記: 全536本の採点し直しで基準を満たしたのは1本だけで、検索の表示はすべて基準を割る記事が集めていた。
+運用者の決定で、公開済みの記事は届かなくても外さず、公開のまま直し続ける（6回で外す処理を取り除いた）"""
 import inspect
 import sys
 
@@ -30,12 +32,13 @@ def test_legacy_score_does_not_pass_new_articles():
           (False, True, True))
 
 
-def test_rescore_takes_legacy_first_and_retires_after_tries():
+def test_rescore_takes_legacy_first_and_keeps_published():
     import quality_loop as QL
-    print("\n■ 採点し直し: 前の基準の点の記事を先頭にし（対照群でも外さない）、直しても届かなければ改善中にして外す")
+    print("\n■ 採点し直し: 前の基準の点の記事を先頭にし（対照群でも外さない）、届かなくても公開から外さない")
     src = inspect.getsource(QL.rescore_targets)
     check("採点し直しの順で前の基準の点の記事を先頭にする（並びの最初の鍵）",
           "legacy_score" in src and "append((not legacy," in src, True)
     proc = inspect.getsource(QL.process)
-    check("直しの回数の上限を超えたら改善中にする",
-          "LEGACY_MAX_TRIES" in proc and "mark_improving(slug)" in proc.split("LEGACY_MAX_TRIES", 1)[1], True)
+    check("公開済みの記事を、届かないことを理由に改善中にしない（process が改善中にするのは公開前の記事だけ）",
+          (proc.count("mark_improving(") == 1 and "if not published:\n        since = mark_improving(slug)" in proc
+           and "retire_legacy" not in proc), True)

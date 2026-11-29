@@ -76,8 +76,6 @@ LOW_SCOPE = "low_impression"   # sites/<id>.json の spare_scope。表示の少�
 LOW_FIRST = {"dormant": 0, "falling": 1, "weak": 2}   # article_health の分類ごとの順。それ以外は後
 LOW_SKIP_RECENT_DAYS = 28   # effect_ab・rewrite_rollback が前後28日で比べるので、その間は重ねて直さない
 RESCORE_COOLDOWN_DAYS = 7   # 採点し直した記事に次の順が回るまでの日数（間を空けないと、優先の高い1本を毎回直し続ける）
-# 前の基準の点で公開を続けている記事を外すまでの、今の基準での直しの回数（週次の2回×3週）。届かないうちは公開を続ける
-LEGACY_MAX_TRIES = 6
 # 機械だけが書く項目。採点に渡す写しからは外す（書かれた点数に採点が引きずられない）
 MACHINE_KEYS = ("score", "score_breakdown", "quality_state", "quality_since", "quality_attempts")
 AXIS_KEYS = [a["key"] for a in R.AXES]
@@ -1045,13 +1043,8 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
     else:
         print(f"要対応: {name} は直しても基準に届きません（総合{sc['total']}・{sc['why']}）。改善中のまま公開せず、"
               "次の回が新しい記事より先に直し続けます")
-    if published and R.legacy_score(meta_of(read(slug))) and prior + tries >= LEGACY_MAX_TRIES:
-        # 前の基準の点で公開を続けている記事は、今の基準で直しても届かない状態が続いたら改善中にして外す（届けば
-        # --pending が直して戻す）。2026-11-29 運用者の決定「採点し直すまで公開を続け、それでも届かない記事だけを外す」
-        mark_improving(slug)
-        record({**base, "action": "retire_legacy", "state": "improving", "total": sc["total"], "rounds": prior + tries})
-        print(f"  {name}: 前の基準の点のまま、今の基準で{prior + tries}回直しても{sc['total']}点でした。改善中にして公開から外し、"
-              "届いたら戻します")
+    # 公開済みの記事は、今の基準で届かなくても外さない（2026-11-30 運用者の決定。全536本の採点し直しで基準を満たしたのは1本で、
+    # 直近28日の記事の表示はすべて基準を割る記事が集めていた。外すと順位と表示を失う。届くまで公開のまま直し続ける）
     return state
 
 
