@@ -206,6 +206,18 @@ def weak_axes(meta):
 OLD_AXES = ("aio", "design", "editorial", "expert", "persona", "seo")
 
 
+# 前の基準の点（旧6観点・内訳なし＝書いた AI の自己採点）を公開の判定に使ってよい記事は、この日までに公開したものだけ
+# （2026-11-29 運用者の決定）。別工程の採点し直しで、前の基準で92〜97点の記事が今の基準では60点前後だった。
+# 一度に390本を外さないよう、既に公開している記事は採点し直すまで公開を続け、quality_loop --rescore が先に採点し直す
+LEGACY_UNTIL = "2026-11-29"
+
+
+def legacy_score(meta):
+    """点が今の基準（3観点の内訳）で付いていないか"""
+    bd = meta.get("score_breakdown")
+    return not (isinstance(bd, dict) and set(bd) & {a["key"] for a in AXES})
+
+
 def _num(v):
     import math
     return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
@@ -230,6 +242,9 @@ def gate_why(meta):
         return f"score が数字ではありません（{sc!r}）"
     if sc < PASS_TOTAL:
         return f"score {sc} < {PASS_TOTAL}"
+    if legacy_score(meta) and str(meta.get("date") or "")[:10] > LEGACY_UNTIL:
+        return (f"点が今の基準（一次性・抽出性・決定支援の内訳）で付いていません。前の基準の点・内訳の無い点で公開してよいのは"
+                f" {LEGACY_UNTIL} までに公開した記事だけです（採点は scripts/quality_loop.py）")
     bd = meta.get("score_breakdown")
     if bd is None or bd == {}:
         return ""

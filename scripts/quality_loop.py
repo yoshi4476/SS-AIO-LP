@@ -76,6 +76,8 @@ LOW_SCOPE = "low_impression"   # sites/<id>.json の spare_scope。表示の少�
 LOW_FIRST = {"dormant": 0, "falling": 1, "weak": 2}   # article_health の分類ごとの順。それ以外は後
 LOW_SKIP_RECENT_DAYS = 28   # effect_ab・rewrite_rollback が前後28日で比べるので、その間は重ねて直さない
 RESCORE_COOLDOWN_DAYS = 7   # 採点し直した記事に次の順が回るまでの日数（間を空けないと、優先の高い1本を毎回直し続ける）
+# 前の基準の点で公開を続けている記事を外すまでの、今の基準での直しの回数（週次の2回×3週）。届かないうちは公開を続ける
+LEGACY_MAX_TRIES = 6
 # 機械だけが書く項目。採点に渡す写しからは外す（書かれた点数に採点が引きずられない）
 MACHINE_KEYS = ("score", "score_breakdown", "quality_state", "quality_since", "quality_attempts")
 AXIS_KEYS = [a["key"] for a in R.AXES]
@@ -1043,6 +1045,13 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
     else:
         print(f"要対応: {name} は直しても基準に届きません（総合{sc['total']}・{sc['why']}）。改善中のまま公開せず、"
               "次の回が新しい記事より先に直し続けます")
+    if published and R.legacy_score(meta_of(read(slug))) and prior + tries >= LEGACY_MAX_TRIES:
+        # 前の基準の点で公開を続けている記事は、今の基準で直しても届かない状態が続いたら改善中にして外す（届けば
+        # --pending が直して戻す）。2026-11-29 運用者の決定「採点し直すまで公開を続け、それでも届かない記事だけを外す」
+        mark_improving(slug)
+        record({**base, "action": "retire_legacy", "state": "improving", "total": sc["total"], "rounds": prior + tries})
+        print(f"  {name}: 前の基準の点のまま、今の基準で{prior + tries}回直しても{sc['total']}点でした。改善中にして公開から外し、"
+              "届いたら戻します")
     return state
 
 
@@ -1230,7 +1239,10 @@ def rescore_targets(per_site=None, sites=(), path=None):
         if low_sites[sid] and s in recent_low:
             continue
         rank = 0 if seen.get(s) == "improving" else 1 if s not in seen else 2
-        if rank == 2 or (rank == 1 and control(s)):
+        legacy = R.legacy_score(m)
+        # 前の基準の点の記事は、今の基準で採点し直すまで公開の判定が仮のまま。対照群でも外さず、いちばん先に採点し直す
+        # （2026-11-29 運用者の決定。前の基準で92〜97点の記事が、今の基準では60点前後だった）。その中の並びは今までどおり
+        if not legacy and (rank == 2 or (rank == 1 and control(s))):
             continue
         if sid not in read_well:
             read_well[sid] = _well_read(sid)
@@ -1246,7 +1258,8 @@ def rescore_targets(per_site=None, sites=(), path=None):
         import kw_intent as KI
         # 同じ分類の中では、買い手の語の記事から直す（問い合わせに近い）
         seller = 0 if not low_sites[sid] or KI.is_buyer(m.get("keyword") or "") else 1
-        by_site.setdefault(sid, []).append((first, seller, busy, AH.ORDER.get(health, 2), score, str(m.get("date") or ""), s))
+        by_site.setdefault(sid, []).append((not legacy, first, seller, busy, AH.ORDER.get(health, 2), score,
+                                            str(m.get("date") or ""), s))
     groups = []
     for sid, items in sorted(by_site.items()):
         n = RESCORE_PER_SITE if per_site is None else per_site
