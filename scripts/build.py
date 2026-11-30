@@ -457,7 +457,7 @@ def datasets_box(meta):
         return ""
     try:
         import data_intake
-        items = [d for d in data_intake.load_all() if meta["category"] in d.get("categories", [])][:3]
+        items = [d for d in data_intake.public_all() if meta["category"] in d.get("categories", [])][:3]
     except Exception:
         return ""
     if not items:
@@ -1442,24 +1442,41 @@ def ensure_og():
 def hide_data_pages():
     """一次データを非公開にしている間（data_intake.PUBLIC=False）、ページを消し、
     サイト中の /data/ へのリンクをテキストに変える。固定ページ・ハブ・記事のどこに書かれていても
-    404 にしないため、個別に直さず出力の最後でまとめて外す。reco.json はフォームが読むので残す"""
-    if _data_public():
-        return
+    404 にしないため、個別に直さず出力の最後でまとめて外す。reco.json はフォームが読むので残す。
+    公開している間も、母数の足りない集計（data_intake.hidden_slugs）は同じように外す"""
     import shutil
     d = SITE / "data"
-    for p in (d.iterdir() if d.is_dir() else []):
-        if p.is_dir():
-            shutil.rmtree(p)
-        elif p.name != "reco.json":
-            p.unlink()
-    llms = SITE / "llms.txt"
-    if llms.is_file():
-        t = llms.read_text(encoding="utf-8")
-        u = re.sub(r"\n## 一次データ[^\n]*\n(?:(?!## )[^\n]*\n?)*", "\n", t)
-        u = "\n".join(l for l in u.split("\n") if f"{SITE_URL}/data/" not in l)
-        if u != t:
-            llms.write_text(u, encoding="utf-8", newline="\n")
-    link = re.compile(r'<a\s[^>]*href="(?:https://ai\.7senses\.co\.jp)?/data/(?!reco\.json)[^"]*"[^>]*>(.*?)</a>', re.S)
+    if _data_public():
+        import data_intake
+        hide = sorted(data_intake.hidden_slugs())
+        no_index = not (d / "index.html").is_file()    # 一覧は data_page.py が週次で作る。作られるまでは一覧へのリンクも外す
+        if not hide and not no_index:
+            return
+        for s in hide:
+            if (d / s).is_dir():
+                shutil.rmtree(d / s)
+        alt = "|".join([re.escape(s) + "/" for s in hide] + (["(?=[\"#?)])"] if no_index else []))
+        llms = SITE / "llms.txt"
+        if llms.is_file():
+            t = llms.read_text(encoding="utf-8")
+            u = "\n".join(l for l in t.split("\n") if not re.search(rf"/data/(?:{alt})", l))
+            if u != t:
+                llms.write_text(u, encoding="utf-8", newline="\n")
+        link = re.compile(rf'<a\s[^>]*href="(?:https://ai\.7senses\.co\.jp)?/data/(?:{alt})[^"]*"[^>]*>(.*?)</a>', re.S)
+    else:
+        for p in (d.iterdir() if d.is_dir() else []):
+            if p.is_dir():
+                shutil.rmtree(p)
+            elif p.name != "reco.json":
+                p.unlink()
+        llms = SITE / "llms.txt"
+        if llms.is_file():
+            t = llms.read_text(encoding="utf-8")
+            u = re.sub(r"\n## 一次データ[^\n]*\n(?:(?!## )[^\n]*\n?)*", "\n", t)
+            u = "\n".join(l for l in u.split("\n") if f"{SITE_URL}/data/" not in l)
+            if u != t:
+                llms.write_text(u, encoding="utf-8", newline="\n")
+        link = re.compile(r'<a\s[^>]*href="(?:https://ai\.7senses\.co\.jp)?/data/(?!reco\.json)[^"]*"[^>]*>(.*?)</a>', re.S)
     n = 0
     for f in SITE.rglob("*.html"):
         h = f.read_text(encoding="utf-8")
@@ -1477,7 +1494,8 @@ def build_sitemap(article_entries):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', SP.urlset_open()]
     for p in STATIC_PAGES:
         # 一次データを非公開にしている間は /data/ が無い。載せたままだと sitemap に404が出る（Ahrefs 2026-09-29）
-        if p == "data/" and not _data_public():
+        # 一覧（data_page.py が週次で作る）がまだ無い間も載せない
+        if p == "data/" and (not _data_public() or not (SITE / "data" / "index.html").is_file()):
             continue
         lines.append(f"  <url><loc>{SITE_URL}/{p}</loc><lastmod>{today}</lastmod></url>")
     # 一次データのページ（data_intake.py が作る）。固定の一覧に無くても拾う

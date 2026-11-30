@@ -158,7 +158,7 @@ def site_checks():
     # 数えると「公開している」と誤って満点になる。止めているのは経営判断なので要因から外す
     import data_intake
     if data_intake.PUBLIC:
-        ds = list((ROOT / "data" / "datasets").glob("*.json"))
+        ds = data_intake.public_all()
         rows.append(("一次データを公開している", len(ds) >= 3, f"{len(ds)}件",
                      "python scripts/data_auto.py --write"))
 

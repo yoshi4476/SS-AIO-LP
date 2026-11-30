@@ -56,9 +56,11 @@ def test_proof_band_uses_ledger_numbers():
     print("\n■ 1. 実績の帯は台帳の数だけ")
     claims = _claims()
     bad = band_problems(OLD_BAND, claims)
-    check("悪い例: 訂正前の帯は「店舗以上」「社以上」と台帳に無い数（50・15・74）で止まる",
+    # 「SEO運用のご契約 74件」は、2026-11-30 に契約継続率の集計（契約99件のうち SEO運用74件）を公開して台帳に入った。
+    # 台帳にある実数になったので、悪い例として止めるのは台帳に無い 50 だけにする
+    check("悪い例: 訂正前の帯は「店舗以上」「社以上」と台帳に無い数（50）で止まる",
           (any("店舗以上" in x for x in bad), any("社以上" in x for x in bad),
-           {"台帳に無い数: 50", "台帳に無い数: 74"} <= set(bad)), (True, True, True))
+           "台帳に無い数: 50" in bad), (True, True, True))
     for page in ("index.html", "lp/index.html"):
         html = (ROOT / "site" / page).read_text(encoding="utf-8")
         check(f"良い例: site/{page} の帯は台帳の数だけ", band_problems(html, claims), [])

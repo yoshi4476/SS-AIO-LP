@@ -191,6 +191,31 @@ def build_body(days=28):
     return body_
 
 
+def list_body():
+    """計測が取れない回に、一覧がまだ無いときだけ使う本文（一次データの一覧だけ）。
+    2026-11-30 に一次データを再公開したとき、一覧は週次でしか作られず、その間 /data/ と各ページへの入口が無かった"""
+    import html as _h
+    import data_intake
+    return f'''<main class="lab">
+<section class="hero">
+<span class="kicker">OPEN DATA</span>
+<h1>AI検索の実測データ</h1>
+<p class="lead">セブンセンシズが運営する3サイトと支援の現場で数えた数字を、集計ごとに公開しています。
+推計値や業界平均ではありません。各ページに母数・集計期間・集計方法を載せています。</p>
+<p class="freshness">最終更新: {_h.escape(date.today().isoformat())}</p>
+</section>
+
+{data_intake.datasets_html()}
+
+<section class="section">
+<h2>この数字の使い方</h2>
+<p>出典を明記いただければ、記事・資料への引用は自由です。
+リンクなしの転載でも構いませんが、<strong>集計期間と母数は必ず添えてください</strong>。
+数字だけが独り歩きすると、読んだ方の判断を誤らせます。</p>
+</section>
+</main>'''
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -202,10 +227,13 @@ def main():
         print("  一次データは非公開の設定です（data_intake.PUBLIC）。ページを作りません")
         return 0
     body = build_body(a.days)
-    if body is None:
+    if body is None and OUT.is_file():
         # 前回のページを残す。欠けたまま「3サイト」の実測として上書きしない
         print("  計測が取れないため、公開ページを更新しません")
         return 1
+    if body is None:
+        print("  計測が取れないため、一次データの一覧だけのページを作ります（計測の節は次に取れた回に入ります）")
+        body = list_body()
     if not SHELL.is_file():
         print(f"  ひな形がありません: {SHELL.relative_to(ROOT).as_posix()}")
         return 1

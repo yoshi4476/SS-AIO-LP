@@ -247,3 +247,18 @@
 - [SEO対策費用の勘定科目は広告宣伝費？例外になる3つの支払い](https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/): SEO対策費用の勘定科目は、月額の運用費と記事の費用なら広告宣伝費か支払手数料が目安です。科目の違いで税額は変わりません。予約などのプログラムを作る改修、1年を超える年払い、個人ライターへの原稿料の3つは扱いが変わるので、払う前に確かめてください。
 - [SEO対策の外注費用で損する頼み方3つ｜任せる作業と社内に残す作業](https://ai.7senses.co.jp/seo/seo-taisaku-gaichuu-hiyou/): SEO対策の外注費用は任せる作業の範囲で決まり、語の設計から運用まで一括の外部委託なら月20万円以上が相場です。外注しても更新の権限と記事の材料は社内に残ります。当社が支援して伸びなかった7件のうち6件は、この2つが原因でした。
 
+## 一次データ（自社で集計した実測値）
+- [生成AI経由の流入（90日で214セッション）](https://ai.7senses.co.jp/data/ai-keiyu-ryunyu/): ChatGPT・Perplexity・Gemini などの生成AIから自社3サイトへ来たセッション数を、GA4の参照元で集計しました。
+- [AIの回答で出典に選ばれたページの種類（出典908件）](https://ai.7senses.co.jp/data/ai-shutten-no-shurui/): 当社の3サイトが狙う語をChatGPT・Claude・Gemini・Perplexityに実際に質問し、回答に出典として示された他社のURLを、同業の会社のサイ
+- [業種別の検索クリック率（表示9,266回の集計）](https://ai.7senses.co.jp/data/gyoushu-betsu-ctr/): セブンセンシズが運営する3サイトの記事を業種ごとに分け、Search Consoleの表示回数とクリック数を集計しました。
+- [記事の自動修正の効き（942本の前後比較）](https://ai.7senses.co.jp/data/jidou-shusei-no-kouka/): 内部リンクの補充・タイトルの書き換え・CTAの追加など、機械が当てた手ごとに、直した日の前後21日で表示回数の倍率を出し、同じ期間に触っていない記事（対照群）と
+- [検索順位ごとの内部リンク本数（513本の集計）](https://ai.7senses.co.jp/data/juni-naibu-link/): 「上位の記事ほど内部リンクが多い」と言われますが、自社3サイトで実測すると必ずしもそうではありませんでした。順位帯ごとに、その記事が受けている内部リンクの中央値
+- [検索順位とAIの出典入り（AIの回答121件）](https://ai.7senses.co.jp/data/juni-to-ai-inyou/): 当社の3サイトが狙う語をAIに質問し、その語の検索順位の帯ごとに、回答の出典に当社のページが入った割合を出しました。AIに引用される前提として検索の上位表示がど
+- [検索順位ごとの実測クリック率（表示37,028回の集計）](https://ai.7senses.co.jp/data/kensaku-juni-ctr/): セブンセンシズが運営する3サイトのSearch Consoleから、検索順位の帯ごとに表示回数とクリック数を集計しました。日本語・中小企業向けの実測値です。
+- [記事を公開してから検索結果に出るまでの日数（456本の集計）](https://ai.7senses.co.jp/data/kiji-hyouji-madeno-nissuu/): セブンセンシズが運営する3サイトの記事について、公開からの経過日数ごとに、Search Consoleで一度でも表示された記事の割合を集計しました。
+- [MEO運用を始めてから順位が上がるまでの月数](https://ai.7senses.co.jp/data/meo-kouka-madeno-tsukisuu/): G-ranで12か月以上運用した800店舗について、主要キーワードの順位が運用開始時より上がった月を集計しました。
+- [業種別の口コミ増加件数](https://ai.7senses.co.jp/data/meo-kuchikomi-zouka-gyoushu/): G-ranで運用した店舗について、運用開始前後の口コミ件数の変化を業種別に集計しました。
+- [質問形の見出しと検索順位（記事410本の集計）](https://ai.7senses.co.jp/data/shitsumon-midashi-juni/): H2見出しに質問の形（〜とは？ など）を含む記事と含まない記事で、Search Consoleの平均掲載順位の中央値を比べました。
+- [手法別（AIO・SEO・MEO・補助金）の検索クリック率（表示41,296回の集計）](https://ai.7senses.co.jp/data/shuhou-betsu-ctr/): 記事のカテゴリ（手法）ごとに、Search Consoleの表示回数とクリック数を集計しました。同じ順位でも手法で差が出ます。
+- [AIO運用を始めてから検索順位が上がるまでの月数](https://ai.7senses.co.jp/data/aio-junni-madeno-tsukisuu/): AIO運用を開始した企業について、主要クエリの平均順位が運用開始時より上がった月を集計しました。
+- [運用サービス別の契約継続率（契約99件の集計）](https://ai.7senses.co.jp/data/keizoku-ritsu-service/): セブンセンシズが提供するSEO運用・AIO運用・経理BPOについて、契約後の一定期間内に解約しなかった割合を、契約一覧から集計しました。

@@ -41,7 +41,10 @@ START, END = "<!-- datasets:start -->", "<!-- datasets:end -->"
 # 一次データのページを公開するか。母数がまだ小さく、実測として読まれると誤解を生むため
 # 2026-09 に止めた（経営判断）。False の間はページを作らず、build.py がサイト中の /data/ への
 # リンクをテキストに変える。集計と一次情報の登録は続けるので、True に戻せば次のビルドで復活する
-PUBLIC = False
+PUBLIC = True
+# 2026-11-30 運用者の決定で再公開した。母数がこれ未満の集計はページ・一覧・リンクのどこにも出さない
+# （割合にしない線と同じ10。100で切ると契約99件の集計まで止まり、順位への差も小さいので運用者が10に下げた）
+MIN_PUBLIC_N = 10
 # 3サイトぶんのカテゴリを載せる。ページ自体は AI集客ラボ の /data/ に作られるが、
 # 引用用の一文は一次情報として登録され、3サイトすべての記事から使われる。
 # AI集客ラボの4つしか無かったため、補助金・経理BPOのデータが登録できなかった
@@ -609,9 +612,31 @@ def load_all():
     return out
 
 
+def is_public(ds):
+    """その集計のページを公開してよいか。ds は集計か slug"""
+    if not PUBLIC:
+        return False
+    if isinstance(ds, str):
+        p = DATASETS / f"{ds}.json"
+        try:
+            ds = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return False
+    return isinstance(ds.get("n"), (int, float)) and ds["n"] >= MIN_PUBLIC_N
+
+
+def public_all():
+    return [d for d in load_all() if is_public(d)]
+
+
+def hidden_slugs():
+    """公開しない集計の slug（data/datasets にあって母数が足りないもの）"""
+    return {d["slug"] for d in load_all() if d.get("slug") and not is_public(d)}
+
+
 def datasets_html():
     """/data/ と記事の枠に出す一覧"""
-    items = load_all()
+    items = public_all()
     if not items:
         return ""
     lis = "".join(f'<li><a href="/data/{d["slug"]}/">{html.escape(d["title"])}</a>'
@@ -628,7 +653,7 @@ def apply(ds):
         except Exception:
             pass
     prev.write_text(json.dumps(ds, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    if not PUBLIC:
+    if not is_public(ds):
         return [f"data/datasets/{ds['slug']}.json"]
     out = SITE / "data" / ds["slug"]
     out.mkdir(parents=True, exist_ok=True)

@@ -231,10 +231,14 @@ def strip_private_links(body):
         import data_intake
     except ImportError:
         return body
+    target = r"(?!reco\.json)"
     if data_intake.PUBLIC:
-        return body
-    body = re.sub(r"\[([^\]]+)\]\(https://ai\.7senses\.co\.jp/data/(?!reco\.json)[^)]*\)", r"\1", body)
-    return re.sub(r'<a\s[^>]*href="https://ai\.7senses\.co\.jp/data/(?!reco\.json)[^"]*"[^>]*>(.*?)</a>',
+        hide = data_intake.hidden_slugs()        # 公開している間も、母数の足りない集計へのリンクは外す
+        if not hide:
+            return body
+        target = "(?:%s)/" % "|".join(re.escape(s) for s in hide)
+    body = re.sub(r"\[([^\]]+)\]\(https://ai\.7senses\.co\.jp/data/%s[^)]*\)" % target, r"\1", body)
+    return re.sub(r'<a\s[^>]*href="https://ai\.7senses\.co\.jp/data/%s[^"]*"[^>]*>(.*?)</a>' % target,
                   r"\1", body, flags=re.S)
 
 

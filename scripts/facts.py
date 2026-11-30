@@ -225,7 +225,11 @@ def hide_private_urls(f):
     try:
         import data_intake
         if data_intake.PUBLIC:
-            return f
+            hide = data_intake.hidden_slugs()
+            if not hide:
+                return f
+            rx = re.compile(r"\s*https?://ai\.7senses\.co\.jp/data/(?:%s)/\S*" % "|".join(re.escape(s) for s in hide))
+            return {k: (rx.sub("", v) if isinstance(v, str) else v) for k, v in f.items()}
     except Exception:
         return f
     return {k: (DATA_URL.sub("", v) if isinstance(v, str) else v) for k, v in f.items()}

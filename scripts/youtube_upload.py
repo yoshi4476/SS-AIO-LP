@@ -296,7 +296,7 @@ def describe(slug):
             d = json.loads(ds.read_text(encoding="utf-8"))
             import data_intake
             # 一次データを非公開にしている間は /data/ が404になるので、サイトの入口へ送る
-            url = f"https://ai.7senses.co.jp/data/{slug}/" if data_intake.PUBLIC else "https://ai.7senses.co.jp/"
+            url = f"https://ai.7senses.co.jp/data/{slug}/" if data_intake.is_public(d) else "https://ai.7senses.co.jp/"
             return (f'{d["sentence"]}\n\n'
                     f'▼ 集計の元データ（表・グラフ・CSV・構造化データ）\n{url}\n\n'
                     f'母数: {d["n"]:,}{d["n_unit"]}\n対象期間: {d["period"]}\n'
