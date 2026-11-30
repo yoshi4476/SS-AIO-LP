@@ -536,6 +536,22 @@ def dataset_jsonld(ds):
     }
 
 
+def meta_description(ds):
+    """ページの説明文（100〜150字。サイト監査の基準）。集計の説明だけでは48〜88字で「短すぎる」と出ていた（2026-11-30）。
+    足すのは登録済みの集計方法・期間・母数と出典の一文だけ（新しい数字は作らない）"""
+    import desc_fill as DF
+    extras = []
+    if ds.get("method"):
+        extras.append("集計方法: " + ds["method"].rstrip("。") + "。")
+    if ds.get("period"):
+        extras.append(f"対象期間: {ds['period']}。")
+    if ds.get("n"):
+        extras.append(f"母数: {int(ds['n']):,}{ds.get('n_unit', '')}。")
+    extras += [f"{ORG}が自社で集計した一次データです。",
+               "表・グラフ・CSVと、集計の方法を公開しています。出典を添えれば引用できます。"]
+    return DF.extend(ds["description"], extras)
+
+
 def page_html(ds):
     url = f"{SITE_URL}/data/{ds['slug']}/"
     e = html.escape
@@ -594,11 +610,11 @@ def page_html(ds):
     head = shell[: shell.index("<main")]
     tail = shell[shell.index("</main>") + len("</main>"):]
     head = re.sub(r"<title>.*?</title>", f"<title>{e(ds['title'])}｜AI集客ラボの一次データ</title>", head, count=1, flags=re.S)
-    head = re.sub(r'<meta name="description" content="[^"]*"', f'<meta name="description" content="{e(ds["description"][:150])}"', head, count=1)
+    head = re.sub(r'<meta name="description" content="[^"]*"', f'<meta name="description" content="{e(meta_description(ds))}"', head, count=1)
     head = re.sub(r'<link rel="canonical" href="[^"]*"', f'<link rel="canonical" href="{url}"', head, count=1)
     head = re.sub(r'<meta property="og:title" content="[^"]*"', f'<meta property="og:title" content="{e(ds["title"])}"', head, count=1)
     head = re.sub(r'<meta property="og:url" content="[^"]*"', f'<meta property="og:url" content="{url}"', head, count=1)
-    head = re.sub(r'<meta property="og:description" content="[^"]*"', f'<meta property="og:description" content="{e(ds["description"][:150])}"', head, count=1)
+    head = re.sub(r'<meta property="og:description" content="[^"]*"', f'<meta property="og:description" content="{e(meta_description(ds))}"', head, count=1)
     return head + body + tail
 
 

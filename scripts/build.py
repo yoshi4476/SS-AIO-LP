@@ -457,7 +457,12 @@ def datasets_box(meta):
         return ""
     try:
         import data_intake
-        items = [d for d in data_intake.public_all() if meta["category"] in d.get("categories", [])][:3]
+        items = [d for d in data_intake.public_all() if meta["category"] in d.get("categories", [])]
+        # 先頭の3本だけを出すと、残りの集計がどの記事からもリンクされない（2026-11-30 の監査で3ページが被リンク1本）。
+        # 記事ごとに始まりをずらす（slug で決めるので、同じ記事は毎回同じ3本）
+        import zlib
+        k = zlib.crc32(str(meta.get("slug", "")).encode("utf-8")) % len(items) if items else 0
+        items = (items[k:] + items[:k])[:3]
     except Exception:
         return ""
     if not items:

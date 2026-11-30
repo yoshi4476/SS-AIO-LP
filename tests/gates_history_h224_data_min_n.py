@@ -66,6 +66,21 @@ def test_small_datasets_stay_hidden_and_large_ones_are_public():
             ok("/data/" not in f["source"] and "/data/zz-big/" in g["source"], "出典の URL は小さい集計だけ外す")
             body = publish.strip_private_links("[小](https://ai.7senses.co.jp/data/zz-small/) [大](https://ai.7senses.co.jp/data/zz-big/)")
             ok("zz-small" not in body and "[小]" not in body and "zz-big" in body, "配信の入口で小さい集計へのリンクだけ外す")
+            # 再公開した日の配信で、サイト監査が「説明文が短すぎる」（48〜88字）を10件出した
+            short = dict(_ds("zz-big", 500), description="架空の集計です。", method="架空の方法で、自社3サイトの記事を順位ごとに数えました")
+            md = D.meta_description(short)
+            ok(100 <= len(md) <= 150 and md.startswith("架空の集計です。"), f"説明文は100〜150字（{len(md)}字）")
+            for p in sorted((ROOT / "data" / "datasets").glob("*.json")):
+                real = json.loads(p.read_text(encoding="utf-8"))
+                rd = D.meta_description(real)
+                ok(100 <= len(rd) <= 150 and f'content="{rd}"' in D.page_html(real),
+                   f"本物の集計 {p.stem} のページの説明文が100〜150字（{len(rd)}字）")
+            for slug in ("zz-c", "zz-d", "zz-e"):
+                (t / "ds" / f"{slug}.json").write_text(json.dumps(_ds(slug, 300), ensure_ascii=False), encoding="utf-8")
+            seen = set()
+            for i in range(40):
+                seen |= set(__import__("re").findall(r'/data/([\w-]+)/', build.datasets_box({"category": "aio", "slug": f"zz-art-{i}"})))
+            ok(seen == {"zz-big", "zz-c", "zz-d", "zz-e"}, f"記事の一次データの枠は、記事ごとにずらして全部の集計を出す（{sorted(seen)}）")
             D.PUBLIC = False
             ok(not D.is_public("zz-big"), "全体を止めたら（PUBLIC=False）母数に関わらず公開しない")
         finally:

@@ -248,6 +248,15 @@ def main():
                         "AI検索の実測データ｜自社3サイトの計測結果を公開")
     head = re.sub(r'<link rel="canonical" href="[^"]*"',
                   '<link rel="canonical" href="https://ai.7senses.co.jp/data/"', head)
+    # 説明文もひな形（実装ラボ）のままだと、2ページで同じ説明文になる（サイト監査の警告。2026-11-30）
+    import data_intake
+    import desc_fill as DF
+    n = len(data_intake.public_all())
+    desc = DF.extend(f"セブンセンシズが運営する3サイトと支援の現場で数えた一次データ{n}本の一覧です。",
+                     ["検索順位ごとのクリック率、記事が検索結果に出るまでの日数、AIの答えが引用する出典の種類などを、"
+                      "母数・集計期間・集計方法つきで公開しています。", "出典を添えれば記事や資料に引用できます。"])
+    for prop in ('name="description"', 'property="og:description"'):
+        head = re.sub(rf'<meta {prop} content="[^"]*"', f'<meta {prop} content="{desc}"', head, count=1)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(head + body + tail, encoding="utf-8", newline="")
     print(f"作成: {OUT.relative_to(ROOT).as_posix()}")
