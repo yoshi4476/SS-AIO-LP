@@ -1,11 +1,11 @@
 {
  "c5fb0e662": {
-  "at": "2026-11-23",
-  "fp": "5ee67c068039",
+  "at": "2026-11-30",
+  "fp": "de18e2d60782",
   "parts": {
    "clients/company.json": "ceb9bf308101",
-   "dest/template": "b95287a0a162",
-   "sites": "224eb06f128a"
+   "dest/template": "0767bfb7e995",
+   "sites": "d2ec95e114d7"
   }
  },
  "corporate": {
