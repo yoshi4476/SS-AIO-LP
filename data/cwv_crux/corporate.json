@@ -1,0 +1,91 @@
+{
+ "site": "corporate",
+ "origin": "https://corp.7senses.co.jp",
+ "limits": {
+  "LCP": 2500,
+  "INP": 200,
+  "CLS": 0.1
+ },
+ "targets": [
+  {
+   "kind": "origin",
+   "id": "https://corp.7senses.co.jp",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "origin",
+   "id": "https://corp.7senses.co.jp",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/services/meo",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://corp.7senses.co.jp/services/meo",
+   "form": "DESKTOP",
+   "status": "nodata"
+  }
+ ],
+ "updated": "2026-11-30",
+ "log": [
+  {
+   "date": "2026-11-30",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  }
+ ]
+}

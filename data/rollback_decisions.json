@@ -662,5 +662,173 @@
       1.07
     ],
     "unknown": true
+  },
+  "jizokuka-hojokin-inshokuten-jirei@2026-10-24": {
+    "ratio": 0.18,
+    "control": 0.8,
+    "pos_gain": 11.509803921568626,
+    "rolled_back": false,
+    "control_n": 17,
+    "kind": "stuck"
+  },
+  "shika-iin-joseikin-taisho@2026-10-24": {
+    "ratio": 0.95,
+    "control": 1.767,
+    "pos_gain": -6.590476190476188,
+    "rolled_back": false,
+    "control_n": 11,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.13,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.64
+    ],
+    "unknown": true
+  },
+  "nogyo-hojokin-hensai-fuyou@2026-10-26": {
+    "ratio": 3.79,
+    "control": 2.066,
+    "pos_gain": 2.837526205450734,
+    "rolled_back": false,
+    "control_n": 25,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "効かない",
+    "clk": [
+      2,
+      10
+    ],
+    "exp_clk": 10.34,
+    "ctr": [
+      1.59,
+      2.1
+    ],
+    "ctrl_ctr": [
+      0.55,
+      1.13
+    ]
+  },
+  "aio-itsukara@2026-10-26": {
+    "ratio": 2.13,
+    "control": 2.066,
+    "pos_gain": -1.033479960899316,
+    "rolled_back": false,
+    "control_n": 25,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "効かない",
+    "clk": [
+      2,
+      4
+    ],
+    "exp_clk": 5.02,
+    "ctr": [
+      3.23,
+      3.03
+    ],
+    "ctrl_ctr": [
+      0.55,
+      1.13
+    ]
+  },
+  "kicho-daiko-coconala@2026-10-26": {
+    "ratio": 0.14,
+    "control": null,
+    "pos_gain": 2.0603448275862064,
+    "rolled_back": false,
+    "control_n": 0,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "表示が消えた",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": null,
+    "ctr": null,
+    "ctrl_ctr": null,
+    "unknown": true
+  },
+  "aio-mojisuu@2026-10-26": {
+    "ratio": 2.12,
+    "control": 2.066,
+    "pos_gain": -24.159313725490197,
+    "rolled_back": false,
+    "control_n": 25,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.3,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.55,
+      1.13
+    ],
+    "unknown": true
+  },
+  "shiwake-miss-fusegu-houhou@2026-10-26": {
+    "ratio": 1.11,
+    "control": 2.066,
+    "pos_gain": 1.9666666666666668,
+    "rolled_back": false,
+    "control_n": 25,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.17,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.55,
+      1.13
+    ],
+    "unknown": true
+  },
+  "it-hojokin-joken@2026-10-26": {
+    "ratio": 1.36,
+    "control": 2.066,
+    "pos_gain": 0.1848484848484846,
+    "rolled_back": false,
+    "control_n": 25,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.17,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.55,
+      1.13
+    ],
+    "unknown": true
   }
 }

@@ -1,0 +1,91 @@
+{
+ "site": "subsidy",
+ "origin": "https://lp.7senses.co.jp",
+ "limits": {
+  "LCP": 2500,
+  "INP": 200,
+  "CLS": 0.1
+ },
+ "targets": [
+  {
+   "kind": "origin",
+   "id": "https://lp.7senses.co.jp",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "origin",
+   "id": "https://lp.7senses.co.jp",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/service/meo/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/service/meo/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/it-hojokin-denkaru-kyoyu-clinic/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/it-hojokin-denkaru-kyoyu-clinic/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/youkou/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/youkou/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  }
+ ],
+ "updated": "2026-11-30",
+ "log": [
+  {
+   "date": "2026-11-30",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  }
+ ]
+}

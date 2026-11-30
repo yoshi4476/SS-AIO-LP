@@ -2513,16 +2513,305 @@
     }
    },
    "cited": false
+  },
+  "aio-gaichuu": {
+   "checked": "2026-11-30",
+   "site": "ai-lab",
+   "kw": "aio 外注",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "0120.co.jp",
+      "auto-aio.jp",
+      "ax.gsgs.co.jp",
+      "coconala.com",
+      "freetherock.com",
+      "journal.webmarks.co.jp",
+      "leadplus.co.jp",
+      "protea-inc.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "0120.co.jp",
+      "ai-search.techsuite.co.jp",
+      "chamecke.com",
+      "creative-drive.jp",
+      "jinrai.co.jp",
+      "nexer.co.jp",
+      "revimy.jp",
+      "seedinc.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "bpo-jimu-wakekata": {
+   "checked": "2026-11-30",
+   "site": "corporate",
+   "kw": "bpo 事務",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "dbs.jp",
+      "fptsoftware.jp",
+      "grop.co.jp",
+      "kantec.ne.jp",
+      "marketingbpo.jp",
+      "nipponrick.co.jp",
+      "persol-bd.co.jp",
+      "solution.bell24.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "grop.co.jp",
+      "jms-united.co.jp",
+      "kantec.ne.jp",
+      "nageppa.jp",
+      "r-staffing.co.jp",
+      "transcosmos-bpo-saiyou.com"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "fudousan-kaisha-shukyaku-houhou": {
+   "checked": "2026-11-30",
+   "site": "ai-lab",
+   "kw": "不動産 会社 集客 方法",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "biz.homes.jp",
+      "es-service.net",
+      "f-mikata.jp",
+      "facilo.jp",
+      "geniee.co.jp",
+      "ieul.jp",
+      "prtimes.com",
+      "stock-sun.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "accel-japan.com",
+      "biz.homes.jp",
+      "es-service.net",
+      "geniee.co.jp",
+      "pamxy.co.jp",
+      "prtimes.com",
+      "publish-marketing.com",
+      "rengotai.rals.co.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "fudousan-web-shukyaku": {
+   "checked": "2026-11-30",
+   "site": "ai-lab",
+   "kw": "不動産 web 集客",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "asantech.co.jp",
+      "biz.service.ntt-east.co.jp",
+      "erajapan.co.jp",
+      "ielove-cloud.jp",
+      "ieul.jp",
+      "miraie-net.com",
+      "mkdesign-office.com",
+      "shinwa-agency.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "axone.co.jp",
+      "blogwatcher.co.jp",
+      "corp-bromo.com",
+      "cypress-all.co.jp",
+      "laboz.jp",
+      "mkdesign-office.com",
+      "n-create.co.jp",
+      "n-works.link"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "inshokuten-shukyaku-consul": {
+   "checked": "2026-11-30",
+   "site": "ai-lab",
+   "kw": "飲食店 集客 コンサル",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ecto-con.com",
+      "foodboros.com",
+      "gift-ltd.co.jp",
+      "note.com",
+      "pro-marketing.jp",
+      "relight-consulting.com",
+      "stabble.biz"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "biz.ne.jp",
+      "freeconsul.co.jp",
+      "magnifico.tokyo",
+      "pro-marketing.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "inshokuten-shukyaku-service": {
+   "checked": "2026-11-30",
+   "site": "ai-lab",
+   "kw": "飲食店 集客 サービス",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "canaeru.usen.com",
+      "humans-bond-eiseikanri.com",
+      "seikyu.ai",
+      "sendai538.com",
+      "yobell.jp"
+     ]
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "bizresearch.net",
+      "epg.co.jp",
+      "omiselab.toypo.me",
+      "otomo.join-up.co.jp",
+      "owner.tabelog.com",
+      "paraworks.jp",
+      "pro-marketing.jp",
+      "redish.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "business.aumo.jp",
+      "collabopartner.com",
+      "effectual.co.jp",
+      "epg.co.jp",
+      "gmo-app.jp",
+      "kurofune-marketing.com",
+      "meo.tryhatch.co.jp",
+      "omiselab.toypo.me"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "kensetsugyou-gaichuuhi-shiwake": {
+   "checked": "2026-11-30",
+   "site": "corporate",
+   "kw": "建設業 外注費 仕訳",
+   "published": "2026-10-21",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://corp.7senses.co.jp/blog/kensetsugyou-gaichuuhi-shiwake"
+     ],
+     "sources": [
+      "biz.moneyforward.com",
+      "construction-daisen.com",
+      "corp.7senses.co.jp",
+      "kensetsu-keiri.com",
+      "note.com",
+      "sapporotax.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ciac.jp",
+      "freeway-keiri.com",
+      "kensetsu-keiri.com",
+      "kuraemon.com",
+      "note.com"
+     ]
+    }
+   },
+   "cited": true
   }
  },
  "last_run": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "state": "ok",
   "checked": 8,
   "failed": 0,
   "engines": [
    "ChatGPT",
-   "Gemini",
    "Perplexity",
    "Claude"
   ],

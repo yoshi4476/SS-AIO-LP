@@ -1,0 +1,91 @@
+{
+ "site": "ai-lab",
+ "origin": "https://ai.7senses.co.jp",
+ "limits": {
+  "LCP": 2500,
+  "INP": 200,
+  "CLS": 0.1
+ },
+ "targets": [
+  {
+   "kind": "origin",
+   "id": "https://ai.7senses.co.jp",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "origin",
+   "id": "https://ai.7senses.co.jp",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/aio/aio-towa/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/aio/aio-towa/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/tools/aio-check/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/tools/aio-check/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/industry/shika/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/industry/shika/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/industry/btob/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://ai.7senses.co.jp/industry/btob/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  }
+ ],
+ "updated": "2026-11-30",
+ "log": [
+  {
+   "date": "2026-11-30",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  }
+ ]
+}

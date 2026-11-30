@@ -639,51 +639,46 @@
       "ai-lab": {
         "queries": 5,
         "asked": 5,
-        "cited": 4,
+        "cited": 3,
         "items": [
           {
-            "kw": "aioツール",
+            "kw": "クリニック 集客",
             "engines": {
               "ChatGPT": {
                 "cited": false,
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
                 "sources": [
-                  "aio-check.ai",
-                  "bring-flower.com",
-                  "connecty.co.jp",
-                  "coosy.co.jp",
-                  "gyro-n.com",
-                  "jinrai.co.jp",
-                  "jp.linkshare.com",
-                  "kiyono-co.jp"
+                  "aisync.biz",
+                  "business.ntt-east.co.jp",
+                  "clinic-keiei-lab.com",
+                  "habiny.co.jp",
+                  "lany.co.jp",
+                  "leosophia.co.jp",
+                  "no-lang.com",
+                  "rockvil.jp"
                 ]
               },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
-              },
               "Claude": {
-                "cited": true,
-                "ours": [
-                  "https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/"
-                ],
+                "cited": false,
+                "ours": [],
                 "sources": [
-                  "ai-hack.co.jp",
-                  "ai-search.techsuite.co.jp",
-                  "ai.7senses.co.jp",
-                  "btobmarketing.tmedia.co.jp",
-                  "en.wikipedia.org",
-                  "github.com",
-                  "jinrai.co.jp",
-                  "leadplus.co.jp"
+                  "adrim.co.jp",
+                  "assist-centering.co.jp",
+                  "biz.service.ntt-east.co.jp",
+                  "clasic.jp",
+                  "coomil.co.jp",
+                  "digikar.m3.com",
+                  "e-pace.co.jp",
+                  "gmotech.jp"
                 ]
               }
             },
-            "cited": true,
+            "cited": false,
             "answered": true
           },
           {
@@ -694,18 +689,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
                 "sources": [
-                  "adv.tokyo-np.co.jp",
-                  "aioscore.jp",
-                  "atoz-design.jp",
-                  "coosy.co.jp"
+                  "ai-and-marketing.jp",
+                  "ai-hack.co.jp",
+                  "aiosoken.com",
+                  "digimarl.com",
+                  "easy-aio.com",
+                  "glama.ai",
+                  "icrossborderjapan.com",
+                  "koukoku.jp"
                 ]
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
               },
               "Claude": {
                 "cited": true,
@@ -735,19 +731,21 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "ai-tool.userlocal.jp",
-                  "aio-check.ai",
-                  "atoz-design.jp",
-                  "e-grants.co.jp",
-                  "youtube.com"
-                ]
-              },
               "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/tools/aio-check/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aioptcheck.com",
+                  "aiopulse.jp",
+                  "aioscan.com",
+                  "benchmarq.io",
+                  "officen-jp.com",
+                  "semrush.com"
+                ]
               },
               "Claude": {
                 "cited": true,
@@ -777,22 +775,21 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "aio-check.ai",
-                  "bring-flower.com",
-                  "devo.jp",
-                  "gptzero.me",
-                  "grammarly.com",
-                  "ui.userlocal.jp",
-                  "vertexaisearch.cloud.google.com",
-                  "zerogpt.com"
-                ]
-              },
               "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aiochecker.solskedelabs.com.br",
+                  "aioptcheck.com",
+                  "check.aeojs.org",
+                  "devo.jp",
+                  "godaio.com",
+                  "indiehackers.com"
+                ]
               },
               "Claude": {
                 "cited": true,
@@ -815,33 +812,39 @@
             "answered": true
           },
           {
-            "kw": "クリニック 集客",
+            "kw": "自由診療 集客",
             "engines": {
               "ChatGPT": {
                 "cited": false,
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "adrim.co.jp",
+                  "clinic.s-suteki.co.jp",
+                  "gentosha-go.com",
+                  "grill.co.jp",
+                  "leadplus.co.jp",
+                  "leosophia.co.jp",
+                  "m-p-h.jp",
+                  "paraworks.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
                 "ours": [],
                 "sources": [
                   "adrim.co.jp",
-                  "assist-centering.co.jp",
-                  "biz.service.ntt-east.co.jp",
-                  "clasic.jp",
+                  "cl-mirai-lab.doctorsfile.jp",
+                  "clinic.s-suteki.co.jp",
                   "coomil.co.jp",
                   "digikar.m3.com",
-                  "e-pace.co.jp",
-                  "gmotech.jp"
+                  "grill.co.jp",
+                  "gvalaw.jp",
+                  "m-p-h.jp"
                 ]
               }
             },
@@ -863,13 +866,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "city.hakodate.hokkaido.jp",
+                  "city.nagasaki.lg.jp",
+                  "city.yokosuka.kanagawa.jp",
+                  "pref.shizuoka.jp",
+                  "shigoto.mhlw.go.jp",
+                  "takashimadaira-hospital.jp",
+                  "tanesei.com",
+                  "tochigi.hospital-shinoyama.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -886,6 +895,46 @@
             "answered": true
           },
           {
+            "kw": "経費精算 業務委託",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bill-one.com",
+                  "biz.moneyforward.com",
+                  "freee.co.jp",
+                  "hrmos.co",
+                  "keihi.com",
+                  "money.offers.jp",
+                  "persol-bd.co.jp",
+                  "rakus.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bill-one.com",
+                  "biz.moneyforward.com",
+                  "cloudbuddy.biz",
+                  "freelance-concierge.jp",
+                  "invox.jp",
+                  "keihi.com",
+                  "media.invoice.ne.jp",
+                  "nta.go.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
             "kw": "バックオフィス bpo",
             "engines": {
               "ChatGPT": {
@@ -893,13 +942,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "backofficeforce.jp",
+                  "bod-grp.com",
+                  "gigabpo.com",
+                  "kanri-pro.com",
+                  "niftel.com",
+                  "office-expo.jp",
+                  "persol-group.co.jp",
+                  "scskslx.co.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -923,13 +978,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "career-reboot-lab.com",
+                  "note.com",
+                  "ntvpc.co.jp",
+                  "rogcareer.co.jp",
+                  "sanotaku-ad.com",
+                  "staff.jusnet.co.jp",
+                  "tax-sano.com",
+                  "tax.yoshidakazuhito.net"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -947,40 +1008,6 @@
             "answered": true
           },
           {
-            "kw": "コーポレートとは",
-            "engines": {
-              "ChatGPT": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
-              },
-              "Claude": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "biz.trans-suite.jp",
-                  "boutex.jp",
-                  "branding-works.jp",
-                  "gimon-sukkiri.jp",
-                  "jp.indeed.com",
-                  "meaning.jp",
-                  "note.com",
-                  "topicks.jp"
-                ]
-              }
-            },
-            "cited": false,
-            "answered": true
-          },
-          {
             "kw": "請求書 三つ折り",
             "engines": {
               "ChatGPT": {
@@ -988,13 +1015,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "biz-owner.net",
+                  "biz.moneyforward.com",
+                  "freee.co.jp",
+                  "keihi.com",
+                  "manegy.com",
+                  "media.invoice.ne.jp",
+                  "robotpayment.co.jp",
+                  "templex.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -1017,7 +1050,7 @@
       "subsidy": {
         "queries": 5,
         "asked": 5,
-        "cited": 1,
+        "cited": 0,
         "items": [
           {
             "kw": "農業補助金 返済不要",
@@ -1027,25 +1060,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": true,
-                "ours": [
-                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
-                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
-                ],
-                "sources": [
-                  "fujino-gyosei.jp",
-                  "hojokin-compass.jp",
-                  "hojyokin-portal.jp",
-                  "koyano-cpa.gr.jp",
-                  "lp.7senses.co.jp",
-                  "maff.go.jp",
-                  "note.com",
-                  "sanchi.jp"
-                ]
-              },
               "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "afj.or.jp",
+                  "agri.mynavi.jp",
+                  "fujino-gyosei.jp",
+                  "grantos.jp",
+                  "hojyokin-portal.jp",
+                  "j-support.jp",
+                  "koyano-cpa.gr.jp",
+                  "note.com"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -1062,54 +1089,6 @@
                 ]
               }
             },
-            "cited": true,
-            "answered": true
-          },
-          {
-            "kw": "個人事業主 車購入補助金",
-            "engines": {
-              "ChatGPT": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "freetip.jp",
-                  "jcb.co.jp",
-                  "nextage.jp",
-                  "tax-kinoshita.com"
-                ]
-              },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "221616.com",
-                  "bank.82group.jp",
-                  "cev-pc.or.jp",
-                  "corp.tanso-man.com",
-                  "evdays.tepco.co.jp",
-                  "hojokin-agent.hatenablog.com",
-                  "hojokin-agent.jp",
-                  "j-support.jp"
-                ]
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
-              },
-              "Claude": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "carconnect.jp",
-                  "cev-pc.or.jp",
-                  "eloan.co.jp",
-                  "ev-charge-enechange.jp",
-                  "evnion.com",
-                  "hojokin-agent.hatenablog.com",
-                  "hojokin-agent.jp",
-                  "hojyokin-portal.jp"
-                ]
-              }
-            },
             "cited": false,
             "answered": true
           },
@@ -1121,13 +1100,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "bidsinfo.com",
+                  "hojyokin-migiude.info",
+                  "hyperbots.com",
+                  "nationgraph.com",
+                  "onefinops.com",
+                  "planbase.co.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
@@ -1148,6 +1133,50 @@
             "answered": true
           },
           {
+            "kw": "個人事業主 車購入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "freetip.jp",
+                  "jcb.co.jp",
+                  "nextage.jp",
+                  "tax-kinoshita.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.hekinan.lg.jp",
+                  "grantos.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojokin-kaigyo.com",
+                  "hojokinmatch.jp",
+                  "logibuddy.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "carconnect.jp",
+                  "cev-pc.or.jp",
+                  "eloan.co.jp",
+                  "ev-charge-enechange.jp",
+                  "evnion.com",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojyokin-portal.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
             "kw": "美容室 レジ 補助金",
             "engines": {
               "ChatGPT": {
@@ -1158,22 +1187,19 @@
                   "salog.jp"
                 ]
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
                 "sources": [
-                  "beauty-pos.jp",
                   "bireki.jp",
+                  "blog.hypersoft.co.jp",
                   "carearc.co.jp",
-                  "catalog.monex.co.jp",
-                  "ex.salonanswer.com",
-                  "hojyokin-portal.jp",
-                  "note.com",
-                  "postas.co.jp"
+                  "register-pos-navi.com",
+                  "rsvia.co.jp",
+                  "sagasukun.jp",
+                  "syatyoshien.jp",
+                  "tol-app.jp"
                 ]
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
               },
               "Claude": {
                 "cited": false,
@@ -1201,22 +1227,19 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
+              "Perplexity": {
                 "cited": false,
                 "ours": [],
                 "sources": [
-                  "365medical.or.jp",
+                  "2ndlabo.com",
                   "hojokin-office.essencimo.co.jp",
-                  "hojyokin-portal.jp",
-                  "hokeniryo.metro.tokyo.lg.jp",
                   "iryohokenjyoho.service-now.com",
+                  "jbcc.co.jp",
+                  "medibase.cloud",
+                  "medical-tool-navi.essencimo.co.jp",
                   "medicaltech-news.com",
-                  "mhlw.go.jp",
-                  "mti.co.jp"
+                  "webkarte.iryojoho.jp"
                 ]
-              },
-              "Perplexity": {
-                "error": "HTTP 403: 鍵に権限がありません｜{\"error\":{\"message\":\"The Agent API requires paid credits. S"
               },
               "Claude": {
                 "cited": false,
