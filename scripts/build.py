@@ -1678,7 +1678,8 @@ def page_shell(h1="記事一覧", desc="", more=(), kicker=None, cta=None, top="
     elif title.endswith("とは"):
         title += "？意味と要点をわかりやすく解説"
     elif title.endswith("の集客"):
-        title += "｜SEO・AIO・LLMOの記事と実例"
+        # 手法の名前（SEO・AIO・LLMO）は入れない。業種の専用の記事と同じ語を取り合い、どちらも上がらなかった（2026-11-30）
+        title += "｜記事と実例のまとめ"
     elif title.endswith("の記事"):
         title += "まとめ｜集客の手順と実例"
     return dict(site=SITE_NAME, url=SITE_URL, nav=_nav("nav", NAV_DEFAULT),
