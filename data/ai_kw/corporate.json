@@ -1,161 +1,68 @@
 {
-  "date": "2026-11-23",
-  "asked": 7,
+  "date": "2026-11-30",
+  "asked": 0,
   "items": [
     {
-      "kw": "派遣 経理 時給 相場",
-      "imp": 9,
-      "pos": 8.8,
-      "src": "gsc",
-      "written": true,
-      "ai": {
-        "answered": true,
-        "ours": false,
-        "sources": [
-          "haken.cieloazul.co.jp",
-          "haken.en-japan.com",
-          "rstandard.co.jp",
-          "staff.jusnet.co.jp",
-          "tempstaff.co.jp",
-          "ten.1049.cc",
-          "vertexaisearch.cloud.google.com"
-        ],
-        "engines": {
-          "Gemini": {
-            "answered": true,
-            "ours": false,
-            "sources": [
-              "haken.cieloazul.co.jp",
-              "haken.en-japan.com",
-              "rstandard.co.jp",
-              "staff.jusnet.co.jp",
-              "tempstaff.co.jp",
-              "ten.1049.cc",
-              "vertexaisearch.cloud.google.com"
-            ]
-          }
-        }
-      },
-      "score": 10.0
-    },
-    {
       "kw": "バックオフィス 事務 違い",
-      "imp": 133,
-      "pos": 29.2,
+      "imp": 170,
+      "pos": 28.2,
       "src": "gsc",
       "written": false,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 8.1
+      "ai": null,
+      "score": 8.2
     },
     {
       "kw": "財務と経理の違い",
-      "imp": 5,
-      "pos": 14.8,
+      "imp": 6,
+      "pos": 13.8,
       "src": "gsc",
       "written": false,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
+      "ai": null,
       "score": 6.8
     },
     {
-      "kw": "コーポレート バックオフィス 違い",
-      "imp": 27,
-      "pos": 3.6,
+      "kw": "バックオフィス コーポレート 違い",
+      "imp": 37,
+      "pos": 1.8,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 6.4
+      "ai": null,
+      "score": 6.6
+    },
+    {
+      "kw": "コーポレート バックオフィス 違い",
+      "imp": 29,
+      "pos": 3.4,
+      "src": "gsc",
+      "written": true,
+      "ai": null,
+      "score": 6.5
     },
     {
       "kw": "経理部 経理課 違い",
-      "imp": 9,
-      "pos": 1.2,
+      "imp": 11,
+      "pos": 1.4,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 6.0
+      "ai": null,
+      "score": 6.1
     },
     {
       "kw": "請求書 銀行振込 やり方",
-      "imp": 18,
-      "pos": 4.9,
+      "imp": 28,
+      "pos": 6.2,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 5.3
+      "ai": null,
+      "score": 5.5
     },
     {
       "kw": "経理補助とは",
-      "imp": 119,
-      "pos": 6.5,
+      "imp": 138,
+      "pos": 6.4,
       "src": "gsc",
       "written": false,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
+      "ai": null,
       "score": 3.1
     }
   ]

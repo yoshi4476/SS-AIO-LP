@@ -1,82 +1,15 @@
 {
-  "date": "2026-11-23",
-  "asked": 5,
+  "date": "2026-11-30",
+  "asked": 0,
   "items": [
-    {
-      "kw": "デジタル化 ai導入補助金 選び方",
-      "imp": 8,
-      "pos": 23.5,
-      "src": "gsc",
-      "written": false,
-      "ai": {
-        "answered": true,
-        "ours": false,
-        "sources": [
-          "anshin.co.jp",
-          "carearc.co.jp",
-          "helptech.jp",
-          "hojyokin-portal.jp",
-          "ichidokiri.co.jp",
-          "it-trend.jp",
-          "j-aix.or.jp",
-          "ntt.com",
-          "sme-support.co.jp",
-          "vertexaisearch.cloud.google.com"
-        ],
-        "engines": {
-          "Gemini": {
-            "answered": true,
-            "ours": false,
-            "sources": [
-              "anshin.co.jp",
-              "carearc.co.jp",
-              "helptech.jp",
-              "hojyokin-portal.jp",
-              "ichidokiri.co.jp",
-              "it-trend.jp",
-              "j-aix.or.jp",
-              "ntt.com"
-            ]
-          }
-        }
-      },
-      "score": 10.0
-    },
     {
       "kw": "it導入補助金 選び方",
       "imp": 29,
       "pos": 28.6,
       "src": "gsc",
       "written": false,
-      "ai": {
-        "answered": true,
-        "ours": false,
-        "sources": [
-          "clears.jp",
-          "digital-ai-hojokin.jp",
-          "hojokin-agent.jp",
-          "hojokin-navi.co.jp",
-          "it-shien.smrj.go.jp",
-          "mihata.jp",
-          "obc.co.jp"
-        ],
-        "engines": {
-          "Gemini": {
-            "answered": true,
-            "ours": false,
-            "sources": [
-              "clears.jp",
-              "digital-ai-hojokin.jp",
-              "hojokin-agent.jp",
-              "hojokin-navi.co.jp",
-              "it-shien.smrj.go.jp",
-              "mihata.jp",
-              "obc.co.jp"
-            ]
-          }
-        }
-      },
-      "score": 9.5
+      "ai": null,
+      "score": 6.5
     },
     {
       "kw": "it導入支援事業者 選び方",
@@ -84,39 +17,17 @@
       "pos": 9.4,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
+      "ai": null,
       "score": 6.1
     },
     {
       "kw": "ベンダー登録とは",
-      "imp": 139,
-      "pos": 3.3,
+      "imp": 167,
+      "pos": 2.9,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 2.1
+      "ai": null,
+      "score": 2.2
     },
     {
       "kw": "個人事業主 補助金 とは",
@@ -124,18 +35,7 @@
       "pos": null,
       "src": "suggest",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
+      "ai": null,
       "score": 1.3
     }
   ]
