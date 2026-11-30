@@ -134,7 +134,7 @@ FAQPageを設定する際に最も多い事故は、本文のFAQと構造化デ�
 
 表示速度はLCP・INP・CLSの3指標(Core Web Vitals)で確認します。sitemap.xmlは新しい記事を公開するたびに更新し、lastmodを実際の更新日に合わせてください。
 
-私たちが自社サイトを運用する中でも、sitemap.xmlの更新を怠ると新規記事のインデックスが遅れる場面を何度も見てきました。<a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">Google公式のsitemap作成ガイド</a>にも、更新のたびにsitemapを最新化する重要性が書かれています。技術的な土台は地味な作業ですが、抜けると他の設定の効果が発揮されません。
+sitemap.xmlの更新を怠ると、新規記事のインデックスが遅れるおそれがあるため注意してください。<a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">Google公式のsitemap作成ガイド</a>にも、更新のたびにsitemapを最新化する重要性が書かれています。技術的な土台は地味な作業ですが、抜けると他の設定の効果が発揮されません。
 
 ## 設定後にログとGSCで反映を確認する手順
 
