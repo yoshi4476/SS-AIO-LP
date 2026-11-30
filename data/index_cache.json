@@ -305,7 +305,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/aio-gaichuu/": {
-"at": 1792978876.9505696,
+"at": 1796002293.4560385,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -470,7 +470,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/aio-tool-hyouban-kuchikomi/": {
-"at": 1792978883.0308807,
+"at": 1796002293.4560475,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -585,12 +585,12 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/fudousan-hp-yokuaru-shitsumon/": {
-"at": 1792978883.1246881,
+"at": 1796002299.5773532,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/fudousan-kaisha-shukyaku-houhou/": {
-"at": 1792978883.3491397,
+"at": 1796002299.6949341,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -610,7 +610,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/fudousan-web-shukyaku/": {
-"at": 1792978883.3491511,
+"at": 1796002299.736834,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -645,7 +645,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/inshokuten-shukyaku-consul/": {
-"at": 1792978883.3491611,
+"at": 1796002299.8383288,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -655,7 +655,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/inshokuten-shukyaku-service/": {
-"at": 1792978889.3525672,
+"at": 1796002299.9324107,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -775,12 +775,12 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/shigyou-erabareru-homepage/": {
-"at": 1792978892.19991,
+"at": 1796002312.9354308,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/shigyou-hp-houshu-nosekata/": {
-"at": 1792978892.1999176,
+"at": 1796002318.715066,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -790,17 +790,17 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/shigyou-portal-ai-kensaku/": {
-"at": 1792978895.4739149,
+"at": 1796002318.7898986,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/shigyou-seido-kaisetsu-kiji/": {
-"at": 1792978895.8346727,
+"at": 1796002318.855291,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/shigyou-shukyaku-daikou/": {
-"at": 1792978895.8346827,
+"at": 1796002318.8899417,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -840,9 +840,9 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/youtube-seo-taisaku-hiyou/": {
-"at": 1795397946.0978317,
-"state": "URL が Google に認識されていません",
-"verdict": "NEUTRAL"
+"at": 1796002319.3791907,
+"state": "送信して登録されました",
+"verdict": "PASS"
 },
 "https://ai.7senses.co.jp/aio/zeirishi-houjin-aio/": {
 "at": 1793583538.510659,
@@ -1385,12 +1385,12 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/industry/inshokuten/": {
-"at": 1792978870.809654,
+"at": 1796002287.0046146,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/industry/inshokuten/faq/": {
-"at": 1792978870.809671,
+"at": 1796002287.0550385,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -1490,7 +1490,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/meo/byoin-kuchikomi-henshin-reibun/": {
-"at": 1795397933.5643191,
+"at": 1796002293.4560542,
 "state": "クロール済み - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -1685,7 +1685,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/research/keiri-ai-sources/": {
-"at": 1792978870.8096948,
+"at": 1796002287.05505,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -1750,7 +1750,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/research/sysdev-ai-sources/": {
-"at": 1792978876.8567984,
+"at": 1796002287.0550597,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -1879,13 +1879,48 @@
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
+"https://ai.7senses.co.jp/seo/seo-consulting-hiyou/": {
+"at": 1796002306.02587,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
 "https://ai.7senses.co.jp/seo/seo-taisaku-daikou-hiyou/": {
-"at": 1795397945.900502,
+"at": 1796002306.0480988,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://ai.7senses.co.jp/seo/seo-taisaku-gaichuu-hiyou/": {
+"at": 1796002306.1155233,
 "state": "URL が Google に認識されていません",
 "verdict": "NEUTRAL"
 },
+"https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-google/": {
+"at": 1796002306.1800616,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-hikaku/": {
+"at": 1796002306.3883762,
+"state": "検出 - インデックス未登録",
+"verdict": "NEUTRAL"
+},
+"https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/": {
+"at": 1796002312.3607938,
+"state": "URL が Google に認識されていません",
+"verdict": "NEUTRAL"
+},
+"https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-seika-houshu/": {
+"at": 1796002312.412665,
+"state": "URL が Google に認識されていません",
+"verdict": "NEUTRAL"
+},
+"https://ai.7senses.co.jp/seo/seo-taisaku-kaisha-erabikata/": {
+"at": 1796002312.4807022,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
 "https://ai.7senses.co.jp/seo/shigyou-chiikimei-kensaku-joui/": {
-"at": 1792978892.1998968,
+"at": 1796002312.4929729,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2000,7 +2035,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/topics/8535fe65/": {
-"at": 1792978876.9089985,
+"at": 1796002287.055067,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2020,9 +2055,9 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/topics/a8d1937b/": {
-"at": 1795397921.3495202,
-"state": "URL が Google に認識されていません",
-"verdict": "NEUTRAL"
+"at": 1796002293.2062714,
+"state": "送信して登録されました",
+"verdict": "PASS"
 },
 "https://ai.7senses.co.jp/topics/da9a2779/": {
 "at": 1794444668.3811533,
@@ -2030,7 +2065,7 @@
 "verdict": "PASS"
 },
 "https://ai.7senses.co.jp/topics/web/": {
-"at": 1792978876.9090095,
+"at": 1796002293.3576977,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2045,17 +2080,17 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog": {
-"at": 1792978977.6312678,
+"at": 1796002622.6748288,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/ai-ocr-seikyusho": {
-"at": 1795398234.5885797,
+"at": 1796002641.5910232,
 "state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
 "https://corp.7senses.co.jp/blog/aoiro-shinkokukai-kichodaiko": {
-"at": 1792978983.8957322,
+"at": 1796002648.050634,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2065,12 +2100,12 @@
 "verdict": "NEUTRAL"
 },
 "https://corp.7senses.co.jp/blog/backoffice-bpo-toha": {
-"at": 1792979026.6908088,
+"at": 1796002673.5867867,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/backoffice-consul-teian": {
-"at": 1792978983.8957253,
+"at": 1796002647.9803257,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2085,7 +2120,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/backoffice-gyomu-itaku": {
-"at": 1795398228.346286,
+"at": 1796002635.3144841,
 "state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -2104,13 +2139,23 @@
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
+"https://corp.7senses.co.jp/blog/bpo-gyoukai-toha": {
+"at": 1796002622.6748443,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://corp.7senses.co.jp/blog/bpo-jigyou-toha": {
+"at": 1796002628.975222,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
 "https://corp.7senses.co.jp/blog/bpo-jimu-wakekata": {
-"at": 1792978990.026405,
+"at": 1796002654.3081043,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/bpo-keihi-sakugen": {
-"at": 1795398234.5885696,
+"at": 1796002635.4244235,
 "state": "クロール済み - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -2130,12 +2175,17 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/bpo-toha": {
-"at": 1792979020.919444,
+"at": 1796002667.2529597,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/chusho-keiri-koritsuka": {
 "at": 1794188993.0689545,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://corp.7senses.co.jp/blog/clinic-keiri-gyomu": {
+"at": 1796002629.041699,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2215,7 +2265,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/gaichuuhi-seikyuusho-shiwake": {
-"at": 1792978989.9304676,
+"at": 1796002648.1110268,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2235,7 +2285,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/getsuji-kessan-excel": {
-"at": 1792978983.8957167,
+"at": 1796002641.7706285,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2339,6 +2389,11 @@
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
+"https://corp.7senses.co.jp/blog/kaikei-jimusho-keiri-docchi": {
+"at": 1796002622.6748383,
+"state": "URL が Google に認識されていません",
+"verdict": "NEUTRAL"
+},
 "https://corp.7senses.co.jp/blog/kaikei-keiri-chigai": {
 "at": 1791176207.3562264,
 "state": "送信して登録されました",
@@ -2375,7 +2430,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keihi-seisan-gaichuu": {
-"at": 1792978983.7130926,
+"at": 1796002641.6864994,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2385,7 +2440,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keihi-seisan-mendokusai": {
-"at": 1792978983.8223443,
+"at": 1796002641.7283268,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2410,7 +2465,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-bpo-erabikata": {
-"at": 1792979020.5920706,
+"at": 1796002667.1831255,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2420,12 +2475,12 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-bpo-hiyou-uchiwake": {
-"at": 1792979014.814784,
+"at": 1796002667.0808008,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-bpo-keiyakusho-kakunin": {
-"at": 1792979008.5633554,
+"at": 1796002660.7894046,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2460,12 +2515,12 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-daiko-service": {
-"at": 1792979020.5920603,
+"at": 1796002667.183117,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-daiko-shippai": {
-"at": 1792979021.0359282,
+"at": 1796002673.49148,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2575,7 +2630,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-kitei-chigai": {
-"at": 1795398234.3571355,
+"at": 1796002635.352254,
 "state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -2625,7 +2680,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/keiri-outsourcing-demerit": {
-"at": 1795398265.4240954,
+"at": 1796002673.6127176,
 "state": "クロール済み - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -2680,17 +2735,17 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kensetsugyou-gaichuuhi-shiwake": {
-"at": 1792978989.945988,
+"at": 1796002648.1372993,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kensetsugyou-keiri-yarikata": {
-"at": 1792978990.1074848,
+"at": 1796002654.3765037,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kensetsugyou-kichodaiko": {
-"at": 1792978989.869045,
+"at": 1796002648.0506434,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2711,6 +2766,11 @@
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-ai": {
 "at": 1794793398.3123016,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://corp.7senses.co.jp/blog/kichodaiko-freelance": {
+"at": 1796002628.913267,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2735,7 +2795,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-jidoka": {
-"at": 1792979020.9387846,
+"at": 1796002673.4914703,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2745,7 +2805,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-kotowarareru-riyu": {
-"at": 1792979014.4729657,
+"at": 1796002660.8324342,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2795,12 +2855,12 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-toha": {
-"at": 1792979014.8147714,
+"at": 1796002660.894489,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-yarikata": {
-"at": 1792979014.8940792,
+"at": 1796002667.0808089,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2810,7 +2870,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kichodaiko-zeirishihou-ihan": {
-"at": 1792979008.357807,
+"at": 1796002660.789394,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2825,7 +2885,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/kojinjigyonushi-gaichuuhi-seikyusho": {
-"at": 1792978977.6981702,
+"at": 1796002641.6846256,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2880,7 +2940,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-fuutou-kakikata": {
-"at": 1792979008.320603,
+"at": 1796002654.546798,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2905,12 +2965,12 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-kakikata-kojin": {
-"at": 1792979002.5648763,
+"at": 1796002654.4699678,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-keiri-bpo-shippai": {
-"at": 1792979014.4729538,
+"at": 1796002660.789413,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2920,13 +2980,13 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-shiharai-yarikata": {
-"at": 1792979026.7379334,
+"at": 1796002673.5867968,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-shiwake": {
-"at": 1795398234.4613206,
-"state": "検出 - インデックス未登録",
+"at": 1796002635.3675768,
+"state": "URL が Google に認識されていません",
 "verdict": "NEUTRAL"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-shori-koritsuka": {
@@ -2945,7 +3005,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/seikyusho-tsukurikata": {
-"at": 1792979002.5648656,
+"at": 1796002654.3819795,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -2984,15 +3044,20 @@
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
+"https://corp.7senses.co.jp/blog/tekikaku-kohyo-site": {
+"at": 1796002629.0317852,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
 "https://corp.7senses.co.jp/blog/tekikaku-seikyusho-youken": {
 "at": 1795398253.0514624,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/tekikaku-touroku-bangou": {
-"at": 1795398222.2483997,
-"state": "URL が Google に認識されていません",
-"verdict": "NEUTRAL"
+"at": 1796002635.2567785,
+"state": "送信して登録されました",
+"verdict": "PASS"
 },
 "https://corp.7senses.co.jp/blog/tenpo-jimu-sagyou-ai-koritsuka": {
 "at": 1794444900.9695127,
@@ -3056,6 +3121,11 @@
 },
 "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata": {
 "at": 1791176226.9088857,
+"state": "送信して登録されました",
+"verdict": "PASS"
+},
+"https://corp.7senses.co.jp/blog/zaimu-bpo-makaseru-hani": {
+"at": 1796002629.017954,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -3130,7 +3200,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/news/blog-open": {
-"at": 1792978977.6312587,
+"at": 1796002622.6461973,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -3205,8 +3275,8 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/stage": {
-"at": 1795398222.2483814,
-"state": "URL が Google に認識されていません",
+"at": 1796002622.6461864,
+"state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
 "https://corp.7senses.co.jp/tools/keiri-check": {
@@ -3225,7 +3295,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/topics/27e53b2c": {
-"at": 1792979045.550832,
+"at": 1796002679.8415675,
 "state": "送信して登録されました",
 "verdict": "PASS"
 },
@@ -3245,7 +3315,7 @@
 "verdict": "PASS"
 },
 "https://corp.7senses.co.jp/topics/82f21562": {
-"at": 1795398271.7213073,
+"at": 1796002679.7957513,
 "state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
@@ -3340,7 +3410,7 @@
 "verdict": "PASS"
 },
 "https://lp.7senses.co.jp/blog/ai-hojokin-gbizid-shutoku/": {
-"at": 1795398290.9319878,
+"at": 1796002686.7635524,
 "state": "見つかりませんでした（404）",
 "verdict": "NEUTRAL"
 },
@@ -3625,7 +3695,7 @@
 "verdict": "PASS"
 },
 "https://lp.7senses.co.jp/blog/it-hojokin-seitaiin/": {
-"at": 1795398278.7157607,
+"at": 1796002686.7203455,
 "state": "検出 - インデックス未登録",
 "verdict": "NEUTRAL"
 },
