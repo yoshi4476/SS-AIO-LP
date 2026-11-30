@@ -68,6 +68,10 @@ quality_attempts: 3
 
 5つの施策は役割が異なり、比較検討の受け皿になるのはホームページだけです。
 
+関連する内容として[リフォーム会社のAIO対策](/aio/reform-kaisha-aio-taisaku/)も公開しています。
+
+あわせて[YouTube SEO対策の費用はいつ払う？](/aio/youtube-seo-taisaku-hiyou/)もご覧ください。
+
 <figure><img src="/images/koumuten-web-shukyaku/channels.png" alt="工務店のWeb集客 主要5施策: ホームページ、SEO対策、MEO対策、SNS(インスタ)、Web広告" loading="lazy"><figcaption>工務店のWeb集客 主要5施策</figcaption></figure>
 
 | 施策 | 主な役割 | 向いている検索・行動 |
@@ -116,6 +120,8 @@ quality_attempts: 3
 ## 施策別の費用相場と成果が出るまでの期間
 
 施策ごとに初期費用と成果が出るまでの期間は大きく異なります。
+
+関連する内容として[クリニックのインスタ集客のやり方](/ai-marketing/clinic-instagram-yarikata/)も公開しています。
 
 | 施策 | 費用の目安 | 成果が出るまでの目安 |
 |:--|:--|:--|

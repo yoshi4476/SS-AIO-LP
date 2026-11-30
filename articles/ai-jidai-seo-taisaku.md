@@ -38,8 +38,6 @@ AI検索でクリック率がどう変わるかは、[AIO対策とCTRの関係](
 
 前提となる考え方は[AIO SEO監査とは？](/aio/aio-seo-audit/)でも扱っています。
 
-前提となる考え方は[AIO SEO対策とは？](/aio/aio-seo-taisaku/)でも扱っています。
-
 
 <div class="definition-box"><span class="term">SEO（Search Engine Optimization）とは</span>、検索エンジンの検索結果で自社ページが上位に表示されるよう最適化することです。AI時代には、この上位表示が「AIの回答に引用されるための前提条件」という新しい役割も持ちます。</div>
 

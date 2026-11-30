@@ -49,6 +49,10 @@ faq:
 
 美容室の集客アイデアは、無料でできることから着手し、1つずつ根づかせる順番が成功の条件です。
 
+近い論点を[不動産の個人集客とは？会社に頼らず伸ばす5つの施策](/ai-marketing/fudousan-kojin-shukyaku/)で扱っています。
+
+関連する内容は[美容室の集客コンサルに初回面談で聞く5つの質問は？](/aio/biyoushitsu-shukyaku-consul/)で整理しています。
+
 <div class="definition-box"><span class="term">美容室の集客アイデアとは</span>、Googleマップ・口コミ・SNS・季節施策・予算施策という5つの引き出しから、店の状況に合わせて選ぶ具体的な打ち手を指します。<strong>思いつきで手を広げるほど、どれも中途半端に終わり効果が見えなくなります。</strong></div>
 
 厚生労働省の<a href="https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/24/index.html" target="_blank" rel="noopener">令和5年度衛生行政報告例</a>によると、**全国の美容所数は27万4,070件（前年比+1.5%）**で過去最多を更新しました。アイデアの数を増やすより、==1つを腰を据えて続ける仕組み==があるかどうかが差になります。当社の判断では、美容所が多い地域ほど、新しい施策を足すより今ある施策の抜けを埋めるほうが先です。
@@ -213,6 +217,8 @@ AI経由の集客で自社がどこまで準備できているかは、[AI検索
 ## 集客アイデアを実行する順番の決め方
 
 集客アイデアを実行する順番は、無料施策を1つ始め、3か月続けて定着を確かめ、数字を見てから次を足す流れです。
+
+あわせて[美容室の集客支援で予約サイト頼みはNG](/aio/biyoushitsu-shukyaku-shien/)もご覧ください。
 
 <figure><img src="/images/biyoushitsu-shukyaku-idea/junban.png" alt="集客アイデアを試す順番4ステップ: 無料でできることから着手する、1つ定着させてから次を足す、効果を数値で確認する、うまくいった施策を仕組み化する" loading="lazy"><figcaption>集客アイデアを試す順番4ステップ</figcaption></figure>
 

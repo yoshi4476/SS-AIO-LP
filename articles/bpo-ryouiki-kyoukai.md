@@ -57,6 +57,8 @@ quality_attempts: 3
 
 **BPOの領域とは、会社の業務のうち、手順と仕上がりの責任ごと外部の会社に任せられる範囲のことです。**
 
+あわせて[フリーランスの経理のやり方](/blog/freelance-keiri-yarikata/)もご覧ください。
+
 <div class="definition-box"><span class="term">BPOの領域とは</span>、BPO（ビジネス・プロセス・アウトソーシング）で外部に任せる業務を、経理・人事労務などの部門単位で区切ったものを指します。</div>
 
 BPOという言葉の意味は、[BPOとは？意味と業務の種類5つ](/blog/bpo-toha/)で整理しています。この記事では、領域の「境目」に絞ります。受託する側の仕組みは、[BPO事業とは？受託側の仕組みと断られる依頼](/blog/bpo-jigyou-toha/)で説明しています。

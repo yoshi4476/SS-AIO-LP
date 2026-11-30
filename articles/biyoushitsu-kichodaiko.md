@@ -51,7 +51,7 @@ quality_attempts: 4
 
 近い論点を[記帳代行AIの落とし穴4つ](/blog/kichodaiko-ai/)で扱っています。
 
-あわせて[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyusho-template-muryou/)もご覧ください。
+あわせて[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyuusho-nashi/)もご覧ください。
 
 つまずきやすい点を先に押さえるなら、[記帳代行AIの落とし穴4つ](/blog/kichodaiko-ai)が参考になります。
 

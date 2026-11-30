@@ -46,7 +46,7 @@ faq:
 
 あわせて[請求書の三つ折りのやり方｜向きを間違えない3ステップ](/blog/seikyusho-mitsuori-yarikata/)もご覧ください。
 
-関連する内容として[請求書照合の自動化とは？](/blog/seikyusho-shougou-jidoka/)も公開しています。
+近い論点を[請求書照合の自動化とは？](/blog/seikyusho-shougou-jidoka/)で扱っています。
 
 近い論点を[請求書のAI自動化｜4つの工程とOCR精度の限界](/blog/seikyusho-jidoka-ai/)で扱っています。
 

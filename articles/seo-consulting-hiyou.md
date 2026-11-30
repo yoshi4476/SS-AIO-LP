@@ -117,6 +117,10 @@ Googleは<a href="https://developers.google.com/search/docs/fundamentals/do-i-ne
 
 **SEOコンサルティング費用が無駄になるのは、更新の権限が無い、記事の材料が出ない、予算が足りない、の3つに当てはまる会社です。**
 
+関連する内容として[不動産の集客ホームページで外す4つのNG](/aio/fudousan-shukyaku-homepage/)も公開しています。
+
+あわせて[不動産の売却集客で外す3つのNG](/aio/fudousan-baikyaku-shukyaku/)もご覧ください。
+
 当社の支援で、伸びずに終わった例があります。SEO対策の運用37件（2020年〜2026年10月）のうち5件です。AIO対策の運用22件（2026年2月〜10月）のうち2件も、順位や問い合わせが伸びませんでした。
 
 <figure><img src="/images/seo-consulting-hiyou/shippai.png" alt="運用が伸びずに終わった7件の理由。更新の権限が無い3件、記事の材料が出ない3件、予算の問題1件" loading="lazy"><figcaption>運用が伸びずに終わった7件の理由（当社の支援実績）</figcaption></figure>

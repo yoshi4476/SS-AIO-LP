@@ -48,6 +48,10 @@ quality_attempts: 3
 
 **歯科医院のAIO対策費用は、外部委託なら任せる範囲に応じて月数十万〜数百万円まで幅があります。**
 
+関連する内容として[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)も公開しています。
+
+あわせて[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)もご覧ください。
+
 <div class="definition-box"><span class="term">AIO対策（AI Overview Optimization）とは</span>、ChatGPTやGoogleのAI Overviewなど、生成AIの回答内で自院の情報が引用されやすい状態をつくる取り組みです。自院にしか無い一次情報の整備や、回答として抜き出しやすい文章構成への改善が中心になります。</div>
 
 費用の内訳は、大きく診断・構造改善・運用の3つに分かれます。診断はサイトの現状を確認する単発の作業です。構造改善は既存ページの書き直しや一次情報の整備で、ページ数に比例して費用が増えます。運用は月次のレポート作成と改善提案が中心です。
@@ -103,6 +107,10 @@ AIO対策は、記事の構造改善と一次情報の整備に人手がかか�
 ## 自院対応と外部委託、それぞれの費用
 
 **自院対応はツール代を抑えられても、担当者の人件費とガイドライン確認の時間が院内にかかり続けます。**
+
+近い論点を[SEO対策会社の選び方](/seo/seo-taisaku-kaisha-erabikata/)で扱っています。
+
+あわせて[SEO対策の費用はGoogleに払う？](/seo/seo-taisaku-hiyou-google/)もご覧ください。
 
 自院対応の場合、表現の見直しや一次情報の整備を院内スタッフだけで進める必要があります。厚生労働省の<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2024/index.html" target="_blank" rel="noopener">令和6年賃金構造基本統計調査</a>では、一般労働者の賃金は**月額33万400円**です。この額には残業代・賞与・社会保険料の会社負担が含まれていません。
 

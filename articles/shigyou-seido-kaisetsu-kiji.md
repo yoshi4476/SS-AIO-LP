@@ -102,6 +102,12 @@ quality_attempts: 5
 
 公的機関の説明と並んでも事務所の制度記事が選ばれるには、公的な説明に無い「事務所の判断」を記事に足すことが条件です。
 
+関連する内容として[飲食店の集客コンサルの落とし穴](/aio/inshokuten-shukyaku-consul/)も公開しています。
+
+関連する内容として[税理士の集客ができない原因5つと処方箋【2026年】](/ai-marketing/zeirishi-shukyaku-dekinai/)も公開しています。
+
+近い論点を[税理士の集客コンサルは助言だけで足りる？](/aio/zeirishi-shukyaku-consul/)で扱っています。
+
 Googleは<a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI機能とウェブサイトの説明</a>で、AI OverviewやAIモードに出るための追加の要件や特別な最適化は無いとしています。AI向けの特別な書き方ではなく、他所に無い中身で比べられます。
 
 制度の記事に足す要素は、次の4つです。

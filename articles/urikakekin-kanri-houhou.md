@@ -79,7 +79,7 @@ quality_attempts: 4
 
 売掛金管理は、請求書発行・入金予定日の記録・消込照合・督促という4つのステップを回すことで運用できます。
 
-関連する内容として[管理部門の人手不足解決｜5つの選択肢と選び方](/blog/kanribumon-hitodebusoku-kaiketsu/)も公開しています。
+近い論点を[管理部門の人手不足解決｜5つの選択肢と選び方](/blog/kanribumon-hitodebusoku-kaiketsu/)で扱っています。
 
 <figure><img src="/images/urikakekin-kanri-houhou/step.png" alt="売掛金管理の基本4ステップ: 請求書を発行する、入金予定日を記録する、入金を消込・照合する、未入金を督促する" loading="lazy"><figcaption>売掛金管理の基本4ステップ</figcaption></figure>
 

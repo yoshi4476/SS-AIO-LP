@@ -53,7 +53,7 @@ quality_attempts: 3
 
 あわせて[経理の求人が集まらない3つの原因｜外注との費用比較](/blog/keiri-kyujin-gaichuu/)もご覧ください。
 
-あわせて[請求書の経理BPOでやりがちな失敗5つ](/blog/seikyusho-keiri-bpo-shippai/)もご覧ください。
+近い論点を[請求書の経理BPOでやりがちな失敗5つ](/blog/seikyusho-keiri-bpo-shippai/)で扱っています。
 
 近い論点を[請求書の記帳で間違えやすい計上日](/blog/kicho-seikyusho/)で扱っています。
 
@@ -185,7 +185,7 @@ Web-API機能を選ぶ境目は、当社の判断では月150枚です。当社�
 
 **取引先が10社以内で照合が月に数分なら自社で続け、担当者が1人で締めが遅れているなら経理代行に任せてください。**
 
-近い論点を[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyusho-template-muryou/)で扱っています。
+近い論点を[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyuusho-nashi/)で扱っています。
 
 関連する内容として[経理効率化セミナーの費用相場と選び方](/blog/keiri-koritsuka-seminar/)も公開しています。
 

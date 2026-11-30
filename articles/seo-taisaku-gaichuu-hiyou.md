@@ -188,6 +188,8 @@ Googleは<a href="https://developers.google.com/search/docs/fundamentals/do-i-ne
 
 **SEO対策の外注の範囲は、狙う語を自社で決められるか、書く時間があるか、更新の権限を渡せるかの3つで決まります。**
 
+関連する内容として[SEO対策の成果報酬型は費用が膨らむ？](/seo/seo-taisaku-hiyou-seika-houshu/)も公開しています。
+
 <figure><img src="/images/seo-taisaku-gaichuu-hiyou/hani-matrix.png" alt="自社の状況ごとの頼む範囲と社内に残す作業の比較" loading="lazy"><figcaption>自社の状況ごとの頼む範囲（当メディア作成）</figcaption></figure>
 
 | 自社の状況 | 頼む範囲 | 社内に残す作業 |

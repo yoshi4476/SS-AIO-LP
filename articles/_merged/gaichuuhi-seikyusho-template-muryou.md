@@ -1,4 +1,6 @@
 ---
+merged_into: gaichuuhi-seikyuusho-nashi
+merged_at: 2026-11-30
 title: 外注費の請求書テンプレート無料版の落とし穴4つ｜外注先に渡す前に足す欄
 description: 外注費の請求書を無料テンプレートで外注先に書いてもらうなら、源泉徴収・登録番号・作業内容・支払期日の4欄を足してから渡してください。7社で直した仕訳の誤り約90件のうち外注費と給与の区分が約40件だった実績をもとに、足し方と型を渡す会社・渡さない会社の分かれ目をまとめました。
 slug: gaichuuhi-seikyusho-template-muryou

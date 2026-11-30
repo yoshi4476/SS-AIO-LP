@@ -48,6 +48,8 @@ quality_attempts: 4
 
 **不動産SEO記事のライターとは、賃貸・売買仲介会社に代わり検索意図に沿った記事を書く外注先です。**
 
+あわせて[不動産の賃貸集客で失敗する3つの落とし穴](/aio/fudousan-chintai-shukyaku/)もご覧ください。
+
 <div class="definition-box"><span class="term">不動産SEO記事のライターとは</span>、賃貸・売買仲介会社のコラムやエリアガイド記事を、SEOの型に沿って外注で執筆する専門家を指します。社内に構成力や検索意図を読む知識がなくても、記事を検索資産として積み上げられる点が最大の役割です。</div>
 
 一般的な不動産SEOの施策全体は[不動産SEOとは？反響を増やす5つの施策と始め方](/seo/fudousan-seo-taisaku/)で解説しています。今回はその中でも、記事制作を「誰が書くか」という発注側の判断に絞って掘り下げます。
@@ -206,6 +208,10 @@ KW: ◯◯駅 賃貸 ペット可
 ## AI検索時代に不動産SEO記事ライターに求められるスキル
 
 AI検索時代のライターには、AIでは書けない一次情報を扱う力が求められます。
+
+近い論点を[SEO対策会社の選び方](/seo/seo-taisaku-kaisha-erabikata/)で扱っています。
+
+あわせて[SEO対策の費用はGoogleに払う？](/seo/seo-taisaku-hiyou-google/)もご覧ください。
 
 <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html" target="_blank" rel="noopener">総務省 令和7年版情報通信白書</a>によると、個人の生成AI利用経験率は2023年度の9.1%から2024年度は<strong>26.7%</strong>へと約3倍に増えました。AIチャットに相談先を尋ねる利用者が増えるほど、AIが引用したくなる独自の事実を記事に書けるライターの価値は上がります。
 

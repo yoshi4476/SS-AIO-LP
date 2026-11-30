@@ -145,7 +145,7 @@ faq:
 
 請求書処理の効率化は、工程ごとの所要時間を測り、時間のかかる工程を特定し、ルールをそろえてからツールを検討する3ステップで進めます。
 
-近い論点を[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyusho-template-muryou/)で扱っています。
+近い論点を[外注費の請求書テンプレート無料版の落とし穴4つ](/blog/gaichuuhi-seikyuusho-nashi/)で扱っています。
 
 <figure><img src="/images/seikyusho-shori-koritsuka/nagare.png" alt="請求書処理効率化を進める3ステップ: 現状のフローと所要時間を洗い出す、ボトルネックになっている工程を特定する、標準化してからツールを検討する" loading="lazy"><figcaption>請求書処理効率化を進める3ステップ</figcaption></figure>
 

@@ -47,6 +47,10 @@ faq:
 
 リフォーム会社のホームページ集客とは、施主が業者を比較する材料を掲載し、問い合わせという行動を後押しする取り組みを指します。
 
+あわせて[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)もご覧ください。
+
+関連する内容として[クリニックのインスタ集客のやり方](/ai-marketing/clinic-instagram-yarikata/)も公開しています。
+
 前提となる考え方は[工務店のホームページ集客とは？反響を増やす必須6要素](/ai-marketing/koumuten-hp-shukyaku/)で整理しています。SNSからの集客は[リフォーム会社のインスタグラム運用](/ai-marketing/reform-instagram-shukyaku/)で解説しています。
 
 <div class="definition-box"><span class="term">ホームページ集客とは</span>、施工事例・料金目安・担当者情報・保証内容といった、施主が「この会社になら頼めそう」と判断するための材料一式を指します。検索順位を上げるSEOや、地図検索での露出を増やすMEOとは役割が異なり、==たどり着いた施主を問い合わせまで導く「中身の設計」==が目的です。</div>
@@ -90,6 +94,8 @@ faq:
 ## 反響を生む6つの必須要素
 
 必須要素は、施工事例・料金目安・担当者紹介・保証体制・問い合わせ導線・運営者情報の6つです。
+
+関連する内容として[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)も公開しています。
 
 <figure><img src="/images/reform-hp-shukyaku/koumoku.png" alt="反響を生む6つの必須要素: 施工事例と数値、料金目安の明示、担当者・スタッフ紹介、保証・アフター体制、複数の問い合わせ導線、運営者情報と実績" loading="lazy"><figcaption>反響を生む6つの必須要素</figcaption></figure>
 
@@ -148,6 +154,8 @@ After: 施工後の状態と写真
 ## AI検索時代のホームページ集客で見られるポイント
 
 AI検索は複数の情報源を照合して回答を作るため、リフォーム会社のホームページでは情報の正確さと具体性がそのまま評価対象になります。
+
+近い論点を[リフォーム会社のAIO対策](/aio/reform-kaisha-aio-taisaku/)で扱っています。
 
 <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html" target="_blank" rel="noopener">総務省の令和7年版情報通信白書</a>によると、<strong>日本の個人の生成AI利用経験は26.7%</strong>です。「地域名+リフォーム+工事内容」のような検索でAIチャットに相談先を尋ねる利用者が、今後さらに増えることが見込まれます。
 

@@ -54,7 +54,7 @@ faq:
 
 **税理士のSEOキーワードとは、顧問先になりうる人が税理士を探すときに入力する検索語のことです。**
 
-関連する内容として[歯科医院の集客方法とは？新患を増やす5つの基本施策](/ai-marketing/shika-iin-shukyaku/)も公開しています。
+近い論点を[歯科医院の集客方法とは？新患を増やす5つの基本施策](/ai-marketing/shika-iin-shukyaku/)で扱っています。
 
 あわせて[税理士事務所の集客とは？](/ai-marketing/zeirishi-shukyaku-channel/)もご覧ください。
 
@@ -70,7 +70,7 @@ faq:
 
 **税理士のSEOキーワードは、依頼先を探す語・条件で絞る語・状況の語・自分で調べる語の4つに分けられます。**
 
-あわせて[前置きで書き始めると失敗する？](/aio/aio-yarikata/)もご覧ください。
+近い論点を[前置きで書き始めると失敗する？](/aio/aio-yarikata/)で扱っています。
 
 <figure><img src="/images/zeirishi-seo-keyword/bunrui.png" alt="税理士事務所のSEOキーワードの4分類: 依頼先を探す語、条件で絞る語、状況の語、自分で調べる語" width="1200" height="700" loading="lazy"><figcaption>税理士事務所のSEOキーワードの4分類（当メディア作成）</figcaption></figure>
 

@@ -71,8 +71,6 @@ BPOは業務プロセスごと任せる点で、単発のアウトソーシン�
 
 関連する内容については、[バックオフィスアウトソーシングの5つのメリット](/blog/backoffice-outsourcing-merit/)にまとめています。
 
-関連して、[経理BPOと人材派遣の違い5つ｜費用・契約形態を比較](/blog/keiri-bpo-haken-chigai/)もあわせてご確認ください。
-
 | 項目 | BPO | 一般的なアウトソーシング | 人材派遣 | 業務委託 |
 |:--|:--|:--|:--|:--|
 | 委託範囲 | 業務プロセス全体 | 特定の作業単位 | 指定業務のみ | 成果物・タスク単位 |
@@ -85,8 +83,6 @@ BPOは業務プロセスごと任せる点で、単発のアウトソーシン�
 ## BPOの主な種類5つ
 
 BPOは対象業務によって、コールセンター・IT・人事・経理・バックオフィスなど5つの領域に大きく分かれます。
-
-前提となる考え方については、[バックオフィスBPOとは？](/blog/backoffice-bpo-toha/)にまとめています。
 
 <figure><img src="/images/bpo-toha/shurui.png" alt="BPOの主な種類5つ: コールセンターBPO、IT BPO、人事BPO、経理BPO、バックオフィスBPO" loading="lazy"><figcaption>BPOの主な種類5つ</figcaption></figure>
 
