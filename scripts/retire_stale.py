@@ -104,11 +104,19 @@ def faded(a, url, shown, clicked, today=None):
 
 
 def nearest(a, arts, shown_url):
-    """題名と狙う語が最も近い、検索に出ている同じサイトの記事"""
+    """題名と狙う語が最も近い、検索に出ている同じサイトの記事。
+    残す側に業種があるときは、同じ業種の記事だけを相手にする（業種を入れ替えただけの同じ型は文が似るが主題が違い、
+    「工務店のMEO対策」を「クリニックのMEO対策」へ、一般の「持続化補助金」を「美容室の持続化補助金」へ統合する候補が出ていた。
+    業種の記事を業種の無い一般の記事へ寄せるのはよい。2026-11-30）"""
     from cannibal_check import dice
+    import industry_hub as IH
+    ind_a = IH.detect(a["title"], a["keyword"])
     best, sim = None, 0.0
     for b in arts:
         if b["slug"] == a["slug"] or not shown_url(b):
+            continue
+        ind_b = IH.detect(b["title"], b["keyword"])
+        if ind_b and ind_a != ind_b:
             continue
         s = dice(a["title"] + " " + a["keyword"], b["title"] + " " + b["keyword"])
         if s > sim:
