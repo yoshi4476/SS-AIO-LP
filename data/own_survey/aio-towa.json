@@ -1,0 +1,135 @@
+{
+ "v": 2,
+ "slug": "aio-towa",
+ "ok": true,
+ "date": "2026-11-30",
+ "questions": [
+  "aioとはについて教えてください",
+  "aioとはについて、「AIOとは何の略か（AI Overviewとの関係）」を教えてください",
+  "aioとはについて、「AI Overviewが表示される検索・されない検索」を教えてください",
+  "aioとはについて、「AI Overviewの表示率とaioverviewsの確認に使えるツール」を教えてください",
+  "aioとはについて、「AI Overviewが表示されない原因と、AIO表示を増やす最適化」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "AIOとは何の略か（AI Overviewとの関係）",
+   "words": [
+    "Overview",
+    "AIO",
+    "AI",
+    "関係"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "AI Overviewが表示される検索・されない検索",
+   "words": [
+    "Overview",
+    "AI",
+    "検索",
+    "検索"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "AI Overviewの表示率とaioverviewsの確認に使えるツール",
+   "words": [
+    "aioverviews",
+    "Overview",
+    "表示率",
+    "ツール"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "AI Overviewが表示されない原因と、AIO表示を増やす最適化",
+   "words": [
+    "Overview",
+    "AIO表示",
+    "最適化",
+    "AI"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "AIOとSEO・LLMOの違い",
+   "words": [
+    "LLMO",
+    "AIO",
+    "SEO"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "Googleが公式に否定したAIOの通説5つ",
+   "words": [
+    "Google",
+    "AIO",
+    "公式"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "Googleが効くと明記している3つの条件",
+   "words": [
+    "Google",
+    "条件"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "AIOの成果は表示回数とクリックを分けて測る",
+   "words": [
+    "表示回数",
+    "クリック",
+    "AIO",
+    "成果"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "AIOに今取り組むべき会社・待ってよい会社",
+   "words": [
+    "AIO"
+   ],
+   "hits": 5,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ahrefs.com": "peer",
+  "ai-ready.jp": "peer",
+  "developers.google.com": "peer",
+  "hakuhodody-one.co.jp": "peer",
+  "nazox.co.jp": "peer",
+  "nobu-n.co.jp": "peer",
+  "onoff.ne.jp": "peer",
+  "semrush.com": "peer",
+  "support.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 1,
+  "専門家への相談": 1
+ },
+ "chars": 8013,
+ "claims": [
+  "2026年11月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、注意点・失敗・リスクは0件、進め方の手順は1件でした。",
+  "2026年11月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは9件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}
