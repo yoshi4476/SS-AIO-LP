@@ -47,5 +47,32 @@
    "hits": 171,
    "failed": 0
   }
+ },
+ "2026-W49": {
+  "cc335c6c4": {
+   "articles": 75,
+   "hits": 0,
+   "failed": 0
+  },
+  "c5fb0e662": {
+   "articles": 23,
+   "hits": 0,
+   "failed": 0
+  },
+  "subsidy": {
+   "articles": 133,
+   "hits": 54,
+   "failed": 0
+  },
+  "ai-lab": {
+   "articles": 216,
+   "hits": 109,
+   "failed": 0
+  },
+  "corporate": {
+   "articles": 188,
+   "hits": 130,
+   "failed": 0
+  }
  }
 }

@@ -463,6 +463,30 @@
 "2026-11-21": {
 "imp": 6,
 "clicks": 0
+},
+"2026-11-22": {
+"imp": 1,
+"clicks": 0
+},
+"2026-11-23": {
+"imp": 19,
+"clicks": 0
+},
+"2026-11-24": {
+"imp": 11,
+"clicks": 1
+},
+"2026-11-25": {
+"imp": 10,
+"clicks": 1
+},
+"2026-11-26": {
+"imp": 10,
+"clicks": 0
+},
+"2026-11-27": {
+"imp": 9,
+"clicks": 0
 }
 },
 "weeks": {
@@ -3573,9 +3597,146 @@
 "pos": 5
 }
 ]
+},
+"2026-11-27": {
+"queries": [
+{
+"key": "aio対策 具体例",
+"imp": 2,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "googlemap無料診断",
+"imp": 2,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "ob客、yb客とは",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "原口優 プロフィール",
+"imp": 2,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "施工事例載せてもいいかの文面",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "検索対応",
+"imp": 2,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "aioコンサルティング",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "aio対策　faq",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "aio 診断",
+"imp": 1,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "aio　nok 意味",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "aioコンサルとは",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "aioコンサルとは　何の略",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "aioコンサルタント",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "aio対策は本格的に実施できていない状況である",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "ai率高い文章例",
+"imp": 1,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "クリニック　オンライン診療　チェックリスト",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "コンサルプラス ａｉｏ",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "不動産　店舗チャネル　導入",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "反響がない",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "士業 seo",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "歯科医院 meo 投稿 インプラント 情報 効果 2026",
+"imp": 1,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "税理士 キーワード",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+}
+],
+"pages": []
 }
 },
-"updated": "2026-11-23",
+"updated": "2026-11-30",
 "site": "ai-lab",
 "domain": "ai.7senses.co.jp"
 }
