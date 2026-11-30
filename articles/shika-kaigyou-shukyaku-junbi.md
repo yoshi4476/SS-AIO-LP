@@ -198,7 +198,7 @@ AIに聞いても、広告の決まりは出てきません。当社は2026年11
 避け方は、公開前に厚生労働省の資料と照らして確かめることです。厚生労働省は「<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kokokukisei/index.html" target="_blank" rel="noopener">医療法における病院等の広告規制について</a>」のページで、ガイドラインとウェブサイト等の事例解説書（第6版）、Q&Aを公開しています。載せてよい範囲は[医療広告ガイドラインとWebサイト](/seo/iryou-koukoku-guideline-web/)で解説しています。
 
 
-AIの回答に自社サイトが載る準備ができているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要で、その場で点数が出ます。
+AIの回答に自社サイトが載る準備ができているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要で、その場で点数が出ます。
 
 ## 院内で進める・外部に頼む・見送る歯科医院の分かれ目
 

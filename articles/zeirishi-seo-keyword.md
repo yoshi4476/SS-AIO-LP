@@ -216,7 +216,7 @@ AIに引用されやすい書き方は[税理士法人のAIO対策](/aio/zeirish
 
 2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。キーワードを依頼への近さで並べ、3か月ごとに問い合わせと照らす進め方を続けています。
 
-AIの回答に使われる語の選び方まで含めるなら、[AIO対策のキーワード選定](/aio/aio-taisaku-keyword-sentei/)もあわせて確認してください。自社サイトの現状は、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。
+AIの回答に使われる語の選び方まで含めるなら、[AIO対策のキーワード選定](/aio/aio-taisaku-keyword-sentei/)もあわせて確認してください。自社サイトの現状は、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。
 
 <div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 

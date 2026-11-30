@@ -252,7 +252,7 @@ MEOを先にする条件は、狙う検索語をGoogleで検索したとき、�
 <details><summary>自分で対策しても順位が変わらない場合はどうすればよいですか？</summary><p class="faq-a">まず対象記事の検索順位を確認し、圏外なら通常のSEOで見直します。事実が足りなければ自社の事実を足します。</p></details>
 </div>
 
-自社サイトがAI検索にどこまで対応できているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要です。
+自社サイトがAI検索にどこまで対応できているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要です。
 
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 

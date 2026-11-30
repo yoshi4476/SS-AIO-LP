@@ -156,7 +156,7 @@ AEOとGEOについては、<a href="https://developers.google.com/search/docs/fu
 <span class="txt-red">表示回数だけを見て「AIOが効いた」と判断するのはNGです。</span>回答の中で社名やサービス名が読まれ、指名検索や相談につながっているかまで見てください。測り方は<a href="/aio/aio-taisaku-keisoku-houhou/">AIO対策の計測方法</a>で手順にしています。
 
 
-自社サイトがAI検索にどこまで対応できているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録なしで、その場で点数が表示されます。
+自社サイトがAI検索にどこまで対応できているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録なしで、その場で点数が表示されます。
 
 ## どの言葉で調べ、どの言葉で相談するか
 

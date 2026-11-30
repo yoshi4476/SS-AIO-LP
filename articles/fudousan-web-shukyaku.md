@@ -259,7 +259,7 @@ Googleの<a href="https://developers.google.com/search/docs/fundamentals/creatin
 <details><summary>記事を毎週出せば不動産のWeb集客は伸びますか？</summary><p class="faq-a">本数だけでは伸びません。当社の支援では、品質の基準に届かない更新と、どこにでもある内容の記事は効きませんでした。</p></details>
 </div>
 
-AI検索への対応で抜けている箇所は、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で見られます。登録は要らず、結果はその場で出ます。
+AI検索への対応で抜けている箇所は、[AIO診断（無料・30秒）](/tools/aio-check/)で見られます。登録は要らず、結果はその場で出ます。
 
 ## まとめ: 不動産のWeb集客は3つのページから始める
 

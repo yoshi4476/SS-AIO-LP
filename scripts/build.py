@@ -74,7 +74,7 @@ FOOTER_NAV_DEFAULT = [
     {"label": "無料ツール一覧", "url": "/tools/"},
     {"label": "URL診断（サイトの14項目を採点）", "url": "/tools/url-check/"},
     {"label": "AI診断（AIにどう紹介されているか）", "url": "/tools/ai-check/"},
-    {"label": "AI検索の対応度チェック（30秒）", "url": "/tools/aio-check/"},
+    {"label": "AIO診断（AI検索の対応度・30秒）", "url": "/tools/aio-check/"},
     {"label": "口コミ返信文の作成ツール", "url": "/tools/kuchikomi-henshin/"},
     {"label": "マップ集客の整備度チェック（30秒）", "url": "/tools/meo-check/"},
     {"label": "AIO・LLMO運用", "url": "/aio/"},
@@ -491,9 +491,9 @@ def related_html(meta, all_metas):
 # カテゴリ連動の記事末診断バナー（読者→診断→85点以下は無料相談へ、のリード導線）
 DIAG_BANNERS = {
     "meo": ("/tools/meo-check/", "マップ集客の整備度チェック（無料・30秒）", "8つの質問で、Googleマップ集客の整備度を100点満点で採点します。"),
-    "aio": ("/tools/aio-check/", "AI検索の対応度チェック（無料・30秒）", "AI検索に引用される準備ができているかを100点満点で採点します。"),
+    "aio": ("/tools/aio-check/", "AIO診断（無料・30秒）", "AI検索に引用される準備ができているかを100点満点で採点します。"),
     "seo": ("/tools/url-check/", "サイト無料採点（URL入力だけ）", "AIが入れるか・検索に出るか・読み取れるかを14項目・100点満点で自動チェックします。"),
-    "ai-marketing": ("/tools/aio-check/", "AI検索の対応度チェック（無料・30秒）", "AI検索に引用される準備ができているかを100点満点で採点します。"),
+    "ai-marketing": ("/tools/aio-check/", "AIO診断（無料・30秒）", "AI検索に引用される準備ができているかを100点満点で採点します。"),
 }
 
 

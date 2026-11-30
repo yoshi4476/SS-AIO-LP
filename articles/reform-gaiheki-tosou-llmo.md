@@ -226,7 +226,7 @@ ChatGPT・Gemini・Claude・Perplexityに聞き、質問・AI名・聞いた日�
 
 記録の付け方の詳細は[AIO対策の計測方法](/aio/aio-taisaku-keisoku-houhou/)に、LLMO全体の進め方は[LLMO対策の方法](/aio/llmo-taisaku-hoho/)にまとめています。
 
-AI検索への対応で抜けている箇所は、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録なしで、その場で点数が表示されます。
+AI検索への対応で抜けている箇所は、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録なしで、その場で点数が表示されます。
 
 ## よくある質問
 

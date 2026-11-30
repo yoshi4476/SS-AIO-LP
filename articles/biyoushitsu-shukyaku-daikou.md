@@ -228,7 +228,7 @@ Googleの<a href="https://developers.google.com/search/docs/fundamentals/creatin
 AI検索で避けたい行動の全体は[AIO対策でやってはいけない5つのNG行動](/aio/aio-taisaku-yattewaikenai/)にまとめました。
 
 
-自社サイトがAI検索にどこまで対応できているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要で、その場で点数が出ます。
+自社サイトがAI検索にどこまで対応できているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要で、その場で点数が出ます。
 
 ## 店の状況ごとに選ぶ代行の種類
 

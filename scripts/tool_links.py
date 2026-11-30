@@ -11,7 +11,7 @@
 
   python scripts/tool_links.py            # 候補を出す
   python scripts/tool_links.py --write    # 本文に入れる
-  python scripts/tool_links.py --relink [--write]   # 以前の行き先（RETIRED）のまま入っている記事を差し替える
+  python scripts/tool_links.py --relink [--write]   # 以前の行き先（RETIRED）・文字（RETIRED_ANCHORS）のまま入っている記事を差し替える
 """
 import glob
 import json
@@ -38,16 +38,23 @@ RETIRED = {
     "https://corp.7senses.co.jp/contact/?s=keiri-shindan": CORP_CONTACT,
     "https://corp.7senses.co.jp/contact/?s=backoffice": CORP_CONTACT,
 }
+# 以前のリンクの文字 → 今の文字（行き先ごと）。--relink で差し替える。
+# 「aio 診断」などの表示が道具のページと記事2本に割れて12〜27位で止まり、道具のページへの169本の文字に
+# 探される語の「AIO診断」が無かった（2026-11-30）
+RETIRED_ANCHORS = {
+    ("/tools/aio-check/", "AI検索の対応度チェック（無料・30秒）"): "AIO診断（無料・30秒）",
+    ("/tools/aio-check/", "AI検索の対応度チェック"): "AIO診断（無料・30秒）",
+}
 
 # カテゴリ → (リンク先, アンカー, 導入の一文, 文末)
 OFFER = {
     "meo": ("/tools/meo-check/", "マップ集客の整備度チェック（無料・30秒）",
             "いまの自店舗がどこでつまずいているかは、", TOOL_TAIL),
-    "aio": ("/tools/aio-check/", "AI検索の対応度チェック（無料・30秒）",
+    "aio": ("/tools/aio-check/", "AIO診断（無料・30秒）",
             "自社サイトがAI検索にどこまで対応できているかは、", TOOL_TAIL),
     "seo": ("/tools/url-check/", "サイトの技術チェック（無料・URL入力だけ）",
             "自社サイトの技術面が基準を満たしているかは、", TOOL_TAIL),
-    "ai-marketing": ("/tools/aio-check/", "AI検索の対応度チェック（無料・30秒）",
+    "ai-marketing": ("/tools/aio-check/", "AIO診断（無料・30秒）",
                      "自社がAI検索からどう見えているかは、", TOOL_TAIL),
     # 補助金サイトはトップに4つの診断をまとめて置いている
     "hojokin": ("/#diagnosis", "3分の適性診断（無料・8問）",
@@ -155,6 +162,7 @@ def relink(write=False):
     """以前の行き先のまま入っている記事を、今の行き先に差し替える（アンカーと文は変えない）。
     配信済みの記事へは、原稿を差し替えた後に publish_changed で届ける"""
     pats = [(re.compile(re.escape(old) + r"(?![\w&=%-])"), cur) for old, cur in RETIRED.items()]
+    pats += [(re.compile(re.escape(f"[{old}]({url})")), f"[{cur}]({url})") for (url, old), cur in RETIRED_ANCHORS.items()]
     n = links = 0
     for f in sorted(glob.glob(str(ROOT / "articles" / "*.md"))):
         p = Path(f)

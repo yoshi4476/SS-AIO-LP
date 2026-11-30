@@ -230,7 +230,7 @@ AI Overviewを諦めたクリニック・士業は、通常のSEOで上位を取
 
 <details><summary>自分だけで診断・改善できますか？</summary><p class="faq-a">順位やrobots.txtの確認は自社で可能です。構造化データの設計で詰まったときに専門家へ相談します。</p></details>
 
-自社サイトがAI検索にどこまで対応できているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要です。
+自社サイトがAI検索にどこまで対応できているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録は不要です。
 
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 

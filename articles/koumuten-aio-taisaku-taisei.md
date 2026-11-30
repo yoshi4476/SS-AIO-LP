@@ -200,7 +200,7 @@ GoogleもAIの回答に表示されるための<a href="https://developers.googl
 
 最後の行で「経路を数えていない」なら、判断の前に計測を整えます。数えていないまま、やめるかどうかは決められません。
 
-自社サイトの今の状態は、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。
+自社サイトの今の状態は、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。
 
 <div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 

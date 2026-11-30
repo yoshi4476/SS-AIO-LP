@@ -232,7 +232,7 @@ G-ranで運用を始めた1,000店舗の集計では、運用開始から6か月
 
 公開したページが検索結果に出るまでには、数週間かかります。
 
-AIの答えに自店のサイトが載る準備ができているかは、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。自社サイトの手順は[飲食店のSEO対策と自社予約の増やし方](/seo/inshokuten-seo-taisaku/)に、施策全体の地図は[飲食店の集客方法とグルメサイト依存の抜け方](/ai-marketing/inshokuten-shukyaku-hoho/)にまとめています。
+AIの答えに自店のサイトが載る準備ができているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。自社サイトの手順は[飲食店のSEO対策と自社予約の増やし方](/seo/inshokuten-seo-taisaku/)に、施策全体の地図は[飲食店の集客方法とグルメサイト依存の抜け方](/ai-marketing/inshokuten-shukyaku-hoho/)にまとめています。
 
 契約前に解約後に残るものを確かめるなら、[飲食店の集客サービスの注意点](/aio/inshokuten-shukyaku-service/)をご覧ください。
 

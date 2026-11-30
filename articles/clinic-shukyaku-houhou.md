@@ -214,7 +214,7 @@ AI検索の対策は、診療ページがまだ数本しか無い医院には早
 
 まず、スマートフォンで自院のトップページを開き、予約の方法が最初の画面で見つかるかを確かめてください。見つからなければ、それが最初に直す穴です。次に、1週間分の取れなかった電話の数を着信履歴で数えます。
 
-AI検索での自院の見え方は、[AI検索の対応度チェック（無料・30秒）](/tools/aio-check/)で確かめられます。Googleは、AIの回答に向けた特別な書き方は要らないと説明しています。詳しくは<a href="https://developers.google.com/search/docs/appearance/ai-features?hl=ja" target="_blank" rel="noopener">AI機能とウェブサイト</a>と<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" target="_blank" rel="noopener">ユーザー第一のコンテンツの作成</a>で確かめられます。
+AI検索での自院の見え方は、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。Googleは、AIの回答に向けた特別な書き方は要らないと説明しています。詳しくは<a href="https://developers.google.com/search/docs/appearance/ai-features?hl=ja" target="_blank" rel="noopener">AI機能とウェブサイト</a>と<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" target="_blank" rel="noopener">ユーザー第一のコンテンツの作成</a>で確かめられます。
 
 <div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 
