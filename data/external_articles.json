@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-01",
   "sites": {
     "corporate": [
       {
@@ -43,9 +43,44 @@
         "title": "個人事業主・小規模事業者"
       },
       {
-        "url": "https://corp.7senses.co.jp/blog/gaichuuhi-seikyusho-template-muryou",
-        "slug": "gaichuuhi-seikyusho-template-muryou",
-        "title": "外注費の請求書テンプレート無料版の落とし穴4つ｜外注先に渡す前に足す欄"
+        "url": "https://corp.7senses.co.jp/blog/kaikei-jimusho-keiri-docchi",
+        "slug": "kaikei-jimusho-keiri-docchi",
+        "title": "会計事務所と経理担当どっちに任せる？採用前に見る落とし穴3つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/bpo-gyoukai-toha",
+        "slug": "bpo-gyoukai-toha",
+        "title": "BPO業界とは？5兆円市場の内訳と中小企業が見誤る3つの点"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/kichodaiko-freelance",
+        "slug": "kichodaiko-freelance",
+        "title": "記帳代行をフリーランスに頼む前に決める4つ｜任せる範囲と帳簿の名義"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/bpo-jigyou-toha",
+        "slug": "bpo-jigyou-toha",
+        "title": "BPO事業とは？受託側の仕組みと断られる依頼3つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/zaimu-bpo-makaseru-hani",
+        "slug": "zaimu-bpo-makaseru-hani",
+        "title": "財務BPOで任せる業務4つと社長に残す判断｜頼みすぎの落とし穴3つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/tekikaku-kohyo-site",
+        "slug": "tekikaku-kohyo-site",
+        "title": "適格請求書発行事業者公表サイトでできない4つのこと｜名前検索と表示項目"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/clinic-keiri-gyomu",
+        "slug": "clinic-keiri-gyomu",
+        "title": "クリニックの経理で止まる3つの落とし穴｜毎月の4業務と院内の分担"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/tekikaku-touroku-bangou",
+        "slug": "tekikaku-touroku-bangou",
+        "title": "適格請求書発行事業者登録番号の照合で見落とす3つの落とし穴"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/backoffice-gaichu",
@@ -115,7 +150,7 @@
       {
         "url": "https://corp.7senses.co.jp/blog/kichodaiko-mokaru",
         "slug": "kichodaiko-mokaru",
-        "title": "記帳代行は儲かる？利益が残らない3つの落とし穴と受ける条件"
+        "title": "記帳代行は儲かる？お断りした7件でわかった利益が残らない3つの型"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/bpo-ryouiki-kyoukai",
@@ -330,12 +365,12 @@
       {
         "url": "https://corp.7senses.co.jp/blog/keiri-bu-keiri-ka-chigai",
         "slug": "keiri-bu-keiri-ka-chigai",
-        "title": "経理部と経理課の違いは？求人や組織変更で取り違える失敗と決める3つのこと"
+        "title": "経理部と経理課の違いは階層｜中小企業が課を置く前に決める3つのこと"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/keiri-jimu-hojo-chigai",
         "slug": "keiri-jimu-hojo-chigai",
-        "title": "経理事務と経理補助の違いは？補助だけ採って月次が締まらない3つの失敗"
+        "title": "経理補助とは？仕事内容と経理事務との違い、補助だけ採って締まらない失敗"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/eigyo-keiri-chigai",
@@ -972,7 +1007,7 @@
       {
         "url": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
         "slug": "nogyo-hojokin-hensai-fuyou",
-        "title": "農業の補助金は返済不要でも返還に？5つのNG場面"
+        "title": "返済不要の農業補助金は？経営開始資金・経営発展支援事業と返還になる5つの場面"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/ai-system-kaihatsu-hojo-taisho-keihi/",
