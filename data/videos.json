@@ -933,7 +933,14 @@
       "title": "士業 集客は何から始める？｜士業の集客代行で失敗する3つの落とし穴と依頼先の見分け方",
       "reason": "YouTube のサジェストに「士業 集客」が出ます"
     },
-    "youtube": "BuzWevdyDBs"
+    "youtube": "BuzWevdyDBs",
+    "short": {
+      "date": "2026-11-30",
+      "sec": 45,
+      "title": "順位を保証する集客代行に頼んで大丈夫？",
+      "desc": "lead-long",
+      "youtube": "fN5sS_UIZMw"
+    }
   },
   "shigyou-portal-ai-kensaku": {
     "site": "ai-lab",
@@ -1673,5 +1680,15 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/fuyouhin-ai-sources/",
     "youtube": "IyFeqsE5kR4"
+  },
+  "research-gaiheki": {
+    "site": "ai-lab",
+    "kind": "research",
+    "date": "2026-11-30",
+    "sec": 211,
+    "mp4": "automation/video/research-gaiheki.mp4",
+    "format": "duo",
+    "url": "https://ai.7senses.co.jp/research/gaiheki-ai-sources/",
+    "youtube": "CCbMF68xAHY"
   }
 }
