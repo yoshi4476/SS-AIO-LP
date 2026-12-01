@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-01T00:00:00+09:00</updated>
+  <updated>2026-12-02T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>SEO対策の初期費用は何の代金？0円見積もりを点検・直し・設計で見分ける</title>
+    <link href="https://ai.7senses.co.jp/seo/seo-taisaku-shoki-hiyou/"/>
+    <id>https://ai.7senses.co.jp/seo/seo-taisaku-shoki-hiyou/</id>
+    <updated>2026-12-02T00:00:00+09:00</updated>
+    <summary>SEO対策の初期費用は、運用を始める前のサイトの点検と設定の直し、狙う語の設計に払う代金です。0円の契約でも作業は無くならず、月額への上乗せか後回しの不具合になります。当社が点検した20社では、AIクローラーの遮断が4社で見つかりました。</summary>
+  </entry>
   <entry>
     <title>SEO対策の費用節約方法は？削ると損する3つと0円でできる作業</title>
     <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-setsuyaku/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/</id>
     <updated>2026-11-13T00:00:00+09:00</updated>
     <summary>LLMO対策の費用は、記事作成ツールで月4〜5万円前後、キーワード設計から運用まで一括の外部委託で月20万円以上が相場です。払う前に、クリック率の実測で回収を試算し、効果が出るまでの月数と3つの落とし穴を確かめる手順を解説します。</summary>
-  </entry>
-  <entry>
-    <title>美容クリニックの集客は何から始める？広告規制の中で選ばれる4つの経路</title>
-    <link href="https://ai.7senses.co.jp/aio/biyou-clinic-shukyaku/"/>
-    <id>https://ai.7senses.co.jp/aio/biyou-clinic-shukyaku/</id>
-    <updated>2026-11-12T00:00:00+09:00</updated>
-    <summary>美容クリニックの集客は、施術ごとの費用とリスクを書いた施術ページを土台にし、ポータル・SNS・広告と役割を分けて進めます。当社が4つのAIの出典2,362件を数えた調査では、費用などを調べる質問の回答の77.4%が公式サイトを出典にしていました。</summary>
   </entry>
 </feed>

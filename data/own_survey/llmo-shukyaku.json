@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "slug": "llmo-shukyaku",
+ "ok": true,
+ "date": "2026-12-02",
+ "questions": [
+  "llmo 集客について教えてください",
+  "llmo 集客について、「LLMO集客とは？AIO・LLMO対策との違い」を教えてください",
+  "llmo 集客について、「指名検索とCVに結びつかないAI引用のよくある原因」を教えてください",
+  "llmo 集客について、「AI引用を問い合わせにつなげる導線設計｜認知→指名検索→CV」を教えてください",
+  "llmo 集客について、「LLMO集客でよくある失敗3パターン」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "LLMO集客とは？AIO・LLMO対策との違い",
+   "words": [
+    "AIO"
+   ],
+   "hits": 3,
+   "of": 8
+  },
+  {
+   "topic": "指名検索とCVに結びつかないAI引用のよくある原因",
+   "words": [
+    "指名検索",
+    "AI引用",
+    "CV",
+    "原因"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "AI引用を問い合わせにつなげる導線設計｜認知→指名検索→CV",
+   "words": [
+    "AI引用",
+    "導線設計",
+    "指名検索",
+    "認知"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "LLMO集客の効果測定｜GA4・GSCで見るべき指標",
+   "words": [
+    "効果測定",
+    "GSC",
+    "指標"
+   ],
+   "hits": 3,
+   "of": 10
+  },
+  {
+   "topic": "業種別｜LLMO集客のつなげ方",
+   "words": [
+    "業種別"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "1-byte.com": "peer",
+  "ai.7senses.co.jp": "self",
+  "aioagent.jp": "peer",
+  "bing.com": "peer",
+  "coosy.co.jp": "peer",
+  "developers.google.com": "peer",
+  "digital-marketing.jp": "peer",
+  "digitalidentity.co.jp": "peer",
+  "dreamteller.biz": "peer",
+  "front.it-trend.jp": "peer",
+  "gamlab.jp": "peer",
+  "graffer.jp": "media",
+  "gyro-n.com": "peer",
+  "happystate.co.jp": "peer",
+  "help.openai.com": "peer",
+  "jp.linkshare.com": "peer",
+  "lany.co.jp": "peer",
+  "llmo-aio-lab.jp": "peer",
+  "mayui.co.jp": "peer",
+  "mdniz.com": "peer",
+  "media.meo-taisaku.com": "peer",
+  "mieru-ca.com": "media",
+  "note.com": "video",
+  "note.intimatemerger.com": "peer",
+  "noveltyinc.jp": "peer",
+  "plan-b.co.jp": "peer",
+  "principle-c.com": "peer",
+  "prtimes.jp": "media",
+  "semrush.com": "peer",
+  "unima.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "webridge.co.jp": "peer",
+  "winkmark.co.jp": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 1,
+  "専門家への相談": 5
+ },
+ "chars": 20215,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『業種別』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『効果測定』に触れたものは3件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は1件、進め方の手順は1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは34件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが3件、動画・SNS・ブログが2件でした。"
+ ]
+}

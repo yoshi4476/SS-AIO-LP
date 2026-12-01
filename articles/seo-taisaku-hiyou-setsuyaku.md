@@ -129,6 +129,8 @@ quality_attempts: 3
 
 **SEO対策の費用のうち、記事の質、自社の材料、更新の権限を渡す段取りの3つは、削ると払った外注費が戻りにくくなります。**
 
+費用の目安は[SEO対策の初期費用は何の代金？](/seo/seo-taisaku-shoki-hiyou/)でも扱っています。
+
 <figure><img src="/images/seo-taisaku-hiyou-setsuyaku/kezuru-vs.png" alt="削ってよい費用と削ると損する費用。削ってよいのは当たらない新しい記事の本数など、削ると損するのは記事の質や自社の材料など" loading="lazy"><figcaption>削ってよい費用と削ると損する費用（当メディア作成）</figcaption></figure>
 
 3つとも、起きたこと・原因・避け方の順に見てください。
