@@ -3552,13 +3552,17 @@ def main():
         print(f"  発行できなかったため、理由をまとめ送信の列に積みました: {why[:200]}")
 
 
+def drop_operator_queries(qs, text=lambda q: q.get("q", "")):
+    """お客様名義のレポートで、当社の社名で検索された語を外す。お客様の検索需要ではなく、表と「勝ちクエリ」に社名が残って
+    月次が発行されなかった（2026-11-01）。照合（report_audit）も同じ関数で外す（外す前の数と比べて止めた。2026-12-01）"""
+    if issuer()["operator"]:
+        return list(qs)
+    return [q for q in qs if not any(m in str(text(q)) for m in _sites_mod.OPERATOR_MARKS)]
+
+
 def _main():
     d = fetch_demo() if DEMO else fetch_real()
-    if not issuer()["operator"]:
-        # お客様のサイトが当社の社名の検索で出た語は、お客様の検索需要ではない。表と「勝ちクエリ」に社名が残り、
-        # 月次が発行されなかった（2026-11-01）
-        d["queries"] = [q for q in d.get("queries") or []
-                        if not any(m in str(q.get("q", "")) for m in _sites_mod.OPERATOR_MARKS)]
+    d["queries"] = drop_operator_queries(d.get("queries") or [])
     a = analyze(d)
     html = render(d, a)
     leak = issuer_leaks(html)

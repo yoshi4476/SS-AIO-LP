@@ -58,7 +58,7 @@ def audit(pdf, month, through=None):
     _lead = LR.leads(M.SITE_ID, _d.fromisoformat(start), _d.fromisoformat(end), ga4_n=ev.get("lead_capture", 0))
     真["リード"] = _lead["n"] if _lead["n"] is not None else ev.get("lead_capture", 0)
     rows = RV._gsc(site, start, end, ["query"], 5000).get("rows", [])
-    真["検索語数"] = len(rows)
+    真["検索語数"] = len(M.drop_operator_queries(rows, lambda r: r["keys"][0]))
 
     print(f"■ {pdf}（{pages}ページ）の数字を、データ源から取り直して照合")
     bad = []
