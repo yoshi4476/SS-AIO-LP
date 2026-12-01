@@ -300,6 +300,45 @@
       "verifiable": true
     },
     {
+      "id": "ailab-ai-survey-20261004",
+      "sites": [
+        "ai-lab"
+      ],
+      "topic": [
+        "AIO",
+        "AI検索",
+        "引用",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "claim": "2026年10月4日に3つのAI（ChatGPT・Claude・Gemini）へ当社の記事12本の論点48問を聞いた答え144件のうち、当社のページが出典に挙がったのは15件（10.4％）、記事では6本でした",
+      "source": "自社の計測（data/ai_survey/ai-lab・2026-10-04）",
+      "as_of": "2026-10",
+      "period": "2026-10-04",
+      "denominator": 144,
+      "verifiable": true
+    },
+    {
+      "id": "corp-ai-survey-20261004",
+      "sites": [
+        "corporate"
+      ],
+      "topic": [
+        "AI検索",
+        "引用",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "claim": "2026年10月4日に3つのAI（ChatGPT・Claude・Gemini）へ当社の記事12本の論点48問を聞き、答えが返った136件のうち、当社のページが出典に挙がったのは12件（8.8％）、記事では7本でした",
+      "source": "自社の計測（data/ai_survey/corporate・2026-10-04）",
+      "as_of": "2026-10",
+      "period": "2026-10-04",
+      "denominator": 136,
+      "verifiable": true
+    },
+    {
       "id": "corp-gyoshu-33",
       "sites": [
         "corporate"
