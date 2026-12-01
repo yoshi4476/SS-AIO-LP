@@ -1,26 +1,26 @@
 {
  "keyword": "電子カルテ情報共有サービス 補助金 クリニック",
  "sources": [
+  "https://www.mekiki-inosuke.com/dx-contents/emr-information-sharing/",
   "https://www.yamanashi-med.or.jp/assets/files/medical/20251021sisutemuhojokin.pdf",
-  "https://digikar.m3.com/articles/how-to-choice-emr/article59",
-  "https://www.wiseman.co.jp/column/welfare/31324/",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE27S7XllqVLrCewsyyUCWvixjklk1DhMPAvQuz_Eq7PGPzNGOfVLDLuYMw2sdKlizKxqaQOTS6f79dRmm4QwLS0evdue7ZCiAMENwqxemWPTL85EERu9GP3EKqwiDF1yGUAhcOF9xrc4gmY5-Tdg==",
+  "https://hojokin-agent.jp/subsidy/102899",
   "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/clinic_digital_suishin",
-  "https://www.phchd.com/jp/medicom/park/idea/opening-subsidy-introduction",
-  "https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&sysparm_article=KB0010765"
+  "https://www.phchd.com/jp/medicom/park/idea/opening-subsidy-introduction"
  ],
  "missing": [
-  "電子カルテ導入補助金活用",
-  "東京都電子カルテ補助金",
   "診療科別クリニック開業",
-  "電子カルテ補助金申請",
-  "categories",
-  "サービス担当者会議",
-  "エムスリーデジカル",
-  "年資格更新制度廃止",
+  "東京都電子カルテ補助金",
+  "費用シミュレーション",
+  "申請前チェックリスト",
+  "健康診断結果報告書",
+  "準備チェックリスト",
+  "クラウド電子カルテ",
+  "医療情報化支援基金",
   "クリニック開業戦略",
-  "フィジカルロック",
-  "文章テンプレート",
-  "物件選定セミナー"
+  "オンライン資格確認",
+  "逆算スケジュール",
+  "年度診療報酬改定"
  ],
- "covered": 0.25
+ "covered": 0.31
 }
