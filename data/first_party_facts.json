@@ -320,6 +320,24 @@
       "verifiable": true
     },
     {
+      "id": "ailab-ai-survey-rank-20261004",
+      "sites": [
+        "ai-lab"
+      ],
+      "topic": [
+        "AIO",
+        "AI検索",
+        "引用",
+        "検索順位"
+      ],
+      "claim": "2026年10月4日の調査で、当社の記事12本のうちAIの出典に挙がった6本の直前2週間の検索の平均順位は10.0〜29.4位（中央値約14位）、挙がらなかった6本は15.4〜32.5位（中央値約28位）でした",
+      "source": "自社の計測（data/ai_survey/ai-lab と Search Console の順位 2026-09-21〜10-04。表示回数で重みづけ）",
+      "as_of": "2026-10",
+      "period": "2026-09-21〜2026-10-04",
+      "denominator": 12,
+      "verifiable": true
+    },
+    {
       "id": "corp-ai-survey-20261004",
       "sites": [
         "corporate"
