@@ -1,26 +1,26 @@
 {
  "keyword": "ものづくり補助金 クリニック",
  "sources": [
+  "https://inu-llc.co.jp/monohojo-medicalcorporation/",
   "https://z-nsp.com/other/476/",
-  "https://www.earnest53.com/blog/689",
   "https://for-ease.co.jp/subsidy/1343/",
-  "https://local-mp.co.jp/media/columns/subsidy-clinic/",
-  "https://sougyouyushi-support.com/grant/monodukuri-clinic-salon/",
-  "https://mirasapo-plus.go.jp/hint/20583/"
+  "https://keiei-consultant.com/monohozyo-clinic/",
+  "https://nishikawa-law-office.com/subsidy2/",
+  "https://mbp-japan.com/hyogo/pat-tm-fuku/column/5205058/"
  ],
  "missing": [
-  "医療広告ガイドライン違反",
-  "小規模事業者持続化補助金",
-  "アーネスト行政書士事務所",
-  "予約システム統合導入",
-  "人材確保等支援助成金",
-  "キャリアアップ助成金",
+  "preferences",
+  "季節性感情障害緩和",
   "補助金申請サポート",
-  "年間スケジュール",
-  "標準スケジュール",
-  "スタッフ正社員化",
-  "事業再構築補助金",
-  "歯科クリニック"
+  "事業継続力強化計画",
+  "腫瘍治療専門体制",
+  "先端設備導入計画",
+  "固定資産税軽減",
+  "consent",
+  "補助金採択事例",
+  "個人クリニック",
+  "スクリーニング",
+  "デジタル化支援"
  ],
- "covered": 0.26
+ "covered": 0.29
 }
