@@ -1,5 +1,12 @@
 {
  "ai-lab": {
+  "llmo対策おすすめ会社": {
+   "kw": "llmo対策おすすめ会社",
+   "month": "2026-12",
+   "priority": "A",
+   "proven": false,
+   "src": "rakko"
+  },
   "llmo対策会社おすすめ": {
    "kw": "llmo対策 会社 おすすめ",
    "month": "2026-11",
@@ -13,6 +20,13 @@
    "priority": "A",
    "proven": false,
    "src": "sheet"
+  },
+  "mlm集客代行": {
+   "kw": "mlm 集客代行",
+   "month": "2026-12",
+   "priority": "B",
+   "proven": false,
+   "src": "rakko"
   },
   "seoコンサルティング費用": {
    "kw": "seoコンサルティング費用",
@@ -63,6 +77,13 @@
    "proven": false,
    "src": "suggest"
   },
+  "seo対策費用個人": {
+   "kw": "seo対策 費用 個人",
+   "month": "2026-12",
+   "priority": "A",
+   "proven": false,
+   "src": "suggest"
+  },
   "seo対策費用勘定科目": {
    "kw": "seo対策 費用 勘定科目",
    "month": "2026-11",
@@ -105,6 +126,13 @@
    "proven": false,
    "src": "sheet"
   },
+  "ネットショップ集客代行": {
+   "kw": "ネットショップ 集客代行",
+   "month": "2026-12",
+   "priority": "C",
+   "proven": false,
+   "src": "rakko"
+  },
   "ホームページseo対策費用": {
    "kw": "ホームページ seo対策 費用",
    "month": "2026-11",
@@ -119,12 +147,68 @@
    "proven": false,
    "src": "sheet"
   },
+  "不動産投資集客代行": {
+   "kw": "不動産投資 集客代行",
+   "month": "2026-12",
+   "priority": "B",
+   "proven": false,
+   "src": "rakko"
+  },
   "士業llmo": {
    "kw": "士業 llmo",
    "month": "2026-11",
    "priority": "A",
    "proven": false,
    "src": "gsc"
+  },
+  "家事代行集客方法": {
+   "kw": "家事代行 集客方法",
+   "month": "2026-12",
+   "priority": "B",
+   "proven": false,
+   "src": "rakko"
+  },
+  "福岡集客代行com": {
+   "kw": "福岡 集客 代行 com",
+   "month": "2026-12",
+   "priority": "A",
+   "proven": false,
+   "src": "rakko"
+  },
+  "造園集客代行": {
+   "kw": "造園 集客代行",
+   "month": "2026-12",
+   "priority": "A",
+   "proven": false,
+   "src": "rakko"
+  },
+  "運転代行集客": {
+   "kw": "運転代行 集客",
+   "month": "2026-12",
+   "priority": "C",
+   "proven": false,
+   "src": "rakko"
+  },
+  "集客代行サービス": {
+   "kw": "集客代行サービス",
+   "month": "2026-12",
+   "priority": "C",
+   "proven": false,
+   "src": "rakko"
+  },
+  "集客代行個人": {
+   "kw": "集客代行個人",
+   "month": "2026-12",
+   "priority": "C",
+   "proven": false,
+   "src": "rakko"
+  },
+  "集客代行成果報酬": {
+   "kw": "集客代行成果報酬",
+   "month": "2026-12",
+   "priority": "B",
+   "proven": false,
+   "src": "rakko"
   }
  },
  "corporate": {
@@ -190,6 +274,13 @@
    "priority": "A",
    "proven": false,
    "src": "gsc"
+  },
+  "商工会記帳代行料金": {
+   "kw": "商工会 記帳代行 料金",
+   "month": "2026-12",
+   "priority": "A",
+   "proven": false,
+   "src": "suggest"
   },
   "外注費請求書テンプレート無料": {
    "kw": "外注費 請求書 テンプレート 無料",
@@ -257,6 +348,20 @@
   "記帳代行ココナラ": {
    "kw": "記帳代行 ココナラ",
    "month": "2026-10",
+   "priority": "B",
+   "proven": false,
+   "src": "rakko"
+  },
+  "記帳代行効率化": {
+   "kw": "記帳代行 効率化",
+   "month": "2026-12",
+   "priority": "C",
+   "proven": false,
+   "src": "suggest"
+  },
+  "記帳代行支援サービス料金": {
+   "kw": "記帳代行支援サービス 料金",
+   "month": "2026-12",
    "priority": "B",
    "proven": false,
    "src": "rakko"
