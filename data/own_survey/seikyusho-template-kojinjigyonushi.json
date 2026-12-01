@@ -1,0 +1,126 @@
+{
+ "v": 2,
+ "slug": "seikyusho-template-kojinjigyonushi",
+ "ok": true,
+ "date": "2026-12-01",
+ "questions": [
+  "請求書 テンプレート 個人事業主について教えてください",
+  "請求書 テンプレート 個人事業主について、「個人事業主の請求書テンプレートで直す欄はどこ？」を教えてください",
+  "請求書 テンプレート 個人事業主について、「登録番号と消費税の欄はインボイス登録の有無で分ける」を教えてください",
+  "請求書 テンプレート 個人事業主について、「源泉徴収の欄は取引先が法人のときに足す」を教えてください",
+  "請求書 テンプレート 個人事業主について、「住所の欄に自宅を載せなくても記載事項は欠けない」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "登録番号と消費税の欄はインボイス登録の有無で分ける",
+   "words": [
+    "インボイス登録",
+    "登録番号",
+    "消費税",
+    "有無"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "源泉徴収の欄は取引先が法人のときに足す",
+   "words": [
+    "源泉徴収",
+    "取引先",
+    "法人"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "住所の欄に自宅を載せなくても記載事項は欠けない",
+   "words": [
+    "記載事項",
+    "住所",
+    "自宅"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "振込先の欄は事業用の口座を決めてから入れる",
+   "words": [
+    "振込先",
+    "事業用",
+    "口座"
+   ],
+   "hits": 5,
+   "of": 10
+  },
+  {
+   "topic": "Excelの型・請求書ソフト・発行代行の選び分け",
+   "words": [
+    "Excel",
+    "発行代行"
+   ],
+   "hits": 4,
+   "of": 10
+  },
+  {
+   "topic": "今日やること：手元の型で4つの欄を確かめる",
+   "words": [
+    "手元"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "biz.moneyforward.com": "peer",
+  "detail.chiebukuro.yahoo.co.jp": "media",
+  "exia.co.jp": "peer",
+  "freee.co.jp": "peer",
+  "itayama-syo-zeirishi.jp": "peer",
+  "journal.bizocean.jp": "media",
+  "keisan.nta.go.jp": "public",
+  "koyano-cpa.gr.jp": "peer",
+  "macpa.jp": "peer",
+  "makeleaps.com": "peer",
+  "media.invoice.ne.jp": "peer",
+  "note.com": "video",
+  "nta.go.jp": "public",
+  "r-ac.co.jp": "peer",
+  "robotpayment.co.jp": "peer",
+  "sakaimirai.com": "peer",
+  "search-advisors.freee.co.jp": "portal",
+  "seikyuu-pippa.jp": "peer",
+  "shigyo-ai.com": "peer",
+  "sp.hataraku-ntt-east.jp": "peer",
+  "stripe.com": "peer",
+  "templatebank.com": "peer",
+  "thehub.nex.works": "peer",
+  "tnktax.com": "video",
+  "vertexaisearch.cloud.google.com": "peer",
+  "virtualoffice-db.jp": "peer",
+  "virtualoffice-resonance.jp": "peer",
+  "virtualoffice1.jp": "peer",
+  "yayoi-kk.co.jp": "peer",
+  "youtube.com": "video",
+  "zeiri4.com": "portal"
+ },
+ "dims": {
+  "費用の金額（◯円）": 7,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 0,
+  "専門家への相談": 2
+ },
+ "chars": 15263,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『手元』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『Excel』に触れたものは4件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは進め方の手順は0件、期間（◯か月・◯日など）は2件、専門家への相談は2件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは31件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが2件、ポータル・比較サイトが2件、動画・SNS・ブログが3件でした。"
+ ]
+}
