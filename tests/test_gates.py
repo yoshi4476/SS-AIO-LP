@@ -3958,8 +3958,10 @@ def _run(t):
     t0 = time.perf_counter()
     try:
         t()
-    except Exception as e:
-        print(hide(f"  NG  {_label(t.__name__)} が例外で止まりました: {type(e).__name__} {e}"))
+    except (Exception, SystemExit) as e:
+        # SystemExit も受ける。道具の SystemExit（フォント無しの make_diagram など）が門の全体を止め、
+        # どの門が落ちたかもまとめも出ずに失敗した（2026-12-02 Research Refresh）
+        print(hide(f"  NG  {_label(t.__name__)} が例外で止まりました: {type(e).__name__} {e}"), flush=True)
         FAIL.append(_label(t.__name__))
     SPENT.append((time.perf_counter() - t0, _name(t)))
 

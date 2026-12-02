@@ -91,4 +91,4 @@ def test_ci_apt_survives_mirror_flake():
     uses = sorted(p.name for p in WF.glob("*.yml") if "bash scripts/ci_apt.sh" in p.read_text(encoding="utf-8"))
     check("ci_apt.sh で入れるワークフロー（数え違いの検知）", uses,
           ["daily-video.yml", "deploy.yml", "focus-mode.yml", "monthly-report.yml", "pipeline-multi.yml",
-           "pipeline.yml", "selfheal.yml", "weekly-optimize.yml"])
+           "pipeline.yml", "research.yml", "selfheal.yml", "weekly-optimize.yml"])

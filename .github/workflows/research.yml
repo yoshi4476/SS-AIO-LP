@@ -51,6 +51,11 @@ jobs:
         run: |
           python -m pip install --quiet --upgrade pip
           pip install --quiet -r requirements.txt
+          # 公開の前の門が図を作る。日本語フォントが無いと make_diagram が SystemExit で門ごと止め、
+          # 12/2 の Research Refresh はどの門が落ちたかも出さずに失敗した
+          if [ "$MODE" != "estimate" ]; then
+            bash scripts/ci_apt.sh fonts-noto-cjk > /tmp/apt.log 2>&1 || { cat /tmp/apt.log; exit 1; }
+          fi
           if [ "$MODE" = "full" ]; then
             python -m playwright install --with-deps chromium
             npm install -g @anthropic-ai/claude-code@2.1.302
