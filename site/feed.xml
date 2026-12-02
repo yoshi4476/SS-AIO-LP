@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-02T00:00:00+09:00</updated>
+  <updated>2026-12-03T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>SEO対策の費用は個人なら0円？自分でやる・頼む・見送るの分かれ道</title>
+    <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kojin/"/>
+    <id>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kojin/</id>
+    <updated>2026-12-03T00:00:00+09:00</updated>
+    <summary>SEO対策の費用は、個人事業主が自分でやれば外部への支払いを0円にできますが、記事を書く時間がかかります。一括で頼む相場は月20万円以上です。自分でやる・個人や会社に頼む・見送るの分かれ道を、自社3サイトの実測とともに解説します。</summary>
+  </entry>
   <entry>
     <title>SEO対策の初期費用は何の代金？0円見積もりを点検・直し・設計で見分ける</title>
     <link href="https://ai.7senses.co.jp/seo/seo-taisaku-shoki-hiyou/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/llmo-taisaku-kaisha-osusume/</id>
     <updated>2026-11-14T00:00:00+09:00</updated>
     <summary>LLMO対策会社のおすすめは、一覧の順位ではなく、自社の業種でAIの出典を測って見せられるかで決まります。上位の比較記事は10〜32社を並べますが、候補はAIに聞く4つの確認で絞れます。会社の種類ごとの向き不向きと、頼まない判断の材料も整理します。</summary>
-  </entry>
-  <entry>
-    <title>LLMO対策の費用で損する3つの落とし穴｜払う前の試算</title>
-    <link href="https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/"/>
-    <id>https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/</id>
-    <updated>2026-11-13T00:00:00+09:00</updated>
-    <summary>LLMO対策の費用は、記事作成ツールで月4〜5万円前後、キーワード設計から運用まで一括の外部委託で月20万円以上が相場です。払う前に、クリック率の実測で回収を試算し、効果が出るまでの月数と3つの落とし穴を確かめる手順を解説します。</summary>
   </entry>
 </feed>

@@ -1,0 +1,126 @@
+{
+ "v": 2,
+ "slug": "aio-to-seo-no-chigai",
+ "ok": true,
+ "date": "2026-12-03",
+ "questions": [
+  "aioとseoの違いについて教えてください",
+  "aioとseoの違いについて、「AIOとSEOの違いは「書き方」に最も表れる」を教えてください",
+  "aioとseoの違いについて、「SEO記事とAIO記事、H2構成の違いを比較する」を教えてください",
+  "aioとseoの違いについて、「評価される仕組みの違い（クロールと抽出ロジック）」を教えてください",
+  "aioとseoの違いについて、「使うツール・レポートの違い（計測の分け方）」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "AIOとSEOの違いは「書き方」に最も表れる",
+   "words": [
+    "AIO",
+    "SEO"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "SEO記事とAIO記事、H2構成の違いを比較する",
+   "words": [
+    "SEO記事",
+    "AIO記事"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "評価される仕組みの違い（クロールと抽出ロジック）",
+   "words": [
+    "抽出ロジック",
+    "クロール"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "使うツール・レポートの違い（計測の分け方）",
+   "words": [
+    "レポート",
+    "ツール",
+    "計測"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "KPIの違い（クリック数と引用回数）",
+   "words": [
+    "クリック数",
+    "引用回数",
+    "KPI"
+   ],
+   "hits": 4,
+   "of": 10
+  },
+  {
+   "topic": "SEOとAIOでよくある失敗の違い",
+   "words": [
+    "SEO",
+    "AIO"
+   ],
+   "hits": 10,
+   "of": 10
+  },
+  {
+   "topic": "1記事でSEOとAIOを両立させるチェックリスト",
+   "words": [
+    "チェックリスト",
+    "SEO",
+    "AIO"
+   ],
+   "hits": 10,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai-lab.koukoku.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "atoz-design.jp": "peer",
+  "axis-corp.com": "peer",
+  "developers.google.com": "peer",
+  "digi-mado.jp": "media",
+  "expact.jp": "peer",
+  "fanc.co.jp": "peer",
+  "geo-code.co.jp": "peer",
+  "help.openai.com": "peer",
+  "liskul.com": "media",
+  "note.com": "video",
+  "oro.com": "media",
+  "self-plus.co.jp": "peer",
+  "semrush.com": "peer",
+  "seo-best.jp": "peer",
+  "support.google.com": "peer",
+  "tinect.jp": "peer",
+  "trilia.co.jp": "peer",
+  "wasavito.co.jp": "peer",
+  "webanalytics.speee.jp": "peer",
+  "webdoor.jp": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 0,
+  "専門家への相談": 3
+ },
+ "chars": 24506,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『SEO記事』に触れたものは0件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『抽出ロジック』に触れたものは1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、進め方の手順は0件、期間（◯か月・◯日など）は2件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは23件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが3件、動画・SNS・ブログが2件でした。"
+ ]
+}

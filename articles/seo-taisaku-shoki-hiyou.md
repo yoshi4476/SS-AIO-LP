@@ -57,6 +57,8 @@ quality_attempts: 2
 
 **SEO対策の初期費用は、記事を増やす前にサイトの土台を整える作業に、1回だけ払う代金です。**
 
+費用の目安は[SEO対策の費用は個人なら0円？](/seo/seo-taisaku-hiyou-kojin/)でも扱っています。
+
 <div class="definition-box"><span class="term">SEO対策の初期費用</span>とは、運用を始める月にだけ請求される費用です。サイトの点検、見つかった設定の直し、狙う語とページの割り当ての3つの作業に払います。</div>
 
 <figure><img src="/images/seo-taisaku-shoki-hiyou/uchiwake.png" alt="SEO対策の初期費用の中身。点検、直し、設計の3つの作業" loading="lazy"><figcaption>SEO対策の初期費用の中身（当メディア作成）</figcaption></figure>

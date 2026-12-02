@@ -1,0 +1,110 @@
+{
+ "v": 2,
+ "slug": "seo-taisaku-hiyou-kojin",
+ "ok": true,
+ "date": "2026-12-03",
+ "questions": [
+  "seo対策 費用 個人について教えてください",
+  "seo対策 費用 個人について、「個人事業主のSEO対策の費用はお金と時間の2つで見る」を教えてください",
+  "seo対策 費用 個人について、「自分でSEO対策をするときにかかるのは記事を書く時間」を教えてください",
+  "seo対策 費用 個人について、「個人事業主が頼むときの費用は任せる範囲で決まる」を教えてください",
+  "seo対策 費用 個人について、「費用を回収できるかは順位の帯で見積もる」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "個人事業主のSEO対策の費用はお金と時間の2つで見る",
+   "words": [
+    "時間"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "自分でSEO対策をするときにかかるのは記事を書く時間",
+   "words": [
+    "自分",
+    "時間"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "個人事業主が頼むときの費用は任せる範囲で決まる",
+   "words": [
+    "範囲"
+   ],
+   "hits": 2,
+   "of": 8
+  },
+  {
+   "topic": "費用を回収できるかは順位の帯で見積もる",
+   "words": [
+    "回収",
+    "順位",
+    "見積"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "個人のSEO対策で費用が無駄になった失敗3つ",
+   "words": [
+    "無駄"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "自分でやる人・頼む人・見送る人の分かれ道",
+   "words": [
+    "自分"
+   ],
+   "hits": 10,
+   "of": 10
+  },
+  {
+   "topic": "今日やることはSearch Consoleで表示されている語を確かめること",
+   "words": [
+    "Console",
+    "Search"
+   ],
+   "hits": 4,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "aidia.pengi-n.co.jp": "peer",
+  "blogus.jp": "peer",
+  "developers.google.com": "peer",
+  "digitalidentity.co.jp": "peer",
+  "intercreate-japan.com": "peer",
+  "lapisdesignlab.com": "peer",
+  "levtech.jp": "portal",
+  "mieru-ca.com": "media",
+  "support.google.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "w-endless.co.jp": "peer",
+  "webm.ue.katowice.pl": "peer",
+  "willgate.co.jp": "peer",
+  "with-marketing.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 10,
+  "期間（◯か月・◯日など）": 4,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 16386,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え10件のうち、『無駄』に触れたものは1件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは専門家への相談は0件、進め方の手順は2件、期間（◯か月・◯日など）は4件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは14件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、ポータル・比較サイトが1件でした。"
+ ]
+}
