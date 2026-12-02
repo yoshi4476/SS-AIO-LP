@@ -3785,7 +3785,9 @@ def test_report_actions_close_the_loop():
     check("記事CI: APIキーが空なら外す", 'unset ANTHROPIC_API_KEY' in pm, True)
     import intake_watch as IW
     check("受け入れの上限は枠と揃う（20社）", IW.MAX_SITES, 20)
-    check("月次CIのタイムアウトは20社分", "timeout-minutes: 120" in yml, True)
+    # 120分ちょうどを見ていたため、12/1 に120分で打ち切られて180分へ上げた回で門が落ち、Research Refresh の公開が止まった
+    check("月次CIのタイムアウトは20社分（120分以上）",
+          max((int(m) for m in re.findall(r"^\s*timeout-minutes:\s*(\d+)", yml, re.M)), default=0) >= 120, True)
 
     # インバウンド・効率化
     import area_hub as AH

@@ -74,7 +74,7 @@ def run():
     if new_domains:
         # 種類が決まっていないサイトは「その他」で出る。人が確かめて data/research/source_class.json に足す
         print(f"要対応: ランキングに種類の決まっていないサイトが {len(new_domains)} 件あります（「その他」で表示中）: "
-              + "・".join(sorted(new_domains)[:10]) + "（data/research/source_class.json に種類を足す）")
+              + "・".join(sorted(new_domains)) + "（data/research/source_class.json に種類を足す）")
     print("RANKING_OK=yes")
     return out
 
