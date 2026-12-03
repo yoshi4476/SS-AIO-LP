@@ -168,6 +168,8 @@ def slot(sid, rank):
     if _site(sid).get("spare_slot") == SPARE_REWRITE:
         scope = _site(sid).get("spare_scope")
         what = {"emerging": "表示が出始めた記事", "low_impression": "表示の少ない記事"}.get(scope, "主力の記事")
+        if rank in (_site(sid).get("spare_low_ranks") or []):
+            what = "点数の低い記事"
         return "rewrite", f"新しい記事は1日{mine}本（運用者の設定）。浮いた枠で{what}を書き直す"
     if mine == 0 and weekdays(sid) is not None:
         return "skip", "今日は書く曜日ではありません（運用者の設定 publish_weekdays）"

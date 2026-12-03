@@ -478,6 +478,24 @@ def test_low_impression_scope_rewrites_dormant_articles_first():
     check("浮いた枠: 表示の少ない記事の社は別工程の採点で直す（ほかの社は今までどおり）",
           ("--low-scope" in step, "quality_loop.py --rescore-auto 2" in step, "auto_rewrite.py --write --kind spare" in step), (True, True, True))
 
+    print("\n■ 補助金の2枠のうち2本目は点数の低い記事を直す（2026-12-03 運用者の決定。前の物差しの点のまま132本が7日で2本しか採点し直されていなかった）")
+    sub = {"id": "subsidy", "spare_slot": "rewrite_main", "spare_scope": "emerging", "spare_low_ranks": [1]}
+    with patched((S, "load", lambda sid: sub)):
+        check("1本目の枠は表示が出始めた記事・2本目の枠は別工程の採点で直す・枠が分からなければ今までどおり",
+              (QL.main(["--low-scope", "subsidy", "--slot-rank", "0"]), QL.main(["--low-scope", "subsidy", "--slot-rank", "1"]),
+               QL.main(["--low-scope", "subsidy"])), (1, 0, 1))
+    with patched((pace, "_site", lambda sid: sub), (pace, "signal_quota", lambda sid: 2), (pace, "setting", lambda sid: 0)):
+        check("浮いた枠の理由の文も枠ごとに分ける",
+              ("表示が出始めた記事" in pace.slot("subsidy", 0)[1], "点数の低い記事" in pace.slot("subsidy", 1)[1]), (True, True))
+    c = json.loads((ROOT / "sites" / "subsidy.json").read_text(encoding="utf-8"))
+    check("subsidy: 新しい記事0本・1本目は表示が出始めた記事・2本目は点数の低い記事",
+          (c.get("daily_articles"), c.get("spare_scope"), c.get("spare_low_ranks")), (0, "emerging", [1]))
+    sel = wf[wf.index("  select:"):wf.index("- name: 対象サイト（select の判定を受け取る）")]
+    check("その日の何本目の枠かを、select から浮いた枠の工程まで渡す",
+          ("rank: ${{ steps.site.outputs.rank }}" in sel, 'echo "rank=$rank"' in sel,
+           "rank=${{ needs.select.outputs.rank }}" in wf, '--slot-rank "${{ steps.site.outputs.rank }}"' in step),
+          (True, True, True, True))
+
 
 def test_buyer_keywords_are_written_first():
     import hub_client as H

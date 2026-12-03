@@ -1209,6 +1209,18 @@ def _low_scope(sid):
         return False
 
 
+def _low_rank(sid, rank):
+    """その日の rank 本目の浮いた枠を、別工程の採点で点数の低い記事を直す枠にするか（spare_low_ranks）。
+    補助金は2枠とも表示が出始めた記事の押し上げで、前の物差しの点のままの記事がほとんど採点し直されなかった（2026-12-03）"""
+    if rank is None:
+        return False
+    import sites as S
+    try:
+        return rank in ((S.load(sid) or {}).get("spare_low_ranks") or [])
+    except Exception:  # noqa: BLE001  読めなければ今までどおり
+        return False
+
+
 def rescore_targets(per_site=None, sites=(), path=None):
     """公開済みの記事の採点し直し: 社ごとに per_site 本。前に届かなかった記事を点の低い順に、次に一度も採点していない
     記事を、公開後の抜き取り採点の点が低い順（点が無ければ公開の古い順）に。よく読まれている記事（10位以内でクリックあり）は
@@ -1421,9 +1433,12 @@ def main(argv=None):
     ap.add_argument("--scope", default="", help="範囲（own・社の公開の id）。その範囲の社の記事だけ（救済の範囲ごとの回）")
     ap.add_argument("--rounds", type=int, default=ROUNDS, help="1本あたり1回の実行で直す回数")
     ap.add_argument("--low-scope", default="", metavar="SITE", help="その社が表示の少ない記事から直す設定なら終了コード0（浮いた枠が呼ぶ）")
+    # 手で動かした回は枠の番号が空で届く。空は「分からない」（今までどおり）
+    ap.add_argument("--slot-rank", type=lambda v: int(v) if v.strip() else None, default=None, metavar="N",
+                    help="その日の何本目の枠か（0始まり）。sites/<id>.json の spare_low_ranks に入る枠も、別工程の採点で直す")
     a = ap.parse_args(argv)
     if a.low_scope:
-        return 0 if _low_scope(a.low_scope) else 1
+        return 0 if _low_scope(a.low_scope) or _low_rank(a.low_scope, a.slot_rank) else 1
     if a.report:
         return report()
     sites = parse_sites(a.sites)

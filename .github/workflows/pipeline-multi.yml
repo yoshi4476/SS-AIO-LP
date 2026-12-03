@@ -106,6 +106,8 @@ jobs:
       slot_day: ${{ steps.site.outputs.slot_day }}
       # write（新しい記事）か rewrite（運用者の設定で浮いた枠に、主力の記事を1本書き直す）
       mode: ${{ steps.site.outputs.mode }}
+      # その日の何本目の枠か（0始まり）。浮いた枠の何本目を点数の低い記事の直しにするか（spare_low_ranks）に使う
+      rank: ${{ steps.site.outputs.rank }}
     steps:
       # 枠の判定は1日80回近く動き、書くのはそのうち1割。判定に要らない大きな置き場（画像・動画・資料・写真の原本。
       # 334MB のうち 287MB）は取らない。取得に平均12秒かかっていた（2026-10-03〜09 の305回）。
@@ -249,6 +251,7 @@ jobs:
               exit 0
             fi
             echo "mode=$mode" >> "$GITHUB_OUTPUT"
+            echo "rank=$rank" >> "$GITHUB_OUTPUT"
             if [ "$mode" = "rewrite" ]; then
               echo "$s のこの枠は新しい記事を書かず、主力の記事を1本書き直します（$why）"
             fi
@@ -330,6 +333,7 @@ jobs:
             echo "first=${{ needs.select.outputs.first }}"
             # rewrite: 運用者の設定（daily_articles）で浮いた枠。新しい記事は書かず、主力の記事を1本書き直す
             echo "mode=$mode"
+            echo "rank=${{ needs.select.outputs.rank }}"
             # お客様の社は、執筆の案内・次に書く語をログに出さない（CI のログは public。claude はファイルを読む）
             echo "quiet=$(python3 scripts/private_store.py --is-client "${{ needs.select.outputs.id }}")"
           } >> "$GITHUB_OUTPUT"
@@ -485,7 +489,8 @@ jobs:
           echo "BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
           # 道具の中から呼ぶ AI も、その社の分だけを置いて動かす（ほかのお客様の原稿・順位を読ませない）
           python scripts/private_store.py --scope "${{ steps.site.outputs.pub }}"
-          if python scripts/quality_loop.py --low-scope "${{ steps.site.outputs.id }}"; then
+          # spare_low_ranks に入る枠（補助金の2本目。2026-12-03）も、別工程の採点で点数の低い記事を直す
+          if python scripts/quality_loop.py --low-scope "${{ steps.site.outputs.id }}" --slot-rank "${{ steps.site.outputs.rank }}"; then
             # 表示の少ない記事から、公開前と同じ別工程の3観点で採点し、届かなければ直す（spare_scope: low_impression）
             out=$(python scripts/quality_loop.py --rescore-auto 2 --sites "${{ steps.site.outputs.id }}" --budget-min 40 2>&1) || true
             mkdir -p automation/logs
