@@ -400,6 +400,24 @@ def _record_path():
     return (d if d.is_absolute() else ROOT / d) / "private_overlay.json"
 
 
+def _snap_path():
+    p = _record_path()
+    return p.with_name("private_overlay_snap.json") if p else None
+
+
+def _digest(p):
+    import hashlib
+    return hashlib.sha1(Path(p).read_bytes()).hexdigest()
+
+
+def _snap():
+    p = _snap_path()
+    try:
+        return json.loads(p.read_text(encoding="utf-8")) if p and p.is_file() else {}
+    except ValueError:
+        return {}
+
+
 def _record():
     p = _record_path()
     try:
@@ -505,6 +523,11 @@ def overlay_in(mark=True):
                 rels.append(rel)
     _write_exclude(rels + [r for r in _exclude_entries() if (ROOT / r).exists()])
     _write_record(rels)
+    # 回の始まりの中身の指紋。戻すときはこの回で変えたファイルだけを戻す（2026-12-03、17:10 に始まった回が
+    # 17:37 に置き場へ入った21本の直しを、直していない古い写しで 17:56 に上書きし、取り消した数字が公開に戻った）
+    sp = _snap_path()
+    if mark and sp:
+        sp.write_text(json.dumps({r: _digest(ROOT / r) for r in rels if (ROOT / r).is_file()}), encoding="utf-8")
     if mark and (b / ".git").is_dir():
         sha = _git("rev-parse", "HEAD").stdout.strip()
         if sha:
@@ -545,8 +568,11 @@ def overlay_out(unstage=True):
         tracked = [x for x in _public_git("ls-files", "--", *rehomed).stdout.splitlines() if x]
         if tracked:
             _public_git("rm", "--cached", "-q", "--", *tracked)
+    snap = _snap()
     for rel in files:
         src, dst = ROOT / rel, b / rel
+        if dst.is_file() and snap.get(rel) == _digest(src):
+            continue
         if not dst.is_file() or dst.read_bytes() != src.read_bytes():
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)

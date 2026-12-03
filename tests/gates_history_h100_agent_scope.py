@@ -172,6 +172,49 @@ def test_overlay_out_deletes_only_what_this_workspace_placed():
                    (priv / "articles" / "zz-b.md").exists()), (False, True, True))
 
 
+def test_overlay_out_keeps_newer_private_edits():
+    print("\n■ 重ね置きの戻し: この回で直していない古い写しで、途中で置き場に入った新しい版を上書きしない（2026-12-03 の書き戻し）")
+    import os
+    from unittest import mock
+    import private_store as PS
+    import sites as S
+    with tempfile.TemporaryDirectory() as td:
+        t = Path(td)
+        pub, priv = t / "pub", t / "priv"
+        g = lambda cwd, *a: subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True, encoding="utf-8")
+        for d in (pub, priv):
+            d.mkdir()
+            g(d, "init", "-q")
+            g(d, "config", "user.email", "gate@example.invalid")
+            g(d, "config", "user.name", "gate")
+        (pub / "sites").mkdir()
+        (pub / "articles").mkdir()
+        (pub / "sites" / "own-x.json").write_text(json.dumps({"id": "own-x", "domain": "own.example",
+                                                              "categories": {"ox": "O"}}), encoding="utf-8")
+        g(pub, "add", "-A")
+        g(pub, "commit", "-q", "-m", "init")
+        md = lambda body: f"---\ntitle: t\ncategory: zz-blog\n---\n{body}\n"
+        with mock.patch.dict(os.environ, {"SS_PRIVATE_DIR": str(priv)}), \
+                mock.patch.object(S, "SITES_DIR", pub / "sites"), mock.patch.object(S, "ROOT", pub), \
+                mock.patch.object(PS, "ROOT", pub), mock.patch.object(PS, "_CLIENT_SLUGS", None):
+            PS.write_site({"id": "c0a1b2c3d", "public_id": "c0a1b2c3d", "name": "架空の社", "domain": "zz.example",
+                           "type": "external-md", "categories": {"zz-blog": "Z"}}, pub / "sites")
+            (priv / "articles").mkdir()
+            for slug in ("zz-a", "zz-b"):
+                (priv / "articles" / f"{slug}.md").write_text(md("古い本文"), encoding="utf-8")
+            g(priv, "add", "-A")
+            g(priv, "commit", "-q", "-m", "init")
+            PS.overlay_in()
+            # 回の途中で、別の工程が zz-b を直して置き場に入れた（この回の pull --rebase で置き場の作業場所に来た）
+            (priv / "articles" / "zz-b.md").write_text(md("別の工程の新しい本文"), encoding="utf-8")
+            # この回は zz-a だけを直した
+            (pub / "articles" / "zz-a.md").write_text(md("この回の直し"), encoding="utf-8")
+            PS.overlay_out(unstage=False)
+            check("この回で直した記事は戻し、直していない記事の古い写しで新しい版を上書きしない",
+                  ("この回の直し" in (priv / "articles" / "zz-a.md").read_text(encoding="utf-8"),
+                   "別の工程の新しい本文" in (priv / "articles" / "zz-b.md").read_text(encoding="utf-8")), (True, True))
+
+
 def test_scopes_without_work_are_skipped():
     print("\n■ 範囲ごとの回: その範囲の今日の仕事が0件なら AI を起こさない（救済は監査の TODO、週次は記事の本数で数える）")
     import sites as S
