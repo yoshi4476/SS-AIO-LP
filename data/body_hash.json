@@ -244,7 +244,7 @@
 "modified": "2026-09-27"
 },
 "chatgpt-shukyaku-katsuyo": {
-"hash": "d5b781bbede7990840183a4880ec79cf",
+"hash": "aeb24db61de1a904cc6c1b9a9b80e79b",
 "modified": "2026-08-31"
 },
 "chumon-jutaku-seo-taisaku": {
@@ -652,7 +652,7 @@
 "modified": "2026-08-29"
 },
 "reform-shukyaku-daikou": {
-"hash": "48a930782aa0616145d886d527af3e84",
+"hash": "e75bfa591566a63ec4936938cc6eaa2c",
 "modified": "2026-10-08"
 },
 "reform-shukyaku-hoho": {
@@ -784,7 +784,7 @@
 "modified": "2026-10-25"
 },
 "shigyou-seo-taisaku": {
-"hash": "dbe600378eb956c992653b9f45a95b21",
+"hash": "b58fca712eab42d946586bbe3a0c334c",
 "modified": "2026-10-23"
 },
 "shigyou-shukyaku-daikou": {
@@ -910,6 +910,10 @@
 "zeirishi-shukyaku-site": {
 "hash": "ab1c970b1eb2a6c96c2be7b236af9d35",
 "modified": "2026-08-23"
+},
+"zouen-shukyaku-daikou": {
+"hash": "dd63ac07bc2440dfcaca7a2b1d3dfd07",
+"modified": "2026-12-04"
 },
 "zz-gate-selftest-kiji": {
 "hash": "997af030bf52ab573abed6eb316d33c9",

@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-03T00:00:00+09:00</updated>
+  <updated>2026-12-04T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>造園の集客代行は成果報酬で選ぶ？契約前に確かめる3つの落とし穴</title>
+    <link href="https://ai.7senses.co.jp/aio/zouen-shukyaku-daikou/"/>
+    <id>https://ai.7senses.co.jp/aio/zouen-shukyaku-daikou/</id>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>造園の集客代行は、剪定・伐採・外構のどの仕事を増やしたいかで、成果報酬型と月額の運用型のどちらが合うかが決まります。契約前に確かめる3つの落とし穴と、向く会社・向かない会社の分かれ目、AI検索で造園業者が比べられる点を解説します。</summary>
+  </entry>
   <entry>
     <title>SEO対策の費用は個人なら0円？自分でやる・頼む・見送るの分かれ道</title>
     <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kojin/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/fudousan-chintai-shukyaku/</id>
     <updated>2026-11-15T00:00:00+09:00</updated>
     <summary>不動産の賃貸集客は、部屋を探す入居者はポータル、管理を任せたいオーナーは自社サイトとAI検索で集める分担が基本です。失敗する3つの落とし穴と避け方、自社サイトに作るページの5つの手順、成果を確かめる時期を整理します。</summary>
-  </entry>
-  <entry>
-    <title>LLMO対策会社のおすすめ一覧の落とし穴｜依頼前にAIで試す4つの確認</title>
-    <link href="https://ai.7senses.co.jp/aio/llmo-taisaku-kaisha-osusume/"/>
-    <id>https://ai.7senses.co.jp/aio/llmo-taisaku-kaisha-osusume/</id>
-    <updated>2026-11-14T00:00:00+09:00</updated>
-    <summary>LLMO対策会社のおすすめは、一覧の順位ではなく、自社の業種でAIの出典を測って見せられるかで決まります。上位の比較記事は10〜32社を並べますが、候補はAIに聞く4つの確認で絞れます。会社の種類ごとの向き不向きと、頼まない判断の材料も整理します。</summary>
   </entry>
 </feed>

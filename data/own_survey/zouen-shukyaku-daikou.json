@@ -1,0 +1,106 @@
+{
+ "v": 2,
+ "slug": "zouen-shukyaku-daikou",
+ "ok": true,
+ "date": "2026-12-04",
+ "questions": [
+  "造園 集客代行について教えてください",
+  "造園 集客代行について、「造園の集客代行とは？任せる範囲は仕事の種類で変わる」を教えてください",
+  "造園 集客代行について、「成果報酬型と月額の運用型は造園でどう違うか」を教えてください",
+  "造園 集客代行について、「造園業者はAI検索で何を比べられているか」を教えてください",
+  "造園 集客代行について、「造園の集客代行に向く会社・向かない会社」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "造園の集客代行とは？任せる範囲は仕事の種類で変わる",
+   "words": [
+    "範囲",
+    "仕事"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "成果報酬型と月額の運用型は造園でどう違うか",
+   "words": [
+    "成果報酬型",
+    "運用型",
+    "月額"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "造園業者はAI検索で何を比べられているか",
+   "words": [
+    "AI検索"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "造園の集客代行で契約前に確かめる3つの落とし穴",
+   "words": [
+    "契約前"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "造園の集客代行を始めてから成果が見えるまで",
+   "words": [
+    "成果"
+   ],
+   "hits": 8,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "a-pupa.com": "peer",
+  "aisearch.similarweb.com": "peer",
+  "aoisouken.co.jp": "peer",
+  "benriya-syuukyaku.com": "peer",
+  "chigiri-odawara.com": "peer",
+  "developers.google.cn": "peer",
+  "ecnomikata.com": "media",
+  "fabercompany.co.jp": "peer",
+  "ienakama.com": "portal",
+  "lb-creation.co.jp": "peer",
+  "oniwa-madoguchi.com": "portal",
+  "pro.meetsmore.com": "portal",
+  "prtimes.jp": "media",
+  "search.google": "peer",
+  "shop.curama.jp": "portal",
+  "shopowner-support.net": "media",
+  "shukyaku.more-andf.jp": "peer",
+  "sla-gweb.com": "peer",
+  "squareup.com": "peer",
+  "straylamb-agent.com": "peer",
+  "syusodo.co.jp": "media",
+  "uekiya-syukyaku.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "youtube.com": "video",
+  "zoen-uekiya.com": "peer",
+  "zouen-navi.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 5,
+  "期間（◯か月・◯日など）": 5,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 20991,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え8件のうち、『AI検索』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『契約前』に触れたものは1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは専門家への相談は0件、進め方の手順は2件、費用の金額（◯円）は5件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは26件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが4件、ポータル・比較サイトが4件、動画・SNS・ブログが1件でした。"
+ ]
+}

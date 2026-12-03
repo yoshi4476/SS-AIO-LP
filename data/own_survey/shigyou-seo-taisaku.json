@@ -1,0 +1,129 @@
+{
+ "v": 2,
+ "slug": "shigyou-seo-taisaku",
+ "ok": true,
+ "date": "2026-12-04",
+ "questions": [
+  "士業 seoについて教えてください",
+  "士業 seoについて、「士業のSEO対策とは」を教えてください",
+  "士業 seoについて、「大手ポータルに埋もれる士業事務所の現実」を教えてください",
+  "士業 seoについて、「依頼前に「人」で選ばれる士業の検索行動」を教えてください",
+  "士業 seoについて、「士業のSEOで失敗しやすい3つの原因」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "大手ポータルに埋もれる士業事務所の現実",
+   "words": [
+    "大手ポータル",
+    "現実"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "依頼前に「人」で選ばれる士業の検索行動",
+   "words": [
+    "検索行動",
+    "依頼前"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "士業のSEOで失敗しやすい3つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "士業だけにある「広告規制」という制約",
+   "words": [
+    "広告規制",
+    "制約"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "士業のSEO対策を成功させる5つの施策",
+   "words": [
+    "施策"
+   ],
+   "hits": 3,
+   "of": 10
+  },
+  {
+   "topic": "弁護士・税理士・社労士で変わる検索のされ方",
+   "words": [
+    "弁護士",
+    "税理士",
+    "社労士",
+    "検索"
+   ],
+   "hits": 9,
+   "of": 10
+  },
+  {
+   "topic": "士業SEO、着手のための3ステップ",
+   "words": [
+    "着手"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "AIに「この分野の専門家」と認識させる書き方",
+   "words": [
+    "専門家",
+    "AI",
+    "分野"
+   ],
+   "hits": 9,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai.7senses.co.jp": "self",
+  "bengo4.com": "portal",
+  "developers.google.com": "peer",
+  "freelance-meikan.com": "portal",
+  "ilc.gr.jp": "peer",
+  "lany.co.jp": "peer",
+  "lawyer.asiro.co.jp": "peer",
+  "lucy.ne.jp": "peer",
+  "m-hands.net": "peer",
+  "meti.go.jp": "public",
+  "mieru-ca.com": "media",
+  "mlit.go.jp": "public",
+  "quartet-communications.com": "peer",
+  "s-legalestate.com": "peer",
+  "samurai-lab.jp": "peer",
+  "search-engine-pirates.co.jp": "peer",
+  "seo.extrahands.co.jp": "peer",
+  "sigyou-school.biz": "peer",
+  "support.google.com": "peer",
+  "website-shinnei.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 6,
+  "進め方の手順": 3,
+  "専門家への相談": 9
+ },
+ "chars": 19241,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え8件のうち、『検索行動』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『広告規制』に触れたものは1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は2件、進め方の手順は3件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは20件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが1件、ポータル・比較サイトが2件でした。"
+ ]
+}
