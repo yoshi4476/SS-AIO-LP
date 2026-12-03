@@ -55,10 +55,12 @@ jobs:
           # 12/2 の Research Refresh はどの門が落ちたかも出さずに失敗した
           if [ "$MODE" != "estimate" ]; then
             bash scripts/ci_apt.sh fonts-noto-cjk > /tmp/apt.log 2>&1 || { cat /tmp/apt.log; exit 1; }
+            # 門の中に claude の実行ファイルを起こすものがある（呼ぶ相手は差し替えるが、無いと FileNotFoundError で落ちる。
+            # 12/3 の ranking の回で落ちた）
+            npm install -g @anthropic-ai/claude-code@2.1.302
           fi
           if [ "$MODE" = "full" ]; then
             python -m playwright install --with-deps chromium
-            npm install -g @anthropic-ai/claude-code@2.1.302
           fi
           git config user.name "AIO Pipeline Bot"
           git config user.email "noreply@7senses.co.jp"
