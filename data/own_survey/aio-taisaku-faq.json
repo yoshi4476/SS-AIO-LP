@@ -1,0 +1,97 @@
+{
+ "v": 2,
+ "slug": "aio-taisaku-faq",
+ "ok": true,
+ "date": "2026-12-03",
+ "questions": [
+  "aio対策 faqについて教えてください",
+  "aio対策 faqについて、「AIO対策とは何ですか？何から始めればいいですか？」を教えてください",
+  "aio対策 faqについて、「AIO対策とSEO対策は何が違いますか？両方必要ですか？」を教えてください",
+  "aio対策 faqについて、「AIO対策は自社対応と外部依頼、どちらがいいですか？」を教えてください",
+  "aio対策 faqについて、「AIO対策の費用相場はいくらですか？」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "AIO対策とSEO対策は何が違いますか？両方必要ですか？",
+   "words": [
+    "SEO対策",
+    "両方必要"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "AIO対策は自社対応と外部依頼、どちらがいいですか？",
+   "words": [
+    "自社対応",
+    "外部依頼"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "AIO対策の費用相場はいくらですか？",
+   "words": [
+    "費用相場"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "AIO対策はどれくらいの期間で効果が出ますか？",
+   "words": [
+    "期間"
+   ],
+   "hits": 1,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "aioj.jp": "peer",
+  "atoz-design.jp": "peer",
+  "biz.moneyforward.com": "peer",
+  "btobmarketing.tmedia.co.jp": "peer",
+  "codigital.co.jp": "peer",
+  "coosy.co.jp": "peer",
+  "expact.jp": "peer",
+  "fanc.co.jp": "peer",
+  "geo-code.co.jp": "peer",
+  "giginc.co.jp": "media",
+  "hataori.net": "peer",
+  "lany.co.jp": "peer",
+  "luminage.co.jp": "peer",
+  "netbot.jp": "peer",
+  "note.com": "video",
+  "oneder.hakuhodody-one.co.jp": "peer",
+  "optyino.ai": "peer",
+  "prtimes.jp": "media",
+  "seohacks.net": "peer",
+  "seraku.co.jp": "peer",
+  "sitest.jp": "peer",
+  "solution.brandcloud.co.jp": "peer",
+  "sora-michi.co.jp": "peer",
+  "trilia.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "webanalytics.speee.jp": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 1,
+  "専門家への相談": 4
+ },
+ "chars": 9596,
+ "claims": [
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『自社対応』に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『期間』に触れたものは1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は0件、注意点・失敗・リスクは1件、進め方の手順は1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは27件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件、動画・SNS・ブログが2件でした。"
+ ]
+}

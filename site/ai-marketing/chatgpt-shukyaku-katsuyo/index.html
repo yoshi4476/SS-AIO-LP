@@ -262,7 +262,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "ChatGPTに自社が出てくるようにするには？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "それはLLMO対策の領域です。自社サイトの情報をAIが引用しやすい形に整える施策が必要です。"
+      "text": "AIクローラーを遮断せず、冒頭に結論を書き、構造化データを整えます。具体策はLLMO対策の記事で解説しています。"
      }
     }
    ]
@@ -326,7 +326,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
   <div class="article-layout">
     <aside class="article-side">
       <div class="side-sticky">
-        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">13項目</span></summary><ol><li><a href="#chatgpt">ChatGPT活用の基本方針</a></li><li><a href="#ai">データで見る生成AI活用の現状</a></li><li><a href="#7">集客に効く7つの活用法</a></li><li><a href="#2_1">そのまま使えるプロンプト例（追加2本）</a></li><li><a href="#_1">業種別の使いどころ早見表</a></li><li><a href="#5_1">社内で運用するための5つのルール</a></li><li><a href="#aiai">「AIを使う」から「AIに選ばれる」へ</a></li><li><a href="#_2">うまくいかないときの直し方（プロンプト改善の実例）</a></li><li><a href="#chatgptai">ChatGPT以外のAIとの使い分け</a></li><li><a href="#_3">よくある質問</a></li><li><a href="#_4">無料版と有料版、どちらを使うべきか</a></li><li><a href="#1">導入1ヶ月のモデルスケジュール</a></li><li><a href="#_5">まとめ: まず「今週の販促文」から任せてみる</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
+        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">12項目</span></summary><ol><li><a href="#chatgpt">ChatGPT活用の基本方針</a></li><li><a href="#ai">データで見る生成AI活用の現状</a></li><li><a href="#7">集客に効く7つの活用法</a></li><li><a href="#_2">業種別の使いどころ早見表</a></li><li><a href="#5_1">社内で運用するための5つのルール</a></li><li><a href="#aiai">「AIを使う」から「AIに選ばれる」へ</a></li><li><a href="#_3">うまくいかないときの直し方（プロンプト改善の実例）</a></li><li><a href="#chatgptai">ChatGPT以外のAIとの使い分け</a></li><li><a href="#_4">よくある質問</a></li><li><a href="#_5">無料版と有料版、どちらを使うべきか</a></li><li><a href="#1">導入1ヶ月のモデルスケジュール</a></li><li><a href="#_6">まとめ: まず「今週の販促文」から任せてみる</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
         <div class="side-cta">
           <div class="t">AI検索時代の集客、<br>無料で現状分析します</div>
           <a class="btn btn-primary" href="/lp/" data-cta="article_side_lp">無料相談を見てみる</a>
@@ -348,16 +348,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="chatgpt">ChatGPT活用の基本方針</h2>
 <p>集客でのChatGPT活用は、「ゼロから任せる」のではなく「自社の情報を渡して整えさせる」のが成功の基本方針です。</p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/ai-marketing/chatgpt-shukyaku-katsuyo/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>近い論点を<a href="/ai-marketing/zeirishi-shukyaku-channel/">税理士事務所の集客とは？</a>で扱っています。</p>
-<p>関連する内容として<a href="/seo/zeirishi-blog-shukyaku/">税理士のブログ集客とは？書くべき5つの記事テーマ</a>も公開しています。</p>
 <div class="definition-box"><span class="term">ChatGPTとは</span>、OpenAI社が提供する対話型の生成AIです。文章の作成・要約・言い換え・アイデア出しを、チャット形式の指示（プロンプト）で実行できます。</div>
 
 <p>AIは自社の強みやお客様の声を知りません。だからこそ、<strong>材料（事実）を人間が渡し、加工（文章化）をAIに任せる分担</strong>が、速くて間違いのない使い方になります。</p>
 <figure><img src="/images/chatgpt-shukyaku-katsuyo/steps.png" alt="ChatGPT活用の分担: 人間が材料（事実）を渡す、AIが文章に整える、人間が確認して仕上げる" width="1200" height="400" loading="lazy"><figcaption>成果が出るChatGPT活用の分担（当メディア作成）</figcaption></figure>
 
+<p>業種ごとの集客の考え方は<a href="/ai-marketing/zeirishi-shukyaku-channel/">税理士事務所の集客とは？</a>、文章づくりの実例は<a href="/seo/zeirishi-blog-shukyaku/">税理士のブログ集客とは？書くべき5つの記事テーマ</a>も参考になります。</p>
 <h2 id="ai">データで見る生成AI活用の現状</h2>
 <p>日本の生成AI利用率はまだ3割未満で、「使いこなすだけで競合と差がつく」段階にあります。</p>
-<p>当社は自社メディアの運営でも生成AIを使っていますが、<strong>そのまま公開できる文章が出てくることはありません</strong>。使いどころは下書きと構成案で、事実確認と一次情報の追加は人が行っています。</p>
 <p><a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html" target="_blank" rel="noopener">総務省の令和7年版情報通信白書</a>によると、<strong>日本の個人の生成AI利用経験は26.7%</strong>にとどまります。中国の81.2%、米国の68.8%と比べると大きな差です。一方、企業に目を向けると、<strong>AI活用の方針を定めている日本企業は49.7%</strong>と前年の42.7%から増加しており、活用は確実に広がっています。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -385,12 +383,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>この数字を中小企業の目線で読み替えると、「商圏内の競合の多くは、まだAIを販促に使いこなしていない」ということです。本記事の7つの活用法は特別な技術を必要としないため、着手した順に差がつきます。</p>
+<p>利用経験が3割未満という白書の数字は、商圏内の競合の多くがまだAIを販促に使っていない可能性を示します。本記事の7つの活用法は特別な技術を必要としないため、着手した順に差がつきます。</p>
+<p>白書は個人の利用経験を調べたもので、販促の作業時間は測っていません。そのため当社の判断では、この数字は競合の動きを知る参考にとどめ、着手の決め手は自社で一番手間のかかる作業にします。</p>
+<p>AIの答えをそのまま使ってよいかは、当社の調べが参考になります。当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは8件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件でした。同じ調べで、ほかの論点を聞いた答え5件のうち、『プロンプト改善』に触れたものは0件でした。</p>
+<p>つまり、AIの答えは公的資料に基づくとは限らず、論点も抜けます。当社の判断では、料金・法令・効能の記述は公的資料で確かめ、それ以外は下書きとして使います。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIに読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="7">集客に効く7つの活用法</h2>
 <p>7つの活用法は、毎日の運用系（1〜4）と、仕組みづくり系（5〜7）に分かれます。</p>
-<p>近い論点を<a href="/seo/shigyou-seo-taisaku/">士業のSEO｜広告規制の中で専門性をどう発信するか</a>で扱っています。</p>
-<p>関連する内容として<a href="/seo/zeirishi-shukyaku-site/">税理士の集客サイトとは？</a>も公開しています。</p>
+<p>下の所要時間は、実測ではなく当社が見込む目安です。自社の作業を一度測って置き換えてください。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -446,40 +446,65 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tbody>
 </table></div>
 <h3 id="1-10">活用法1: キャッチコピーを10案出させる</h3>
-<p>チラシやLPの見出しを、ターゲットと強みを渡して10案出させ、人間が選んで磨きます。</p>
+<p>チラシやLPの見出しを、ターゲットと強みを渡して10案出させ、人間が選んで磨きます。当社の判断では、案の数より「強み」を具体的に渡すことが大切です。強みが曖昧だと、どの店にも当てはまる案しか出ないためです。</p>
 <pre><code>あなたは販促コピーライターです。
 以下の店の来店を増やすキャッチコピーを10案、30字以内で作成してください。
 店: 大阪市の整体院 / 強み: 平日22時まで営業・駅徒歩1分 / ターゲット: 仕事帰りの30〜40代
 </code></pre>
 <h3 id="2">活用法2: 口コミへの返信文を作る</h3>
-<h3 id="3-sns1">活用法3: SNS投稿を1週間分まとめて作る</h3>
-<p>お知らせや季節ネタを渡し、媒体別（Instagram・X・Googleビジネスプロフィール）に1週間分を一括生成します。</p>
-<h3 id="4">活用法4: お客様の声をインタビュー記事に整える</h3>
-<p>アンケートの走り書きや会話メモを渡し、読みやすい「お客様の声」に整形させます。事実の改変をしないよう、<mark>「盛らない」指示を必ず入れます</mark>。</p>
-<h3 id="5">活用法5: ブログ記事の構成案と下書きを作る</h3>
-<p>キーワードを渡して見出し構成を作らせ、下書きまで生成します。ただし公開前の事実確認と自社の実体験の追記は人間の仕事です。記事の設計思想は<a href="/seo/ai-jidai-seo-taisaku/">AI時代のSEO対策</a>を参考にしてください。</p>
-<h3 id="6-faq">活用法6: よくある質問（FAQ）を洗い出す</h3>
-<p>「この業種の見込み客が契約前に不安に思うことを30個」と聞き、サイトのFAQや営業トークの素材にします。</p>
-<h3 id="7_1">活用法7: 広告・チラシの反応を分析させる</h3>
-<p>過去の販促の結果（数字）を渡し、改善仮説を10個挙げさせます。次の一手のたたき台が数分で揃います。</p>
-<div class="caution-box"><span class="box-title">注意: 生成文の「そのまま公開」はNG</span><br>ChatGPTは事実と異なる内容をもっともらしく書くことがあります。料金・営業時間・効果効能などの事実情報は、公開前に必ず人間が確認してください。個人情報の入力も厳禁です。</div>
-
-<h2 id="2_1">そのまま使えるプロンプト例（追加2本）</h2>
-<p>活用法2と3は使用頻度が高いため、コピーして使える形のプロンプトを追加で用意しました。</p>
-<p><strong>口コミ返信用（活用法2）</strong></p>
+<p>口コミ本文を渡し、感謝・内容への言及・次への一言の3行で返信文の下書きを作らせます。返信前に、人が事実と店の口調を確認します。</p>
 <pre><code>あなたは店舗の店長です。以下のGoogle口コミへの返信文を作成してください。
 条件: 感謝→内容への言及→次への一言の3行構成 / 150字以内 /
 言い訳をしない / 丁寧だが定型文らしさを出さない
 口コミ: [ここに口コミ本文を貼り付け]
 </code></pre>
-<p><strong>SNS一括作成用（活用法3）</strong></p>
+<h3 id="3-sns1">活用法3: SNS投稿を1週間分まとめて作る</h3>
+<p>お知らせや季節ネタを渡し、媒体別（Instagram・X・Googleビジネスプロフィール）に1週間分を一括生成します。</p>
 <pre><code>あなたは飲食店のSNS担当です。以下のネタから1週間分の投稿を作成してください。
 媒体: Instagram（画像説明文つき）とGoogleビジネスプロフィール投稿の2種類
 条件: 各100〜150字 / 絵文字は1投稿2個まで / 宣伝色は週2回まで、残りは役立ち情報
 ネタ: [今週のお知らせ・季節ネタを箇条書きで]
 </code></pre>
-<p><strong>プロンプトは一度作れば資産になります。</strong>うまくいった指示文は社内のメモに貯めて、チームで使い回してください。</p>
-<h2 id="_1">業種別の使いどころ早見表</h2>
+<p>うまくいった指示文は社内のメモに貯めて、チームで使い回してください。</p>
+<h3 id="4">活用法4: お客様の声をインタビュー記事に整える</h3>
+<p>アンケートの走り書きや会話メモを渡し、読みやすい「お客様の声」に整形させます。事実の改変をしないよう、<mark>「盛らない」指示を必ず入れます</mark>。</p>
+<p>手順は、原文を貼る、「言い換えと並べ替えだけ。数字・固有名詞は変えない」と指示する、出力を原文と見比べる、の順です。当社の判断では、整えた声は掲載前にお客様本人の確認を取ります。AIが語尾を強めて、本人の言い方から離れることがあるためです。</p>
+<h3 id="5">活用法5: ブログ記事の構成案と下書きを作る</h3>
+<p>キーワードを渡して見出し構成を作らせ、下書きまで生成します。ただし公開前の事実確認と自社の実体験の追記は人間の仕事です。記事の設計思想は<a href="/seo/ai-jidai-seo-taisaku/">AI時代のSEO対策</a>を参考にしてください。</p>
+<p>当社は3つの自社メディアを運営し、記事からの問い合わせ導線を実際に運用しています（2026年8月時点）。下書きと構成案は任せますが、事実確認と一次情報の追加は人が行います。当社は記事を1サイト1日2本・月60本まで作成し、総合85点未満の記事は公開しません。</p>
+<h3 id="6-faq">活用法6: よくある質問（FAQ）を洗い出す</h3>
+<p>「この業種の見込み客が契約前に不安に思うことを30個」と聞き、サイトのFAQや営業トークの素材にします。ただし、そのまま載せないでください。</p>
+<p>当社は2026年2月、コーポレートのサイトに内容の薄い「よくある質問と回答」を約30問載せました。2026年1月に月120回だった検索の表示は、載せた後の2026年3月も月120回で横ばいでした。AI検索での紹介・表示にも効果はなく、質の低いQ&amp;Aを量だけ増やしても評価されないと分かりました。洗い出した質問から、自社の実体験で答えられるものだけを選んでください。</p>
+<h3 id="7_1">活用法7: 広告・チラシの反応を分析させる</h3>
+<p>過去の販促の結果（数字）を渡し、改善仮説を10個挙げさせます。次の一手のたたき台が数分で揃います。</p>
+<p>渡すのは、期間・費用・反応数の3つです。当社の判断では、AIが挙げる原因は仮説として扱い、断定させません。広告以外の要因（季節・天候）までは、AIに分からないためです。仮説の中から1つだけ選び、次の1回の販促で試してください。</p>
+<p>近い論点を<a href="/seo/shigyou-seo-taisaku/">士業のSEO｜広告規制の中で専門性をどう発信するか</a>で扱っています。</p>
+<h3 id="_1">自社の条件で最初の活用法を選ぶ</h3>
+<p>選ぶ基準は、一番手間がかかっている作業が何かです。条件ごとに最初の1つを決めてください。</p>
+<ul>
+<li>口コミが月に10件以上届く店舗なら、活用法2（口コミ返信）から始めます</li>
+<li>投稿が週に1回も続かないなら、活用法3（SNS一括作成）から始めます</li>
+<li>BtoB・士業など来店型でないなら、活用法6（FAQ洗い出し）から始めます</li>
+<li>担当者が1人だけなら、1つの活用法を使い切ってから次に進みます</li>
+<li>2つ以上に当てはまるなら、返信の遅れが信用に直結する口コミ返信を先にします</li>
+</ul>
+<p>口コミ10件という線は、当社の判断です。月に10件なら、1件ずつ返しても週2〜3件で、AIの時短が週ごとに見えるためです。</p>
+<p>次の場合は、AI導入そのものを見送ります。</p>
+<ul>
+<li>生成文を公開前に確認する人を決められない場合</li>
+<li>週に30分も試す時間が取れない場合</li>
+</ul>
+<p>確認者も試す時間も決められないうちは、先に確認者と時間を決めてからAIを使います。</p>
+<p>次の場合は、AIに任せず人が書きます。</p>
+<ul>
+<li>医療・法務など、効能や法的効果の表現が規制される文章</li>
+<li>氏名・連絡先などの個人情報を含む文章</li>
+<li>料金・営業時間など、1つの誤りが契約や来店に響く事実情報</li>
+</ul>
+<p>仮に口コミ返信が月20件あり、1件10分かかるなら、月200分の作業です。AIの下書きで1件3分になれば月60分で済み、月140分を空けられます。数字は自社の件数と時間に置き換えてください。</p>
+<div class="caution-box"><span class="box-title">注意: 生成文の「そのまま公開」はNG</span><br>ChatGPTは事実と異なる内容をもっともらしく書くことがあります。料金・営業時間・効果効能などの事実情報は、公開前に必ず人間が確認してください。個人情報の入力も厳禁です。</div>
+
+<h2 id="_2">業種別の使いどころ早見表</h2>
 <p>同じ7つの活用法でも効き方は業種で異なり、来店型は口コミ要約、BtoBは資料要約が特に効きます。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -521,13 +546,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <li>うまくいったプロンプトは共有メモに蓄積する</li>
 <li>迷ったら「お客様に見せて恥ずかしくないか」で判断する</li>
 </ol>
-<p>ルールは作って終わりではなく、朝礼や共有チャットで一度説明し、A4一枚で見える場所に置いてください。私たちがクライアント先で見てきた限り、AI活用が定着する会社とそうでない会社の差は、ツールの選定ではなく「ルールが全員に共有されているか」でした。特にルール2の事実確認は、担当者任せにせず確認者を決めておくと事故を防げます。</p>
+<p>ルールは作って終わりではなく、朝礼や共有チャットで一度説明し、A4一枚で見える場所に置いてください。当社の判断では、定着の差はツールの選定より、ルールが全員に共有されているかで決まります。特にルール2の事実確認は、担当者任せにせず確認者を決めておくと事故を防げます。</p>
 <h2 id="aiai">「AIを使う」から「AIに選ばれる」へ</h2>
 <p>ChatGPTを使いこなす次の段階は、ChatGPTの回答に自社が登場する状態、つまりLLMO対策です。</p>
-<p>私たちが支援現場で感じるのは、AIを業務に使う会社は増えた一方、「AIに自社を推薦させる」発想を持つ会社はまだ少ないという非対称です。だからこそ今は先行者が有利な時期です。具体的な進め方は<a href="/aio/llmo-taisaku-hoho/">LLMO対策の7つの方法</a>で解説しています。</p>
-<h2 id="_2">うまくいかないときの直し方（プロンプト改善の実例）</h2>
+<p>生成AIは集客の入口にもなっています。ChatGPTに限らない自社3サイトの集計ですが、GA4で数えた2026年8月12日〜11月9日の90日の生成AI経由は185セッションでした。内訳はChatGPT158・Claude17・Gemini8・Perplexity1・その他1です。</p>
+<p>AIに選ばれるための最初の確認は2つです。AIクローラーを遮断していないか、記事の冒頭に結論があるかを見てください。当社は2025年4月〜2026年9月に、AIO対策をしても表示されないと相談を受けた5社のうち3社で、この2点が原因でした。直して2か月で表示されました。具体的な進め方は<a href="/aio/llmo-taisaku-hoho/">LLMO対策の7つの方法</a>で解説しています。</p>
+<h2 id="_3">うまくいかないときの直し方（プロンプト改善の実例）</h2>
 <p>生成結果が期待外れのときは、AIのせいにする前に「指示の具体度」を1段上げると大半が解決します。</p>
-<p>私たちがクライアントのAI活用を支援していて最も多い相談は「ありきたりな文章しか出てこない」というものです。原因はほぼ共通していて、<strong>プロンプトに自社の固有情報が入っていない</strong>ことにあります。悪い例と直した例を比べてください。</p>
+<p>ありきたりな文章しか出てこない場合、原因の多くは<strong>プロンプトに自社の固有情報が入っていない</strong>ことです。悪い例と直した例を比べてください。</p>
 <p><strong>改善前（ありきたりな結果になる指示）</strong></p>
 <pre><code>美容室のInstagram投稿を作ってください。
 </code></pre>
@@ -538,7 +564,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 条件: 120字以内 / 宣伝は最後の1行だけ / 絵文字2個まで
 </code></pre>
 <p>違いは「役割・固有情報・ネタ・条件」の4点が入っているかどうかだけです。<mark>文章力ではなく、材料の渡し方が結果を決めます</mark>。改善後の型は、そのまま他業種にも流用できます。</p>
-<p>このほか、出力が長すぎる場合は「◯字以内」、口調が硬い場合は「話し言葉で」、内容が浅い場合は「初心者がつまずく点を3つ含めて」と、<strong>不満をそのまま条件として追記する</strong>のが改善の近道です。</p>
+<p>出力を直す条件は、不満をそのまま足す形です。出力が長すぎる場合は「◯字以内」、口調が硬い場合は「話し言葉で」、内容が浅い場合は「初心者がつまずく点を3つ含めて」と、<strong>不満をそのまま条件として追記する</strong>のが改善の近道です。</p>
 <h2 id="chatgptai">ChatGPT以外のAIとの使い分け</h2>
 <p>集客業務では、ChatGPTを軸にしつつ、目的に応じて他の生成AIを併用すると効率がさらに上がります。</p>
 <div class="table-wrap"><table>
@@ -575,16 +601,16 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>ただし、最初から全部を使い分ける必要はありません。<strong>まず1つを使い切ってから広げる</strong>ほうが定着します。なお、これらのAIに「自社を答えさせる」対策はLLMO対策で解説しています。</p>
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
-<h2 id="_3">よくある質問</h2>
+<h2 id="_4">よくある質問</h2>
 <div class="faq">
 <details><summary>無料版のChatGPTでも集客に使えますか？</summary><p class="faq-a">使えます。本記事の7つの活用法はすべて無料版でも実行できます。頻度が増えたら有料版を検討してください。</p></details>
 <details><summary>ChatGPTの文章をそのまま公開してもいいですか？</summary><p class="faq-a">おすすめしません。事実確認と自社らしさの追記を必ず行ってください。誤情報の公開は信頼を損ないます。</p></details>
 <details><summary>顧客情報を入力しても大丈夫ですか？</summary><p class="faq-a">氏名や連絡先などの個人情報は入力しないでください。固有情報は伏せ字にしてから使うのが原則です。</p></details>
 <details><summary>プロンプトがうまく書けません。コツはありますか？</summary><p class="faq-a">「役割・目的・条件・出力形式」の4点を書くのがコツです。本記事のプロンプト例をひな形にしてください。</p></details>
-<details><summary>ChatGPTに自社が出てくるようにするには？</summary><p class="faq-a">それはLLMO対策の領域です。自社サイトの情報をAIが引用しやすい形に整える施策が必要です。</p></details>
+<details><summary>ChatGPTに自社が出てくるようにするには？</summary><p class="faq-a">AIクローラーを遮断せず、冒頭に結論を書き、構造化データを整えます。具体策はLLMO対策の記事で解説しています。</p></details>
 </div>
 
-<h2 id="_4">無料版と有料版、どちらを使うべきか</h2>
+<h2 id="_5">無料版と有料版、どちらを使うべきか</h2>
 <p>結論として、まず無料版で1ヶ月使い、毎日使うようになったら有料版に切り替えるのが最も無駄のない順序です。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -617,7 +643,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>最新のプラン内容・料金は<a href="https://chatgpt.com/" target="_blank" rel="noopener">OpenAIの公式サイト</a>で確認してください（変更が多いため、本記事では金額を記載しません）。判断基準はシンプルで、<strong>「制限が仕事の邪魔になったら課金」</strong>です。月額は従業員1人の時給数時間分に相当します。<strong>毎日30分の時短ができているなら、投資対効果の計算は明白</strong>です。</p>
+<p>最新のプラン内容・料金は<a href="https://chatgpt.com/" target="_blank" rel="noopener">OpenAIの公式サイト</a>で確認してください（変更が多いため、本記事では金額を記載しません）。判断基準は、<strong>「制限が仕事の邪魔になったら課金」</strong>です。切り替えの基準は1つで、週に3回以上、利用制限や混雑で作業が止まったら有料版にします。</p>
+<p>当社の判断では、週3回は止まる日が定常化した目安だからです。毎日30分の時短は、切り替えの条件ではなく、有料版の効果を確かめる指標として使ってください。</p>
 <p>逆に、使い始める前から複数の有料ツールを契約するのはおすすめしません。ツールを増やすより、1つのツールで7つの活用法を使い切るほうが、確実に成果につながります。</p>
 <h2 id="1">導入1ヶ月のモデルスケジュール</h2>
 <p>ChatGPTの社内定着は、1ヶ月を4週に区切って「1週1テーマ」で進めるのが確実です。</p>
@@ -652,12 +679,13 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>最初の1週間は<strong>「品質」より「時間短縮の体感」を優先</strong>してください。効果を体で理解した人は、その後のルール整備にも前向きになります。逆に初週から完璧な文章を求めると、「AIは使えない」という結論で止まりがちです。</p>
+<p>最初の1週間は<strong>「品質」より「時間短縮の体感」を優先</strong>してください。効果を体で理解した人は、その後のルール整備にも前向きになります。逆に初週から修正ゼロの文章を求めると、「AIは使えない」という結論で止まりがちです。</p>
+<p>続けるかやめるかは、4週目に測って決めます。口コミ返信の1件あたりの時間を、開始前に測った時間と比べてください。例えば10分が7分以下（3割減）なら続け、変わらなければ口コミ返信から外して別の活用法に替えます。当社の判断では、3割減が確認と手直しの時間を含めても差を感じられる境目だからです。</p>
 <p>自社がAI検索からどう見えているかは、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で見られます。登録は要らず、結果はその場で出ます。</p>
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
-<h2 id="_5">まとめ: まず「今週の販促文」から任せてみる</h2>
-<p>ChatGPT活用の第一歩は、大がかりな導入プロジェクトではなく、今週書く予定のSNS投稿や口コミ返信を1本任せてみることです。私たちの事務所でも、最初に定着したのは高度な自動化ではなく、この「1本だけ任せる」使い方でした。材料を渡して整えさせ、人間が仕上げる。この分担に慣れることが、AI時代の集客体制づくりの最短ルートになります。</p>
+<h2 id="_6">まとめ: まず「今週の販促文」から任せてみる</h2>
+<p>ChatGPT活用の第一歩は、大がかりな導入プロジェクトではなく、今週書く予定のSNS投稿や口コミ返信を1本任せてみることです。今日できる次の一歩は、口コミ返信1件の所要時間を測り、AIの下書きと比べることです。材料を渡して整えさせ、人間が仕上げる。この分担に慣れることが、AI時代の集客体制づくりの最短ルートになります。</p>
 <aside class="scan-box research-box" aria-label="チェックリストの受け取り"><p class="sb-kicker">無料の資料・PDF</p><p class="sb-head">AI検索に自社が出る状態かを、チェックリストで確かめる</p><p class="sb-sub">歯科医院・クリニック・不動産会社・工務店・リフォーム会社・士業事務所の5つの版から、近い業種を選んで受け取れます。</p><p><a class="btn btn-primary" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>
 
       <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIに読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
