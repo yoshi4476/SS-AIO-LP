@@ -25,6 +25,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -55,6 +56,7 @@ TRANSIENT = [
      "ランナーの中断"),
 ]
 TAIL = 80
+LOG_TRIES, LOG_WAIT = 4, 30     # ログを読み直す回数と間（秒）。rerun のジョブの上限10分に収める
 STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T[\d:.]+Z ")
 
 
@@ -107,8 +109,25 @@ def watch_lists(text=None):
 def gh(*args):
     r = subprocess.run(["gh", "api", *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
-        raise RuntimeError(f"gh api {args[0][:60]}: {(r.stderr or '').strip()[:120]}")
+        raise RuntimeError(gh_error(args[0], r.stderr))
     return r.stdout
+
+
+def gh_error(path, stderr):
+    """理由（stderr）を先に置く。道を先に置いていた頃は、知らせで切ると道だけが残り理由が消えた（2026-12-02）"""
+    return f"{(stderr or '').strip()[:120]}（gh api {path[:60]}）"
+
+
+def job_log(repo, job_id, tries=LOG_TRIES, wait=LOG_WAIT):
+    """落ちた回が終わって約25秒後に起きるので、ジョブのログがまだ出来ていないことがある
+    （2026-12-01〜03 の Research Refresh は3回とも読めず、後で読むと読めた）。少し待って読み直す"""
+    for i in range(tries):
+        try:
+            return gh(f"repos/{repo}/actions/jobs/{job_id}/logs")
+        except RuntimeError:
+            if i == tries - 1:
+                raise
+            time.sleep(wait)
 
 
 def main(argv=None):
@@ -137,9 +156,9 @@ def main(argv=None):
                 verdicts.append((j["name"], "transient", "タイムアウト（ジョブの上限）"))
                 continue
             try:
-                kind, why = classify(log_tail(gh(f"repos/{repo}/actions/jobs/{j['id']}/logs")))
+                kind, why = classify(log_tail(job_log(repo, j["id"])))
             except RuntimeError as e:
-                kind, why = "unknown", f"ログを読めない（{str(e)[:60]}）"
+                kind, why = "unknown", f"ログを読めない（{str(e)[:160]}）"
             verdicts.append((j["name"], kind, why))
     except Exception as e:
         print(f"判定が動きませんでした: {type(e).__name__} {str(e)[:160]}")
@@ -203,6 +222,27 @@ def selftest():
                               "1つでも中身の誤りなら再実行しない")):
         if got != want:
             ng.append((label, got, want))
+    global gh
+    real, calls = gh, []
+
+    def fake(*args):
+        calls.append(args[0])
+        if len(calls) < 3:
+            raise RuntimeError(gh_error(args[0], "gh: Not Found (HTTP 404)\n"))
+        return "log"
+    try:
+        gh = fake
+        if job_log("o/r", 1, tries=4, wait=0) != "log" or len(calls) != 3:
+            ng.append(("出来る前のログは読み直す", len(calls), 3))
+        calls.clear()
+        try:
+            job_log("o/r", 1, tries=2, wait=0)
+            ng.append(("読み直しても読めなければ止める", "読めた", "RuntimeError"))
+        except RuntimeError as e:
+            if not str(e).startswith("gh: Not Found"):
+                ng.append(("知らせに理由が残る", str(e)[:40], "gh: Not Found"))
+    finally:
+        gh = real
     for x in ng:
         print(f"  NG  {x}")
     print(f"CI_RERUN_SELFTEST={'ok' if not ng else 'ng'}")
