@@ -1,0 +1,131 @@
+{
+ "v": 2,
+ "slug": "kichodaiko-koritsuka",
+ "ok": true,
+ "date": "2026-12-03",
+ "questions": [
+  "記帳代行 効率化について教えてください",
+  "記帳代行 効率化について、「記帳代行の効率化とは？減らすのは入力より往復」を教えてください",
+  "記帳代行 効率化について、「記帳代行で差し戻しの往復が起きる3つの原因」を教えてください",
+  "記帳代行 効率化について、「銀行・カード連携で記帳代行の入力時間はどれだけ減るか」を教えてください",
+  "記帳代行 効率化について、「資料の完了条件を決めると記帳代行の確認時間は縮むか」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "記帳代行の効率化とは？減らすのは入力より往復",
+   "words": [
+    "往復"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "記帳代行で差し戻しの往復が起きる3つの原因",
+   "words": [
+    "往復",
+    "原因"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "銀行・カード連携で記帳代行の入力時間はどれだけ減るか",
+   "words": [
+    "カード連携",
+    "入力時間",
+    "銀行"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "資料の完了条件を決めると記帳代行の確認時間は縮むか",
+   "words": [
+    "完了条件",
+    "確認時間",
+    "資料"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "会社の状況ごとに記帳代行の効率化の順番を選ぶ",
+   "words": [
+    "順番"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "記帳代行を効率化しても減らない作業と失敗例",
+   "words": [
+    "失敗例",
+    "作業"
+   ],
+   "hits": 7,
+   "of": 10
+  }
+ ],
+ "official": [
+  {
+   "term": "電子帳簿等保存制度",
+   "org": "国税庁",
+   "of": 10,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "1021-keiri.com": "peer",
+  "adv.freee.co.jp": "peer",
+  "ai-shiwake.com": "peer",
+  "al-pa-ca.com": "peer",
+  "asagi-tax.com": "video",
+  "backoffice-accounting.com": "peer",
+  "biz.moneyforward.com": "peer",
+  "ccmonet.ai": "peer",
+  "fortexia-group.com": "peer",
+  "freeway-japan.com": "peer",
+  "go.chatwork.com": "peer",
+  "go.taxita.com": "portal",
+  "hiratazeirishi.com": "peer",
+  "itest.co.jp": "peer",
+  "itmedia.co.jp": "media",
+  "keihi.com": "peer",
+  "keiri.harbors-inc.com": "peer",
+  "keiriplus.jp": "peer",
+  "m-assets.com": "peer",
+  "nakada-cpa.com": "peer",
+  "nakamura-tax.net": "peer",
+  "note.com": "video",
+  "nta.go.jp": "public",
+  "okazaki-tax.jp": "peer",
+  "rpa-technologies.com": "peer",
+  "samurai271.funaisoken.co.jp": "peer",
+  "sogyotecho.jp": "media",
+  "streamedup.com": "peer",
+  "support.freee.co.jp": "peer",
+  "taxsano.com": "peer",
+  "toma.co.jp": "peer",
+  "yayoi-kk.co.jp": "peer",
+  "yuiuni.co.jp": "peer",
+  "zai-me.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 3,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 1,
+  "専門家への相談": 4
+ },
+ "chars": 17604,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、国税庁の資料にある「電子帳簿等保存制度」に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは費用の金額（◯円）は1件、進め方の手順は1件、期間（◯か月・◯日など）は3件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは34件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが2件、ポータル・比較サイトが1件、動画・SNS・ブログが2件でした。"
+ ]
+}

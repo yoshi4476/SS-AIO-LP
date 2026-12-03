@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "slug": "keiri-gyomu-flow-minaoshi",
+ "ok": true,
+ "date": "2026-12-03",
+ "questions": [
+  "経理 業務フロー 見直しについて教えてください",
+  "経理 業務フロー 見直しについて、「経理の業務フロー見直しとは？対象になる業務と必要なタイミング」を教えてください",
+  "経理 業務フロー 見直しについて、「経理の業務フローが乱れる4つの原因」を教えてください",
+  "経理 業務フロー 見直しについて、「業務フローを放置する3つのリスク」を教えてください",
+  "経理 業務フロー 見直しについて、「経理の業務フロー見直し3ステップ」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "経理の業務フロー見直しとは？対象になる業務と必要なタイミング",
+   "words": [
+    "タイミング",
+    "対象",
+    "業務"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "経理の業務フローが乱れる4つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 2,
+   "of": 8
+  },
+  {
+   "topic": "業務フローを放置する3つのリスク",
+   "words": [
+    "リスク"
+   ],
+   "hits": 3,
+   "of": 8
+  },
+  {
+   "topic": "業務フロー図の書き方｜可視化のコツと使うツール",
+   "words": [
+    "可視化",
+    "ツール",
+    "コツ"
+   ],
+   "hits": 9,
+   "of": 10
+  },
+  {
+   "topic": "業務フロー見直しとアウトソーシング（経理BPO）の関係",
+   "words": [
+    "アウトソーシング",
+    "関係"
+   ],
+   "hits": 4,
+   "of": 10
+  },
+  {
+   "topic": "業務フロー見直しでやってはいけないNG例",
+   "words": [
+    "NG例"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "aobakaikei.jp": "peer",
+  "bricks-outsourcing.com": "peer",
+  "business.ntt-east.co.jp": "peer",
+  "catalog.monex.co.jp": "media",
+  "chusho.meti.go.jp": "public",
+  "concur.co.jp": "peer",
+  "coopel.ai": "peer",
+  "corp.7senses.co.jp": "self",
+  "ey.com": "peer",
+  "go.chatwork.com": "peer",
+  "kashika.biz": "peer",
+  "keiridriven.mjs.co.jp": "peer",
+  "keiriplus.jp": "peer",
+  "makiryoma-spiritsupport.com": "peer",
+  "manegy.com": "media",
+  "mhlw.go.jp": "public",
+  "mirai-works.co.jp": "peer",
+  "mof.go.jp": "public",
+  "note.com": "video",
+  "nta.go.jp": "public",
+  "octpath.com": "peer",
+  "persol-bd.co.jp": "peer",
+  "resilient.jp": "peer",
+  "rimo.app": "peer",
+  "sakura-is.co.jp": "peer",
+  "sanotaxoffice.com": "peer",
+  "taxel.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "youtube.com": "video",
+  "z-jnext.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 9,
+  "専門家への相談": 0
+ },
+ "chars": 14009,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え10件のうち、『NG例』に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『原因』に触れたものは2件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、期間（◯か月・◯日など）は1件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは30件で、公的機関・学会・業界団体が4件、ニュース・メディア・まとめが2件、動画・SNS・ブログが2件でした。"
+ ]
+}
