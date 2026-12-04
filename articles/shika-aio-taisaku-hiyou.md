@@ -70,7 +70,9 @@ AIO対策は、記事の構造改善と一次情報の整備に人手がかか�
 
 月数十万〜数百万円という幅は当社の見立てで、見積もりの件数を集計した数字ではありません。AIに聞いても相場は定まりません。当社が2026年11月24日にGeminiへ「aio対策 相場」などを聞いた答え4件のうち、「月数十万〜数百万円が目安」に触れたものは0件でした。だからこそ、見積もりは3項目に分けて複数社で比べてください。
 
-関連する内容として[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)、[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)も公開しています。関連記事として、[AIO対策を代理店に任せる前に](/aio/aio-taisaku-dairiten/)、[AIO対策の具体例｜構造別6パターンとNG集](/aio/aio-taisaku-gutairei/)、[AIO対策の相場は月数十万〜数百万円](/aio/aio-taisaku-souba/)も公開しています。
+関連する内容として[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)、[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)も公開しています。
+
+関連記事として、[AIO対策を代理店に任せる前に](/aio/aio-taisaku-dairiten/)、[AIO対策の具体例｜構造別6パターンとNG集](/aio/aio-taisaku-gutairei/)、[AIO対策の相場は月数十万〜数百万円](/aio/aio-taisaku-souba/)も公開しています。
 
 ## 費用が変わる3つの要因
 

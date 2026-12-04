@@ -41,7 +41,9 @@ faq:
 | 主な計測 | GSCの生成AIレポート | GA4のAI参照元セッション |
 | 共通する施策 | 断言型の回答・出典明記・構造化 | 同左 |
 
-費用の目安は、[LLMO対策の費用で損する3つの落とし穴](/aio/llmo-taisaku-hiyou/)で解説しています。業種ごとの進め方は、[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)・[インバウンド飲食店のLLMO](/aio/inbound-inshokuten-llmo/)・[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)にまとめています。
+費用の目安は、[LLMO対策の費用で損する3つの落とし穴](/aio/llmo-taisaku-hiyou/)で解説しています。
+
+業種ごとの進め方は、[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)・[インバウンド飲食店のLLMO](/aio/inbound-inshokuten-llmo/)・[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)にまとめています。
 
 ## なぜ今LLMO対策が必要なのか
 
@@ -241,6 +243,7 @@ LLMOチェックリストは10項目のうち、7個以上を満たせば合格�
 1. ブラウザで「自社のURL/robots.txt」を開きます。
 2. GPTBot・OAI-SearchBot・PerplexityBot・ClaudeBotの名前を探します。
 3. 「User-agent: GPTBot」の次の行が「Disallow: /」なら、拒否している状態です。
+
 4. GPTBotを許可するなら、「User-agent: GPTBot」の次の行を「Allow: /」にします。OAI-SearchBot・PerplexityBot・ClaudeBotも同じ形で書きます。
 5. アクセスログで、GPTBotなどAIボットの名前を含む行の応答が403や429なら、WAFやプラグインが弾いています。サーバーの管理画面で除外設定をします。
 

@@ -37,7 +37,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mainEntityOfPage": "https://ai.7senses.co.jp/aio/aio-log-bunseki-tool-hikaku/",
    "image": "https://ai.7senses.co.jp/images/shelf/automation-5.jpg",
    "datePublished": "2026-10-05",
-   "dateModified": "2026-10-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "原口 優",
@@ -182,6 +182,11 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     },
     {
      "@type": "Thing",
+     "name": "Gemini",
+     "sameAs": "https://gemini.google.com/"
+    },
+    {
+     "@type": "Thing",
      "name": "検索エンジン最適化（SEO）",
      "sameAs": "https://ja.wikipedia.org/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%9C%80%E9%81%A9%E5%8C%96"
     }
@@ -226,7 +231,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "運用代行に頼むと何をしてもらえますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "クローラーの到達確認、弾かれた記録の原因調査、引用されない記事の直しまでを一続きで行います。"
+      "text": "当社の運用代行では、クローラーの到達確認、弾かれた記録の原因調査、引用されない記事の直しまでを、この順に一続きで行います。"
      }
     },
     {
@@ -242,7 +247,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "ログ分析が向かないのはどんな場合ですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "狙う語がまだ検索の圏外なら先に順位を上げてください。クローラーが来ていても引用は検索上位から選ばれやすいからです。"
+      "text": "狙う語がまだ検索の圏外なら先に順位を上げてください。当社が2026年11月1日に測ったAIの回答121件では、自社のページが出典に入った割合は検索10位以内の語で10.7%、11位以下で3.1%、検索に出ていない語で3.4%でした。"
      }
     },
     {
@@ -250,7 +255,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "有料のログ分析ツールは必要ですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "月の訪問記録が数千行を超え、複数サイトを比べたくなるまでは、無料の範囲で足ります。"
+      "text": "Screaming Frogの無料版の上限（ログ1,000行・プロジェクト1件）に収まるうちは、無料の範囲で足ります。上限を超えるか、複数サイトを比べたくなったら有料版か生ログの集計へ移ります。"
      }
     },
     {
@@ -307,7 +312,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     <h1>GA4では見えないAIクローラー｜AIOログ分析ツール比較と落とし穴</h1>
     <div class="article-meta">
       <span>公開: <time datetime="2026-10-05">2026年10月5日</time></span>
-      <span>更新: <time datetime="2026-10-05">2026年10月5日</time></span>
+      <span>更新: <time datetime="2026-12-05">2026年12月5日</time></span>
       <span>執筆: 原口 優</span>
       <span class="share-row">
         <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=GA4%E3%81%A7%E3%81%AF%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84AI%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC%EF%BD%9CAIO%E3%83%AD%E3%82%B0%E5%88%86%E6%9E%90%E3%83%84%E3%83%BC%E3%83%AB%E6%AF%94%E8%BC%83%E3%81%A8%E8%90%BD%E3%81%A8%E3%81%97%E7%A9%B4&url=https%3A%2F%2Fai.7senses.co.jp%2Faio%2Faio-log-bunseki-tool-hikaku%2F" target="_blank" rel="noopener" aria-label="Xでシェア">𝕏 ポスト</a>
@@ -376,6 +381,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
+<p>GA4で数えられる側の量も、自社の数字で示します。当社が自社3サイトのGA4で、参照元のホスト名が生成AIのドメインに一致した訪問を数えたところ、2026年8月30日〜11月27日の214セッションの内訳は、ChatGPT 180・Gemini 16・Claude 15・その他のAI 2でした。この数字にはクローラーの訪問は1件も入っていません。</p>
 <p>当社がログを見始めた理由も、ここにあります。robots.txtで許可していても、CDNやWAFがその手前で通信を止めることがあるためです。<strong>robots.txtの記述だけでは、届いているかの証明になりません。</strong></p>
 <h2 id="ai4">AIクローラーの訪問記録を数える4つの方法と料金</h2>
 <p><strong>AIクローラーの訪問記録を数える方法は、記録の取り方の違いで4種類に分かれ、1つで全部は見られません。</strong></p>
@@ -425,8 +431,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p><a href="https://www.screamingfrog.co.uk/log-file-analyser/" target="_blank" rel="noopener">Screaming Frogの公式ページ</a>では、無料版の上限はログ1,000行・プロジェクト1件です。1,000行は、小さなサイトでも数日分で埋まる量だと考えてください。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="_1">比べる軸は「誰の訪問を数えるか」と「生ログに触れるか」</h2>
-<p><strong>ツール選びの軸は2つで、数えたい訪問の種類と、生ログを自分で扱えるかで決まります。</strong></p>
-<p>近い論点を<a href="/aio/aio-service-hikaku/">AIOサービス比較で外す5つの落とし穴</a>で扱っています。</p>
+<p><strong>ツール選びの軸は2つで、数えたい訪問の種類（クローラーか人か）と、生ログを自分で扱えるかで決まります。</strong></p>
 <p>機能表を見比べても、違いはつかみにくいものです。当社が実務で使っている軸は次の2つです。</p>
 <p>1つ目の軸は、数える相手です。クローラーの訪問を数えたいなら、ログ側の道具が必要です。人の訪問を数えたいなら、GA4で足ります。</p>
 <p>2つ目の軸は、生ログの扱いです。レンタルサーバーなら、管理画面からログを落とせることが多いです。一方、静的サイトの配信サービスでは生ログ自体を渡さない形もあります。</p>
@@ -471,7 +476,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p><mark>どの道具を選んでも、GA4は外せません。</mark>クローラーが来ていても、人が来ていなければ問い合わせには届かないからです。</p>
+<p><mark>どの道具を選んでも、GA4は外せません。</mark>クローラーが来ていても、人が来ていなければ問い合わせには届かないからです。当社でも社員30名未満のお客様には、無料の道具の中でGA4のAI参照元を最初にすすめています。</p>
+<p>近い論点を<a href="/aio/aio-service-hikaku/">AIOサービス比較で外す5つの落とし穴</a>で扱っています。</p>
 <h2 id="_2">サーバー環境ごとの選び方</h2>
 <p><strong>ログ分析ツールは、サイトがどこで配信されているかで、ほぼ自動的に決まります。</strong></p>
 <p>迷ったときは、次の分岐で選んでください。</p>
@@ -479,15 +485,37 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <li><strong>Cloudflareを通しているなら</strong>、まずAI Crawl Controlの画面を開きます。追加の導入は要りません</li>
 <li><strong>レンタルサーバーで生ログを落とせるなら</strong>、Screaming Frogの無料版で1週間分を試します。1,000行を超えたら有料版か生ログの集計へ移ります</li>
 <li><strong>社内にサーバーへ入れる人がいるなら</strong>、GoAccessやgrepで十分です。費用はかかりません</li>
-<li><strong>どれも当てはまらないなら</strong>、GA4のAI参照元だけを先に整え、ログは配信の契約内容を確かめてから考えます</li>
+<li><strong>Cloudflareを使わず、生ログも落とせず、社内に技術者もいないなら</strong>、GA4のAI参照元だけを先に整えます。ログは、配信サービスの管理画面やヘルプで「アクセスログ」の提供の有無を確かめ、無ければ制作会社か配信サービスの窓口に、AIクローラーへの応答コード（403・429）を出せるかを聞きます</li>
 </ul>
-<p>逆に、ログ分析を後回しにしてよい場合もあります。狙う語がまだ検索の圏外なら、先に順位を上げてください。</p>
-<p>当社の実測では、自社3サイトの表示7,015回（2026年6月23日〜9月20日）で、1〜3位のクリック率は6.28%、4〜10位は1.02%でした（出典: <a href="/data/kensaku-juni-ctr/">検索順位ごとの実測クリック率</a>）。<strong>順位が低いままでは、クローラーが届いても読者は来ません。</strong></p>
+<p>逆に、ログ分析を後回しにしてよい場合もあります。目安は次のとおりです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">状況</th>
+<th style="text-align: left;">判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">狙う語の多くが検索に出ていないか、11位より下</td>
+<td style="text-align: left;">ログより先に、記事で順位を上げる</td>
+</tr>
+<tr>
+<td style="text-align: left;">GA4のAI参照元で、すでにAIからの訪問が数えられている</td>
+<td style="text-align: left;">ログは月1回、403・429の有無だけ見れば足りる</td>
+</tr>
+<tr>
+<td style="text-align: left;">robots.txtを直した、CDNやWAFの設定を変えた</td>
+<td style="text-align: left;">その週のうちにログで到達を確かめる</td>
+</tr>
+</tbody>
+</table></div>
+<p>1行目の根拠は2つあります。当社が2026年11月1日に自社3サイトで測ったAIの回答121件で、自社のページが出典に入った割合は、検索10位以内の語で10.7%、11位以下の語で3.1%、検索に出ていない語で3.4%でした。</p>
+<p>また、自社3サイトの表示7,015回（2026年6月23日〜9月20日）で、1〜3位のクリック率は6.28%、4〜10位は1.02%でした（出典: <a href="/data/kensaku-juni-ctr/">検索順位ごとの実測クリック率</a>）。<strong>順位が低いままでは、クローラーが届いても引用も読者も増えにくいのです。</strong></p>
 <div class="cta-box"><p>自社のサイトにAIのクローラーが届いているか、一緒に確かめませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="3">ログで最初に確かめる3つの数字</h2>
 <p><strong>ログを開いたら、クローラー別の訪問数・403と429の件数・よく読まれるページの3つを先に見ます。</strong></p>
-<p>近い論点を<a href="/aio/aio-ijou-kenchi-alert-settei/">AIOの異常検知アラート設定</a>で扱っています。</p>
 <p><img alt="ログ分析を引用につなげる4ステップ" src="/images/aio-log-bunseki-tool-hikaku/steps.png" /></p>
 <p>ログ分析は、次の4ステップで進めると迷いません。届いているかを確かめ、弾かれた記録を探し、読まれたページを見て、最後に順位とAIの出典を照らし合わせます。</p>
 <h3 id="_3">クローラー別の訪問数</h3>
@@ -496,6 +524,35 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h3 id="403429">403と429の件数</h3>
 <p>2つ目は、応答コードの403（拒否）と429（回数制限）です。robots.txtで許可していても、WAFやボット対策の設定が手前で止めていれば、ここに記録が残ります。</p>
 <p>当社が到達の確認を毎日行っているのは、配信側の設定が変わる可能性があるためです。CDNの管理画面には、robots.txtの先頭に拒否の指示を足す機能もあります。</p>
+<p>遮断は珍しいことではありません。当社が2025年4月〜2026年9月にAIOとSEOの観点で見直した20社のサイトのうち、AIクローラーの遮断が見つかったのは4社でした。「AIO対策をしても表示されない」と相談を受けた5社のうち3社は、原因がAIクローラーの遮断と冒頭に結論が無い書き方で、直して2か月で表示されました。</p>
+<p>403・429を見つけたら、止めている場所ごとに直す人が変わります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">止めている場所</th>
+<th style="text-align: left;">直す人</th>
+<th style="text-align: left;">直すところ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">CloudflareなどのCDN</td>
+<td style="text-align: left;">CDNの管理者（社内か制作会社）</td>
+<td style="text-align: left;">AI Crawl Controlの許可・拒否、ボット対策のルール</td>
+</tr>
+<tr>
+<td style="text-align: left;">レンタルサーバーのWAF</td>
+<td style="text-align: left;">サーバーの契約者か制作会社</td>
+<td style="text-align: left;">管理画面のWAFの設定、アクセス制限</td>
+</tr>
+<tr>
+<td style="text-align: left;">robots.txt</td>
+<td style="text-align: left;">サイトの管理者</td>
+<td style="text-align: left;">回答用クローラーの <code>Disallow</code> の行</td>
+</tr>
+</tbody>
+</table></div>
+<p>近い論点を<a href="/aio/aio-ijou-kenchi-alert-settei/">AIOの異常検知アラート設定</a>で扱っています。</p>
 <h3 id="_4">よく読まれるページ</h3>
 <p>3つ目は、クローラーがよく読むページです。トップや一覧ばかりで記事が読まれていなければ、内部リンクやサイトマップの見直しが先です。</p>
 <p>読まれている記事が引用されていないなら、問題は本文の側にあります。ここで初めて、記事の書き直しに進みます。</p>
@@ -518,21 +575,22 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>ログで分かるのは「読みに来たか」と「弾いていないか」までです。読まれた後に引用されるかは、記事の独自性と検索順位で決まります。</p>
 <p><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Googleの公式ガイド</a>も、AI検索で効くものとして独自の視点・一般論に留まらない内容・クロールできることを挙げています。ログ分析が担うのは、この3つ目です。</p>
 <p>2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。運用では、到達の確認を先に済ませてから記事の直しに入る順番を守っています。届いていない状態で記事を直しても、効果が測れないためです。</p>
+<p>自社の3メディアでも、Search Console・GA4のAI参照元・AIへの直接の質問・構造化データとrobots.txtの確認を、無料の道具で毎月行っています。無料の道具の中で、使っていちばん次にやることが変わったのはAIへの直接の質問でした（2026年12月時点）。</p>
 <p>測り方の全体像は<a href="/aio/aio-taisaku-keisoku-houhou/">AIO対策の計測方法と5つの指標</a>で、無料で揃う道具は<a href="/aio/aio-taisaku-muryou-tool/">AIO対策の無料ツール6選</a>で整理しています。</p>
 <p>robots.txtの許可設定から見直すなら<a href="/aio/ai-kensaku-taiou-settei/">公開前に済ませるAI検索対応の設定項目</a>を確認してください。</p>
-<p>今日できる一歩は、配信元がCloudflareかどうかを確かめることです。Cloudflareなら、管理画面でAI Crawl Controlを開き、回答用のクローラーが「許可」になっているかを見てください。それ以外なら、GA4のAI参照元の設定から始めます。</p>
+<p>今日できる一歩は、配信元がCloudflareかどうかを確かめることです。Cloudflareなら、管理画面でAI Crawl Controlを開き、回答用のクローラーが「許可」になっているかを見てください。レンタルサーバーなら、管理画面のアクセスログの項目から直近1週間分を落とし、Screaming Frogの無料版に取り込みます。どちらでもなければ、GA4のAI参照元の設定から始めます。</p>
 <div class="cta-box"><p>ログの読み方から、引用されない記事の直しまで、まとめてご相談ください。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_6">よくある質問</h2>
 <details><summary>ログ分析は自社でどこまでできますか？</summary><p class="faq-a">Cloudflareの管理画面かGA4なら、設定済みであれば社内で確認できます。生ログの集計は担当者の技術が要ります。</p></details>
 
-<details><summary>運用代行に頼むと何をしてもらえますか？</summary><p class="faq-a">クローラーの到達確認、弾かれた記録の原因調査、引用されない記事の直しまでを一続きで行います。</p></details>
+<details><summary>運用代行に頼むと何をしてもらえますか？</summary><p class="faq-a">当社の運用代行では、クローラーの到達確認、弾かれた記録の原因調査、引用されない記事の直しまでを、この順に一続きで行います。</p></details>
 
 <details><summary>ログ分析を始めてから変化が見えるまでどのくらいですか？</summary><p class="faq-a">403の解消などの設定の直しは、直した日以降のログで確かめられます。引用や順位の変化は月単位で見てください。</p></details>
 
-<details><summary>ログ分析が向かないのはどんな場合ですか？</summary><p class="faq-a">狙う語がまだ検索の圏外なら先に順位を上げてください。クローラーが来ていても引用は検索上位から選ばれやすいからです。</p></details>
+<details><summary>ログ分析が向かないのはどんな場合ですか？</summary><p class="faq-a">狙う語がまだ検索の圏外なら先に順位を上げてください。当社が2026年11月1日に測ったAIの回答121件では、自社のページが出典に入った割合は検索10位以内の語で10.7%、11位以下で3.1%、検索に出ていない語で3.4%でした。</p></details>
 
-<details><summary>有料のログ分析ツールは必要ですか？</summary><p class="faq-a">月の訪問記録が数千行を超え、複数サイトを比べたくなるまでは、無料の範囲で足ります。</p></details>
+<details><summary>有料のログ分析ツールは必要ですか？</summary><p class="faq-a">Screaming Frogの無料版の上限（ログ1,000行・プロジェクト1件）に収まるうちは、無料の範囲で足ります。上限を超えるか、複数サイトを比べたくなったら有料版か生ログの集計へ移ります。</p></details>
 
 <details><summary>GA4にChatGPTからの流入が出ないのはなぜですか？</summary><p class="faq-a">リファラーが渡らないアプリ経由の訪問は直接流入に入ります。ログとGA4の両方で見てください。</p></details>
 

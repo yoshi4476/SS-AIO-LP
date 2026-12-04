@@ -50,7 +50,9 @@ diagrams:
 
 以前は看板やチラシ、雑誌広告が主な規制対象でした。ですが2018年6月1日施行の改正医療法により、==クリニックの公式ホームページやランディングページも「広告」として扱われるようになりました==。SNS投稿や動画も、内容によっては同様に規制対象へ含まれます。指針の全文は<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kokokukisei/index.html" target="_blank" rel="noopener">厚生労働省「医業若しくは歯科医業又は病院若しくは診療所に関する広告等に関する指針」のページ</a>で公開されています。
 
-Webサイトのつくり方そのものは[クリニックのホームページに必須の項目](/seo/clinic-hp-hissu-koumoku/)で解説しています。本記事はその前提となる「何を書いてよく、何を書いてはいけないか」の法的なルールに絞って、実務目線で整理します。地図の側の対策は[医療機関のMEO対策](/meo/iryou-meo-taisaku/)で扱っています。整骨院の広告は根拠法が違うため、[整骨院のホームページ集客](/ai-marketing/seikotsuin-hp-shukyaku/)や[整骨院のチラシ集客｜反応率を上げる5つの型と配布のコツ](/ai-marketing/seikotsuin-shukyaku-chirashi/)を参照してください。
+Webサイトのつくり方そのものは[クリニックのホームページに必須の項目](/seo/clinic-hp-hissu-koumoku/)で解説しています。本記事はその前提となる「何を書いてよく、何を書いてはいけないか」の法的なルールに絞って、実務目線で整理します。地図の側の対策は[医療機関のMEO対策](/meo/iryou-meo-taisaku/)で扱っています。
+
+整骨院の広告は根拠法が違うため、[整骨院のホームページ集客](/ai-marketing/seikotsuin-hp-shukyaku/)や[整骨院のチラシ集客｜反応率を上げる5つの型と配布のコツ](/ai-marketing/seikotsuin-shukyaku-chirashi/)を参照してください。
 
 ## なぜ今、クリニックのWeb担当者に理解が欠かせないのか
 

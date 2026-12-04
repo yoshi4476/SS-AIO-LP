@@ -156,7 +156,9 @@ AI経由の集客で自社がどこまで準備できているかは、[AIO診�
 
 投稿した施工事例は、自社サイトの施工事例ページにも転載しておくと資産が積み上がります。書き方は[施工事例の書き方](/ai-marketing/shiko-jirei-kakikata/)、Instagramのフィードをサイトに埋め込む方法は[住宅会社のInstagram連携とは？](/ai-marketing/jutaku-instagram-renkei/)で解説しています。
 
-土台となる[リフォームSEOとは？受注につながる5つの施策](/seo/reform-seo-taisaku/)を先に押さえたうえで、Instagramを接点拡大に使うと役割分担が明確になります。新築中心の工務店向けの運用は[工務店のインスタ集客とは？](/ai-marketing/koumuten-instagram-shukyaku/)で解説しています。リフォームは完成形が見えないまま契約する不安への対応が中心になる点が、新築との違いです。
+土台となる[リフォームSEOとは？受注につながる5つの施策](/seo/reform-seo-taisaku/)を先に押さえたうえで、Instagramを接点拡大に使うと役割分担が明確になります。
+
+新築中心の工務店向けの運用は[工務店のインスタ集客とは？](/ai-marketing/koumuten-instagram-shukyaku/)で解説しています。リフォームは完成形が見えないまま契約する不安への対応が中心になる点が、新築との違いです。
 
 近い論点を[工務店のSNS集客とは？5媒体の選び方と続け方](/ai-marketing/koumuten-sns-shukyaku/)と[工務店のホームページ集客とは？反響を増やす必須6要素](/ai-marketing/koumuten-hp-shukyaku/)でも扱っています。
 

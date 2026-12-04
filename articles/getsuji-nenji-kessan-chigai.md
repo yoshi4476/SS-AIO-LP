@@ -63,7 +63,9 @@ faq:
 
 **いちばん大きな差は「概算を許すかどうか」です。**月次決算は早さを優先し、見込みの数字で締めて構いません。年次決算は、その見込みをすべて確定値に置き換えます。月次で作る試算表が締め後のものかは、[月次決算と試算表の違い](/blog/getsuji-kessan-shisanhyo-chigai/)で見分け方を整理しています。
 
-選ぶときの基準を先に押さえるなら、[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)が参考になります。近い論点を[経理部と経理課の違いは？](/blog/keiri-bu-keiri-ka-chigai/)で扱っています。関連する内容は[月次決算はいつまでに終えるか](/blog/getsuji-kessan-itsumade/)でも扱っています。
+選ぶときの基準を先に押さえるなら、[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)が参考になります。
+
+近い論点を[経理部と経理課の違いは？](/blog/keiri-bu-keiri-ka-chigai/)で扱っています。関連する内容は[月次決算はいつまでに終えるか](/blog/getsuji-kessan-itsumade/)でも扱っています。
 
 ## 年次決算にだけある5つの作業
 

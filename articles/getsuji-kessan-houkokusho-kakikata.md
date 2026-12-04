@@ -65,7 +65,9 @@ faq:
 | 読み手 | 経理・税理士 | 社長・役員・金融機関 |
 | 分量 | 科目数だけ並ぶ | 1〜2枚に絞る |
 
-試算表そのものの作り方や、月次決算の全体の流れは[月次決算とは？初心者向けの基本と進め方5ステップ](https://corp.7senses.co.jp/blog/getsuji-kessan-nyumon/)で説明しています。年次や四半期との違いは、[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)と[月次決算と年次決算の違いは？年次にだけ残る5つの作業](/blog/getsuji-nenji-kessan-chigai/)で扱っています。
+試算表そのものの作り方や、月次決算の全体の流れは[月次決算とは？初心者向けの基本と進め方5ステップ](https://corp.7senses.co.jp/blog/getsuji-kessan-nyumon/)で説明しています。
+
+年次や四半期との違いは、[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)と[月次決算と年次決算の違いは？年次にだけ残る5つの作業](/blog/getsuji-nenji-kessan-chigai/)で扱っています。
 
 ## 月次決算報告書に載せる5項目
 

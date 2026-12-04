@@ -211,7 +211,9 @@ AIの回答から直接サイトへ来る施主は、まだ多くありません
 
 <span class="txt-red">AIの回答に自社の誤った保証年数や価格が出ているのに放置すると、来場後の説明と食い違い、信頼を失います。</span>
 
-異常に早く気づく仕組みは[AIOの異常検知アラート設定](/aio/aio-ijou-kenchi-alert-settei/)、Geminiでの見え方は[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)で扱っています。社名で調べられた後の受け皿は、訪問業者と疑われやすい業種の例として[外壁塗装のAI検索集客](/aio/gaiheki-tosou-ai-kensaku-shukyaku/)でも整理しています。
+異常に早く気づく仕組みは[AIOの異常検知アラート設定](/aio/aio-ijou-kenchi-alert-settei/)、Geminiでの見え方は[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)で扱っています。
+
+社名で調べられた後の受け皿は、訪問業者と疑われやすい業種の例として[外壁塗装のAI検索集客](/aio/gaiheki-tosou-ai-kensaku-shukyaku/)でも整理しています。
 
 ## AI検索からの来場予約を測る方法
 

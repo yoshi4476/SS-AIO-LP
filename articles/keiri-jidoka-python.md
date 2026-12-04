@@ -77,7 +77,9 @@ Pythonでの経理自動化には、集計・Excel生成・CSV整形・API連携
 
 さらに、定期実行の設定も自動化の重要な要素です。Windowsのタスクスケジューラやcronを使えば、毎朝決まった時刻にスクリプトを起動し、前日分のデータを自動で処理する仕組みも作れます。**担当者が起動を忘れるリスク自体をなくせる**点が、手動実行との大きな違いです。
 
-ほかの自動化の手段は、[請求書をエクセルで自動化する3つの手段](/blog/seikyusho-excel-jidoka/)、[店舗の事務作業をAIで効率化する5つの方法](/blog/tenpo-jimu-sagyou-ai-koritsuka/)、[経理効率化の事例4選｜方法別のポイントと進め方](/blog/keiri-koritsuka-jirei/)で扱っています。月次の締めの流れは[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)も参考になります。
+ほかの自動化の手段は、[請求書をエクセルで自動化する3つの手段](/blog/seikyusho-excel-jidoka/)、[店舗の事務作業をAIで効率化する5つの方法](/blog/tenpo-jimu-sagyou-ai-koritsuka/)、[経理効率化の事例4選｜方法別のポイントと進め方](/blog/keiri-koritsuka-jirei/)で扱っています。
+
+月次の締めの流れは[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)も参考になります。
 
 ## Pythonとエクセルのマクロ・VBAとの違い
 

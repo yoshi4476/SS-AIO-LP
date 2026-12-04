@@ -37,7 +37,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mainEntityOfPage": "https://ai.7senses.co.jp/aio/aio-taisaku-ctr/",
    "image": "https://ai.7senses.co.jp/images/shelf/aisearch-1.jpg",
    "datePublished": "2026-10-11",
-   "dateModified": "2026-10-11",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "原口 優",
@@ -182,6 +182,16 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     },
     {
      "@type": "Thing",
+     "name": "Perplexity",
+     "sameAs": "https://www.perplexity.ai/"
+    },
+    {
+     "@type": "Thing",
+     "name": "Gemini",
+     "sameAs": "https://gemini.google.com/"
+    },
+    {
+     "@type": "Thing",
      "name": "検索エンジン最適化（SEO）",
      "sameAs": "https://ja.wikipedia.org/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%9C%80%E9%81%A9%E5%8C%96"
     }
@@ -307,7 +317,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     <h1>AIO対策でCTRは上がる？クリックが減る語の見分け方と4つの打ち手</h1>
     <div class="article-meta">
       <span>公開: <time datetime="2026-10-11">2026年10月11日</time></span>
-      <span>更新: <time datetime="2026-10-11">2026年10月11日</time></span>
+      <span>更新: <time datetime="2026-12-05">2026年12月5日</time></span>
       <span>執筆: 原口 優</span>
       <span class="share-row">
         <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=AIO%E5%AF%BE%E7%AD%96%E3%81%A7CTR%E3%81%AF%E4%B8%8A%E3%81%8C%E3%82%8B%EF%BC%9F%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%8C%E6%B8%9B%E3%82%8B%E8%AA%9E%E3%81%AE%E8%A6%8B%E5%88%86%E3%81%91%E6%96%B9%E3%81%A84%E3%81%A4%E3%81%AE%E6%89%93%E3%81%A1%E6%89%8B&url=https%3A%2F%2Fai.7senses.co.jp%2Faio%2Faio-taisaku-ctr%2F" target="_blank" rel="noopener" aria-label="Xでシェア">𝕏 ポスト</a>
@@ -336,17 +346,17 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
       </div>
     </aside>
     <div class="article-body">
-      <p><strong>AIO対策でCTR（クリック率）が戻るのは、検索結果やAIの回答だけでは用が済まない語に限られます。</strong>AI Overviewが出る語では、順位が同じでもクリックは減ります。そのため、語を「答えで済む語」と「開く理由がある語」に分け、追う数字を変えることが先です。本記事では、クリックが減る仕組みと、取り戻せる語での4つの打ち手を順に説明します。</p>
+      <p><strong>AIO対策でCTR（クリック率）が戻るのは、検索結果やAIの回答だけでは用が済まない語に限られます。</strong>AI Overviewが出る語では、順位が同じでもクリックは減ります。CTRを上げる前に、語を「答えで済む語」（「とは」「例文」など、検索結果やAIの回答を読めば用が済む語）と「開く理由がある語」（失敗例や自社に当てはまるかを確かめたくなる語）に分け、追う数字を変えることが先です。</p>
 <div class="target-reader">この記事は、検索の表示は増えたのにクリックや問い合わせが増えない中小企業の経営者・Web担当者向けです。</div>
 
-<p class="freshness">※ 2026年10月時点の情報です。</p>
+<p class="freshness">※ 2026年10月時点の情報です（2026年12月に当社の実測を追加）。</p>
 
 <div class="lead-summary"><p class="lst-title">この記事でわかること</p><ul><li>AI Overviewが出るとクリック率がどれだけ下がるか</li><li>同じ順位でもクリック率が大きく違う理由</li><li>CTRが低い原因を切り分ける5つの手順</li><li>クリックを取り戻す4つの打ち手と、追わなくてよい語</li></ul></div>
 
 <h2 id="ctrai">CTRは上がるのか？AIの回答で用が済む語の扱い</h2>
 <p><strong>AIO対策でCTRが上がるのは、AIの回答を読んだあとも開いて確かめたくなる情報を置ける語だけです。</strong></p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/aio-taisaku-ctr/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>実測の参考として、当サイト自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装して計測しています（出典: 自社サイトの実装）。</p>
+<p>支援先の実測でも、AI Overviewが出始めた語ではクリック率が下がりました。2026年8月から支援先の「費用・相場」の語5個でAI Overviewが出るようになり、順位は3位前後で変わらないまま、クリック率は3.0%から1.8%に変わりました（2026年6月〜10月の記録）。</p>
 <div class="definition-box"><span class="term">CTR（クリック率）とは</span>、検索結果に表示された回数のうち、実際にクリックされた割合です。Search Consoleでは「クリック数÷表示回数」で出ます。</div>
 
 <p>AIO対策とは、GoogleのAI OverviewやChatGPTの回答に、自社のページが根拠として引用される状態をつくる取り組みです。引用とクリックは別の結果です。引用されても、読者が回答だけで満足すればクリックは発生しません。</p>
@@ -354,7 +364,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>だからこそ、すべての語でCTRを上げようとするのはやめてください。上げられる語と上げられない語を分けるのが、AIO対策でCTRを扱う最初の一歩です。</p>
 <h2 id="ai">AIの要約が出るとクリック率はどれだけ下がるのか</h2>
 <p><strong>外部の調査では、AI Overviewが出る検索でクリックは約半分に減り、1位のクリック率も約3分の1下がっています。</strong></p>
-<p>近い論点を<a href="/aio/fudousan-aio-taisaku-yarikata/">不動産会社のAIO対策のやり方は？</a>で扱っています。</p>
 <p>米国のPew Research Centerは、900人の成人の2025年3月の閲覧記録を調べました。AI要約が出た検索で通常のリンクが押されたのは訪問の<strong>8%</strong>でした。AI要約が出ない検索では15%です（<a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">Pew Research Center</a>）。</p>
 <p>同じ調査で、AI要約の中のリンクが押されたのは訪問の1%にとどまりました。<em>引用されること</em>と<em>クリックされること</em>は、ほぼ別物と考えてください。</p>
 <div class="table-wrap"><table>
@@ -385,6 +394,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </table></div>
 <p>Ahrefsは、2024年3月と2025年3月の1位のクリック率を比べています。AI Overviewが出る語では、想定より<strong>約34.5%低い</strong>結果でした（<a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks/" target="_blank" rel="noopener">Ahrefs</a>）。</p>
 <p>表示率は質問形の検索で高くなります。<a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">2026年の学術調査（arXiv 2605.14021）</a>では、全体13.7%に対し質問形は<strong>64.7%</strong>でした。「◯◯とは」「◯◯ やり方」を狙う記事ほど、クリックが減りやすい前提で設計します。</p>
+<p>近い論点を不動産会社のAIO対策のやり方は？で扱っています。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="ctr">同じ順位でもCTRが違うのは検索語の性質による</h2>
 <p><strong>クリック率を大きく分けるのは順位と検索語の性質で、とくに同じ順位帯では語の性質の差が大きく出ます。</strong></p>
@@ -395,30 +405,38 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <thead>
 <tr>
 <th style="text-align: left;">順位帯</th>
-<th style="text-align: left;">実測クリック率</th>
+<th style="text-align: left;">2026年6月23日〜9月20日（表示7,015回）</th>
+<th style="text-align: left;">2026年8月30日〜11月27日（表示37,028回）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;">1〜3位</td>
-<td style="text-align: left;">6.28%</td>
+<td style="text-align: left;">6.28%（表示239回・クリック15回）</td>
+<td style="text-align: left;">2.49%</td>
 </tr>
 <tr>
 <td style="text-align: left;">4〜10位</td>
-<td style="text-align: left;">1.02%</td>
+<td style="text-align: left;">1.02%（表示786回・クリック8回）</td>
+<td style="text-align: left;">0.59%</td>
 </tr>
 <tr>
 <td style="text-align: left;">11〜20位</td>
 <td style="text-align: left;">0.09%</td>
+<td style="text-align: left;">0.31%</td>
 </tr>
 <tr>
 <td style="text-align: left;">21〜30位</td>
 <td style="text-align: left;">0.16%</td>
+<td style="text-align: left;">0.1%</td>
 </tr>
 </tbody>
-</table></div><figure class="table-chart" style="margin:1.5em 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 124" width="100%" role="img" aria-label="上の表の横棒グラフ（4項目）。『実測クリック率』は1〜3位が最も大きく6.28%、11〜20位が最も小さく0.09%。" letter-spacing="0" word-spacing="0" font-weight="400" font-style="normal" style="display:block;width:100%;max-width:460px;height:auto;margin:0 auto"><title>上の表の『実測クリック率』をグラフにしたもの</title><line x1="144.04" y1="4" x2="144.04" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="209.36" y1="4" x2="209.36" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="274.68" y1="4" x2="274.68" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="340" y1="4" x2="340" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="78.72" y1="4" x2="78.72" y2="120" stroke="currentColor" stroke-opacity="0.4" stroke-width="1"/><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="22.32">1〜3位</tspan></text><path class="tc-bar tc-s1" d="M78.72,9.5H336A4,4 0 0 1 340,13.5V20.5A4,4 0 0 1 336,24.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="346" y="22.04" font-size="14" font-weight="700" fill="currentColor">6.28%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="52.32">4〜10位</tspan></text><path class="tc-bar tc-s1" d="M78.72,39.5H117.16A4,4 0 0 1 121.16,43.5V50.5A4,4 0 0 1 117.16,54.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="127.16" y="52.04" font-size="14" font-weight="700" fill="currentColor">1.02%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="82.32">11〜20位</tspan></text><path class="tc-bar tc-s1" d="M78.72,69.5H78.72A3.74,3.74 0 0 1 82.46,73.24V80.76A3.74,3.74 0 0 1 78.72,84.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="88.46" y="82.04" font-size="14" font-weight="700" fill="currentColor">0.09%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="112.32">21〜30位</tspan></text><path class="tc-bar tc-s1" d="M78.72,99.5H81.38A4,4 0 0 1 85.38,103.5V110.5A4,4 0 0 1 81.38,114.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="91.38" y="112.04" font-size="14" font-weight="700" fill="currentColor">0.16%</text></g></svg><figcaption style="margin-top:.5em;font-size:.85em;line-height:1.6;text-align:center">上の表の『実測クリック率』をグラフにしたもの</figcaption></figure>
-<p><strong>1〜3位と4〜10位で約6倍の差</strong>があります。11位より下では、題を工夫してもクリックはほぼ付きません。</p>
-<p>次に語の性質です。当サイトの実測では、同じ4〜10位でも「aio対策 やってはいけない」はクリック率4.8%でした。一方「口コミ 返信 例文 医療」は0.0%です（自社サイトのSearch Console実測・直近28日）。</p>
+</table></div><figure class="table-chart" style="margin:1.5em 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 124" width="100%" role="img" aria-label="上の表の横棒グラフ（4項目）。『2026年8月30日〜11月27日（表示37,028回）』は1〜3位が最も大きく2.49%、21〜30位が最も小さく0.1%。" letter-spacing="0" word-spacing="0" font-weight="400" font-style="normal" style="display:block;width:100%;max-width:460px;height:auto;margin:0 auto"><title>上の表の『2026年8月30日〜11月27日（表示37,028回）』をグラフにしたもの</title><line x1="144.04" y1="4" x2="144.04" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="209.36" y1="4" x2="209.36" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="274.68" y1="4" x2="274.68" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="340" y1="4" x2="340" y2="120" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="78.72" y1="4" x2="78.72" y2="120" stroke="currentColor" stroke-opacity="0.4" stroke-width="1"/><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="22.32">1〜3位</tspan></text><path class="tc-bar tc-s1" d="M78.72,9.5H336A4,4 0 0 1 340,13.5V20.5A4,4 0 0 1 336,24.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="346" y="22.04" font-size="14" font-weight="700" fill="currentColor">2.49%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="52.32">4〜10位</tspan></text><path class="tc-bar tc-s1" d="M78.72,39.5H136.63A4,4 0 0 1 140.63,43.5V50.5A4,4 0 0 1 136.63,54.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="146.63" y="52.04" font-size="14" font-weight="700" fill="currentColor">0.59%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="82.32">11〜20位</tspan></text><path class="tc-bar tc-s1" d="M78.72,69.5H107.25A4,4 0 0 1 111.25,73.5V80.5A4,4 0 0 1 107.25,84.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="117.25" y="82.04" font-size="14" font-weight="700" fill="currentColor">0.31%</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="70.72" y="112.32">21〜30位</tspan></text><path class="tc-bar tc-s1" d="M78.72,99.5H85.21A4,4 0 0 1 89.21,103.5V110.5A4,4 0 0 1 85.21,114.5H78.72Z" fill="#2563EB"/><text class="tc-val tc-s1" x="95.21" y="112.04" font-size="14" font-weight="700" fill="currentColor">0.1%</text></g></svg><figcaption style="margin-top:.5em;font-size:.85em;line-height:1.6;text-align:center">上の表の『2026年8月30日〜11月27日（表示37,028回）』をグラフにしたもの</figcaption></figure>
+<p class="source">出典: 当社3サイトのSearch Console（検索語×ページ）を平均掲載順位の帯ごとに合計（クリック率＝クリック数÷表示回数）。2つ目の期間は表示30回未満の帯を除外。</p>
+
+<p><strong>1〜3位と4〜10位で約6倍の差</strong>があります（2026年6〜9月の期間）。1つ目の期間では11〜20位より21〜30位のほうが高く出ましたが、表示の多い2つ目の期間では、順位が下がるほどクリック率も下がる並びになりました。どちらの期間でも、11位より下では題を工夫してもクリックはほぼ付きません。</p>
+<p>次に語の性質です。当サイトの実測では、同じ4〜10位でも「aio対策 やってはいけない」はクリック率4.8%でした。一方「口コミ 返信 例文 医療」は0.0%です（自社サイトのSearch Console実測・2026年10月時点の直近28日）。</p>
+<p>業種で分けても差は出ます。2026年8月30日〜11月27日の当社3サイトの記事を、題名と狙う語から業種に分けて合計したクリック率は、クリニック・医療機関1.11%、農業2.18%、士業（税理士・社労士ほか）0.98%、工務店・注文住宅0.12%でした（表示9,266回。表示30回未満の業種は除外）。</p>
 <p>例文を探す人は、検索結果で例文が見えれば用が済みます。やってはいけないことを探す人は、自社が当てはまるかを確かめるために開きます。私たちが自社サイトの数字を見ていて最も意外だったのは、順位より語の性質のほうが差を生む場面の多さでした。</p>
 <h2 id="ctr5">CTRが低い原因を切り分ける5つの手順</h2>
 <p><strong>CTRが低いときは、順位帯・AI Overviewの有無・語の性質・題と説明文・指名検索の混入の順に確かめます。</strong></p>
@@ -427,18 +445,47 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h3 id="1">1. 順位帯を確かめる</h3>
 <p>Search Consoleの検索パフォーマンスで、語ごとの平均掲載順位を見ます。11位より下なら、CTRではなく順位の問題です。順位の上げ方は<a href="/aio/aio-junni-hendou-riyuu/">AIOの順位が変動する理由と分析手順</a>で扱っています。</p>
 <h3 id="2-ai-overview">2. AI Overviewが出る語か見る</h3>
-<p>狙う語を実際に検索し、AI Overviewが出るかを確かめます。出る語は、同じ順位でもクリック率が下がる前提で評価します。</p>
+<p><strong>AI Overviewが出る語は、同じ順位でもクリック率が下がる前提で評価します。</strong>確かめ方は次のとおりです。</p>
+<ol>
+<li>Search Consoleで表示の多い語を上から10個ほど書き出す</li>
+<li>ログインしていないブラウザ（シークレットウィンドウ）で1語ずつ検索する</li>
+<li>検索結果の上にAIによる概要が出たか、日付と一緒に表に「出た・出ない」で残す</li>
+</ol>
+<p>AI Overviewは日によって出たり出なかったりするため、同じ語を月に1回、同じ手順で確かめます。上の支援先の例のように、出始めた月の前後でクリック率を比べると影響が見えます。</p>
 <h3 id="3">3. 答えで済む語か判定する</h3>
 <p>「とは」「例文」「一覧」「診断」が付く語は、検索結果で用が済みやすい語です。当サイトの診断ページは「aio 診断」で平均5.5位に表示されながら、54回の表示でクリックがありませんでした（直近28日）。</p>
 <h3 id="4">4. 題と説明文を見直す</h3>
-<p>題と説明文に、AIの回答では手に入らない情報が書かれているかを見ます。一般論の要約だけなら、AIの回答と区別が付きません。</p>
+<p><strong>題と説明文に、AIの回答では手に入らない情報が1つ以上あるかを見ます。</strong>一般論の要約だけなら、AIの回答と区別が付きません。判定は次の3つで行います。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">見る点</th>
+<th style="text-align: left;">合格</th>
+<th style="text-align: left;">直す</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">題</td>
+<td style="text-align: left;">失敗例・自社の数字・条件（業種や時期）が入っている</td>
+<td style="text-align: left;">「◯◯とは」「◯◯のやり方」だけ</td>
+</tr>
+<tr>
+<td style="text-align: left;">説明文の1文目</td>
+<td style="text-align: left;">狙う語に答えている</td>
+<td style="text-align: left;">前置きから始まる</td>
+</tr>
+<tr>
+<td style="text-align: left;">説明文の2文目</td>
+<td style="text-align: left;">記事を開かないと分からない事実を示す</td>
+<td style="text-align: left;">1文目の言い換え</td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="5">5. 指名検索を分けて数える</h3>
 <p>社名やサービス名での検索は、クリック率が高く出ます。指名検索を混ぜたまま平均すると、他の語の低さが隠れます。<strong>指名と一般の語は必ず分けて集計してください。</strong></p>
 <h2 id="aio4">AIO表示語でクリックを取り戻す4つの打ち手</h2>
 <p><strong>クリックを取り戻すには、AIの回答に載らない情報を題・説明文・冒頭に置き、引用時の社名露出も狙います。</strong></p>
-<p>関連する内容として<a href="/aio/koumuten-aio-taisaku-taisei/">工務店のAIO対策は自社で続けられる？</a>も公開しています。</p>
-<p>近い論点を<a href="/aio/aio-taisaku-dairiten/">AIO対策を代理店に任せる前に</a>で扱っています。</p>
-<p>あわせて<a href="/aio/aio-taisaku-yattewaikenai/">AIO対策でやってはいけない5つのNG行動</a>もご覧ください。</p>
 <h3 id="1-ai">1. 題に「AIの回答に無いもの」を入れる</h3>
 <p>失敗例・違反例・自社の実測値は、AIの要約では一般化されて消えやすい情報です。たとえば「◯◯の書き方」より「◯◯で差し戻された3つの書き方」のほうが、開く理由が明確になります。</p>
 <h3 id="2-12">2. 説明文の1文目で答え、2文目で残りを示す</h3>
@@ -447,6 +494,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>冒頭の断言は引用されるために必要です。そのすぐ下に、条件による分岐や比較表を置きます。<strong>答えを知った読者が「自分の場合は？」と確かめに来る構成</strong>にします。</p>
 <h3 id="4_1">4. 引用されたときに社名が残るよう書く</h3>
 <p>クリックされなくても、AIの回答に社名が出れば指名検索につながります。数字の文に社名と時点を添え、引用されたときに出典として読める形にします。</p>
+<p>関連する内容として<a href="/aio/koumuten-aio-taisaku-taisei/">工務店のAIO対策は自社で続けられる？</a>・<a href="/aio/aio-taisaku-dairiten/">AIO対策を代理店に任せる前に</a>・AIO対策でやってはいけない5つのNG行動も公開しています。</p>
 <h2 id="ctr_1">CTRを追うべき語と追わなくてよい語の分け方</h2>
 <p><strong>答えで済む語はAIの引用、開く理由がある語はクリック率、買い手の語は問い合わせ数を追います。</strong></p>
 <figure><img src="/images/aio-taisaku-ctr/go-no-mokuhyou.png" alt="検索語の種類ごとに追う数字" width="1200" height="700" loading="lazy"><figcaption>検索語の種類ごとに追う数字（当メディア作成）</figcaption></figure>
@@ -484,6 +532,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </table></div>
 <p><strong>今の表示の大半が「答えで済む語」なら、CTRの改善より引用と指名検索を目標にしてください。</strong>クリック率を目標にすると、直しても上がらない数字を追い続けることになります。</p>
 <p>反対に、表示の多い語が4〜10位の「開く理由がある語」なら、題と説明文の見直しが最も効きます。11位より下の語が多いなら、CTR対策は待ち、先に順位を上げます。</p>
+<p>2種類の語が同じくらい混ざっているときは、次の順で手を付けます。</p>
+<ol>
+<li>4〜10位にある「開く理由がある語」の題と説明文を直す（クリック率の帯の差が最も大きい場所だからです）</li>
+<li>1〜3位にある「答えで済む語」の冒頭に、社名と時点つきの数字を置く</li>
+<li>11位より下の語は、記事の書き足しで順位を上げるまで題を触らない</li>
+</ol>
+<p>CTRを追わない語でも、引用の効き目は確かめます。Search Consoleで社名を含む検索語だけに絞り、表示回数とクリック数を月ごとに書き出してください。あわせてGA4の参照元でChatGPTなど生成AIから来た訪問を数えます。</p>
+<p>当社の3サイトでは、2026年8月12日〜11月9日の90日に生成AIから来た訪問が185セッション（ChatGPT158・Claude17・Gemini8・Perplexity1・その他1）でした。</p>
 <h2 id="3_2">クリック率の改善でよくある3つのつまずき</h2>
 <p><strong>よくある失敗は、平均のCTRだけを見ること、引用とクリックを混同すること、少ない表示で判断することの3つです。</strong></p>
 <div class="caution-box"><span class="box-title">失敗1: サイト全体の平均CTRだけを見る</span><br>起きること: 指名検索の高いクリック率が混ざり、問題の語が見えません。原因は語の種類を分けずに平均したことです。避け方は、指名と一般の語、順位帯ごとに分けて集計することです。</div>
@@ -496,8 +552,10 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="_1">クリック率の見直しを任せるか自社で回すか</h2>
 <p><strong>語の分類と題の見直しは自社でもできますが、記事が増えて手が回らないなら外部に任せたほうが速く回ります。</strong></p>
 <p>Search Consoleの操作に慣れた担当者がいれば、上の5つの手順は自社で回せます。記事が少ないうちは、月1回の見直しで足ります。</p>
-<p>記事が増え、語ごとの判定や効果の比較が追いつかない場合は外部の活用が現実的です。2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。</p>
-<p>AIO運用を2026年5月に開始した当社の10件では、10件すべてが3か月以内に主要クエリの平均順位が上がりました（2026年5月〜8月の集計。わずかな上昇も含みます）。自社サイトの現状は、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で確かめられます。</p>
+<p>記事が増え、語ごとの判定や効果の比較が追いつかない場合は外部の活用が現実的です。目安は、確かめる語の数と記録の手間です。当社もAIO対策を始めた最初の3か月は、AIの回答や順位を手作業で記録し、1か月あたり1〜3時間かかりました。有料ツールや自動の仕組みに移ったいちばんのきっかけは調べる語や質問の数が増えたことで、移ったときの数は30〜99語でした（2026年12月時点）。</p>
+<p>2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。</p>
+<p>AIO運用を2026年5月に開始した当社の10件では、10件すべてが3か月以内に主要クエリの平均順位が上がりました（2026年5月〜8月の集計。わずかな上昇も含みます）。</p>
+<p>同じ10件のうち、AIの回答に社名かページが出るようになったのは6件です（2026年12月時点。1社あたり3〜5問の決めた質問を月に1回AIに聞いて確認）。自社サイトの現状は、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で確かめられます。</p>
 <div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_2">よくある質問</h2>

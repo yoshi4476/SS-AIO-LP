@@ -62,7 +62,9 @@ faq:
 
 **内製と外注に優劣は無く、自社の状況によって向き不向きが変わります。**当社が2024年4月から2026年9月までに経理BPOと派遣のどちらにするかで相談を受けた8社でも、5社が経理BPOを、2社が派遣を、1社は社内採用を選び、答えは分かれました。次の章から、軸ごとの違いを具体的な数字とともに見ていきます。
 
-なお、自社が内製・外注のどちらに向いているかを5つの基準でチェックしたい場合は、[経理外注の判断基準5つ](https://corp.7senses.co.jp/blog/keiri-gaichuu-handan-kijun/)もあわせてご覧ください。費用は[経理外注の費用相場｜依頼先4タイプの料金](/blog/keiri-gaichuu-hiyou-souba/)と[フリーランスの経理費用相場](/blog/freelance-keiri-hiyou-souba/)、社内の部署の分け方は[経理部と経理課の違いは？](/blog/keiri-bu-keiri-ka-chigai/)で扱っています。
+なお、自社が内製・外注のどちらに向いているかを5つの基準でチェックしたい場合は、[経理外注の判断基準5つ](https://corp.7senses.co.jp/blog/keiri-gaichuu-handan-kijun/)もあわせてご覧ください。
+
+費用は[経理外注の費用相場｜依頼先4タイプの料金](/blog/keiri-gaichuu-hiyou-souba/)と[フリーランスの経理費用相場](/blog/freelance-keiri-hiyou-souba/)、社内の部署の分け方は[経理部と経理課の違いは？](/blog/keiri-bu-keiri-ka-chigai/)で扱っています。
 
 ## コストを比較：内製は固定費、外注は業務量で変動する
 

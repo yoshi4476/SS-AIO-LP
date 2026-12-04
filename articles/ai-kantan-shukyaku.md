@@ -192,7 +192,9 @@ AIに任せてよいのは下書きと構成案までです。**数字・事例�
 
 **AIかんたん集客を自分でやるか専門家に依頼するかは、毎月の記録と振り返りに割ける時間と、社内にAIツールの知識があるかで判断します。**当社の手作業の記録では、毎月1〜3時間かかりました。この時間が取れるなら自分で始め、取れないなら設計だけでも専門家に相談します。
 
-関連する内容として[税理士事務所の集客とは？](/ai-marketing/zeirishi-shukyaku-channel/)、[AIO診断のやり方｜無料チェック8項目とツールの使い分け](/aio/aio-shindan-yarikata/)も公開しています。AI検索への対応まで含めて外部に頼むかどうかは、[AIO対策とは？AI検索に引用される5つの手順](/aio/aio-taisaku-guide/)の判断表も合わせて見ると決めやすくなります。
+関連する内容として[税理士事務所の集客とは？](/ai-marketing/zeirishi-shukyaku-channel/)、[AIO診断のやり方｜無料チェック8項目とツールの使い分け](/aio/aio-shindan-yarikata/)も公開しています。
+
+AI検索への対応まで含めて外部に頼むかどうかは、[AIO対策とは？AI検索に引用される5つの手順](/aio/aio-taisaku-guide/)の判断表も合わせて見ると決めやすくなります。
 
 <figure><img src="/images/ai-kantan-shukyaku/ng-ok.png" alt="AIかんたん集客のNG・OK: NG例はAI任せの文章をそのまま公開、数字を確認せず放置、一度に全チャネル自動化。OK例はAI下書きに自社事実を追記、月1回は数字を確認、1チャネルずつ広げる" loading="lazy"><figcaption>AIかんたん集客のNG・OK</figcaption></figure>
 

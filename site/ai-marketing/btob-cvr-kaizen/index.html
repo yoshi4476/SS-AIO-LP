@@ -37,7 +37,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mainEntityOfPage": "https://ai.7senses.co.jp/ai-marketing/btob-cvr-kaizen/",
    "image": "https://ai.7senses.co.jp/images/shelf/saas-2.jpg",
    "datePublished": "2026-08-05",
-   "dateModified": "2026-08-05",
+   "dateModified": "2026-12-05",
    "author": {
     "@type": "Person",
     "name": "原口 優",
@@ -220,13 +220,13 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "@type": "HowToStep",
      "position": 1,
      "name": "LPとフォームのCVR・離脱率を計測する",
-     "text": "ページ単位・フォーム項目単位で離脱率を計測し、感覚ではなく数字でボトルネックの場所を特定します。"
+     "text": "GA4で、LPの表示数・フォームの表示数（到達）・送信完了ページの表示数（完了）の3つを同じ期間で並べ、どの段で数が大きく減るかを特定します。"
     },
     {
      "@type": "HowToStep",
      "position": 2,
      "name": "離脱率が最も高い箇所を1つ選んで直す",
-     "text": "全部を一度に変えず、最も離脱率が高い1箇所（多くはフォーム項目）から着手します。訪問数が少ないサイトはAB比較に時間がかかるため、比較期間を長めに確保してください。"
+     "text": "ステップ1で数が最も大きく減っていた段を1つだけ選び、そこから直します。LPからフォームへの到達で減るならLP構成、フォームから完了で減るならフォーム項目です。訪問数が少ないサイトはAB比較に時間がかかるため、比較期間を長めに確保してください。"
     },
     {
      "@type": "HowToStep",
@@ -333,7 +333,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     <h1>BtoB CVR改善とは？平均値と成果が出る5つの施策</h1>
     <div class="article-meta">
       <span>公開: <time datetime="2026-08-05">2026年8月5日</time></span>
-      <span>更新: <time datetime="2026-08-05">2026年8月5日</time></span>
+      <span>更新: <time datetime="2026-12-05">2026年12月5日</time></span>
       <span>執筆: 原口 優</span>
       <span class="share-row">
         <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=BtoB%20CVR%E6%94%B9%E5%96%84%E3%81%A8%E3%81%AF%EF%BC%9F%E5%B9%B3%E5%9D%87%E5%80%A4%E3%81%A8%E6%88%90%E6%9E%9C%E3%81%8C%E5%87%BA%E3%82%8B5%E3%81%A4%E3%81%AE%E6%96%BD%E7%AD%96&url=https%3A%2F%2Fai.7senses.co.jp%2Fai-marketing%2Fbtob-cvr-kaizen%2F" target="_blank" rel="noopener" aria-label="Xでシェア">𝕏 ポスト</a>
@@ -365,7 +365,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
       <p><strong>BtoB CVR改善とは、LPやフォームを訪れた見込み客のうち資料請求や問い合わせに至る割合（CVR）を高めるために、入力項目・構成・証拠情報を見直す一連の施策です。</strong>広告費をかけて訪問数を増やしても、LPやフォームに離脱要因が残っていれば商談数は増えません。「アクセスは伸びているのにリードが増えない」という悩みの多くは、集客ではなく受け皿側の設計に原因があります。本記事では業界平均CVRのデータから、フォーム最適化・LP構成など5つの施策、効果測定の方法までを実務目線で解説します。</p>
 <div class="target-reader">この記事は、BtoB・SaaS/IT企業のマーケティング担当者・経営者で、広告やSEOで集めた訪問数をリードに変えきれていないと感じている方向けです。</div>
 
-<p class="freshness">※ 2026年8月時点の情報です。</p>
+<p class="freshness">※ 2026年12月時点の情報です。</p>
 
 <div class="lead-summary"><p class="lst-title">この記事でわかること</p><ul><li>BtoB LPの平均CVRとページ種別・業種別の違い</li><li>CVRが伸び悩む企業に共通する3つの原因</li><li>フォーム最適化・LP構成など成果が出る5つの施策</li><li>改善の優先順位の付け方と効果測定の方法</li></ul></div>
 
@@ -374,8 +374,9 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/ai-marketing/btob-cvr-kaizen/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
 <div class="definition-box"><span class="term">CVR（コンバージョン率）とは</span>、LPやサイトへの訪問数のうち、資料請求・問い合わせ・トライアル申込などの成果に至った割合を指します。計算式は「CV数÷セッション数×100」で、集客施策とは独立して評価すべき指標です。</div>
 
-<p><mark>集客とCVR改善は別の課題として扱う必要があります</mark>。広告やSEOで訪問数を増やす努力をしても、LPやフォームに離脱要因が残っていれば、増えた訪問数の大半がそのまま流出します。私たちが相談を受けるBtoB企業でも、「広告費を増やしたのに商談数が変わらない」というケースの多くは、集客側ではなく受け皿側に手つかずの改善余地が残っていました。</p>
-<p>当社の判断では、改修の前に実際のフォームを開き、必須項目を1つずつ棚卸しするのが確実です。部署名や電話番号まで必須のまま放置されていると、担当者自身が離脱の原因だと気づきにくいためです。</p>
+<p><mark>集客とCVR改善は別の課題として扱う必要があります</mark>。広告やSEOで訪問数を増やす努力をしても、LPやフォームに離脱要因が残っていれば、増えた訪問数の大半がそのまま流出します。当社は2026年7月〜11月に、BtoB・SaaS・資料請求・展示会・ウェビナーの相談を83件扱いました（受付票で確認）。</p>
+<p>受け皿側は、数字で見る前に「どの経路から問い合わせが来たか」を確かめてください。当社が2026年5月〜11月に扱ったSEO・記事の相談27件で、いちばん多かったつまずきは「受付経路が不明」の9件でした。経路が分からないままでは、どのページのCVRを直すべきかを決められません。</p>
+<p>改修の前には、実際のフォームを開き、必須項目を1つずつ棚卸ししてください。部署名や電話番号まで必須のまま放置されていると、担当者自身が離脱の原因だと気づきにくいためです。</p>
 <h2 id="btob-cvr_1">なぜ今、BtoB CVR改善に取り組む必要があるのか</h2>
 <p>BtoB CVR改善が重要なのは、商談前の比較検討がオンライン上でほぼ完結し、営業が介在する余地が減っているためです。</p>
 <p><a href="https://www.gartner.com/en/sales/insights/b2b-buying-journey" target="_blank" rel="noopener">Gartnerの調査</a>によると、<strong>B2B購買担当者が営業担当者と対面する時間は、購買プロセス全体のわずか17%</strong>にとどまります。複数ベンダーを比較している場合、1社あたりに割ける時間はさらに5〜6%まで縮小し、残りの多くの時間は独自リサーチ（27%）に充てられています。</p>
@@ -422,8 +423,9 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <figure><img src="/images/btob-cvr-kaizen/mistakes.png" alt="BtoB CVRが伸び悩む3つの原因: フォーム項目が多すぎて入力途中で離脱されている、LPが全部署向けの一般論で終わり刺さっていない、比較検討層に必要な事例・数値の証拠が足りない" loading="lazy"><figcaption>BtoB CVRが伸び悩む3つの原因</figcaption></figure>
 
 <p><strong>原因1: フォーム項目が多すぎて入力途中で離脱されている。</strong>部署名・電話番号・予算感まで必須にすると、途中で入力をやめる訪問者が確実に増えます。</p>
-<p><strong>原因2: LPが全部署向けの一般論で終わっている。</strong>誰にでも当てはまる説明は、逆に誰の悩みにも刺さらず「自社向けではない」と判断され離脱されます。</p>
+<p><strong>原因2: LPが全部署向けの一般論で終わっている。</strong>誰にでも当てはまる説明は、逆に誰の悩みにも刺さらず「自社向けではない」と判断され離脱されます。当社がAIOの観点で診断した70〜99サイトでも、8割以上で、ページの冒頭に質問へ答える文（結論や数字）がありませんでした。診断で見つかる問題の中でいちばん多いものです。</p>
 <p><strong>原因3: 比較検討層に必要な事例・数値の証拠が足りない。</strong>比較検討段階の担当者は「本当に効果があるのか」を疑っています。抽象的なメリット訴求だけでは説得材料になりません。</p>
+<p>原因2・3を直すと商談の手前の数字が変わることは、当社の税理士事務所の支援で確かめています（BtoB SaaSではなく、税理士事務所の集計です）。2026年2月〜10月に支援した税理士事務所3件のうち2件で、対応方針と所長の考え方を書き足した後、面談から契約に進んだ件数が相談10件あたり4から6に変わりました。</p>
 <div class="caution-box"><span class="box-title">注意: 訪問数だけを追う改善はNG</span><br>訪問数や表示回数だけを見て満足していると、離脱要因を放置したまま広告費だけが積み上がります。CVRという受け皿側の指標を必ず併せて確認してください。</div>
 
 <h2 id="btob-cvr5">BtoB CVR改善の5つの施策</h2>
@@ -466,7 +468,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p><strong>フォーム最適化とCTA導線改善は、実装コストが低く効果検証も早い</strong>ため、最初に着手する施策として向いています。LP構成の見直しや事例追加は効果が出るまでに時間がかかりますが、一度整えれば継続的にCVRを底上げする資産になります。ホワイトペーパーを使った証拠情報の増やし方は<a href="/ai-marketing/whitepaper-tsukurikata/">ホワイトペーパーの作り方</a>で詳しく解説しています。</p>
+<p><strong>フォーム最適化とCTA導線改善は、実装コストが低く効果検証も早い</strong>ため、最初に着手する施策として向いています。LP構成の見直しや事例追加は効果が出るまでに時間がかかりますが、一度整えれば継続的にCVRを底上げする資産になります。ホワイトペーパーを使った証拠情報の増やし方はホワイトペーパーの作り方で詳しく解説しています。</p>
 <p>CTAの導線改善は見落とされがちですが、ボタン文言を「お問い合わせ」から検討フェーズに合わせた文言に変えるだけで反応が変わることがあります。たとえば比較検討層には「資料を見る」、商談直前層には「無料相談を予約する」のように、同じページ内でも訴求を出し分けると迷いなく次の行動に進んでもらいやすくなります。設置数も1箇所に絞らず、本文の途中と末尾の2箇所以上に置くのが基本です。</p>
 <p>フォームの必須項目は「氏名・会社名・メールアドレス」の3つに絞り、部署名や電話番号は任意項目にするのが基本です。<strong>「なぜこの項目が必要か」を1つずつ説明できない項目は削除候補</strong>と考えてください。</p>
 <p>チャット・即時対応の施策は、フォーム送信前に生まれる「導入実績はあるか」「料金レンジはどのくらいか」といった小さな疑問をその場で解消し、離脱を防ぐ役割を担います。すべての疑問に人が答える必要はなく、よくある質問への定型回答を用意しておくだけでも効果が見込めます。実装のハードルはやや高いものの、フォーム完了率と商談化率の両方を底上げしやすい施策です。</p>
@@ -475,7 +477,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 2. 任意項目にしても質を保てないか（保てるなら任意化）
 3. 入力の手間に対して得られる情報の価値が見合っているか
 </code></pre>
-<p>小さな見直しの積み重ねは、離脱率という数字にそのまま表れます。</p>
+<p>フォーム項目を見直した効果は、フォーム完了率（フォーム完了数÷フォーム到達数）の改修前後で確かめます。</p>
 <h2 id="btob-cvrkpi">BtoB CVR改善の効果を測るKPIの見方</h2>
 <p>CVR改善の効果は、CVR単体ではなくファネル全体の数値で評価してください。</p>
 <div class="table-wrap"><table>
@@ -514,33 +516,72 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>計測には、アクセス解析ツールに加えてヒートマップ・録画型のツールを併用すると、どの段階で離脱しているかを画面上で直接確認できます。数値だけでは分からない「入力欄で手が止まっている」といった挙動が見えると、次の改修の優先順位が立てやすくなります。</p>
 <p>改善後の反響をリード獲得の他施策と組み合わせる方法は<a href="/ai-marketing/btob-lead-kakutoku-hoho/">BtoBリード獲得の方法とは？</a>でも解説しています。</p>
 <h2 id="aibtob-cvr">AI検索時代のBtoB CVR改善で見られるポイント</h2>
-<p>AI検索時代のBtoB CVR改善では、検索結果からの訪問者がすでに比較を終えた状態でLPに来る点が新たな変数になります。</p>
+<p>AI検索経由の訪問者は比較をほぼ終えてLPに来るため、公式サイトの事例ページと、ページ冒頭の数字・事例を先に整えます。</p>
+<p>当社の自社3サイトでは、2026年8月30日〜11月27日に生成AIから来た訪問が214セッションありました。GA4の参照元を生成AIのドメインで分けて数えた値で、内訳はChatGPT 180・Gemini 16・Claude 15・その他2です。</p>
 <p>近い論点を<a href="/aio/saas-hikaku-kiji-taisaku/">SaaS比較記事で不利にならない5つの打ち手</a>で扱っています。</p>
 <p>AI回答経由でLPに来る訪問者は、<mark>一般的な会社説明ではなく「自社の状況に当てはまる根拠」を求めて訪問しています</mark>。この訪問者に一般論のLPを見せると、比較検討がすでに進んでいる分、離脱の判断も速くなります。</p>
 <p>AI検索対策の基礎は<a href="/aio/btob-llmo-taisaku/">BtoB AI検索対策（LLMO）とは？</a>、指名検索からの流入強化は<a href="/aio/saas-shimei-kensaku-fuyashikata/">SaaS指名検索の増やし方｜AI時代に効く5つの施策</a>で詳しく解説しています。</p>
 <p>AI経由の訪問者が増えても、CVR改善の考え方自体は変わりません。フォーム最適化や証拠情報の追加といった従来の施策に加え、<mark>AI経由の訪問者が最初に見る情報に数値ファクトと事例を厚く配置する</mark>ことが、これまで以上に重要になっています。</p>
 <p>当社は2026年10月に、3つのAI（ChatGPT・Gemini・Claude）へIT・SaaSに関する質問を50問聞き、答えの出典959件を種類ごとに数えました（<a href="https://ai.7senses.co.jp/research/saas-ai-sources/">業種調査</a>）。IT企業を探す質問では、出典の19.3%が比較・口コミサイト、36.6%がIT企業の公式サイトでした。</p>
-<p>同じ調べで、IT企業を探す質問で、IT企業の公式サイトを出典にした回答は90.0%、比較・口コミサイトを出典にした回答は60.0%でした。AI経由の訪問者はまず公式サイトに着地しやすいため、公式サイトの事例ページを先に整えるのが当社の判断です。</p>
-<p>同じ調べでは、ほかの論点を聞いた答え5件のうち、『AI検索時代』に触れたものは0件でした。AIの答えだけでAI経由の訪問者向けの設計を決めず、自社の流入経路を計測して確かめてください。</p>
+<p>2026年10月のIT・SaaSの50問の調べで、IT企業を探す質問では、IT企業の公式サイトを出典にした回答は90.0%、比較・口コミサイトを出典にした回答は60.0%でした。AI経由の訪問者はまず公式サイトに着地しやすいため、公式サイトの事例ページを先に整えるのが当社の判断です。</p>
+<p>2026年11月にGeminiへ本記事の論点を聞いた調べでは、ほかの論点を聞いた答え5件のうち、『AI検索時代』に触れたものは0件でした。AIの答えだけでAI経由の訪問者向けの設計を決めず、自社の流入経路を計測して確かめてください。</p>
 <p>流入経路別にファーストビューを出し分けられるサイトなら、AI経由の訪問者には事例ページへ誘導できます。検索広告経由の訪問者には料金・機能ページへ誘導する調整も、CVRを底上げする現実的な打ち手です。</p>
 <h2 id="btob-cvr3_1">BtoB CVR改善を始める3ステップ</h2>
 <p>始め方は、現状計測・1箇所改修・比較検証という3ステップで進めると迷いません。</p>
 <figure><img src="/images/btob-cvr-kaizen/steps.png" alt="BtoB CVR改善を始める3ステップ: LPとフォームのCVR・離脱率を計測する、離脱率が最も高い箇所を1つ選んで直す、改修前後を比較し効果の出た施策を広げる" loading="lazy"><figcaption>BtoB CVR改善を始める3ステップ</figcaption></figure>
 
 <h3 id="1-lpcvr">ステップ1: LPとフォームのCVR・離脱率を計測する</h3>
-<p>ページ単位・フォーム項目単位で離脱率を計測し、感覚ではなく数字でボトルネックの場所を特定します。</p>
+<p>GA4で、LPの表示数・フォームの表示数（到達）・送信完了ページの表示数（完了）の3つを同じ期間で並べ、どの段で数が大きく減るかを特定します。</p>
+<p>今日やることは次の3つです。</p>
+<ol>
+<li>GA4で、直近4週間のLP・フォーム・送信完了ページの表示数を書き出す</li>
+<li>フォームを自分で開き、必須項目の数を数える</li>
+<li>過去の問い合わせについて、どの経路（検索・広告・AI・紹介）から来たかを受付の記録で確かめる</li>
+</ol>
 <h3 id="2-1">ステップ2: 離脱率が最も高い箇所を1つ選んで直す</h3>
-<p>全部を一度に変えず、最も離脱率が高い1箇所（多くはフォーム項目）から着手します。訪問数が少ないサイトはAB比較に時間がかかるため、比較期間を長めに確保してください。</p>
+<p>ステップ1で数が最も大きく減っていた段を1つだけ選び、そこから直します。LPからフォームへの到達で減るならLP構成、フォームから完了で減るならフォーム項目です。訪問数が少ないサイトはAB比較に時間がかかるため、比較期間を長めに確保してください。</p>
 <p>仮に月のフォーム到達が100件でフォーム完了が10件なら、完了率は10%です。この規模では1件の増減で完了率が10%動くため、AB比較は見送り、2〜4週間ほど前後比較で傾向を見てください。到達が十分に多いなら、AB比較に進めます。</p>
-<p>施策は条件で選び分けます。次のとおりです。</p>
-<ul>
-<li>フォームの必須項目が5つを超えているなら、EFOを先に行う</li>
-<li>事例がまだ1本も無いなら、チャットより事例の追加を先に行う</li>
-<li>更新の権限や担当者が確保できないなら、チャットは見送る</li>
-<li>流入がほぼ無いページは、CVR改善より集客を先に進める</li>
-</ul>
+<p>施策は条件で選び分けます。次の表で、自社に当てはまる行から始めてください。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">自社の状態</th>
+<th style="text-align: left;">先にやること</th>
+<th style="text-align: left;">後回しにすること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">フォームの必須項目が5つを超えている</td>
+<td style="text-align: left;">EFO（必須を氏名・会社名・メールに絞る）</td>
+<td style="text-align: left;">LP構成の作り直し</td>
+</tr>
+<tr>
+<td style="text-align: left;">事例がまだ1本も無い</td>
+<td style="text-align: left;">事例を1本作り、LPの冒頭近くに置く</td>
+<td style="text-align: left;">チャットの導入</td>
+</tr>
+<tr>
+<td style="text-align: left;">更新の権限や担当者が確保できない</td>
+<td style="text-align: left;">権限と担当者を決める</td>
+<td style="text-align: left;">チャットの導入・AB比較</td>
+</tr>
+<tr>
+<td style="text-align: left;">問い合わせの経路が分からない</td>
+<td style="text-align: left;">受付の記録に経路の欄を足す</td>
+<td style="text-align: left;">CTA文言の出し分け</td>
+</tr>
+<tr>
+<td style="text-align: left;">流入がほぼ無いページ</td>
+<td style="text-align: left;">集客（SEO・AIO）</td>
+<td style="text-align: left;">CVR改善全般</td>
+</tr>
+</tbody>
+</table></div>
+<p>迷ったら、必須項目が5つを超えているならEFOから始めます。事例が1本も無いなら、事例の追加から始めます。</p>
 <h3 id="3">ステップ3: 改修前後を比較し効果の出た施策を広げる</h3>
 <p><strong>改修前後のCVRを比較し、効果が出た施策を他のLPにも横展開する</strong>ことで、改善のスピードが加速していきます。</p>
+<p>2〜4週間の前後比較で、フォーム完了率や商談化率が改修前を下回ったら、改修を元に戻して次の候補の段に移ってください。数が少なく差が判断できないときは、比較期間を延ばします。</p>
 <div class="cta-box"><p>自社のLPやフォームにどれだけ改善余地があるか、無料で確認しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_1">よくある質問</h2>
@@ -562,7 +603,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
       <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">BtoB・法人向けサービスのサイトは、AIと検索に読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="ind" value="BtoB・IT"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 
-      <section class="related industry-box"><h2>BtoB・法人向けサービスの集客をまとめて見る</h2><ul><li><a href="/aio/btob-aio-taisaku-kaisha/">BtoB向けAIO対策のおすすめ会社は？自社実測は表示2,156回でクリック7回</a><span class="tag">AIO・LLMO</span></li><li><a href="/ai-marketing/btob-lead-kakutoku-hoho/">BtoBリード獲得の方法とは？6つの施策と選び方の基準</a><span class="tag">AI集客</span></li><li><a href="/aio/btob-llmo-taisaku/">BtoBのLLMO対策とは？SEOとの違いと発注候補に残る条件</a><span class="tag">AIO・LLMO</span></li></ul><p><a class="more" href="/industry/btob/">BtoB・法人向けサービスの記事を全部見る（6本）→</a></p></section><section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/keizoku-ritsu-service/">運用サービス別の契約継続率（契約99件の集計）</a>（母数99件・2023-01〜2026-09）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
+      <section class="related industry-box"><h2>BtoB・法人向けサービスの集客をまとめて見る</h2><ul><li><a href="/aio/btob-aio-taisaku-kaisha/">BtoB向けAIO対策のおすすめ会社は？自社実測は表示2,156回でクリック7回</a><span class="tag">AIO・LLMO</span></li><li><a href="/ai-marketing/btob-lead-kakutoku-hoho/">BtoBリード獲得の方法とは？6つの施策と選び方の基準</a><span class="tag">AI集客</span></li><li><a href="/aio/btob-llmo-taisaku/">BtoBのLLMO対策とは？SEOとの違いと発注候補に残る条件</a><span class="tag">AIO・LLMO</span></li></ul><p><a class="more" href="/industry/btob/">BtoB・法人向けサービスの記事を全部見る（5本）→</a></p></section><section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/keizoku-ritsu-service/">運用サービス別の契約継続率（契約99件の集計）</a>（母数99件・2023-01〜2026-09）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
     <li class="cat-ai"><a href="/ai-marketing/ai-kantan-shukyaku/"><span class="thumb"><img src="/images/shelf/automation-1.webp" alt="AIかんたん集客とは？無料で始める5ステップと落とし穴3つのアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-08-11">2026.08.11</time><h3>AIかんたん集客とは？無料で始める5ステップと落とし穴3つ<span class="tag">AI集客</span></h3></a></li>
     <li class="cat-ai"><a href="/ai-marketing/ai-shukyaku-guide/"><span class="thumb"><img src="/images/shelf/map-2.webp" alt="AI集客の完全ガイド｜AIO・LLMO・SEO・MEOの全体像のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-07-27">2026.07.27</time><h3>AI集客の完全ガイド｜AIO・LLMO・SEO・MEOの全体像<span class="tag">AI集客</span></h3></a></li>
     <li class="cat-ai"><a href="/ai-marketing/biyoushitsu-shukyaku-houhou/"><span class="thumb"><img src="/images/shelf/salon-3.webp" alt="美容室の集客方法｜新規とリピートを両立する6つの取り組みのアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-08-13">2026.08.13</time><h3>美容室の集客方法｜新規とリピートを両立する6つの取り組み<span class="tag">AI集客</span></h3></a></li>

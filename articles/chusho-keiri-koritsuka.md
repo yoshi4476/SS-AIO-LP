@@ -109,7 +109,9 @@ faq:
 | システム化 | クラウド会計やRPAで定型業務を自動化する | 定型業務の量が多い企業 |
 | 経理BPO | 記帳から判断業務まで外部に委託する | 担当者の採用・育成が難しい企業 |
 
-手順の見直しに使う型は[経理の業務フローテンプレート4選](/blog/keiri-gyomu-flow-template/)、外に任せられる業務は[経理代行サービスとは？できること6つと料金相場](/blog/keiri-daiko-service/)で扱っています。システム化の比較軸を詳しく知りたい場合は、[経理効率化システムの選び方｜比較軸5つと失敗しない導入手順](https://corp.7senses.co.jp/blog/keiri-koritsuka-system/)にまとめています。
+手順の見直しに使う型は[経理の業務フローテンプレート4選](/blog/keiri-gyomu-flow-template/)、外に任せられる業務は[経理代行サービスとは？できること6つと料金相場](/blog/keiri-daiko-service/)で扱っています。
+
+システム化の比較軸を詳しく知りたい場合は、[経理効率化システムの選び方｜比較軸5つと失敗しない導入手順](https://corp.7senses.co.jp/blog/keiri-koritsuka-system/)にまとめています。
 
 方法別の実例は、[経理効率化の事例4選｜方法別のポイントと進め方【2026年】](https://corp.7senses.co.jp/blog/keiri-koritsuka-jirei/)も参考になります。
 

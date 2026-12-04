@@ -68,7 +68,9 @@ AI検索向けのガイドも同じ立場です。**「理想のページの長�
 
 出典は、Google検索セントラルの<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" target="_blank" rel="noopener">ユーザー第一のコンテンツの作成</a>と、<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">生成AI機能に向けた最適化ガイド</a>です。AIOの全体像は[AIOとは何かを整理した記事](/aio/aio-towa/)で確かめられます。
 
-言葉の意味から押さえるなら[AIOという言葉の意味は？](/aio/aio-kotoba/)、始まった時期は[AIOはいつから？日本は2024年8月・AIモードは2025年9月から](/aio/aio-itsukara/)で扱っています。自社サイトでの実践は[AIO導入事例｜自社サイトで実践した4施策と数値](/aio/aio-donyu-jirei/)、相談の前に整理したいことは[AIO無料相談で聞く5つのこと](/aio/aio-muryou-soudan/)、業種別の例は[歯科医院の症状ページの作り方](/aio/shika-shoujou-page-tsukurikata/)にまとめています。
+言葉の意味から押さえるなら[AIOという言葉の意味は？](/aio/aio-kotoba/)、始まった時期は[AIOはいつから？日本は2024年8月・AIモードは2025年9月から](/aio/aio-itsukara/)で扱っています。
+
+自社サイトでの実践は[AIO導入事例｜自社サイトで実践した4施策と数値](/aio/aio-donyu-jirei/)、相談の前に整理したいことは[AIO無料相談で聞く5つのこと](/aio/aio-muryou-soudan/)、業種別の例は[歯科医院の症状ページの作り方](/aio/shika-shoujou-page-tsukurikata/)にまとめています。
 
 ## 長い記事ほどAIに引用されるとは限らない
 

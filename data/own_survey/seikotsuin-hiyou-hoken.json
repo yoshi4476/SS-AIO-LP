@@ -1,0 +1,139 @@
+{
+ "v": 2,
+ "slug": "seikotsuin-hiyou-hoken",
+ "ok": true,
+ "date": "2026-12-05",
+ "questions": [
+  "整骨院 費用 保険について教えてください",
+  "整骨院 費用 保険について、「整骨院の費用とは？保険適用と自由診療で仕組みが変わる」を教えてください",
+  "整骨院 費用 保険について、「整骨院で保険が使える範囲｜骨折・脱臼・打撲・捻挫の4症状」を教えてください",
+  "整骨院 費用 保険について、「整骨院の自己負担割合｜年齢で変わる1〜3割の基準」を教えてください",
+  "整骨院 費用 保険について、「整骨院の保険施術の費用目安｜初検料と2回目以降の相場」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "整骨院の費用とは？保険適用と自由診療で仕組みが変わる",
+   "words": [
+    "自由診療"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "整骨院で保険が使える範囲｜骨折・脱臼・打撲・捻挫の4症状",
+   "words": [
+    "範囲",
+    "骨折"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "整骨院の自己負担割合｜年齢で変わる1〜3割の基準",
+   "words": [
+    "自己負担割合",
+    "年齢"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "整骨院の保険施術の費用目安｜初検料と2回目以降の相場",
+   "words": [
+    "初検料"
+   ],
+   "hits": 3,
+   "of": 8
+  },
+  {
+   "topic": "整骨院の自由診療の費用相場｜骨盤矯正・産後ケアはいくら",
+   "words": [
+    "自由診療",
+    "骨盤矯正",
+    "産後ケア"
+   ],
+   "hits": 5,
+   "of": 10
+  },
+  {
+   "topic": "整骨院の費用ページに必須の5項目｜検索とAI検索で選ばれる書き方",
+   "words": [
+    "AI検索",
+    "必須"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "整骨院の費用表示でやってはいけないNG表現",
+   "words": [
+    "NG表現"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "整骨院の費用を窓口でどう説明するか｜スタッフ教育の3ポイント",
+   "words": [
+    "スタッフ教育",
+    "窓口"
+   ],
+   "hits": 8,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ahaki-seitai.com": "peer",
+  "better-life-select.com": "peer",
+  "bone-tama.tokyo": "peer",
+  "center-minami.hamano-in.com": "peer",
+  "denkikenpo.or.jp": "public",
+  "ebara-sekkotsuin.jp": "peer",
+  "f-takumi-seikotsuin.com": "peer",
+  "gyms.jp": "portal",
+  "imamura-bs.com": "peer",
+  "kato-ss.jp": "peer",
+  "katorisawara.mm-k.net": "peer",
+  "kenpo.gr.jp": "public",
+  "kensetsukokuho.or.jp": "peer",
+  "kouseikyoku.mhlw.go.jp": "public",
+  "kyoukaikenpo.or.jp": "public",
+  "meckenpo.or.jp": "peer",
+  "meishin-seikotsuin.com": "peer",
+  "mhlw.go.jp": "public",
+  "natural-seikotsuin.jp": "peer",
+  "ofuna-seikotsuin.com": "peer",
+  "pfizer-kenpo.or.jp": "peer",
+  "sagamiono-smile.com": "peer",
+  "sakura-saku.org": "peer",
+  "satou-sekkotsuin.com": "peer",
+  "sckenpo.or.jp": "public",
+  "seikotsuin-kobayashi.com": "peer",
+  "smile-39.com": "peer",
+  "smtg-kenpo.or.jp": "peer",
+  "sugioka777.com": "peer",
+  "tanakasekkotsuin.com": "peer",
+  "tomika-sekkotsu.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 9,
+  "期間（◯か月・◯日など）": 4,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 0,
+  "専門家への相談": 0
+ },
+ "chars": 14380,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『自由診療』に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『初検料』に触れたものは3件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は0件、期間（◯か月・◯日など）は4件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは32件で、公的機関・学会・業界団体が6件、ニュース・メディア・まとめが0件、ポータル・比較サイトが1件でした。"
+ ]
+}

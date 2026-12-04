@@ -65,7 +65,9 @@ faq:
 | 税務相談・申告書の作成 | 別の業務 | 税理士の業務として扱われる範囲がある |
 | 請求書の発行・入金管理 | 契約による | 記帳とは別に範囲を決める |
 
-申告書の作成や税務相談は、税理士の業務にあたる部分があります。範囲の線引きに迷うときは、<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm" target="_blank" rel="noopener">国税庁の記帳・帳簿等の保存の案内</a>と、顧問の税理士で確かめてください。業種ごとの任せ方は[介護事業の記帳代行は何を任せる？](/blog/kaigo-kichodaiko/)、[美容室の記帳代行は何を任せる？](/blog/biyoushitsu-kichodaiko/)、地域で探す例は[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)で扱っています。
+申告書の作成や税務相談は、税理士の業務にあたる部分があります。範囲の線引きに迷うときは、<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm" target="_blank" rel="noopener">国税庁の記帳・帳簿等の保存の案内</a>と、顧問の税理士で確かめてください。
+
+業種ごとの任せ方は[介護事業の記帳代行は何を任せる？](/blog/kaigo-kichodaiko/)、[美容室の記帳代行は何を任せる？](/blog/biyoushitsu-kichodaiko/)、地域で探す例は[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)で扱っています。
 
 ## ココナラの個人出品と法人BPOの5つの違い
 

@@ -1,0 +1,115 @@
+{
+ "v": 2,
+ "slug": "contents-seo-gaichuu",
+ "ok": true,
+ "date": "2026-12-05",
+ "questions": [
+  "コンテンツSEO 外注について教えてください",
+  "コンテンツSEO 外注について、「コンテンツSEOの外注は記事1本の工程ごとに分担を決める」を教えてください",
+  "コンテンツSEO 外注について、「コンテンツSEOの外注で薄い記事が届く2つの原因」を教えてください",
+  "コンテンツSEO 外注について、「コンテンツSEOの発注前に外注先と決める5項目」を教えてください",
+  "コンテンツSEO 外注について、「AIで書いた記事の外注はGoogleの方針のどこに触れるか」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "コンテンツSEOの外注は記事1本の工程ごとに分担を決める",
+   "words": [
+    "分担"
+   ],
+   "hits": 2,
+   "of": 8
+  },
+  {
+   "topic": "コンテンツSEOの外注で薄い記事が届く2つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "コンテンツSEOの発注前に外注先と決める5項目",
+   "words": [
+    "発注前"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "AIで書いた記事の外注はGoogleの方針のどこに触れるか",
+   "words": [
+    "Google",
+    "AI",
+    "方針"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "外注した記事が検索結果に出て読まれるまでの目安",
+   "words": [
+    "検索結果"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "コンテンツSEOを外注する会社・社内で書く会社・見送る会社",
+   "words": [
+    "社内"
+   ],
+   "hits": 6,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "100xmarketing.jp": "peer",
+  "ardem.co.jp": "peer",
+  "ascentweb.co.jp": "peer",
+  "cloudcircus.jp": "peer",
+  "convertaudiototext.com": "peer",
+  "cryptul.co.jp": "peer",
+  "developers.google.com": "peer",
+  "digima.cocoo.co.jp": "peer",
+  "enterprise.goworkship.com": "peer",
+  "extage-marketing.co.jp": "peer",
+  "intercreate-japan.com": "peer",
+  "journal.webmarks.co.jp": "peer",
+  "kenran-seo.com": "peer",
+  "leosophia.co.jp": "peer",
+  "lucy.ne.jp": "peer",
+  "mieru-ca.com": "media",
+  "moltsinc.co.jp": "peer",
+  "nagisacorporation.com": "peer",
+  "pantograph.co.jp": "peer",
+  "plan-b.co.jp": "peer",
+  "protea-inc.co.jp": "peer",
+  "rank-quest.jp": "peer",
+  "rebranding.co.jp": "peer",
+  "seohacks.net": "peer",
+  "shopowner-support.net": "media",
+  "trilia.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "webase.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 3,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 6,
+  "進め方の手順": 0,
+  "専門家への相談": 7
+ },
+ "chars": 15876,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え8件のうち、『発注前』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え8件のうち、『原因』に触れたものは1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは進め方の手順は0件、期間（◯か月・◯日など）は1件、費用の金額（◯円）は3件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは28件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件でした。"
+ ]
+}

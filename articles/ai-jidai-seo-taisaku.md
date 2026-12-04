@@ -30,13 +30,17 @@ faq:
 
 AI時代のSEO対策とは、検索順位とAI引用の両方をゴールに置いた検索最適化です。
 
+関連する内容は[コンテンツSEOの外注で薄い記事が届く原因は？](/seo/contents-seo-gaichuu/)で整理しています。
+
 <div class="definition-box"><span class="term">SEO（Search Engine Optimization）とは</span>、検索エンジンの検索結果で自社ページが上位に表示されるよう最適化することです。AI時代には、この上位表示が「AIの回答に引用されるための前提条件」という新しい役割も持ちます。</div>
 
 上位表示がAI引用の前提になることは、当社の自社3サイトの測定でも出ています。2026年11月1日に検索つきのAIへ狙う語を聞いた回答121件で、出典に当社のページが入った割合は、その語の検索順位が10位以内なら10.7%、11位以下なら3.1%、検索に出ていない語では3.4%でした。
 
 「SEOはオワコン」という言説を耳にしますが、実務の感覚は逆です。Google AI OverviewもChatGPTの検索機能も、回答を作るときに検索上位のページを参照します。つまり検索圏外のサイトは、人間からもAIからも見つからない状態になります。
 
-選ぶときの基準は[SEO対策会社の選び方](/seo/seo-taisaku-kaisha-erabikata/)で、費用の目安は[SEO対策代行の費用は成果報酬で損する？](/seo/seo-taisaku-daikou-hiyou/)で整理しています。AI検索でクリック率がどう変わるかは[AIO対策とCTRの関係](/aio/aio-taisaku-ctr/)、前提となる考え方は[AIO SEO監査とは？](/aio/aio-seo-audit/)で扱っています。
+選ぶときの基準は[SEO対策会社の選び方](/seo/seo-taisaku-kaisha-erabikata/)で、費用の目安は[SEO対策代行の費用は成果報酬で損する？](/seo/seo-taisaku-daikou-hiyou/)で整理しています。
+
+AI検索でクリック率がどう変わるかは[AIO対策とCTRの関係](/aio/aio-taisaku-ctr/)、前提となる考え方は[AIO SEO監査とは？](/aio/aio-seo-audit/)で扱っています。
 
 ## 従来のSEOと何が変わったのか
 
