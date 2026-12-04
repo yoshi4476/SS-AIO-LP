@@ -1,0 +1,26 @@
+{
+ "keyword": "旅行会社 補助金",
+ "sources": [
+  "https://hojokin-navi.co.jp/ryokogyo-hojokin-2026/",
+  "https://alfa-consulting.co.jp/subsidy-digital-ai/",
+  "https://retra.jp/blog/accommodation-subsidy",
+  "https://note.com/selvanakayama/n/n252000f8b4f5",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF769uEf3EWC8a80tRwXl1qHfm9EePPY-DiSgZ-17Xqdyt2lfXrgqeqI2Ctt-VQkGblqQfPkkFKtMRQo-yuIpFxtLzdNKjqhURyOI1FDCnKZNBZQLou6UkkFPyCtekG-Xa5k2hsl2UvRCwhaUJM6IBbhQ==",
+  "https://www.mlit.go.jp/kankocho/kobo_2026_00003.html"
+ ],
+ "missing": [
+  "中小企業省力化投資補助金",
+  "独自手配システム開発",
+  "ホテル管理システム",
+  "商業サービス補助金",
+  "省力化投資補助事業",
+  "自動チェックイン機",
+  "生産性向上推進事業",
+  "集客準備チェック表",
+  "省力化投資補助金",
+  "運営支援システム",
+  "自社専用システム",
+  "インバウンド受入"
+ ],
+ "covered": 0.24
+}
