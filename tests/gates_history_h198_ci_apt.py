@@ -92,3 +92,10 @@ def test_ci_apt_survives_mirror_flake():
     check("ci_apt.sh で入れるワークフロー（数え違いの検知）", uses,
           ["daily-video.yml", "deploy.yml", "focus-mode.yml", "monthly-report.yml", "pipeline-multi.yml",
            "pipeline.yml", "research.yml", "selfheal.yml", "weekly-optimize.yml"])
+
+    # 記事を書く工程は毎回 apt で取りに行き、配布元が16分応答しなかった日（2026-12-04 09:07）に3回とも失敗して止まった。
+    # 配信の工程（deploy.yml）が控えたフォントを戻し、控えが無い・写せないときだけ apt に落ちる
+    pm = (WF / "pipeline-multi.yml").read_text(encoding="utf-8")
+    check("記事を書く工程が、配信の工程の日本語フォントの控えを戻す", "key: ja-fonts-v1-${{ steps.img.outputs.os }}" in pm, True)
+    check("控えを写せないときだけ apt に落ちる",
+          bool(re.search(r"\.fonts-ci/noto /usr/share/fonts/opentype/[^\n]*\n?[^\n]*\|\|\s*bash scripts/ci_apt\.sh fonts-noto-cjk", pm)), True)
