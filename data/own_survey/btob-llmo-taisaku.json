@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "slug": "btob-llmo-taisaku",
+ "ok": true,
+ "date": "2026-12-04",
+ "questions": [
+  "btob llmoについて教えてください",
+  "btob llmoについて、「BtoB AI検索対策（LLMO）とは｜LLMO BtoBで何が変わるか」を教えてください",
+  "btob llmoについて、「データで見るBtoB購買担当者のAI検索活用実態」を教えてください",
+  "btob llmoについて、「BtoB AI検索対策（LLMO）でよくある3つの失敗」を教えてください",
+  "btob llmoについて、「発注候補に残る企業が満たしている5つの条件」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "BtoB AI検索対策（LLMO）とは｜LLMO BtoBで何が変わるか",
+   "words": [
+    "AI検索対策"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "データで見るBtoB購買担当者のAI検索活用実態",
+   "words": [
+    "AI検索活用実態",
+    "データ"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "BtoB AI検索対策（LLMO）でよくある3つの失敗",
+   "words": [
+    "AI検索対策"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "発注候補に残る企業が満たしている5つの条件",
+   "words": [
+    "発注候補",
+    "条件"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "「A社とB社の違い」と聞かれたときに、名前が出るか",
+   "words": [
+    "A社",
+    "B社",
+    "名前"
+   ],
+   "hits": 1,
+   "of": 5
+  },
+  {
+   "topic": "AI検索対策（LLMO）の効果測定とKPIの見方",
+   "words": [
+    "AI検索対策",
+    "効果測定",
+    "KPI"
+   ],
+   "hits": 3,
+   "of": 5
+  },
+  {
+   "topic": "SEOを実施済みの企業がまず埋めるべき差分",
+   "words": [
+    "SEO",
+    "差分"
+   ],
+   "hits": 4,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "brandviz.ai": "peer",
+  "cleverfunnel.com": "peer",
+  "cms.techro.co.jp": "peer",
+  "connectablue.com": "peer",
+  "ferret-one.com": "peer",
+  "growthactivated.com": "peer",
+  "hiroshima.keizai.biz": "peer",
+  "hubspot.com": "peer",
+  "jp.linkshare.com": "peer",
+  "leosophia.co.jp": "peer",
+  "manamina.valuesccg.com": "peer",
+  "media.raxus.inc": "peer",
+  "mieru-ca.com": "media",
+  "note.com": "video",
+  "prtimes.jp": "media",
+  "sedesign.co.jp": "peer",
+  "shakou-inc.co.jp": "peer",
+  "shwat.jp": "peer",
+  "sitest.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 0,
+  "専門家への相談": 1
+ },
+ "chars": 13112,
+ "claims": [
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『A社』に触れたものは1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は0件、進め方の手順は0件、専門家への相談は1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは21件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件、動画・SNS・ブログが2件でした。"
+ ]
+}

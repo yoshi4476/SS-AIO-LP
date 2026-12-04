@@ -232,7 +232,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "@type": "HowToStep",
      "position": 1,
      "name": "robots.txtでAIクローラーの許可状況を確認する",
-     "text": "まず前提条件を満たしているか確認します。ここが塞がっていると、以降の施策がすべて無駄になります。"
+     "text": "GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBotを拒否していないか、robots.txtで確認します。ここが塞がっていると、以降の施策がすべて無駄になります。"
     },
     {
      "@type": "HowToStep",
@@ -244,7 +244,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "@type": "HowToStep",
      "position": 3,
      "name": "比較表とFAQを主要記事に整備する",
-     "text": "発注担当者が比較検討時に読む記事から優先し、単体で意味が通る比較表とFAQを追加していきます。完璧な網羅より、比較検討層が読む記事から順に手を入れる速さが成果につながります。"
+     "text": "発注担当者が比較検討時に読む記事から優先し、単体で意味が通る比較表とFAQを追加していきます。全記事を直し終えるのを待たず、比較検討層が読む記事から順に手を入れるほうが成果につながります。"
     }
    ]
   },
@@ -264,7 +264,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "BtoB企業がLLMO対策を始めるべき目安はありますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "発注先探しにAI検索を使う担当者が増えている今、比較検討層向けの記事がある企業は着手の目安です。"
+      "text": "比較検討層向けの記事があり、検索順位も取れている企業は、LLMO対策に着手する目安になります。"
      }
     },
     {
@@ -305,14 +305,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "無料のAIO診断とサイト技術チェックで準備状況を測り、Search Consoleで実績を確かめます。"
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "BtoB企業がまず無料で試せるAI検索対策ツールはどれですか？",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "AIO診断とサイト技術チェックで準備状況を測り、Search Consoleで実績を確かめます。"
      }
     }
    ]
@@ -408,8 +400,11 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
 <p>一般的な<a href="/aio/llmo-taisaku-hoho/">LLMO対策</a>との違いは「読み手」です。一般のLLMOは幅広い生成AIユーザーを想定しますが、BtoB向けのLLMOは発注先を比較する担当者という限定された読み手に向けて、比較表や導入実績など<strong>意思決定に直結する情報</strong>を優先して整備します。</p>
 <h2 id="btobai">データで見るBtoB購買担当者のAI検索活用実態</h2>
-<p>BtoB購買担当者は既に生成AI検索を発注先探しの手段として日常的に使い始めています。</p>
-<p>当社は自社サイトで同じ実装を行い、日次で計測しています。実装しても<strong>すぐに引用が始まるわけではなく、まず検索表示が増え、そこから順位が上がって初めて引用の候補に入ります</strong>。順序を飛ばせません。</p>
+<p>BtoB発注担当者の75.0%が生成AI検索の利用経験を持ち、21.9%は日常的に使っています（下記Piftee調査、n=196）。</p>
+<p>当社は自社サイトで構造化データ・llms.txt・主要AIクローラー20種の許可を実装し、引用状況を日次で計測しています。自社3サイトのGA4で参照元を生成AIのドメインで分けて数えると、2026年8月12日〜11月9日の90日は185セッションでした。同じ方法で数えた2026年6月23日〜9月20日の90日は42セッションです。</p>
+<p>2026年8月に生成AIの回答で自社サイトが表示された回数は133回で、そのうちbtob llmoの記事は6回でした。</p>
+<p>実装しても<strong>引用はすぐ始まらず、検索表示、順位、引用の順に進みます</strong>。2026年11月1日に計測した121件のAIの回答では、出典に当社のドメインが入った割合は、検索10位以内の語で10.7%、11位以下で3.1%、検索に出ていない語で3.4%でした。</p>
+<p>記事の公開から検索結果に出るまでの日数も差が出ます。2026年6月23日〜9月20日の自社3サイト372本のうち、28〜41日の記事は79本中76本（96.2%）、0〜13日の記事は95本中56本が検索結果に出ました。当社の判断では、公開から28日たつまでは引用の有無より、検索表示が出ているかを先に見ます。</p>
 <p><a href="https://piftee.co.jp/blog/research-2" target="_blank" rel="noopener">株式会社Pifteeが2026年5月22日〜6月5日に実施した「BtoB発注先選定におけるAI検索活用の実態調査2026」</a>（BtoB発注担当者196名対象）によると、<strong>生成AI検索の利用経験がある発注担当者は75.0%</strong>にのぼり、うち<strong>21.9%が「日常的に使っている」</strong>と回答しています。発注先探しの最初の一手としては、Google等の従来検索が48.0%で依然トップですが、生成AI検索も9.7%で第4位につけており、比較サイト（3.6%）やSNS（3.6%）を上回りました。</p>
 <p><a href="https://www.hubspot.jp/company-news/state-of-buyer-2026" target="_blank" rel="noopener">HubSpot Japanが2026年6月11日〜16日に実施した「日本のBtoB購買に関する意識・実態調査2026」</a>（有効回答1,573名）では、<strong>ChatGPTの利用率が58.0%</strong>、Gemini51.2%、Microsoft Copilot40.1%という結果でした。生成AI・AI検索の利用者（n=1,155）に活用目的を聞いた設問では、<strong>「候補となる商品・サービスの洗い出し」が50.3%</strong>、「各社の特徴・違いの整理」が47.1%、「比較表の作成」が39.2%という順で、いずれも比較検討フェーズの作業とAIの活用が直結していました。</p>
 <div class="table-wrap"><table>
@@ -445,14 +440,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </table></div>
 <p>同調査ではさらに、「生成AIサービスやAI検索を使うこと」がこの2〜3年で増えた情報収集行動として<strong>33.5%で最多</strong>となりました。「生成AI・AI検索が購買判断に与える影響が増えた」と答えた担当者も<strong>41.6%</strong>にのぼります。</p>
 <p>一方で、生成AIがまとめた情報の信頼度は10項目中最下位の37.8%にとどまっています。<mark>担当者はAIの回答を鵜呑みにせず、出典や実績の裏付けまで確認したうえで比較検討を進めている</mark>ことがうかがえます。実際に比較・検討した企業が2社以上だったケースは80.3%、検討開始から契約までに1ヶ月以上かかったケースは50.9%です。</p>
-<p><strong>私たちが支援先のBtoB企業と話す中でも、「問い合わせの前にAIで社名を検索されていた形跡がある」という声を最近になって聞くようになりました。</strong>AIの回答は検索結果と違い一覧性がないため、そこに載るかどうかがそのまま比較候補入りの可否に直結します。</p>
+<p>AIの回答は検索結果と違い一覧性がないため、そこに載るかどうかがそのまま比較候補入りの可否に直結します。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">BtoB・法人向けサービスのサイトは、AIと検索に読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="ind" value="BtoB・IT"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="btob-aillmo3">BtoB AI検索対策（LLMO）でよくある3つの失敗</h2>
 <p>BtoB企業がAI検索対策でつまずく典型パターンは、構造未整備・検索経路の見誤り・計測不在の3つです。</p>
 <figure><img src="/images/btob-llmo-taisaku/mistakes.png" alt="BtoB AI検索対策（LLMO）でよくある3つの失敗: 自社サイトが従来SEOのままでAI検索向けの構造がない、発注先探しの主導線をGoogle検索だけで捉えている、AI回答内の言及を計測せず対策の効果を追えていない" loading="lazy"><figcaption>BtoB AI検索対策（LLMO）でよくある3つの失敗</figcaption></figure>
 
 <p><strong>失敗1: 自社サイトが従来SEOのままでAI検索向けの構造がない。</strong>キーワードを詰め込んだ長文はあっても、AIが1文で抜き出せる結論や比較表がなく、引用元として選ばれません。</p>
-<p><strong>失敗2: 発注先探しの主導線をGoogle検索だけで捉えている。</strong>前章のデータの通り、生成AI検索は既に比較サイトやSNSを上回る経路になっており、Google検索だけを見ていると変化に気づけません。</p>
+<p><strong>失敗2: 発注先探しの主導線をGoogle検索だけで捉えている。</strong>Piftee調査では、生成AI検索は既に比較サイトやSNSを上回る経路になっており、Google検索だけを見ていると変化に気づけません。</p>
 <p><strong>失敗3: AI回答内の言及を計測せず対策の効果を追えていない。</strong>施策を打っても効果を確認する仕組みがなければ、続けるべきか止めるべきかの判断ができません。</p>
 <div class="caution-box"><span class="box-title">注意: robots.txtでAIボットを拒否したままにするのはNG</span><br>GPTBot・OAI-SearchBot・PerplexityBot等を意図せずブロックしていると、どれだけ本文を整えてもAIに読まれず対策が無効化されます。公開前に必ず確認してください。</div>
 
@@ -467,6 +462,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>自社と競合の違いを、前置きなしでも意味が通る比較表にまとめます。文章の一部を切り出すよりも、AIが表ごと引用しやすくなります。</p>
 <h3 id="3-faq">施策3: 発注担当者の疑問に答えるFAQを整備する</h3>
 <p>「導入期間はどれくらいか」「最低契約期間はあるか」など、比較検討段階で聞かれる質問に40〜60字で回答を用意します。</p>
+<p>量だけ増やすのは逆効果です。2026年2月、当社はコーポレートのサイトに内容の薄い「よくある質問と回答」を約30問載せました。2026年1月に月120回だった検索の表示は、載せた後の2026年3月も月120回で横ばいで、AI検索での紹介・表示にも効果はありませんでした。</p>
 <h3 id="4-robotstxt">施策4: クロール許可をrobots.txtで確認する</h3>
 <p>GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBotなど主要なAIクローラーを拒否していないか確認します。ここが塞がっていると他の施策が機能しません。自社のrobots.txtに以下の記述があるかをまず確認してください。</p>
 <pre><code>User-agent: GPTBot
@@ -548,15 +544,51 @@ Allow: /
 </tbody>
 </table></div>
 <p>外部に頼む場合、<span class="txt-red">「AIに載せます」とだけ書かれた提案は避けてください</span>。AIの回答は保証できません。見るべきは、一次情報をどう引き出すかの手順が示されているかどうかです。</p>
-<p>私たちが見てきた範囲では、<strong>BtoB企業がつまずくのは施策ではなく素材の不足</strong>でした。事例の掲載許諾が取れない、数値の出典が社内で確認できない。ここが解ければ、あとは形式の問題です。</p>
+<p><strong>BtoB企業がつまずくのは施策ではなく素材の不足</strong>です。当社が2020年から2026年10月までに支援したSEO対策の運用37件のうち5件、2026年2月から10月までのAIO対策の運用22件のうち2件は、順位や問い合わせが伸びずに終わりました。主な理由は、更新の権限が無かったが3件、記事の材料が出なかったが3件、予算が1件です。事例の掲載許諾が取れない、数値の出典が社内で確認できない場合も同じで、ここが解ければ、あとは形式の問題です。</p>
+<p>費用は、相場の見立て（2026年10月時点）では次のとおりです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">進め方</th>
+<th style="text-align: left;">月額の相場</th>
+<th style="text-align: left;">備考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">記事作成ツール</td>
+<td style="text-align: left;">月4〜5万円前後</td>
+<td style="text-align: left;">全体のキーワード設計が無いことがあり、記事の質は低〜中</td>
+</tr>
+<tr>
+<td style="text-align: left;">内製＋有料ツール</td>
+<td style="text-align: left;">月数万〜数十万円</td>
+<td style="text-align: left;">社内の工数が別にかかる</td>
+</tr>
+<tr>
+<td style="text-align: left;">外部委託（部分支援）</td>
+<td style="text-align: left;">月数十万円〜</td>
+<td style="text-align: left;">改修や比較表など一部を任せる</td>
+</tr>
+<tr>
+<td style="text-align: left;">外部委託（一括）</td>
+<td style="text-align: left;">月20万円以上</td>
+<td style="text-align: left;">キーワード設計から運用まで任せる</td>
+</tr>
+</tbody>
+</table></div>
+<p>仮に比較表づくりに1記事あたり3時間かかり、主要記事が10本なら、社内の工数は30時間です。専任がいて月に30時間を回せるなら自社で、回せないなら部分支援を選ぶのが当社の判断です。判断の目安は、上の表の4つの状況のうち2つ以上に当てはまる側を先に選ぶことです。たとえば「記事がゼロ」と「専任がいない」が重なるなら、外注を先にします。</p>
+<p>一方、次の場合はLLMO対策を後回しにしてかまいません。BtoB SEOが未整備で検索順位が取れていない、または比較検討層向けの記事が1本も無い場合は、先にSEOで記事を作ります。当社の判断では、検索に表示されない記事はAIの出典にも入りにくいからです。AIO運用を2026年5月に始めた10件では、主要クエリの平均順位が6件で1か月以内、10件すべてで3か月以内に上がりました。</p>
 <p>ツールについてもよく聞かれます。<a href="/aio/aio-taisaku-muryou-tool/">AIO対策の無料ツール</a>で挙げたものは、引用されているかの確認には使えます。ただし<strong>書く内容そのものを決めてはくれません。</strong></p>
 <h3 id="llmo">LLMO対策会社を選ぶときに見るところ</h3>
 <p>LLMO対策会社は、一次情報をどう引き出すかの手順を提案書に書けているかで見分けられます。</p>
 <p>提案書にAIの回答例が並んでいても、それは実績ではありません。AIの回答は同じ質問でも変わるためです。<strong>代わりに確かめるのは、自社の誰に何を聞き取るのかが工程として決まっているか</strong>です。聞き取りの設計が無い会社は、既存記事の言い換えで終わります。</p>
 <p>もう一点、掲載許諾の取り方まで引き受けるかどうかも分かれ目になります。BtoBで事例が出ない理由の大半は、書く力ではなく先方の承認が取れないことです。ここを発注側に丸投げする会社に頼むと、素材が集まらないまま月額だけが続きます。契約前に、許諾の文面を用意してもらえるかを聞いておくと判断しやすくなります。</p>
 <h2 id="ab">「A社とB社の違い」と聞かれたときに、名前が出るか</h2>
+<p>BtoBの発注先探しでは、AIへの比較の質問に自社の名前が出るかが候補入りの分かれ目です。</p>
+<p>当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『A社』に触れたものは1件でした。AIの答えだけでは比較の観点が足りないため、観点は自社で先に書いておく必要があります。</p>
 <p><strong>BtoBのAI検索で最も多いのが、比較の質問です。</strong>「A社とB社はどう違うか」「〇〇に強いツールは」といった聞かれ方をします。</p>
-<p>このとき名前が出るかどうかは、自社サイトの中身だけでは決まりません。<strong>AIは比較記事・レビューサイト・導入事例など、外部の情報も見て答えます。</strong></p>
+<p>比較の質問で自社の名前が答えに出るかどうかは、自社サイトの中身だけでは決まりません。<strong>AIは比較記事・レビューサイト・導入事例など、外部の情報も見て答えます。</strong></p>
 <p>打ち手は3つです。</p>
 <ul>
 <li><strong>比較の観点を自社で先に言語化する</strong>（「当社は◯◯の場合に向き、△△なら他社が適する」まで書く）</li>
@@ -597,19 +629,19 @@ Allow: /
 <h2 id="seo">SEOを実施済みの企業がまず埋めるべき差分</h2>
 <p>着手の順番は、robots.txt確認・既存記事への数値ファクト追加・比較表とFAQの整備という3ステップが現実的です。</p>
 <h3 id="1-robotstxtai">ステップ1: robots.txtでAIクローラーの許可状況を確認する</h3>
-<p>まず前提条件を満たしているか確認します。ここが塞がっていると、以降の施策がすべて無駄になります。</p>
+<p>GPTBot・OAI-SearchBot・ClaudeBot・PerplexityBotを拒否していないか、robots.txtで確認します。ここが塞がっていると、以降の施策がすべて無駄になります。</p>
+<p>当社がAIO SEO auditをした20社のサイトのうち、AIクローラーの遮断が見つかったのは4社でした（2025年4月〜2026年9月）。拒否が見つかったら、サイトの管理者か制作会社に上の4行の追記を依頼し、反映後に再確認します。問題がなければステップ2へ進みます。</p>
 <h3 id="2_1">ステップ2: 既存の比較・導入事例記事に数値ファクトを追加する</h3>
 <p>ゼロから記事を作るより、既にある比較コンテンツや導入事例に出典付きの数値を足すほうが早く着手できます。</p>
 <h3 id="3-faq_1">ステップ3: 比較表とFAQを主要記事に整備する</h3>
-<p>発注担当者が比較検討時に読む記事から優先し、単体で意味が通る比較表とFAQを追加していきます。<strong>完璧な網羅より、比較検討層が読む記事から順に手を入れる速さが成果につながります。</strong></p>
+<p>発注担当者が比較検討時に読む記事から優先し、単体で意味が通る比較表とFAQを追加していきます。<strong>全記事を直し終えるのを待たず、比較検討層が読む記事から順に手を入れるほうが成果につながります。</strong></p>
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_1">よくある質問</h2>
 <div class="faq">
-<details><summary>BtoB企業がまず無料で試せるAI検索対策ツールはどれですか？</summary><p class="faq-a">AIO診断とサイト技術チェックで準備状況を測り、Search Consoleで実績を確かめます。</p></details>
 <details><summary>BtoB企業向けのAI検索対策ツールはありますか？</summary><p class="faq-a">無料のAIO診断とサイト技術チェックで準備状況を測り、Search Consoleで実績を確かめます。</p></details>
 <details><summary>BtoB AI検索対策（LLMO）とSEO対策は何が違いますか？</summary><p class="faq-a">SEOは検索順位の獲得、LLMOはAIの回答内での言及獲得が目的です。SEOの土台がLLMOの前提になります。</p></details>
-<details><summary>BtoB企業がLLMO対策を始めるべき目安はありますか？</summary><p class="faq-a">発注先探しにAI検索を使う担当者が増えている今、比較検討層向けの記事がある企業は着手の目安です。</p></details>
+<details><summary>BtoB企業がLLMO対策を始めるべき目安はありますか？</summary><p class="faq-a">比較検討層向けの記事があり、検索順位も取れている企業は、LLMO対策に着手する目安になります。</p></details>
 <details><summary>LLMO対策の効果はどう確認すればよいですか？</summary><p class="faq-a">GA4でchatgpt.comやperplexity.aiなどAI経由のセッション数を月次で確認するのが基本です。</p></details>
 <details><summary>robots.txtの設定だけ見直せばAI検索に対応できますか？</summary><p class="faq-a">前提条件にはなりますが十分ではありません。比較表・FAQ・数値ファクトの整備も必要です。</p></details>
 <details><summary>中小のBtoB企業でもAI検索対策（LLMO）は効果がありますか？</summary><p class="faq-a">あります。AIは企業規模より情報の具体性を重視するため、実績を数値で示せれば十分に対抗できます。</p></details>
@@ -619,7 +651,7 @@ Allow: /
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="btob-aillmo">まとめ: BtoB AI検索対策（LLMO）は「比較検討層への抽出しやすさ」が核心</h2>
-<p>BtoB AI検索対策（LLMO）は、発注先探しで生成AI検索を使う担当者に向けた施策です。比較表・FAQ・出典付き数値ファクトという抽出しやすい形で情報を整え、SEOで積み上げた上位表示の上に構築します。まずはステップ1のrobots.txt確認を今日中に済ませてください。</p>
+<p>BtoB AI検索対策（LLMO）は、発注先探しで生成AI検索を使う担当者に向けた施策です。比較表・FAQ・出典付き数値ファクトという抽出しやすい形で情報を整え、SEOで積み上げた上位表示の上に構築します。まずは今日中にrobots.txtを確認し、翌週に比較表とFAQを主要記事1本へ入れ、公開から28日後に検索表示を見てください。</p>
 <aside class="scan-box research-box" aria-label="この業種の調査"><p class="sb-kicker">調査レポート・2026年10月</p><p class="sb-head">料金・選び方・比較・導入の悩みの質問では、回答の25.0%がIT企業の公式サイトを出典にしていました</p><p class="sb-sub">IT・SaaSに関する50問を ChatGPT・Gemini・Claude に聞き、AIが何を出典に答えているかを数えた調査です。</p><p><a class="btn btn-primary" href="/research/saas-ai-sources/" data-cta="article_research_saas">調査の結果を見る</a> <a class="btn btn-ghost" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>
 
       <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">BtoB・法人向けサービスのサイトは、AIと検索に読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="ind" value="BtoB・IT"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
