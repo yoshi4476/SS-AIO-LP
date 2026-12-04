@@ -820,6 +820,14 @@ def test_block_breaks_render_correctly():
     for para in after.split(nl + nl):
         check("分けた各段落で ** が閉じている", para.count("**") % 2, 0)
 
+    # 5. 括弧の内側でも切らない。「（2026年12月時点。出典: 当社調べ）」の「。」で切ると、
+    #    閉じ括弧が次の段落の頭に残る（2026-12 にお客様の記事で実測）
+    body = nl.join(["---", "title: x", "---",
+                    "あ" * 100 + "でした（同じく2026年12月時点。出典: 当社調べ）。" + "い" * 100 + "です。"])
+    after, _ = sp.process(body)
+    for para in after.split(nl + nl)[1:]:
+        check("分けた各段落で（ ）が閉じている", para.count("（") - para.count("）"), 0)
+
     wf = (ROOT / ".github" / "workflows" / "weekly-optimize.yml").read_text(encoding="utf-8")
     check("毎週走る", "fix_block_breaks.py --write" in wf, True)
 

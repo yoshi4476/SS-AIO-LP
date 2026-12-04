@@ -47,8 +47,11 @@ def split_one(p):
         return None
     # 装飾の内側では切らない。「**失敗1: 〜。」で切ると、閉じる ** が次の段落へ
     # 残り、記事に ** がそのまま表示される（実測32箇所）
+    # 括弧の内側でも切らない。「（2026年12月時点。出典: 当社調べ）」の「。」で切ると、
+    # 閉じ括弧が次の段落の頭に残る
     ends = [e for e in ends if p[:e].count("**") % 2 == 0
-            and p[:e].count("==") % 2 == 0 and p[:e].count("`") % 2 == 0]
+            and p[:e].count("==") % 2 == 0 and p[:e].count("`") % 2 == 0
+            and all(p[:e].count(o) == p[:e].count(c) for o, c in ("（）", "()", "「」", "『』"))]
     if not ends:
         return None
     mid = len(p) / 2
