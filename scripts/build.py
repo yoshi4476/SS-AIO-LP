@@ -235,7 +235,7 @@ CATEGORIES = {
     "ai-marketing": ("AI集客・活用全般", "cat-ai"),
 }
 
-# privacy/tokushoho は noindex のため sitemap から除外（noindex×sitemap掲載の矛盾を防ぐ）
+# privacy/tokushoho は sitemap に載せない（検索で探されるページではない。2026-12-04 に noindex は外した）
 # glossary/ は build_sitemap の生成ページのループが出す（ここにも書くと2回載る）
 STATIC_PAGES = ["", "aio/", "seo/", "meo/", "ai-marketing/", "about/", "contact/", "download/", "lp/", "blog/", "tools/", "faq/", "tools/url-check/", "tools/ai-check/", "tools/aio-check/", "tools/kuchikomi-henshin/", "tools/meo-check/", "author/haraguchi/", "start/", "editorial-policy/", "lab/", "data/", "research/"]
 

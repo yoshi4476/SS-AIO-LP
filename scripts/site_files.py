@@ -269,7 +269,9 @@ def add_redirect(cfg, dest, src, dst, note, write=True):
             return None
         text = (cur.rstrip("\n") + "\n" if cur else "") + f"# {note}（{MARK}）\n{line}\n"
     elif host == "meta":
-        # 転送の仕組みを持たないホスト（GitHub Pages 等）: 旧URLに、新しいURLを指す正規URL＋即時の移動だけのページを置く
+        # 転送の仕組みを持たないホスト（GitHub Pages 等）: 旧URLに、新しいURLを指す正規URL＋即時の移動だけのページを置く。
+        # noindex は付けない。付けると Search Console が旧URLを「noindex で除外」と数え、即時の移動（転送）として扱わない
+        # （2026-12-04 運用者の決定: どのサイトにも noindex のページを置かない）
         import publish
         if cfg.get("type") != "external-html":
             print(f"要対応: {cfg.get('name', cfg['id'])} は転送を書けません（redirect_host=meta は external-html だけ）: {src} → {dst}")
@@ -279,7 +281,7 @@ def add_redirect(cfg, dest, src, dst, note, write=True):
         to = f"https://{cfg['domain']}{dst}"
         text = ('<!doctype html><html lang="ja"><head><meta charset="utf-8">'
                 f'<title>移動しました</title><link rel="canonical" href="{to}">'
-                f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={to}">'
+                f'<meta http-equiv="refresh" content="0; url={to}">'
                 f'</head><body><p><a href="{to}">{to}</a> へ移動しました。</p></body></html>\n')
         if f.is_file() and f.read_text(encoding="utf-8") == text:
             return None

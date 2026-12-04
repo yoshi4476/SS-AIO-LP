@@ -138,8 +138,10 @@ def test_merge_redirect_is_written_for_the_host():
     check("見分けがつかなければ従来どおり _redirects（Cloudflare Pages）", "/blog/old/ /blog/new/ 301" in (d / "_redirects").read_text(encoding="utf-8"), True)
     d, _ = run(lambda d: None, dict(CFG, redirect_host="meta"))
     stub = (d / "blog" / "old" / "index.html").read_text(encoding="utf-8")
-    check("転送の仕組みの無いホスト（redirect_host=meta）: 旧URLに正規URLと即時の移動だけのページ",
-          ['rel="canonical" href="https://h34.example/blog/new/"' in stub, 'content="noindex"' in stub], [True, True])
+    # noindex は付けない（付けると Search Console が旧URLを「noindex で除外」と数える。2026-12-04 運用者の決定）
+    check("転送の仕組みの無いホスト（redirect_host=meta）: 旧URLに正規URLと即時の移動だけのページ（noindex なし）",
+          ['rel="canonical" href="https://h34.example/blog/new/"' in stub, 'http-equiv="refresh"' in stub, "noindex" in stub],
+          [True, True, False])
     d, t = run(lambda d: None, dict(CFG, type="ftp"))
     check("FTP の社は retract.apply では転送を書かない（deliver_files.retract が .htaccess に書く）",
           [(d / "_redirects").exists(), any("_redirects" in x for x in t)], [False, False])

@@ -170,8 +170,9 @@ def test_built_site_pages_and_sitemap():
     check("AI集客ラボ: robots の meta が2つあるページは無い", dup, [])
     check("AI集客ラボ: noindex 以外の全ページに max-image-preview:large", missing[:5], [])
     check("AI集客ラボ: noindex のページに見え方の指定を混ぜていない", lost, [])
+    # 2026-12-04 運用者の決定: どのサイトにも noindex のページを置かない（法務・お礼のページも外した）
     for p in ("privacy/index.html", "tokushoho/index.html", "thanks/index.html"):
         f = site / p
         if f.is_file():
-            check(f"AI集客ラボ: {p} の noindex が残っている",
-                  any("noindex" in v for v in _robots(f.read_text(encoding="utf-8"))), True)
+            check(f"AI集客ラボ: {p} に noindex が無い",
+                  any("noindex" in v for v in _robots(f.read_text(encoding="utf-8"))), False)
