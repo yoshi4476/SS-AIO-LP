@@ -211,7 +211,9 @@ AIが予約方法を案内するときの材料は、ホームページに書か
 
 そのため、AIの答えをそのまま自院の予約手段や受付時間の記載に使うのは避けます。最終の記載は自院のホームページで確かめてください。
 
-予約導線の考え方は、[クリニックのホームページに必須の項目](/seo/clinic-hp-hissu-koumoku/)や[クリニックのMEO対策](/meo/clinic-meo-taisaku/)、[税理士のホームページ集客](/seo/zeirishi-homepage-shukyaku/)で解説してきた内容と土台が同じです。士業事務所は表現の制限もあるため、[士業のSEO](/seo/shigyou-seo-taisaku/)と[税理士の集客ができない原因](/ai-marketing/zeirishi-shukyaku-dekinai/)もあわせてご確認ください。
+予約導線の考え方は、[クリニックのホームページに必須の項目](/seo/clinic-hp-hissu-koumoku/)や[クリニックのMEO対策](/meo/clinic-meo-taisaku/)、[税理士のホームページ集客](/seo/zeirishi-homepage-shukyaku/)で解説してきた内容と土台が同じです。
+
+士業事務所は表現の制限もあるため、[士業のSEO](/seo/shigyou-seo-taisaku/)と[税理士の集客ができない原因](/ai-marketing/zeirishi-shukyaku-dekinai/)もあわせてご確認ください。
 
 予約導線の整備は、離脱防止とAI検索での案内精度を同時に高める、地味に見えて確実な施策です。集患・集客の全体像は[AI集客の完全ガイド](/ai-marketing/ai-shukyaku-guide/)でも詳しく解説しています。
 
