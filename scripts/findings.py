@@ -174,6 +174,9 @@ CHECKS = [
     # optimize が「ブラウザでの表示確認の準備」で入れる（2026-10-20 運用者の指示「ブラウザでの表示確認の拡張」）
     ("ブラウザでの表示（自社3サイトの本番・スマホ幅とPC幅）", "browser_check.py",
      re.compile(r"^要対応:")),
+    # どのサイトにも noindex のページを置かない（2026-12-04 運用者の決定）。sitemap に載らないページ・200 を返す /404 も本番で見る
+    ("本番の noindex と 200 を返す 404（全社）", "noindex_live.py",
+     re.compile(r"^要対応:")),
     # 先方の作り次第の項目（まとめのページ・head の構造化データ/hreflang/robots/OGP・sitemap・llms.txt・robots.txt・計測・
     # IndexNow/Bing のファイル・動画の CSP・統合の301）が本番で動いているか。先方に頼む1文まで出す
     ("最初の接続の点検（先方の作り次第の項目）", "onboard_check.py --all",
@@ -264,7 +267,9 @@ CHECKS = [
 PARALLEL = {"pace.py", "seo_audit.py --live --all --external", "scaled_guard.py", "cross_links.py", "hub_client.py overlaps",
             "log_leak_check.py --max-runs 1500", "log_leak_check.py --tracked",
             # 本番を約20ページ開くので2〜3分かかる。書くのは --screens を付けたときの写真だけ（週次では付けない）
-            "browser_check.py"}
+            "browser_check.py",
+            # 全社の本番を数百ページずつ開くので2〜3分かかる。読むだけ
+            "noindex_live.py"}
 
 # 「問題あり」を表す印。検査ごとに語尾が違うため、値の側で見る
 BAD = re.compile(r"(?:[A-Z_]+_OK=no|LIVE_CHECK=ng|KW_GATE=block|RAKKO_MONTH=over)")
