@@ -9493,6 +9493,54 @@
       "as_of": "2026-12",
       "period": "〜2026-12",
       "verifiable": true
+    },
+    {
+      "id": "ailab-muryou-maitsuki",
+      "sites": [
+        "ai-lab"
+      ],
+      "topic": [
+        "AIO対策",
+        "ツール",
+        "計測"
+      ],
+      "claim": "自社3メディアでは、Search Console・GA4のAI参照元・AIへの直接の質問・構造化データとrobots.txtの確認の無料ツールを毎月使っています（2026年12月時点）",
+      "source": "運用者の回答（件数の確認・2026-12-04）",
+      "as_of": "2026-12",
+      "period": "〜2026-12",
+      "verifiable": true
+    },
+    {
+      "id": "ailab-muryou-yakudatta",
+      "sites": [
+        "ai-lab"
+      ],
+      "topic": [
+        "AIO対策",
+        "ツール",
+        "AI引用"
+      ],
+      "claim": "無料ツールの中で、使っていちばん次にやることが変わったのはAIへの直接の質問です（2026年12月時点）",
+      "source": "運用者の回答（件数の確認・2026-12-04）",
+      "as_of": "2026-12",
+      "period": "〜2026-12",
+      "verifiable": true
+    },
+    {
+      "id": "ailab-muryou-saisho",
+      "sites": [
+        "ai-lab"
+      ],
+      "topic": [
+        "AIO対策",
+        "ツール",
+        "中小企業"
+      ],
+      "claim": "社員30名未満のお客様に最初にすすめる無料ツールは、GA4のAI参照元です（2026年12月時点）",
+      "source": "運用者の回答（件数の確認・2026-12-04）",
+      "as_of": "2026-12",
+      "period": "〜2026-12",
+      "verifiable": true
     }
   ],
   "pending": [
