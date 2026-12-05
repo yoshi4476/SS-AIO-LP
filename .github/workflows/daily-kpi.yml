@@ -171,6 +171,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 記録の受け皿（Pages の Analytics Engine の結び付け）が無い project に足す。あれば何もしない。
+      # 手元で足す手順は鍵の扱いが要り止まりやすいので、Pages: Edit の鍵を持つ CI で毎日確かめる。
+      # 足せなくても集計は続ける（集計は前日までに積まれた分を読むだけ）
+      - name: AI のクローラーの記録の受け皿を確かめる（無ければ足す）
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          python scripts/ai_crawl_log.py --bind --apply || echo "::warning::記録の受け皿を足せませんでした（鍵に Pages: Edit が要ります）"
+
       - name: AI のクローラーの訪問を集めて積む
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

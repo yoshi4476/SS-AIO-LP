@@ -30,8 +30,9 @@ robots.txt の許可（`ai_crawler_check`）だけでは「実際に来たか」
 運用者がする操作（1回）:
 1. Cloudflare で API トークンを作る（権限 **Account → Account Analytics → Read**）→ GitHub の Secret `CLOUDFLARE_ANALYTICS_TOKEN`
    （無ければ `CLOUDFLARE_API_TOKEN` を試すが、Pages の編集だけの鍵では読めない）
-2. binding を作る。AI集客ラボ（`ss-aio-lp`）・補助金（`seven-hpunyou`）は wrangler の設定が無いので Pages の設定で:
-   `python scripts/ai_crawl_log.py --bind`（読むだけ）→ `python scripts/ai_crawl_log.py --bind --apply`（足す。前後で環境変数が消えていないかも見る）。
+2. binding を作る。AI集客ラボ（`ss-aio-lp`）・補助金（`seven-hpunyou`）は wrangler の設定が無いので Pages の設定で足す。
+   **日次KPI の ai-crawls ジョブが毎日 `--bind --apply` を流す**（あれば何もしない。Secret `CLOUDFLARE_API_TOKEN` の Pages: Edit を使う）ので、操作は要らない。
+   手元で確かめるなら `python scripts/ai_crawl_log.py --bind`（読むだけ）→ `--bind --apply`（足す。前後で環境変数が消えていないかも見る）。
    管理画面なら Workers & Pages → 該当の project → 設定 → バインディング → Analytics Engine → 変数名 `AI_CRAWLS`・データセット `ai_crawls`（本番）。
    コーポレート（`ss-corporate`）は `wrangler.jsonc` が binding の正本なので、配信のたびに `site_files` が足す（管理画面では足さない）
 3. binding は次の配信から効く。記録が1件も無いうちは `ai_crawl_log.py` が「binding が無い見込み」と知らせる
