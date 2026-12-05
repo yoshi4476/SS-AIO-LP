@@ -111,6 +111,7 @@
   <url><loc>https://ai.7senses.co.jp/topics/107cc2af/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/topics/1c0f3e68/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/topics/40d4ace7/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://ai.7senses.co.jp/topics/5cb002c4/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/topics/82f21562/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/topics/8535fe65/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/topics/984edb41/</loc><lastmod>2026-12-05</lastmod></url>
@@ -201,7 +202,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-mojisuu/mizumashi.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-mojisuu/minaoshi.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/aio-muryou-soudan/</loc><lastmod>2026-10-13</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/aio-muryou-soudan/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-muryou-soudan/soudan-nagare.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-muryou-soudan/minuki.png</image:loc></image:image>
   </url>
@@ -237,7 +238,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-ai-inyou-sareru/ngok.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-ai-inyou-sareru/junban.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-ai-kensaku/</loc><lastmod>2026-08-12</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-ai-kensaku/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-ai-kensaku/types.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-ai-kensaku/compare.png</image:loc></image:image>
   </url>
@@ -255,7 +256,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-dairiten/hikaku.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-dairiten/kotae.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-donyu-hoho/</loc><lastmod>2026-08-25</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-donyu-hoho/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-donyu-hoho/prereq.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-donyu-hoho/steps-zenhan.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-donyu-hoho/steps-kouhan.png</image:loc></image:image>
@@ -286,7 +287,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-jibunde/kabe.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-keyword-sentei/</loc><lastmod>2026-09-10</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-keyword-sentei/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-keyword-sentei/kijun.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-keyword-sentei/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-keyword-sentei/ngok.png</image:loc></image:image>
@@ -300,6 +301,11 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-souba/factors.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-souba/hanni-souba.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-souba/check-points.png</image:loc></image:image>
+  </url>
+  <url><loc>https://ai.7senses.co.jp/aio/aio-taisaku-yattewaikenai/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-yattewaikenai/ng5.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-yattewaikenai/ngok.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/aio-taisaku-yattewaikenai/junban.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/aio-to-seo-no-chigai/</loc><lastmod>2026-09-14</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/aio-to-seo-no-chigai/kaku-chigai.png</image:loc></image:image>
@@ -370,7 +376,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-cvr-kaizen/mistakes.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-cvr-kaizen/steps.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/</loc><lastmod>2026-08-03</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-lead-kakutoku-hoho/mistakes.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-lead-kakutoku-hoho/steps.png</image:loc></image:image>
   </url>
@@ -387,7 +393,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/byoin-kuchikomi-henshin-reibun/ng-list.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/byoin-kuchikomi-henshin-reibun/vs.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/chatgpt-shukyaku-katsuyo/</loc><lastmod>2026-08-31</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/chatgpt-shukyaku-katsuyo/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/chatgpt-shukyaku-katsuyo/steps.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/</loc><lastmod>2026-12-05</lastmod>
@@ -454,7 +460,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-kanja-shukyaku/kyaku-funnel.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-kanja-shukyaku/kaizen-cycle.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/</loc><lastmod>2026-09-14</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-kenchiku-jirei/points.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-kenchiku-jirei/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-kenchiku-jirei/ng-ok.png</image:loc></image:image>
@@ -487,7 +493,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-shiko-jirei/ng-ok.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-shiko-jirei/steps.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/clinic-shoujou-page-tsukurikata/</loc><lastmod>2026-10-08</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/clinic-shoujou-page-tsukurikata/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-shoujou-page-tsukurikata/koumoku.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/clinic-shoujou-page-tsukurikata/ng-ok.png</image:loc></image:image>
   </url>
@@ -527,10 +533,15 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/donyu-jirei-kakikata/write-steps-kouhan.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/donyu-jirei-kakikata/ng-ok.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/fudousan-ai-kensaku-taisaku/</loc><lastmod>2026-08-10</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/fudousan-ai-kensaku-taisaku/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-ai-kensaku-taisaku/songai.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-ai-kensaku-taisaku/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-ai-kensaku-taisaku/erabareru.png</image:loc></image:image>
+  </url>
+  <url><loc>https://ai.7senses.co.jp/aio/fudousan-aio-taisaku-yarikata/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-aio-taisaku-yarikata/shitsumon.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-aio-taisaku-yarikata/tejun.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-aio-taisaku-yarikata/keisoku.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/fudousan-baikyaku-shukyaku/</loc><lastmod>2026-10-31</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-baikyaku-shukyaku/dankai.png</image:loc></image:image>
@@ -548,6 +559,11 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-chintai-shukyaku/buntan.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-chintai-shukyaku/tejun.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-chintai-shukyaku/ctr.png</image:loc></image:image>
+  </url>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/fudousan-hankyou-konai/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hankyou-konai/signs.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hankyou-konai/vs.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hankyou-konai/steps.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/fudousan-hp-tesuryo-setsumei/</loc><lastmod>2026-11-01</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-tesuryo-setsumei/torihiki.png</image:loc></image:image>
@@ -610,6 +626,12 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-homepage/mamoru.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-homepage/wakareme.png</image:loc></image:image>
     <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/qwl3WXriEMM/hqdefault.jpg</video:thumbnail_loc><video:title>不動産の集客ホームページで外す4つのNG｜作り直す前の点検表</video:title><video:description>不動産の集客ホームページは、作り直す前に今のサイトを5項目で点検し、順位を持つページを残すことから始めます。作り直しで反響を失う4つのNGと、土台を直して3か月で問い合わせが2件から5件に増えた支援例を整理します。</video:description><video:player_loc>https://www.youtube.com/embed/qwl3WXriEMM</video:player_loc><video:duration>280</video:duration><video:publication_date>2026-11-03T00:00:00+09:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/fudousan-shukyaku-houhou/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-houhou/mondai.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-houhou/channels.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-houhou/steps.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-houhou/shippai.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/fudousan-shukyaku-idea/</loc><lastmod>2026-11-06</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-shukyaku-idea/bunrui.png</image:loc></image:image>
@@ -749,7 +771,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/koumuten-hp-shukyaku/ngok.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/koumuten-hp-shukyaku/steps.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/koumuten-hp-yokuaru-shitsumon/</loc><lastmod>2026-10-16</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/koumuten-hp-yokuaru-shitsumon/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/koumuten-hp-yokuaru-shitsumon/bunya-tree.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/koumuten-hp-yokuaru-shitsumon/atsume-steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/koumuten-hp-yokuaru-shitsumon/okiba-matrix.png</image:loc></image:image>
@@ -836,14 +858,14 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/meo-settei-guide/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/meo-settei-guide/ng-ok.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/meo/meo-taisaku-yarikata/</loc><lastmod>2026-08-31</lastmod></url>
+  <url><loc>https://ai.7senses.co.jp/meo/meo-taisaku-yarikata/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/obkyaku-shoukai-shikumi/genin.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/obkyaku-shoukai-shikumi/shikumi-flow.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/obkyaku-shoukai-shikumi/shourei-vs.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/obkyaku-shoukai-shikumi/kanri-flow.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/online-shinryo-checklist/</loc><lastmod>2026-09-06</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/online-shinryo-checklist/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/online-shinryo-checklist/taimen-vs-online.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/online-shinryo-checklist/houki-check.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/online-shinryo-checklist/yoyaku-flow.png</image:loc></image:image>
@@ -899,7 +921,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/saas-shimei-kensaku-fuyashikata/ng_ok.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/saas-shimei-kensaku-fuyashikata/methods.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/seikotsuin-aio-taisaku-shippai/</loc><lastmod>2026-09-21</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/seikotsuin-aio-taisaku-shippai/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seikotsuin-aio-taisaku-shippai/ngok.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seikotsuin-aio-taisaku-shippai/check-flow.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seikotsuin-aio-taisaku-shippai/check4.png</image:loc></image:image>
@@ -1078,7 +1100,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-hp-chiryou-setsumei-kakikata/koumoku.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-hp-chiryou-setsumei-kakikata/ng-ok.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/shika-hp-ryokinhyou-kakikata/</loc><lastmod>2026-10-05</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/shika-hp-ryokinhyou-kakikata/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-hp-ryokinhyou-kakikata/koumoku.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-hp-ryokinhyou-kakikata/ng-ok.png</image:loc></image:image>
   </url>
@@ -1096,7 +1118,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-kaigyou-shukyaku-junbi/junban.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-kaigyou-shukyaku-junbi/wakareme.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/aio/shika-llmo-taisaku/</loc><lastmod>2026-10-18</lastmod>
+  <url><loc>https://ai.7senses.co.jp/aio/shika-llmo-taisaku/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-llmo-taisaku/tejun.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-llmo-taisaku/wakareme.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shika-llmo-taisaku/ctr.png</image:loc></image:image>
@@ -1129,7 +1151,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/shiryoseikyu-fuyasu-hoho/form-vs.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/shiryoseikyu-fuyasu-hoho/follow-steps.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/souba-kiji-tsukurikata/</loc><lastmod>2026-08-09</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/souba-kiji-tsukurikata/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/souba-kiji-tsukurikata/mistakes.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/souba-kiji-tsukurikata/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/souba-kiji-tsukurikata/hikaku.png</image:loc></image:image>
@@ -1143,6 +1165,11 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/webinar-shukyaku-hoho/mondaiten.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/webinar-shukyaku-hoho/steps.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/webinar-shukyaku-hoho/hikaku.png</image:loc></image:image>
+  </url>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/whitepaper-tsukurikata/</loc><lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/whitepaper-tsukurikata/mistakes.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/whitepaper-tsukurikata/steps.png</image:loc></image:image>
+    <image:image><image:loc>https://ai.7senses.co.jp/images/whitepaper-tsukurikata/types.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/youtube-seo-taisaku-hiyou/</loc><lastmod>2026-11-23</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/youtube-seo-taisaku-hiyou/uchiwake.png</image:loc></image:image>
@@ -1184,7 +1211,7 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/zeirishi-shukyaku-consul/kensu.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/zeirishi-shukyaku-consul/tsukiji.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/ai-marketing/zeirishi-shukyaku-dekinai/</loc><lastmod>2026-08-20</lastmod>
+  <url><loc>https://ai.7senses.co.jp/ai-marketing/zeirishi-shukyaku-dekinai/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/zeirishi-shukyaku-dekinai/signs.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/zeirishi-shukyaku-dekinai/vs.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/zeirishi-shukyaku-dekinai/steps.png</image:loc></image:image>
