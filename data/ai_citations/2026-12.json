@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "method": "GSCのCTR歪みからの推定",
   "sites": {
     "ai-lab": {
-      "judged": 38,
-      "suspect_taken": 35,
+      "judged": 36,
+      "suspect_taken": 33,
       "healthy": 3,
-      "too_thin": 246,
+      "too_thin": 247,
       "items": [
         {
           "kw": "原口優",
@@ -31,11 +31,11 @@
         {
           "kw": "aio gemini 引用 載る方法",
           "url": "https://ai.7senses.co.jp/aio/gemini-inyou-noru-houhou/",
-          "pos": 2.8,
+          "pos": 2.5,
           "imp": 22,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 11.0,
+          "expected_ctr": 15.0,
           "ratio": 0.0
         },
         {
@@ -51,8 +51,8 @@
         {
           "kw": "aio コンテキスト 理解 促進",
           "url": "https://ai.7senses.co.jp/aio/aio-context-rikai-sokushin/",
-          "pos": 2.3,
-          "imp": 30,
+          "pos": 2.2,
+          "imp": 31,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 15.0,
@@ -72,7 +72,7 @@
           "kw": "aio ツール 評判 口コミ",
           "url": "https://ai.7senses.co.jp/aio/aio-tool-hyouban-kuchikomi/",
           "pos": 3.9,
-          "imp": 35,
+          "imp": 36,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 8.0,
@@ -81,8 +81,8 @@
         {
           "kw": "aio 代理店 選び方 ポイント",
           "url": "https://ai.7senses.co.jp/aio/aio-dairiten-erabikata/",
-          "pos": 8.9,
-          "imp": 18,
+          "pos": 8.8,
+          "imp": 19,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.0,
@@ -91,48 +91,38 @@
         {
           "kw": "aio 効果測定 レポート 雛形",
           "url": "https://ai.7senses.co.jp/aio/aio-koka-sokutei-report-hinagata/",
-          "pos": 4.6,
-          "imp": 30,
+          "pos": 4.5,
+          "imp": 31,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 7.0,
-          "ratio": 0.0
-        },
-        {
-          "kw": "aio 反映時間",
-          "url": "https://ai.7senses.co.jp/aio/aio-towa/",
-          "pos": 7.5,
-          "imp": 10,
-          "clicks": 0,
-          "ctr": 0,
-          "expected_ctr": 3.5,
+          "expected_ctr": 8.0,
           "ratio": 0.0
         },
         {
           "kw": "aio 実例",
           "url": "https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/",
-          "pos": 7.5,
-          "imp": 11,
+          "pos": 9,
+          "imp": 12,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 3.5,
+          "expected_ctr": 3.0,
           "ratio": 0.0
         },
         {
           "kw": "aio 無料相談",
           "url": "https://ai.7senses.co.jp/aio/aio-muryou-soudan/",
-          "pos": 5,
-          "imp": 11,
+          "pos": 5.5,
+          "imp": 12,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 7.0,
+          "expected_ctr": 5.0,
           "ratio": 0.0
         },
         {
           "kw": "aio 異常検知 アラート 設定",
           "url": "https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/",
-          "pos": 3.9,
-          "imp": 14,
+          "pos": 4,
+          "imp": 13,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 8.0,
@@ -142,7 +132,7 @@
           "kw": "geminiの回答には引用リンクが出ることがあるけど、あれはどういう基準で選ばれているの?",
           "url": "https://ai.7senses.co.jp/aio/gemini-inyou-noru-houhou/",
           "pos": 4.6,
-          "imp": 14,
+          "imp": 15,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 7.0,
@@ -201,40 +191,50 @@
         {
           "kw": "不動産 ai 集客",
           "url": "https://ai.7senses.co.jp/lp/fudosan/",
-          "pos": 8.9,
-          "imp": 12,
+          "pos": 9.2,
+          "imp": 13,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.0,
+          "ratio": 0.0
+        },
+        {
+          "kw": "不動産業界 ai検索最適化 コンサルティング",
+          "url": "https://ai.7senses.co.jp/lp/fudosan/",
+          "pos": 4.4,
+          "imp": 14,
+          "clicks": 0,
+          "ctr": 0,
+          "expected_ctr": 8.0,
           "ratio": 0.0
         }
       ]
     },
     "corporate": {
-      "judged": 61,
-      "suspect_taken": 57,
+      "judged": 65,
+      "suspect_taken": 61,
       "healthy": 4,
-      "too_thin": 305,
+      "too_thin": 314,
       "items": [
         {
           "kw": "セブンセンシズ",
           "url": "https://corp.7senses.co.jp/company",
-          "pos": 2.7,
-          "imp": 316,
+          "pos": 2.6,
+          "imp": 327,
           "clicks": 3,
-          "ctr": 0.95,
+          "ctr": 0.92,
           "expected_ctr": 11.0,
-          "ratio": 0.09
+          "ratio": 0.08
         },
         {
           "kw": "セブンセンシズ株式会社",
           "url": "https://corp.7senses.co.jp/company",
           "pos": 1.1,
-          "imp": 47,
+          "imp": 48,
           "clicks": 3,
-          "ctr": 6.38,
+          "ctr": 6.25,
           "expected_ctr": 28.0,
-          "ratio": 0.23
+          "ratio": 0.22
         },
         {
           "kw": "コーポレート バックオフィス 違い",
@@ -249,8 +249,8 @@
         {
           "kw": "セブンセンシズ",
           "url": "https://corp.7senses.co.jp/",
-          "pos": 7.2,
-          "imp": 1039,
+          "pos": 7.3,
+          "imp": 1040,
           "clicks": 1,
           "ctr": 0.1,
           "expected_ctr": 4.0,
@@ -279,38 +279,48 @@
         {
           "kw": "記帳代行 儲かる",
           "url": "https://corp.7senses.co.jp/blog/kichodaiko-mokaru",
-          "pos": 3.2,
-          "imp": 28,
+          "pos": 3.1,
+          "imp": 30,
           "clicks": 1,
-          "ctr": 3.57,
+          "ctr": 3.33,
           "expected_ctr": 11.0,
-          "ratio": 0.32
+          "ratio": 0.3
         },
         {
           "kw": "bpo業界",
           "url": "https://corp.7senses.co.jp/blog/bpo-gyoukai-toha",
-          "pos": 8.1,
-          "imp": 22,
+          "pos": 9.3,
+          "imp": 29,
+          "clicks": 0,
+          "ctr": 0,
+          "expected_ctr": 3.0,
+          "ratio": 0.0
+        },
+        {
+          "kw": "bpo業界とは",
+          "url": "https://corp.7senses.co.jp/blog/bpo-gyoukai-toha",
+          "pos": 6.9,
+          "imp": 16,
+          "clicks": 0,
+          "ctr": 0,
+          "expected_ctr": 4.0,
+          "ratio": 0.0
+        },
+        {
+          "kw": "seo 代理 店",
+          "url": "https://corp.7senses.co.jp/",
+          "pos": 8.5,
+          "imp": 10,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
           "ratio": 0.0
         },
         {
-          "kw": "bpo業界とは",
-          "url": "https://corp.7senses.co.jp/blog/bpo-gyoukai-toha",
-          "pos": 6,
-          "imp": 10,
-          "clicks": 0,
-          "ctr": 0,
-          "expected_ctr": 5.0,
-          "ratio": 0.0
-        },
-        {
           "kw": "seo 代理店",
           "url": "https://corp.7senses.co.jp/",
-          "pos": 8.1,
-          "imp": 17,
+          "pos": 7.9,
+          "imp": 20,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
@@ -319,8 +329,8 @@
         {
           "kw": "クリックポスト 請求書",
           "url": "https://corp.7senses.co.jp/blog/seikyusho-yuso-yarikata",
-          "pos": 7,
-          "imp": 27,
+          "pos": 7.2,
+          "imp": 30,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 4.0,
@@ -339,8 +349,8 @@
         {
           "kw": "コーポレート 意味",
           "url": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
-          "pos": 8.6,
-          "imp": 21,
+          "pos": 8.8,
+          "imp": 25,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.0,
@@ -359,28 +369,28 @@
         {
           "kw": "コーポレート部門",
           "url": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
-          "pos": 6.7,
-          "imp": 33,
+          "pos": 7.7,
+          "imp": 27,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 4.0,
+          "expected_ctr": 3.5,
           "ratio": 0.0
         },
         {
           "kw": "コーポレート部門とは",
           "url": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
-          "pos": 6.5,
-          "imp": 22,
+          "pos": 8.9,
+          "imp": 25,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 5.0,
+          "expected_ctr": 3.0,
           "ratio": 0.0
         },
         {
           "kw": "セブンセンシズ株式会社",
           "url": "https://corp.7senses.co.jp/services",
           "pos": 1,
-          "imp": 20,
+          "imp": 21,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 28.0,
@@ -399,48 +409,38 @@
         {
           "kw": "バックオフィス 略",
           "url": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
-          "pos": 8.3,
-          "imp": 22,
+          "pos": 8.2,
+          "imp": 20,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
-          "ratio": 0.0
-        },
-        {
-          "kw": "ラクシフト",
-          "url": "https://corp.7senses.co.jp/rakushift",
-          "pos": 4.7,
-          "imp": 12,
-          "clicks": 0,
-          "ctr": 0,
-          "expected_ctr": 7.0,
           "ratio": 0.0
         }
       ]
     },
     "subsidy": {
-      "judged": 24,
-      "suspect_taken": 24,
+      "judged": 23,
+      "suspect_taken": 23,
       "healthy": 0,
-      "too_thin": 85,
+      "too_thin": 86,
       "items": [
         {
           "kw": "セブンセンシズ株式会社",
           "url": "https://lp.7senses.co.jp/about/",
           "pos": 1.0,
-          "imp": 48,
+          "imp": 49,
           "clicks": 4,
-          "ctr": 8.33,
+          "ctr": 8.16,
           "expected_ctr": 28.0,
-          "ratio": 0.3
+          "ratio": 0.29
         },
         {
           "kw": "ベンダー登録とは",
           "url": "https://lp.7senses.co.jp/blog/vendor-touroku-toha/",
           "pos": 1.8,
-          "imp": 123,
+          "imp": 125,
           "clicks": 3,
-          "ctr": 2.44,
+          "ctr": 2.4,
           "expected_ctr": 15.0,
           "ratio": 0.16
         },
@@ -448,27 +448,17 @@
           "kw": "農業補助金 返済不要",
           "url": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
           "pos": 5.4,
-          "imp": 162,
+          "imp": 164,
           "clicks": 1,
-          "ctr": 0.62,
+          "ctr": 0.61,
           "expected_ctr": 7.0,
           "ratio": 0.09
         },
         {
-          "kw": "ものづくり 商業 サービス生産性向上促進補助金 運送業",
-          "url": "https://lp.7senses.co.jp/blog/monozukuri-hojokin-unsougyou/",
-          "pos": 10.0,
-          "imp": 25,
-          "clicks": 0,
-          "ctr": 0,
-          "expected_ctr": 2.5,
-          "ratio": 0.0
-        },
-        {
           "kw": "エクセル 開発 補助金",
           "url": "https://lp.7senses.co.jp/service/dev/",
-          "pos": 8.0,
-          "imp": 21,
+          "pos": 7.7,
+          "imp": 23,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
@@ -477,11 +467,11 @@
         {
           "kw": "セブンセンシズ",
           "url": "https://lp.7senses.co.jp/about/",
-          "pos": 4.6,
-          "imp": 32,
+          "pos": 4.1,
+          "imp": 38,
           "clicks": 0,
           "ctr": 0,
-          "expected_ctr": 7.0,
+          "expected_ctr": 8.0,
           "ratio": 0.0
         },
         {
@@ -498,7 +488,7 @@
           "kw": "ベンダー登録とは",
           "url": "https://lp.7senses.co.jp/blog/vendor-touroku-toha/#sec1",
           "pos": 2.6,
-          "imp": 123,
+          "imp": 125,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 11.0,
@@ -538,7 +528,7 @@
           "kw": "ベンダー登録とは",
           "url": "https://lp.7senses.co.jp/blog/vendor-touroku-toha/#sec5",
           "pos": 2.6,
-          "imp": 123,
+          "imp": 125,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 11.0,
@@ -557,8 +547,8 @@
         {
           "kw": "個人事業主 車両購入 補助金",
           "url": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
-          "pos": 7.8,
-          "imp": 12,
+          "pos": 7.9,
+          "imp": 11,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
@@ -567,8 +557,8 @@
         {
           "kw": "個人事業主 車代 補助金",
           "url": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
-          "pos": 6,
-          "imp": 17,
+          "pos": 6.2,
+          "imp": 16,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 5.0,
@@ -577,8 +567,8 @@
         {
           "kw": "個人事業主 車購入補助金",
           "url": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
-          "pos": 8.2,
-          "imp": 86,
+          "pos": 8.4,
+          "imp": 84,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 3.5,
@@ -588,7 +578,7 @@
           "kw": "個人事業主 車購入補助金 2026",
           "url": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
           "pos": 9.7,
-          "imp": 18,
+          "imp": 17,
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 2.5,
@@ -622,6 +612,16 @@
           "clicks": 0,
           "ctr": 0,
           "expected_ctr": 28.0,
+          "ratio": 0.0
+        },
+        {
+          "kw": "農業補助金 返済不要",
+          "url": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/#sec1",
+          "pos": 6.0,
+          "imp": 93,
+          "clicks": 0,
+          "ctr": 0,
+          "expected_ctr": 5.0,
           "ratio": 0.0
         }
       ]

@@ -57,7 +57,9 @@ diagrams:
 
 費用は、施工事例のページだけでは比べられません。当社が支援した10〜14件のうち、院長から工事費（内装・設備）の総額を聞けたのは1〜2件で、その金額は3,000万〜4,999万円でした。
 
-1〜2件では相場とは言えないため、費用は同じ坪数・同じ工事範囲の見積もりを2社以上で並べて確かめます。土地選定や法規制など着工前の計画は[クリニックの建築事例](/ai-marketing/clinic-kenchiku-jirei/)で、開院後の仕組みは[クリニックDX事例](/ai-marketing/clinic-dx-jirei/)で扱っています。施工事例の書き方そのものは[施工事例の書き方｜反響が増える7つの要素とNG例](/ai-marketing/shiko-jirei-kakikata/)で解説しています。
+1〜2件では相場とは言えないため、費用は同じ坪数・同じ工事範囲の見積もりを2社以上で並べて確かめます。土地選定や法規制など着工前の計画は[クリニックの建築事例](/ai-marketing/clinic-kenchiku-jirei/)で、開院後の仕組みは[クリニックDX事例](/ai-marketing/clinic-dx-jirei/)で扱っています。
+
+施工事例の書き方そのものは[施工事例の書き方｜反響が増える7つの要素とNG例](/ai-marketing/shiko-jirei-kakikata/)で解説しています。
 
 <figure><img src="/images/clinic-shiko-jirei/points.png" alt="施工事例で見るべき5つのポイント: 受付から診察室までの動線、通りからの視認性、GBP写真に使える写真映え、清潔感を保てる衛生動線、高齢者・車椅子への対応力" loading="lazy"><figcaption>施工事例で見るべき5つのポイント</figcaption></figure>
 
