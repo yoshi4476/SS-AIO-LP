@@ -133,8 +133,8 @@ def site_checks():
     site = ROOT / "site"
     rb = (site / "robots.txt").read_text(encoding="utf-8", errors="ignore") \
         if (site / "robots.txt").is_file() else ""
-    bots = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot",
-            "Google-Extended", "Bingbot"]
+    import ai_bots
+    bots = ai_bots.names("score")       # 一覧は data/ai_bots.json の1か所
     miss = [b for b in bots if b not in rb]
     rows.append(("AIクローラーの許可", not miss,
                  "許可済み" if not miss else f"未記載: {'/'.join(miss)}",

@@ -141,17 +141,75 @@ jobs:
           python scripts/notify_slack.py "🚨 日次KPIの集計が失敗しました（次の回が7日前まで埋めます）
           https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
 
-  # 対策キーワードの在庫の見張り（2026-10-09 運用者の決定）。書く記事（台帳の未着手）が1か月分（1日の本数×30）を
-  # 切った社だけ、その日に積み足す。月の途中でもよい。1社1か月1回（組んだ月は data/kw_plan_runs.json に社と年月だけ）。
-  # 流れは kw_plan.py の冒頭（実証済みの語→シート→主力×業種→無料のサジェスト→検索数→見出し・共起語→実際の質問→予備）。
-  # ラッコの上限（1サイト月150・全体600・1回150・目的ごとの枠）は rakko.allow が見る。KPI の集計とは別のジョブ（落ちても集計は止めない）
-
       # この回に書いた・直したお客様の社の記事・画像・台本・記録を非公開のリポジトリへ残す（公開側の git には入れない。
       # 公開側に commit が無い回も残す。門 gates_history_h77）
       - uses: ./.github/actions/private-data
         if: always()
         with: {mode: save}
 
+  # AI のクローラーの訪問（2026-12-05）。自社3サイトの Pages の入口（functions/_middleware.js）が Analytics Engine に書いた
+  # 前日分（と抜けた日・7日前まで）を集め、data/ai_crawls.jsonl に積む（自社の分だけ。お客様の社には入れていない）。
+  # 週次レポート（weekly_report.py）がボット別・サイト別と「30日来ていない記事」を出す。KPI の集計とは別のジョブ（落ちても集計は止めない）
+  ai-crawls:
+    needs: sched
+    if: ${{ !cancelled() && needs.sched.outputs.go != 'no' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # data/ai_crawls.jsonl を残す
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        # zizmor: ignore[artipacked] このジョブは正本へ push する（checkout の資格を使う）。AI は動かさない
+
+      # 自社の分だけを扱うが、サイトの一覧（sites.load_all）はお客様の社の設定も重ねて読むので、ほかのジョブと同じく
+      # 取得と伏せを通す（門 gates_history_h76）
+      - uses: ./.github/actions/private-data
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN || secrets.SITE_PUSH_TOKEN }}
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: AI のクローラーの訪問を集めて積む
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          python scripts/ai_crawl_log.py | tee /tmp/ai_crawls.txt
+          git config user.name "AIO Pipeline Bot"
+          git config user.email "noreply@7senses.co.jp"
+          git add -- data/ai_crawls.jsonl 2>/dev/null || true
+          git diff --cached --quiet && { echo "変更なし"; exit 0; }
+          git commit -q -m "crawl: AI のクローラーの訪問を積む $(date '+%Y-%m-%d')"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then exit 0; fi
+            git rebase --abort 2>/dev/null || true     # 途中の rebase を残すと、次の再試行も必ず失敗する
+            sleep 5
+          done
+          echo "::warning::AI のクローラーの記録を push できませんでした（翌日の回が抜けた日を埋めます）"
+
+      - name: 運用通知（集計が動かなかったときだけ）
+        if: failure()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          LEAD_FROM_EMAIL: ${{ secrets.LEAD_FROM_EMAIL }}
+          NOTIFY_TO_EMAIL: info.ai@7senses.co.jp
+        run: |
+          python scripts/notify_slack.py "🚨 AI のクローラーの訪問を集計できませんでした（鍵 CLOUDFLARE_ANALYTICS_TOKEN に Account Analytics: Read があるか）
+          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+
+      # 取得したジョブの最後は save（このジョブはお客様の社のファイルを書かないので、普段は何も送らない）
+      - uses: ./.github/actions/private-data
+        if: always()
+        with: {mode: save}
+
+  # 対策キーワードの在庫の見張り（2026-10-09 運用者の決定）。書く記事（台帳の未着手）が1か月分（1日の本数×30）を
+  # 切った社だけ、その日に積み足す。月の途中でもよい。1社1か月1回（組んだ月は data/kw_plan_runs.json に社と年月だけ）。
+  # 流れは kw_plan.py の冒頭（実証済みの語→シート→主力×業種→無料のサジェスト→検索数→見出し・共起語→実際の質問→予備）。
+  # ラッコの上限（1サイト月150・全体600・1回150・目的ごとの枠）は rakko.allow が見る。KPI の集計とは別のジョブ（落ちても集計は止めない）
   kw-stock:
     needs: sched
     if: ${{ !cancelled() && needs.sched.outputs.go != 'no' }}

@@ -6,6 +6,8 @@
   "repo": "yoshi4476/SS-AIO-LP",
   "branch": "master",
   "type": "self-static",
+  "ai_crawl_log": true,
+  "pages_project": "ss-aio-lp",
   "articles_dir": "articles",
   "ga4_property_id": "547346579",
   "kw_plan": "docs/industry-pillar-plan.md",

@@ -6,6 +6,8 @@
   "repo": "yoshi4476/seven-HPunyou",
   "branch": "master",
   "type": "external-html",
+  "ai_crawl_log": true,
+  "pages_project": "seven-hpunyou",
   "content_dir": "blog-system/content/posted",
   "images_dir": "images",
   "diagram_colors": {

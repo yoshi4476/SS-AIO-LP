@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "description": "functions/_middleware.js（AI のクローラーの訪問の記録）をページの要求だけで動かす。写真・CSS・JS・動画は外す（Functions の回数を使わない）。/api/* と /404 は /* に含まれる。include と exclude は合わせて100個まで。site_files.ROUTES と同じ中身（門 gates_history_h230_crawl_mention）",
+  "include": ["/*"],
+  "exclude": ["/css/*", "/js/*", "/images/*", "/videos/*", "/fonts/*", "/assets/*", "/_next/*", "/favicon.ico", "/favicon.png", "/manifest.webmanifest"]
+}

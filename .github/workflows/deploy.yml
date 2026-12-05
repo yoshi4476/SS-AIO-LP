@@ -6,7 +6,8 @@ on:
     branches: [master]
     # 原稿・雛形・ビルドの材料が変わったときも公開し直す（公開の前に作り直すため）
     paths: ["site/**", "functions/**", "articles/**", "templates/**", "scripts/**",
-            "data/research/**", "data/season_calendar.json", "data/industries.json"]
+            "data/research/**", "data/season_calendar.json", "data/industries.json",
+            "data/ai_bots.json"]   # functions/_middleware.js が束ねる AI のクローラーの一覧
   workflow_dispatch:
     inputs:
       force:

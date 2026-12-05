@@ -111,13 +111,21 @@ CLAUDE.md 自身が「**AIが根拠に選ぶのは、そこにしか無い数字
 
 **残り**: 業種別・施策別に切り分けたデータを増やすこと。母数が育てば出せます。
 
-### 3.2 AIクローラーが実際に来ているか測れない
+### 3.2 AIクローラーが実際に来ているか測れない（2026-12-05 に仕組みを入れた。binding を作れば記録が始まる）
 
-robots.txt で22種を許可していますが、**静的サイトのためアクセスログが無く、
-GPTBot や ClaudeBot が実際にクロールしているかを確認できません。**
-引用される前提はクロールされることなので、ここが盲点です。
+robots.txt で20種を許可していますが、**静的サイトのためアクセスログが無く、
+GPTBot や ClaudeBot が実際にクロールしているかを確認できませんでした。**
+引用される前提はクロールされることなので、ここが盲点でした。
 
-やること: Cloudflare の Logpush かWorkerでボットのUAを記録する。
+7senses.co.jp の DNS は GMO で Cloudflare にゾーンが無いため、ゾーンのログ・AI Crawl Control・Logpush は使えません。
+そこで自社3サイトの Pages の入口（`functions/_middleware.js`）が、UA が `data/ai_bots.json` に当たった要求だけを
+Workers Analytics Engine（binding `AI_CRAWLS` → dataset `ai_crawls`）に1行書きます（IP は残さない・記録が落ちても配信は止めない）。
+毎日 `scripts/ai_crawl_log.py`（daily-kpi）が前日分を `data/ai_crawls.jsonl` に積み、週次レポートが
+ボット別・サイト別と「30日間で検索用の AI のクローラーが1回も来ていない記事の数」を出します。
+
+残り（運用者の操作）: binding を作る（AI集客ラボ・補助金は `python scripts/ai_crawl_log.py --bind --apply`、コーポレートは
+`wrangler.jsonc` に配信のたびに足される）と、Secret `CLOUDFLARE_ANALYTICS_TOKEN`（Account Analytics: Read）の登録。
+手順は [07-kpi.md](pipeline/07-kpi.md) の「AI のクローラーの訪問」。
 
 ### 3.3 競合との差分が取れない
 

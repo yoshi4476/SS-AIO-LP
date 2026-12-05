@@ -150,7 +150,8 @@ def test_hist_failed_checks_never_report_clean():
                    {"url": "https://c.example/ok", "where": "c"}]}
     resp = {"https://a.example/403": (403, ""), "https://b.example/404": (404, ""),
             "https://c.example/ok": (200, "<p>セブンセンシズ株式会社</p>")}
-    with _patched((MN, "fetch", lambda u: resp[u])):
+    # 403・429 はブラウザの UA でもう1回読む（2026-12-05）。読み直しても 403 なら確かめられないまま
+    with _patched((MN, "fetch", lambda u, ua=None: resp[u])):
         (alive, gone, unknown), _ = _run(MN.check, d)
     check("mentions: 403 を「消えた」と数えない（確かめられない）",
           ([i["url"][8:9] for i in alive], [i["url"][8:9] for i in gone], [i["url"][8:9] for i in unknown]),

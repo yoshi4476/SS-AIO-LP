@@ -6,6 +6,8 @@
   "repo": "yoshi4476/SS-CorporateHP",
   "branch": "main",
   "type": "nextjs-json",
+  "ai_crawl_log": true,
+  "pages_project": "ss-corporate",
   "content_dir": "src/content/blog",
   "images_dir": "public/images/blog",
   "diagram_colors": {

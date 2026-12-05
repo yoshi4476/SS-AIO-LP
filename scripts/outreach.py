@@ -10,7 +10,8 @@
     python scripts/outreach.py --import "<デスクトップの md>"   # 宛先を取り込む（何度でも。状況は残す）
     python scripts/outreach.py                                  # 台帳の状況
     python scripts/outreach.py --draft [--id 09] [--limit 5]    # Claude に下書きを書かせ、検査を通ったものだけ残す
-    python scripts/outreach.py --review                         # 承認の画面（送る・直す・やめる）
+    python scripts/outreach.py --review                         # 承認の画面（送る・直す・やめる。先にリンクの依頼の候補を取り込む）
+    python scripts/outreach.py --links                          # mentions.py --discover のリンクの依頼の候補を取り込む（文型の下書きつき）
     python scripts/outreach.py --track                          # mentions の台帳と突き合わせ、掲載を記録する
     python scripts/outreach.py --reply 09 "返事の要旨"           # 返事を記録する
     python scripts/outreach.py --stop 09                        # 配信停止の申し出。以後この媒体へは送らない
@@ -18,6 +19,9 @@
 
 守ること:
   - **宛先・連絡先・下書き・送った記録は公開リポジトリに置かない**（data/outreach/ は .gitignore）。CI では使わない
+    （CI の mentions.py --discover は、リンクの依頼の候補を非公開の置き場 private/outreach/ に置くだけ。取り込みと承認は手元）
+  - リンクの依頼（link_request・2026-12-05）は、当社と確かめた言及でリンクの無いページだけ。文面は決まった文型
+    （LINK_BODY）から作り、Claude に書かせない。見返り・相互リンクの語は他の依頼と同じく止める
   - 下書きに書いてよい数字は、持ち込む当社の公開ページと、登録済みの一次情報（data/first_party_facts.json）にあるものだけ。
     それ以外の数字が1つでもあれば捨てる（最大3回まで書き直させる）
   - 採択率・支援社数・料金・お客様の声は書かない（legal_claims.py と同じ検出に加えて、料金・声の語を止める）
@@ -74,11 +78,16 @@ FACT_DENY = re.compile(r"契約|継続率|解約|G-ran|運用を開始|導入し
 # 依頼文で止めるもの（legal_claims.find に加えて）
 PRICE = re.compile(r"\d[\d,，]*\s*(?:円|万円)|料金|価格|値段|月額|割引|お見積")
 VOICE = re.compile(r"お客様の声|喜びの声|ご感想|お客様から(?:の)?(?:評価|評判)")
-# 掲載の見返り・リンクのお願い（リンクスパムのポリシー）
-QUID = re.compile(r"相互リンク|相互掲載|被リンク|dofollow|nofollow|紹介料|謝礼|報酬|お礼として|対価|見返り|"
-                  r"掲載料をお支払|費用(?:は|を)当社(?:が|で)負担|ギフト券|"
-                  r"リンクを(?:張|貼|設置|掲載|いただ|お願)|リンクして(?:いただ|ください|もら)|"
-                  r"(?:当社|弊社)(?:の)?(?:サイト|ページ)(?:から|で)[^。\n]{0,12}(?:紹介|リンク)します")
+# 掲載の見返り（リンクスパムのポリシー）。どの依頼でも止める
+QUID_REWARD = (r"相互リンク|相互掲載|被リンク|dofollow|nofollow|紹介料|謝礼|報酬|お礼として|対価|見返り|"
+               r"掲載料をお支払|費用(?:は|を)当社(?:が|で)負担|ギフト券|"
+               r"(?:当社|弊社)(?:の)?(?:サイト|ページ)(?:から|で)[^。\n]{0,12}(?:紹介|リンク)します")
+# 掲載の見返りとリンクのお願い。リンクの依頼（link_request）以外の依頼で止める
+QUID = re.compile(QUID_REWARD + r"|リンクを(?:張|貼|設置|掲載|いただ|お願)|リンクして(?:いただ|ください|もら)")
+QUID_LINKREQ = re.compile(QUID_REWARD)
+# 名前は出ているがリンクの無いページへの、リンクの依頼（mentions.py --discover が候補を作る。2026-12-05）。
+# 依頼はこれだけ（プレス・見返り・相互リンクは入れない）。文面は決まった文型から作り、AI に毎回書かせない
+LINK_KIND = "リンクの依頼"
 BANNED = re.compile(r"www\.7senses\.co\.jp|株式会社セブンセンシズ|採択率|支援社数|3,?200\s*(?:店舗|社)")
 # URL に使える ASCII の文字だけ。以前は日本語まで URL とみなし、当社URLの直後に空白なしで続く文
 # （「…/research/では997件が…」「…/research/やhttps://他社/」）の数字・他社URLを検査から外していた（2026-10-07 再現）
@@ -377,7 +386,11 @@ def facts_for_outreach():
 
 
 def material(t):
-    """{"pages": [(URL, 本文)], "facts": [文]}。下書きに書いてよいのはこの中の事実だけ"""
+    """{"pages": [(URL, 本文)], "facts": [文]}。下書きに書いてよいのはこの中の事実だけ。
+    リンクの依頼は、見つけた先方のページ（URL と題）だけ（数字は題にあるものだけ・先方の URL は書いてよい）"""
+    if t.get("kind") == LINK_KIND:
+        return {"pages": [(t["page_url"], t.get("page_title", ""))] if t.get("page_url") else [], "facts": [],
+                "link_request": True}
     rels = []
     for word, rel in MATERIAL:
         if word in t.get("bring", "") and rel not in rels:
@@ -447,12 +460,13 @@ def inspect(subject, body, mat):
     hits = legal_claims.find(text)
     if hits:
         why.append("採択率・支援社数・代行と読める文: " + hits[0][1][:40])
-    for name, pat in (("料金・価格", PRICE), ("お客様の声", VOICE), ("掲載の見返り・リンクのお願い", QUID),
-                      ("使わない表記", BANNED)):
+    quid = (("掲載の見返り", QUID_LINKREQ) if mat.get("link_request") else ("掲載の見返り・リンクのお願い", QUID))
+    for name, pat in (("料金・価格", PRICE), ("お客様の声", VOICE), quid, ("使わない表記", BANNED)):
         m = pat.search(text)
         if m:
             why.append(f"{name}: {m.group(0)}")
-    others = [u for u in URL_RE.findall(text) if urlparse(u).netloc.lower() not in OWN_HOSTS]
+    theirs = {u for u, _ in mat["pages"]} if mat.get("link_request") else set()
+    others = [u for u in URL_RE.findall(text) if urlparse(u).netloc.lower() not in OWN_HOSTS and u not in theirs]
     others += [h for h in BARE_HOST.findall(MAIL_RE.sub(" ", URL_RE.sub(" ", text)))
                if h.lower() not in OWN_HOSTS]
     if others:
@@ -561,13 +575,54 @@ def _parse(out):
     return {"subject": d["subject"].strip(), "body": d["body"].strip()}
 
 
+LINK_SUBJECT = "貴サイトの「{title}」での当社のご紹介について（{company}）"
+LINK_BODY = """ウェブサイトご担当者様
+
+突然のご連絡を失礼いたします。{company}の{ceo}と申します。
+貴サイトの次のページで、当社についてご紹介いただいているのを拝見しました。
+誠にありがとうございます。
+
+{page_url}
+
+差し支えなければ、ページ内の当社の名前に、当社の公式サイトへのリンクを付けていただけないでしょうか。
+読者の方が、当社の所在地や連絡先を確かめやすくなると考えております。
+リンク先は次のページを想定しております。
+
+{link_to}
+
+掲載の内容やリンクの有無は、貴サイトのご判断にお任せいたします。
+お手数をおかけしますが、ご検討いただけますと幸いです。"""
+
+
+def link_request_draft(t, c=None):
+    """リンクの依頼の文面（決まった文型。AI に書かせない）。{"subject", "body"}"""
+    c = c or company()
+    title = re.sub(r"\s+", " ", t.get("page_title") or t.get("name") or "").strip()[:40] or "掲載ページ"
+    return {"subject": LINK_SUBJECT.format(title=title, company=c["name"]),
+            "body": LINK_BODY.format(company=c["name"], ceo=c["ceo"].replace(" ", ""),
+                                     page_url=t["page_url"], link_to=t.get("link_to") or c["sites"]["corporate"])}
+
+
 def draft_one(t, ask=None, extra=""):
-    """検査を通った下書きを t["draft"] に置いて True。MAX_TRIES 回とも外れたら捨てて False"""
+    """検査を通った下書きを t["draft"] に置いて True。MAX_TRIES 回とも外れたら捨てて False。
+    リンクの依頼は決まった文型から1回だけ作る（検査に外れたら捨てる）"""
     ask = ask or ask_claude
     mat = material(t)
     if not mat["pages"]:
         _event(t, "draft_failed", "持ち込む当社のページが site/ に無い")
         return False
+    if t.get("kind") == LINK_KIND:
+        got = link_request_draft(t)
+        last = inspect(got["subject"], got["body"], mat)
+        if last:
+            _event(t, "draft_failed", " / ".join(last)[:200])
+            return False
+        t["draft"] = {**got, "at": now().isoformat(timespec="seconds"), "tries": 1, "template": "link_request",
+                      "material": [u for u, _ in mat["pages"]]}
+        t.pop("approval", None)
+        t["status"] = "drafted"
+        _event(t, "drafted", "決まった文型から作った")
+        return True
     note = extra
     last = []
     for i in range(MAX_TRIES):
@@ -849,6 +904,56 @@ def track(d=None, mentions=None):
     return n
 
 
+def link_to_for(evidence, c=None):
+    """依頼で示す当社のページ。サイト名「AI集客ラボ」で紹介されていればそのサイト、それ以外は会社のサイト"""
+    c = c or company()
+    return c["sites"]["ai-lab"] if "site_name" in (evidence or []) else c["sites"]["corporate"]
+
+
+def import_links(d=None, side=None):
+    """mentions.py --discover が非公開の置き場に置いたリンクの依頼の候補を、この台帳へ「下書きあり」で取り込む。
+    取り込んだ件数を返す。配信停止の媒体・既に同じページの宛先がある候補は取り込まない（候補の印だけ変える）"""
+    import mentions
+    side = Path(side or mentions.side_dir())
+    f = side / "link_candidates.json"
+    if not f.is_file():
+        return 0
+    cands = json.loads(f.read_text(encoding="utf-8"))
+    d = d or load()
+    have = {t.get("page_url") for t in d["targets"] if t.get("page_url")}
+    stopped = {_key(t) for t in d["targets"] if t.get("status") == "stopped"} - {""}
+    seq = 1 + sum(1 for t in d["targets"] if str(t.get("id", "")).startswith("L"))
+    n = 0
+    for c in cands.get("items", []):
+        if c.get("state") != "new":
+            continue
+        page = quote(c["page_url"], safe=":/?#[]@!$&'()*+,;=%~")
+        media = f"https://{c['host']}/"
+        key = media_key(media, c.get("contact", ""))
+        if page in have:
+            c["state"] = "duplicate"
+            continue
+        if key in stopped:
+            c["state"] = "stopped"
+            continue
+        t = {"id": f"L{seq:03d}", "priority": "B", "group": "リンクの依頼", "name": c["host"], "media_url": media,
+             "domain": key, "channel": c.get("channel") or "manual", "contact": c.get("contact", ""),
+             "window": "見つけたページの窓口（機械が推定。送る前に窓口のページを開いて確かめる）",
+             "kind": LINK_KIND, "bring": "", "fee": "", "about": f"当社の言及（{c.get('found_via', '')}）",
+             "verify_first": True, "status": "new", "page_url": page, "page_title": c.get("page_title", ""),
+             "link_to": link_to_for(c.get("evidence"))}
+        _event(t, "imported", f"link_candidates（{c.get('found_via', '')}）")
+        draft_one(t)
+        d["targets"].append(t)
+        c["state"], c["target"] = "imported", t["id"]
+        have.add(page)
+        seq += 1
+        n += 1
+    save(d)
+    f.write_text(json.dumps(cands, ensure_ascii=False, indent=2), encoding="utf-8")
+    return n
+
+
 # ---------------------------------------------------------------- 承認の画面
 
 def review():
@@ -975,6 +1080,7 @@ def main():
     ap.add_argument("--id")
     ap.add_argument("--limit", type=int, default=5)
     ap.add_argument("--review", action="store_true")
+    ap.add_argument("--links", action="store_true", help="mentions.py --discover のリンクの依頼の候補を取り込む")
     ap.add_argument("--track", action="store_true")
     ap.add_argument("--reply", nargs=2, metavar=("ID", "MEMO"))
     ap.add_argument("--stop", metavar="ID")
@@ -986,6 +1092,14 @@ def main():
         n = import_md(a.imp)
         print(f"  宛先を{n}件取り込みました（{STORE_DIR.relative_to(ROOT)}。公開リポジトリには置きません）")
         return 0
+    if a.links or a.review:
+        n = import_links()
+        if n or a.links:
+            print(f"  リンクの依頼の候補を{n}件取り込みました（下書きは決まった文型。送るのは --review で承認したあと）")
+            if n:
+                print("  非公開の置き場の候補に印を付けました。python scripts/private_store.py --push \"リンクの依頼を取り込んだ\" で残す")
+        if a.links:
+            return 0
     if a.review:
         review()
         return 0

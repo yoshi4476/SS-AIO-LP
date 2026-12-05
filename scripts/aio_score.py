@@ -89,8 +89,8 @@ def entry_score(sid, cfg):
             return ""
 
     rb = fetch("/robots.txt")
-    bots = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot",
-            "Google-Extended", "Bingbot"]
+    import ai_bots
+    bots = ai_bots.names("score")       # 一覧は data/ai_bots.json の1か所
     ok = [b for b in bots if b in rb]
     pt = round(10 * len(ok) / len(bots))
     got += pt

@@ -25,11 +25,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "deploy-hash.txt"
 DIRS = ("site", "functions")
+# functions/_middleware.js が読み込んで一緒に束ねるファイル（AI のクローラーの一覧）。変われば送り直す
+FILES = ("data/ai_bots.json",)
 
 
 def fingerprint(root=ROOT, salt=""):
     h = hashlib.sha256()
     h.update(f"salt\0{salt}\0".encode("utf-8"))
+    for rel in FILES:
+        p = root / rel
+        if p.is_file():
+            h.update(f"{rel}\0{hashlib.sha256(p.read_bytes()).hexdigest()}\n".encode("utf-8"))
     for d in DIRS:
         base = root / d
         if not base.is_dir():

@@ -18,8 +18,9 @@ import sites as sites_mod  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126"}
-WANT = [l.split("\t")[0] for l in
-        (ROOT / "automation/ai-crawlers.txt").read_text(encoding="utf-8").splitlines() if "\t" in l]
+import ai_bots  # noqa: E402
+# robots.txt に名前を挙げて許可する AI のクローラー（data/ai_bots.json の robots。一覧はそこ1か所だけ）
+WANT = ai_bots.names("robots")
 # AI検索が引用判断に使う構造化データ。1つでも欠けると抽出されにくくなる
 WANT_SCHEMA = {"FAQPage", "BreadcrumbList"}
 ARTICLE_TYPES = {"BlogPosting", "Article", "NewsArticle"}

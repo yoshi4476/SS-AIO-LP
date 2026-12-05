@@ -299,7 +299,7 @@ def cover(ws):
 発行: セブンセンシズ株式会社</div></div>"""
 
 
-def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html=""):
+def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html="", crawl_html=""):
     labels = [f"{s.month}/{s.day}" for s, _ in ws]
     tot = [sum(site_rows[s][i]["imp"] for s in site_rows if site_rows[s][i]) for i in range(len(ws))]
     clk = [sum(site_rows[s][i]["clk"] for s in site_rows if site_rows[s][i]) for i in range(len(ws))]
@@ -445,6 +445,17 @@ padding:10px 14px;border-radius:8px;white-space:pre-wrap">{esc(funnel_txt)}</pre
 <p class="note">段階は入れ子ではないため、通過率が100%を超えることがあります。
 診断結果のメール送信のように、フォームを開かずに送信まで至る経路があるためです。</p>
 </div>""")
+        n += 1
+
+    # AI のクローラーが実際に来たか（scripts/ai_crawl_log.py。Pages の入口の記録）。robots.txt の許可だけでは来たか分からない
+    if crawl_html:
+        h.append(f"""<div class="sheet">
+<div class="sec"><span class="no">{n:02d}</span>
+<h2>AI のクローラーの訪問</h2><div class="gold"></div></div>
+<p style="font-size:9.5pt">自社の3サイトの入口で、名乗り（UA）が AI のクローラーの要求だけを数えています。
+<b>検索用のクローラーが来ていない記事は、AI 検索の答えの出典になりようがありません。</b></p>
+{crawl_html}
+</div>""")
 
     # 数字の推移だけでは「いまどこが弱く、次に何をするか」が読み手に委ねられる。
     # 同じ材料（順位帯・台帳・指名検索・導線・検査の要対応）から機械的に組み立てる
@@ -495,8 +506,13 @@ def main():
         diag_html = [site_diagnosis.html_block(site_diagnosis.diagnose(s)) for s in sorted(conf)]
     except Exception as e:
         diag_html = [f'<p class="note">診断を作れませんでした: {esc(str(e)[:80])}</p>']
+    try:
+        import ai_crawl_log
+        crawl_html = ai_crawl_log.weekly_html()
+    except Exception as e:
+        crawl_html = f'<p class="note">AI のクローラーの訪問を集計できませんでした: {esc(str(e)[:80])}</p>'
     f = OUT / f"{ws[-1][1].isoformat()}.html"
-    f.write_text(html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html),
+    f.write_text(html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html, crawl_html),
                  encoding="utf-8", newline="")
     print(f"週次レポート: {f.relative_to(ROOT).as_posix()}")
 

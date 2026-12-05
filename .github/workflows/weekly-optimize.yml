@@ -704,6 +704,8 @@ jobs:
         env:
           # 台帳の語の検索の量を、分からない語だけ一括調査で取る（500語で15クレジット・一括検索数の枠。2026-11-15 運用者の決定）
           RAKKO_API_KEY: ${{ secrets.RAKKO_API_KEY }}
+          # 言及を探す源の1つ（Bing の被リンク。mentions.py --discover・2026-12-05）
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
         run: |
           # 生の出力は通知本文に入れない（要対応の行だけを拾う）
           mkdir -p automation/logs
@@ -713,7 +715,10 @@ jobs:
             python scripts/key_queries.py --ledger --write || true
             python scripts/key_queries.py --track || true
             python scripts/brand_search.py || true
-            python scripts/mentions.py --check || true; } > automation/logs/rank_rescue.txt 2>&1
+            python scripts/mentions.py --check || true
+            # 無料の源（Bing の被リンク・GA4 の参照元・AI の答えの出典）から当社の言及を探す。社名だけでは数えない。
+            # リンクの無いページはリンクの依頼の候補として非公開の置き場（private/outreach/）へ。承認待ちがあるときだけ要対応に出す
+            python scripts/mentions.py --discover || true; } > automation/logs/rank_rescue.txt 2>&1
           tail -40 automation/logs/rank_rescue.txt
           grep '^要対応' automation/logs/rank_rescue.txt >> automation/logs/findings.txt || true
           # 全社。GSC の権限が無い社は順位が取れず、その社は対象0本で終わる（|| true で他社は続く）

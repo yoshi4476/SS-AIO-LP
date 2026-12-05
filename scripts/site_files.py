@@ -24,9 +24,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-# 許可を確かめる AI のクローラー（回答用・学習用）。Googlebot は検索の前提なので別に見る
-AI_AGENTS = ("OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot",
-             "PerplexityBot", "Google-Extended", "Bingbot")
+# 許可を確かめる AI のクローラー（回答用・学習用・検索エンジン）。一覧は data/ai_bots.json の require（1か所だけ）。
+# Googlebot も入るが、fix_robots は Googlebot が塞がれていれば先に止めるので、足す組に Googlebot は出ない
+import ai_bots  # noqa: E402
+AI_AGENTS = tuple(ai_bots.names("require"))
 # sitemap.xml を作ってよい方式（ページを管制塔が書き出す方式）。Next.js・Markdown の社は先方のビルドが作る
 SITEMAP_TYPES = ("external-html", "ftp", "zip")
 HOSTS = ("cloudflare", "netlify", "vercel", "apache", "meta")
@@ -167,6 +168,10 @@ def ensure(cfg, dest, pages=None, write=True):
         touched.append(p)
         print(f"  {why}: {p.relative_to(dest).as_posix()}")
 
+    for p, why in ensure_crawl_log(cfg, dest, write):
+        touched.append(p)
+        print(f"  {why}: {p.relative_to(dest).as_posix()}")
+
     lt = find_public(dest, "llms.txt")
     if lt is None and not generated(dest, "llms"):
         put(root / "llms.txt", new_llms(cfg), "llms.txt が無いので作りました")
@@ -193,6 +198,90 @@ def ensure(cfg, dest, pages=None, write=True):
     if why:
         print(f"  robots.txt は直していません: {why}")
     return touched
+
+
+# ---------------------------------------------------------------- AI のクローラーの訪問の記録（自社の Pages だけ）
+
+# 管制塔の functions/_middleware.js と同じものを、自社の別リポジトリ（コーポレート・補助金）へ配信のたびに置く。
+# 手で写すと片方だけ古くなる（404.js は手で写していた）。お客様の社には置かない（sites/<id>.json の ai_crawl_log と
+# 自社の判定の両方が要る）。binding（AI_CRAWLS）が無くても middleware は素通しなので、置くだけで配信は変わらない
+CRAWL_BINDING, CRAWL_DATASET = "AI_CRAWLS", "ai_crawls"
+CRAWL_MARK = "AI のクローラーの訪問を Workers Analytics Engine に"
+ROUTES_MARK = "functions/_middleware.js（AI のクローラーの訪問の記録）"
+
+
+def crawl_log_on(cfg):
+    import sites as S
+    return cfg.get("ai_crawl_log") is True and not S.is_client(cfg.get("id"))
+
+
+def middleware_for_dest():
+    """配信先へ置く middleware の本文。一覧は同じフォルダの _ai_bots.json を読む"""
+    src = (ROOT / "functions" / "_middleware.js").read_text(encoding="utf-8")
+    return src.replace('"../data/ai_bots.json"', '"./_ai_bots.json"')
+
+
+def routes_text():
+    """site/_routes.json の本文（管制塔の Pages と同じ中身を配る）"""
+    return (ROOT / "site" / "_routes.json").read_text(encoding="utf-8")
+
+
+def wrangler_with_binding(name, text):
+    """Pages の wrangler 設定（ある社は設定が binding の正本になり、管理画面・API で足した binding は効かない）に
+    Analytics Engine の binding を足した本文。足せない書き方なら None、既にあれば text のまま"""
+    if "analytics_engine_datasets" in text:
+        return text
+    if name.endswith(".toml"):
+        return text.rstrip("\n") + (f'\n\n# AI のクローラーの訪問の記録（{MARK}。functions/_middleware.js）\n'
+                                    f'[[analytics_engine_datasets]]\nbinding = "{CRAWL_BINDING}"\ndataset = "{CRAWL_DATASET}"\n')
+    i = text.rfind("}")
+    head = text[:i].rstrip()
+    if i < 0 or not head or head[-1] not in '"}]0123456789el,':      # 末尾がコメント等なら書き換えない
+        return None
+    sep = "" if head.endswith(",") else ","
+    return (head + sep + f'\n  // AI のクローラーの訪問の記録（{MARK}。functions/_middleware.js）\n'
+            f'  "analytics_engine_datasets": [{{ "binding": "{CRAWL_BINDING}", "dataset": "{CRAWL_DATASET}" }}]\n'
+            + text[i:])
+
+
+def ensure_crawl_log(cfg, dest, write=True):
+    """[(触ったファイル, 理由)]。自社の Pages の配信先に middleware・一覧・_routes.json・binding を置く"""
+    if not crawl_log_on(cfg):
+        return []
+    dest = Path(dest)
+    out = []
+
+    def put(p: Path, text, why):
+        if p.is_file() and p.read_text(encoding="utf-8", errors="replace") == text:
+            return
+        if write:
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding="utf-8", newline="\n")
+        out.append((p, why))
+
+    mw = dest / "functions" / "_middleware.js"
+    if mw.is_file() and CRAWL_MARK not in mw.read_text(encoding="utf-8", errors="replace"):
+        print(f"要対応: {cfg.get('name', cfg['id'])} に別の functions/_middleware.js があるため、AI のクローラーの記録を置いていません")
+        return out
+    put(dest / "functions" / "_ai_bots.json", (ROOT / "data" / "ai_bots.json").read_text(encoding="utf-8"),
+        "AI のクローラーの一覧を置きました")
+    put(mw, middleware_for_dest(), "AI のクローラーの訪問の記録を置きました")
+    rt = public_root(cfg, dest) / "_routes.json"
+    if rt.is_file() and ROUTES_MARK not in rt.read_text(encoding="utf-8", errors="replace"):
+        print(f"要対応: {cfg.get('name', cfg['id'])} の _routes.json は先方のものなので変えていません（記録が全要求で動きます）")
+    else:
+        put(rt, routes_text(), "Functions を動かす範囲（_routes.json）を置きました")
+    for n in ("wrangler.toml", "wrangler.json", "wrangler.jsonc"):
+        f = dest / n
+        if not f.is_file():
+            continue
+        cur = f.read_text(encoding="utf-8")
+        new = wrangler_with_binding(n, cur)
+        if new is None:
+            print(f"要対応: {cfg.get('name', cfg['id'])} の {n} に binding {CRAWL_BINDING} を足せませんでした（手で足す）")
+        elif new != cur:
+            put(f, new, f"{n} に Analytics Engine の binding（{CRAWL_BINDING}）を足しました")
+    return out
 
 
 # ---------------------------------------------------------------- 統合の転送

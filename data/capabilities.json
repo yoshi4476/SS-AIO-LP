@@ -469,19 +469,19 @@
     },
     "external-md": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:243",
+     "evidence": "scripts/site_files.py:332",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },
     "external-html": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:243",
+     "evidence": "scripts/site_files.py:332",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },
     "nextjs-json": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:243",
+     "evidence": "scripts/site_files.py:332",
      "note": "配信先のホストが読む形で301を書く（_redirects＝Cloudflare Pages、vercel.json、netlify.toml、.htaccess を配信先のファイルで見分ける。sites/<id>.json の redirect_host で指定もできる。転送の仕組みの無いホストは redirect_host=meta で旧URLに正規URL＋即時移動のページ）",
      "anchor": "def add_redirect(cfg, dest, src, dst, note, write=True):"
     },
@@ -521,20 +521,20 @@
     },
     "external-md": {
      "status": "partial",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "need": "静的な sitemap.xml がある社には記事を足す。サイトマップを先方のビルド（Next.js の sitemap.ts・Hugo・Astro 等）が作る方式で、無い社に置くと二重になるので作らない（先方の作り次第）",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):",
      "note": "onboard_check で確かめる（sitemap.xml が開けて、本番で開ける記事が全部載る）"
     },
     "external-html": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、sitemap.xml が無ければ（配信済みの記事を載せて）作り、記事を足す。FTP の社は取ってきた中身がサイトマップとして読めるものだけ使う（無いページを 200 で返すサーバーの HTML を上げない）",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
     "nextjs-json": {
      "status": "partial",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "need": "静的な sitemap.xml がある社には記事を足す。サイトマップを先方のビルド（Next.js の sitemap.ts・Hugo・Astro 等）が作る方式で、無い社に置くと二重になるので作らない（先方の作り次第）",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):",
      "note": "onboard_check で確かめる（sitemap.xml が開けて、本番で開ける記事が全部載る）"
@@ -547,7 +547,7 @@
     },
     "ftp": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、sitemap.xml が無ければ（配信済みの記事を載せて）作り、記事を足す。FTP の社は取ってきた中身がサイトマップとして読めるものだけ使う（無いページを 200 で返すサーバーの HTML を上げない）",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
@@ -575,19 +575,19 @@
     },
     "external-md": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、llms.txt が無ければ公開フォルダに作り（コードで作る社は除く）、記事の行を足す・題を直す",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
     "external-html": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、llms.txt が無ければ公開フォルダに作り（コードで作る社は除く）、記事の行を足す・題を直す",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
     "nextjs-json": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、llms.txt が無ければ公開フォルダに作り（コードで作る社は除く）、記事の行を足す・題を直す",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
@@ -599,7 +599,7 @@
     },
     "ftp": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:153",
+     "evidence": "scripts/site_files.py:154",
      "note": "配信のたびに site_files.ensure が、llms.txt が無ければ公開フォルダに作り（コードで作る社は除く）、記事の行を足す・題を直す",
      "anchor": "def ensure(cfg, dest, pages=None, write=True):"
     },
@@ -625,20 +625,20 @@
     },
     "external-md": {
      "status": "partial",
-     "evidence": "scripts/site_files.py:76",
+     "evidence": "scripts/site_files.py:77",
      "need": "公開フォルダの robots.txt なら配信のたびに直す（site_files.ensure）。robots をコード（Next.js の app/robots.ts・Hugo の layouts/robots.txt 等）で作る社は、置くと二重になるので直さず知らせるだけ（先方の作り次第。コーポレートは robots.ts）",
      "anchor": "def fix_robots(text, paths=(\"/\",)):",
      "note": "onboard_check で確かめる（robots.txt が AI クローラーを止めていない）"
     },
     "external-html": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:76",
+     "evidence": "scripts/site_files.py:77",
      "note": "配信のたびに site_files.ensure が、robots.txt が無ければ作り、「User-agent: *」で塞がれた AI クローラーに名前の組（Allow）を足す（* の組の他の制限はそのまま）。FTP の社はサーバーに実在するファイルだけ直す。名指しで塞いだ AI クローラー（先方の判断）・Googlebot まで塞いだサイト（公開前）・CDN の遮断はファイルでは直らないので知らせる（ai_crawler_check）",
      "anchor": "def fix_robots(text, paths=(\"/\",)):"
     },
     "nextjs-json": {
      "status": "partial",
-     "evidence": "scripts/site_files.py:76",
+     "evidence": "scripts/site_files.py:77",
      "need": "公開フォルダの robots.txt なら配信のたびに直す（site_files.ensure）。robots をコード（Next.js の app/robots.ts・Hugo の layouts/robots.txt 等）で作る社は、置くと二重になるので直さず知らせるだけ（先方の作り次第。コーポレートは robots.ts）",
      "anchor": "def fix_robots(text, paths=(\"/\",)):",
      "note": "onboard_check で確かめる（robots.txt が AI クローラーを止めていない）"
@@ -652,7 +652,7 @@
     },
     "ftp": {
      "status": "ok",
-     "evidence": "scripts/site_files.py:76",
+     "evidence": "scripts/site_files.py:77",
      "note": "配信のたびに site_files.ensure が、robots.txt が無ければ作り、「User-agent: *」で塞がれた AI クローラーに名前の組（Allow）を足す（* の組の他の制限はそのまま）。FTP の社はサーバーに実在するファイルだけ直す。名指しで塞いだ AI クローラー（先方の判断）・Googlebot まで塞いだサイト（公開前）・CDN の遮断はファイルでは直らないので知らせる（ai_crawler_check）",
      "anchor": "def fix_robots(text, paths=(\"/\",)):"
     },

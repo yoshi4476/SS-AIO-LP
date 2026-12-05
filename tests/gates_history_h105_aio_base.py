@@ -8,7 +8,7 @@
    見つかったことは印（AIO_OK=no）で表し、終了コード1にしない（CLAUDE.md 8.7）
 3. 図の折り返し: 英数字の語を途中で割らない（「Google-Exten／ded」と描かれていた。行数の上限に収まるので
    検査を通っていた）。小さい文字なら割らずに収まるときは小さくし、行の幅を詰める段でも語より狭くしない
-4. site/robots.txt: automation/ai-crawlers.txt の20種をすべて明示し、Googlebot を塞がない
+4. site/robots.txt: data/ai_bots.json の robots の20種をすべて明示し、Googlebot を塞がない（一覧は 2026-12-05 に1か所へ）
 架空の社（client-zz・zz.example）で試す。お客様の社の名前・記事の題・slug は書かない。
 """
 import contextlib
@@ -89,10 +89,10 @@ def test_diagram_wrap_keeps_latin_words_whole():
 
 
 def test_site_robots_lists_every_ai_crawler():
-    print("\n■ robots.txt: AI集客ラボは automation/ai-crawlers.txt の20種をすべて明示し、Googlebot を塞がない")
+    print("\n■ robots.txt: AI集客ラボは data/ai_bots.json の robots の20種をすべて明示し、Googlebot を塞がない")
+    import ai_bots
     import ai_crawler_check as C
-    want = [ln.split("\t")[0] for ln in (ROOT / "automation" / "ai-crawlers.txt").read_text(encoding="utf-8").splitlines()
-            if "\t" in ln]
+    want = ai_bots.names("robots")
     text = (ROOT / "site" / "robots.txt").read_text(encoding="utf-8")
     have = set(re.findall(r"User-agent:\s*(\S+)", text, re.I))
     check("一覧は20種", len(want), 20)

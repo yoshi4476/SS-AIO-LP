@@ -32,21 +32,17 @@ ROOT = Path(__file__).resolve().parent.parent
 SITES = ROOT / "sites"
 TIMEOUT = 20
 
-# 実際に使われているUA。回答用（Search）と学習用（Training）を分けて見る。
-# 回答用が1つでも塞がっていれば、そのAIからの引用は止まる
-CRAWLERS = [
-    ("OAI-SearchBot", "回答", "OAI-SearchBot/1.0 (+https://openai.com/searchbot)"),
-    ("PerplexityBot", "回答", "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)"),
-    ("ClaudeBot", "回答", "Mozilla/5.0 (compatible; ClaudeBot/1.0; +claudebot@anthropic.com)"),
-    ("GPTBot", "学習", "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot"),
-    ("Googlebot", "検索", "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"),
-    ("Bingbot", "検索", "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"),
-]
+sys.path.insert(0, str(ROOT / "scripts"))
+import ai_bots  # noqa: E402
 
-# robots.txt で塞がれていないかを見る印。Google-Extended は Gemini の学習用の印で、
-# 取りに来るUAは無い（Googlebot が取る）ため、UAで叩く一覧には入れない
-ROBOTS_AGENTS = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot",
-                 "Google-Extended", "Googlebot"]
+# 実際に使われているUA。回答用（Search・User）と学習用（Training）を分けて見る。
+# 回答用が1つでも塞がっていれば、そのAIからの引用は止まる。一覧は data/ai_bots.json（ua を持つものだけ叩く）。
+# ClaudeBot は Anthropic の区分で学習用（索引は Claude-SearchBot）なので「学習」に出る
+CRAWLERS = [(b["name"], ai_bots.KIND_LABEL.get(b.get("kind"), "学習"), b["ua"]) for b in ai_bots.bots() if b.get("ua")]
+
+# robots.txt で塞がれていないかを見る印（data/ai_bots.json の require）。Google-Extended は Gemini の学習用の印で、
+# 取りに来るUAは無い（Googlebot が取る）ため、UAで叩く一覧には入らない
+ROBOTS_AGENTS = ai_bots.names("require")
 
 
 def _groups(text):
