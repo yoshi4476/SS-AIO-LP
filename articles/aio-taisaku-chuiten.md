@@ -90,6 +90,7 @@ WAFやCDNの自動ブロック設定でも同じ事故が起きます。<span cl
 2. 「User-agent: Googlebot」か「User-agent: *」の下に「Disallow: /」があれば、サイト全体を止めています。
 
 止めたいAIクローラーは、名前を1つずつ書き分けます
+
 3. サーバーやCDNのアクセスログで、ユーザーエージェントにGooglebotやGPTBotを含む行の応答コードを見ます。403や429が並んでいれば、WAFやCDNの設定で止まっています
 
 <div class="cta-box"><p>AIO・SEO・MEOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>

@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "slug": "keihi-seisan-suica",
+ "ok": true,
+ "date": "2026-12-05",
+ "questions": [
+  "経費精算 suicaについて教えてください",
+  "経費精算 suicaについて、「Suicaの経費精算は使った時に経費にする」を教えてください",
+  "経費精算 suicaについて、「Suicaの利用履歴は26週・100件までしか印字できない」を教えてください",
+  "経費精算 suicaについて、「Suicaの電車代にインボイスは要るか」を教えてください",
+  "経費精算 suicaについて、「経費精算でSuicaを使うときの落とし穴3つ」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "Suicaの経費精算は使った時に経費にする",
+   "words": [
+    "経費"
+   ],
+   "hits": 7,
+   "of": 8
+  },
+  {
+   "topic": "Suicaの利用履歴は26週・100件までしか印字できない",
+   "words": [
+    "利用履歴",
+    "印字"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "Suicaの電車代にインボイスは要るか",
+   "words": [
+    "インボイス",
+    "電車代"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "個人のSuicaと会社のSuicaの選び方",
+   "words": [
+    "個人"
+   ],
+   "hits": 6,
+   "of": 10
+  },
+  {
+   "topic": "Suicaの履歴を毎月照合する4つの手順",
+   "words": [
+    "履歴"
+   ],
+   "hits": 10,
+   "of": 10
+  },
+  {
+   "topic": "Suicaの経費精算を社内で回すか外に任せるか",
+   "words": [
+    "社内"
+   ],
+   "hits": 3,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "biz.moneyforward.com": "peer",
+  "concur.co.jp": "peer",
+  "detail.chiebukuro.yahoo.co.jp": "media",
+  "diamond.jp": "media",
+  "freee.co.jp": "peer",
+  "gentosha-go.com": "media",
+  "internet.watch.impress.co.jp": "media",
+  "itmedia.co.jp": "media",
+  "journal.bizocean.jp": "media",
+  "jreast.co.jp": "peer",
+  "jreastfaq.jreast.co.jp": "peer",
+  "liens-tax.com": "video",
+  "maki-kaikei.com": "peer",
+  "media.invoice.ne.jp": "peer",
+  "meetsmore.com": "portal",
+  "msfaq.mobilesuica.com": "peer",
+  "note.com": "video",
+  "nta.go.jp": "public",
+  "q-one.jp": "peer",
+  "rakus.co.jp": "peer",
+  "sac-web.jp": "peer",
+  "sasakizeirishi.com": "peer",
+  "sawa-crossborder.jp": "peer",
+  "setuzei.biz": "peer",
+  "suehirotax.jp": "peer",
+  "taxkk.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "yayoi-kk.co.jp": "peer",
+  "ysk-consulting.com": "peer",
+  "zeiri4.com": "portal",
+  "zeirishi-sapporo.com": "peer",
+  "zeitetsuzuki.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 7,
+  "期間（◯か月・◯日など）": 6,
+  "注意点・失敗・リスク": 7,
+  "進め方の手順": 0,
+  "専門家への相談": 2
+ },
+ "chars": 14377,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『インボイス』に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え10件のうち、『社内』に触れたものは3件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は2件、期間（◯か月・◯日など）は6件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは32件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが6件、ポータル・比較サイトが2件、動画・SNS・ブログが2件でした。"
+ ]
+}

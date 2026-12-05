@@ -104,6 +104,10 @@ freeeの公式ヘルプセンターが公開している<a href="https://support
 
 freeeでの経費精算申請は、レシートを撮影する・自動入力を確認する・勘定科目を選ぶ・申請する、という4ステップで進みます。
 
+近い論点を[経費精算でSuicaの交通費を落とす時の落とし穴3つと履歴の残し方](/blog/keihi-seisan-suica/)で扱っています。
+
+つまずきやすい点については、[経費精算でSuicaの交通費を落とす時の落とし穴3つと履歴の残し方](/blog/keihi-seisan-suica)にまとめています。
+
 <figure><img src="/images/freee-keihi-seisan-yarikata/step.png" alt="経費精算を申請する基本4ステップ: レシートを撮影する、自動入力を確認する、勘定科目を選ぶ、申請する" loading="lazy"><figcaption>経費精算を申請する基本4ステップ</figcaption></figure>
 
 ステップ1では、freeeアプリの「＋」ボタンから「経費を申請」を選び、レシートを撮影します。**AIが金額・日付・支払先を自動で読み取るため、手入力の手間がほとんどかかりません。**
