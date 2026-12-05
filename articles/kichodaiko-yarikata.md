@@ -57,7 +57,9 @@ faq:
 
 経理代行をお引き受けした12社では、並走期間を含めて契約から作業開始までが最短14日・最長45日でした。**委託先とのやり取りにも慣らし運転の期間がある**と考えておくと、初回から完璧を求めすぎずに済みます。
 
-記帳代行と経理BPOの範囲の違いは[記帳代行のアウトソーシング活用｜任せる範囲と選び方4つ](https://corp.7senses.co.jp/blog/kichodaiko-outsourcing/)で解説しています。料金は[記帳代行の費用相場｜依頼先別の料金と抑える4つのコツ](https://corp.7senses.co.jp/blog/kichodaiko-hiyou-souba/)と[税理士の記帳代行報酬相場と経理BPO比較](/blog/zeirishi-houshu-kichodaiko-souba/)にまとめています。
+記帳代行と経理BPOの範囲の違いは[記帳代行のアウトソーシング活用｜任せる範囲と選び方4つ](https://corp.7senses.co.jp/blog/kichodaiko-outsourcing/)で解説しています。
+
+料金は[記帳代行の費用相場｜依頼先別の料金と抑える4つのコツ](https://corp.7senses.co.jp/blog/kichodaiko-hiyou-souba/)と[税理士の記帳代行報酬相場と経理BPO比較](/blog/zeirishi-houshu-kichodaiko-souba/)にまとめています。
 
 ## ステップ1〜2: 依頼前に準備するものと委託先への渡し方
 

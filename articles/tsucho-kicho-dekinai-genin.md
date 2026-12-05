@@ -149,7 +149,9 @@ faq:
 
 通帳の明細を仕訳に変える手順は通帳の記帳のやり方と摘要欄の読み方で、ゆうちょの合算の内訳の取り方はゆうちょ口座の記帳のやり方で解説しています。ネットバンキング明細の読み方は銀行口座の記帳のやり方にまとめました。
 
-明細の取り込みを自動にする方法は[記帳自動化アプリの選び方｜比較の基準3つと導入3手順](/blog/kicho-jidoka-app/)と[Notionで記帳を自動化する方法](/blog/notion-kicho-jidoka/)で扱っています。通帳のほかに社内に残る経理の作業は[会計と経理の違い｜税理士に任せても社内に残る経理の作業](/blog/keiri-zaimu-chigai/)、外に任せる仕組みは[BPOとは？意味と業務の種類5つをわかりやすく解説](/blog/bpo-toha/)にまとめています。
+明細の取り込みを自動にする方法は[記帳自動化アプリの選び方｜比較の基準3つと導入3手順](/blog/kicho-jidoka-app/)と[Notionで記帳を自動化する方法](/blog/notion-kicho-jidoka/)で扱っています。
+
+通帳のほかに社内に残る経理の作業は[会計と経理の違い｜税理士に任せても社内に残る経理の作業](/blog/keiri-zaimu-chigai/)、外に任せる仕組みは[BPOとは？意味と業務の種類5つをわかりやすく解説](/blog/bpo-toha/)にまとめています。
 
 <div style="text-align:center;margin:32px 0;"><a href="https://corp.7senses.co.jp/contact?s=keiri-bpo" class="cta-button" target="_blank" rel="noopener">経理BPOの無料相談</a></div>
 

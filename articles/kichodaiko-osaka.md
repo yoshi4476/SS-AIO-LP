@@ -63,7 +63,9 @@ faq:
 
 記帳代行にするか税理士にするかの相談は、当社に2024年4月から2026年9月に12件ありました。そのうち7件が記帳代行を、5件が税理士への依頼を選んでいます（相談の記録で数えた件数）。
 
-資格の要らない範囲は[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)、行政書士に頼む場合の報酬は[行政書士の記帳代行の相場は？](/blog/gyoseishoshi-kichodaiko-souba)で整理しています。外に出す形の全体像は[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)、ほかの地域の例は[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)にまとめています。
+資格の要らない範囲は[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)、行政書士に頼む場合の報酬は[行政書士の記帳代行の相場は？](/blog/gyoseishoshi-kichodaiko-souba)で整理しています。
+
+外に出す形の全体像は[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)、ほかの地域の例は[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)にまとめています。
 
 ## 大阪で対面が要る会社・オンラインで足りる会社
 

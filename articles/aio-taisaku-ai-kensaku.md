@@ -53,7 +53,9 @@ AI検索をGoogle検索の中の機能だと思い込んでいると、ChatGPT�
 
 当社は自社サイトをAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を計測しています。
 
-代理店に頼む場合の準備は[AI検索対策を代理店に頼んだら何を準備する？](/aio/ai-kensaku-taisaku-dairiten-junbi/)、代理店の見分け方は[LLMO代理店募集の見分け方｜確認すべき5つの条件](/aio/llmo-dairiten-boshu/)で扱っています。店舗の場合は[LLMO店舗集客とは？](/aio/llmo-tenpo-shukyaku/)、書き方は[AIに選ばれる記事の書き方｜5つのコツとNG例](/aio/aio-erabareru-kiji-kakikata/)で扱っています。
+代理店に頼む場合の準備は[AI検索対策を代理店に頼んだら何を準備する？](/aio/ai-kensaku-taisaku-dairiten-junbi/)、代理店の見分け方は[LLMO代理店募集の見分け方｜確認すべき5つの条件](/aio/llmo-dairiten-boshu/)で扱っています。
+
+店舗の場合は[LLMO店舗集客とは？](/aio/llmo-tenpo-shukyaku/)、書き方は[AIに選ばれる記事の書き方｜5つのコツとNG例](/aio/aio-erabareru-kiji-kakikata/)で扱っています。
 
 ## AI検索の主要5プレイヤーとシェア
 
