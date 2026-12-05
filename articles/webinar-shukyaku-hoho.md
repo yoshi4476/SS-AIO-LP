@@ -54,7 +54,9 @@ faq:
 
 ウェビナー集客は展示会や紹介と違い、Web上で完結するため定量的に改善できる余地が大きい施策です。
 
-BtoBリード獲得の全体像における位置づけは[BtoBリード獲得の方法とは？6つの施策と選び方の基準](https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/)でも解説していますが、本記事ではウェビナー単体の集客施策を掘り下げます。申込後の転換は[BtoB CVR改善とは？](/ai-marketing/btob-cvr-kaizen/)、セミナーで集客する例は[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)で扱っています。
+BtoBリード獲得の全体像における位置づけは[BtoBリード獲得の方法とは？6つの施策と選び方の基準](https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/)でも解説していますが、本記事ではウェビナー単体の集客施策を掘り下げます。
+
+申込後の転換は[BtoB CVR改善とは？](/ai-marketing/btob-cvr-kaizen/)、セミナーで集客する例は[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)で扱っています。
 
 ## ウェビナー集客がうまくいかない3つの原因
 
