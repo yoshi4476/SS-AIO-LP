@@ -232,7 +232,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "@type": "HowToStep",
      "position": 3,
      "name": "改修前後を比較し効果の出た施策を広げる",
-     "text": "2〜4週間の前後比較でフォーム完了率と商談化率がどちらも改修前を下回らなければ残し、同じ直しを他のLPにも広げます。"
+     "text": "2〜4週間の前後比較でフォーム完了率が改修前を下回らなければ残し、同じ直しを他のLPにも広げます。"
     }
    ]
   },
@@ -244,7 +244,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "BtoB CVR改善で最初に着手すべき施策は何ですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "フォーム項目を減らすEFOが低コストかつ即効性が高く、最初の一手に向いています。"
+      "text": "必須項目が5つを超えるならEFOからです。当社の支援先で項目を減らした1〜2社は、3か月の申し込みが1.5倍未満でした（2026年12月時点）。"
      }
     },
     {
@@ -374,7 +374,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/ai-marketing/btob-cvr-kaizen/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
 <div class="definition-box"><span class="term">CVR（コンバージョン率）とは</span>、LPやサイトへの訪問数のうち、資料請求・問い合わせ・トライアル申込などの成果に至った割合を指します。計算式は「CV数÷セッション数×100」で、集客施策とは独立して評価すべき指標です。</div>
 
-<p><mark>集客とCVR改善は別の課題として扱う必要があります</mark>。広告やSEOで訪問数を増やす努力をしても、LPやフォームに離脱要因が残っていれば、増えた訪問数の大半がそのまま流出します。当社は2026年7月〜11月に、BtoB・SaaS・資料請求・展示会・ウェビナーの相談を83件扱いました（受付票で確認）。</p>
+<p><mark>集客とCVR改善は別の課題として扱う必要があります</mark>。広告やSEOで訪問数を増やす努力をしても、LPやフォームに離脱要因が残っていれば、増えた訪問数の大半がそのまま流出します。</p>
 <p>受け皿側は、数字で見る前に「どの経路から問い合わせが来たか」を確かめてください。当社が2026年5月〜11月に扱ったSEO・記事の相談27件で、いちばん多かったつまずきは「受付経路が不明」の9件でした。経路が分からないままでは、どのページのCVRを直すべきかを決められません。</p>
 <p>改修の前には、実際のフォームを開き、必須項目を1つずつ棚卸ししてください。部署名や電話番号まで必須のまま放置されていると、担当者自身が離脱の原因だと気づきにくいためです。</p>
 <h2 id="btob-cvr_1">なぜ今、BtoB CVR改善に取り組む必要があるのか</h2>
@@ -422,21 +422,29 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>CVRが伸び悩む企業に共通するのは、フォームの離脱・内容の一般論化・証拠不足という3つのパターンです。</p>
 <figure><img src="/images/btob-cvr-kaizen/mistakes.png" alt="BtoB CVRが伸び悩む3つの原因: フォーム項目が多すぎて入力途中で離脱されている、LPが全部署向けの一般論で終わり刺さっていない、比較検討層に必要な事例・数値の証拠が足りない" loading="lazy"><figcaption>BtoB CVRが伸び悩む3つの原因</figcaption></figure>
 
-<p><strong>原因1: フォーム項目が多すぎて入力途中で離脱されている。</strong>部署名・電話番号・予算感まで必須にすると、途中で入力をやめる訪問者が増えます。当社の工務店・BtoBの支援先では、資料請求や問い合わせのフォームの入力項目を減らした後に申し込みが増えた会社が1〜2社ありました（2026年12月時点）。</p>
+<p><strong>原因1: フォーム項目が多すぎて入力途中で離脱されている。</strong>部署名・電話番号・予算感まで必須にすると、途中で入力をやめる訪問者が増えます。</p>
+<p>当社の工務店・BtoBの会社の支援で、資料請求や問い合わせのフォームの入力項目を減らした後に申し込みが増えた会社は1〜2社です（2026年12月時点）。その1〜2社でも、減らした後3か月の申し込みは、減らす前の1.5倍未満でした。数え方はフォームから届いた申し込みの件数で、完了率（割合）ではありません。</p>
+<p>項目を減らすと件数は増えますが、当社の支援先では倍になるほどの伸びは出ていないため、<strong>EFOだけで商談の数を大きく変える計画は立てない</strong>でください。</p>
 <p><strong>原因2: LPが全部署向けの一般論で終わっている。</strong>誰にでも当てはまる説明は、逆に誰の悩みにも刺さらず「自社向けではない」と判断され離脱されます。当社がAIOの観点で診断した70〜99サイトでも、8割以上で、ページの冒頭に質問へ答える文（結論や数字）がありませんでした。診断で見つかる問題の中でいちばん多いものです。</p>
 <p><strong>原因3: 比較検討層に必要な事例・数値の証拠が足りない。</strong>比較検討段階の担当者は「本当に効果があるのか」を疑っています。抽象的なメリット訴求だけでは説得材料になりません。</p>
 <p>サイトに対応方針と所長の考え方（証拠と独自の内容）を書き足すと、面談から契約に進む割合が変わった例があります。当社が2026年2月〜10月に支援した税理士事務所3件のうち2件で、書き足した後に面談から契約に進んだ件数が相談10件あたり4から6に変わりました（BtoB SaaSではなく、税理士事務所の集計です）。</p>
-<p>当社には、BtoBのフォームの完了率を改修の前後で測った記録はまだありません。受け皿を整えた前後で問い合わせの件数を数えた支援は、次の2件です。どちらもCVRではなく件数で、BtoB SaaSの集計でもありません。母数が1社ずつなので、効果の大きさではなく「件数で前後を比べられる」ことの例として見てください。</p>
+<p>当社には、BtoBのフォームの完了率（割合）を改修の前後で測った記録はまだありません。受け皿を整えた前後で問い合わせの件数を数えた支援は、次の3つです。どれもCVRではなく件数で、BtoB SaaSの集計ではありません。母数が小さいため、効果の大きさではなく「件数で前後を比べられる」ことの例として見てください。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th style="text-align: left;">支援先</th>
 <th style="text-align: left;">整えたこと</th>
 <th style="text-align: left;">期間</th>
-<th style="text-align: left;">問い合わせの件数</th>
+<th style="text-align: left;">問い合わせ・申し込みの件数</th>
 </tr>
 </thead>
 <tbody>
+<tr>
+<td style="text-align: left;">工務店・BtoBの会社（1〜2社）</td>
+<td style="text-align: left;">フォームの入力項目を減らした</td>
+<td style="text-align: left;">3か月</td>
+<td style="text-align: left;">減らす前の1.5倍未満</td>
+</tr>
 <tr>
 <td style="text-align: left;">士業事務所（従業員8名）</td>
 <td style="text-align: left;">サイトの土台・権威性の表示・記事の質の向上（記事20本）</td>
@@ -450,20 +458,20 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <td style="text-align: left;">2件から5件（フォームの通知メールで数えた）</td>
 </tr>
 </tbody>
-</table></div>
-<p>2件とも、証拠となる情報を足した後に件数が増えました。自社で前後を比べるときも、まず問い合わせの件数をフォームの通知メールで数えておけば、GA4の設定が無くても始められます。</p>
+</table></div><figure class="table-chart" style="margin:1.5em 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" width="100%" role="img" aria-label="上の表の横棒グラフ（3項目）。『期間』は士業事務所（従業員8名）が最も大きく5か月、工務店・BtoBの会社（1〜2社）が最も小さく3か月。" letter-spacing="0" word-spacing="0" font-weight="400" font-style="normal" style="display:block;width:100%;max-width:460px;height:auto;margin:0 auto"><title>上の表の『期間』をグラフにしたもの</title><line x1="199.58" y1="4" x2="199.58" y2="126" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="248.76" y1="4" x2="248.76" y2="126" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="297.94" y1="4" x2="297.94" y2="126" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="347.12" y1="4" x2="347.12" y2="126" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/><line x1="150.4" y1="4" x2="150.4" y2="126" stroke="currentColor" stroke-opacity="0.4" stroke-width="1"/><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="142.4" y="22.32">工務店・BtoBの会社</tspan><tspan x="142.4" y="40.32">（1〜2社）</tspan></text><path class="tc-bar tc-s1" d="M150.4,18.5H264.43A4,4 0 0 1 268.43,22.5V29.5A4,4 0 0 1 264.43,33.5H150.4Z" fill="#2563EB"/><text class="tc-val tc-s1" x="274.43" y="31.04" font-size="14" font-weight="700" fill="currentColor">3か月</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="142.4" y="70.32">士業事務所</tspan><tspan x="142.4" y="88.32">（従業員8名）</tspan></text><path class="tc-bar tc-s1" d="M150.4,66.5H343.12A4,4 0 0 1 347.12,70.5V77.5A4,4 0 0 1 343.12,81.5H150.4Z" fill="#2563EB"/><text class="tc-val tc-s1" x="353.12" y="79.04" font-size="14" font-weight="700" fill="currentColor">5か月</text></g><g class="tc-row"><text class="tc-lab" font-size="14" fill="currentColor" text-anchor="end"><tspan x="142.4" y="118.32">不動産会社</tspan></text><path class="tc-bar tc-s1" d="M150.4,105.5H264.43A4,4 0 0 1 268.43,109.5V116.5A4,4 0 0 1 264.43,120.5H150.4Z" fill="#2563EB"/><text class="tc-val tc-s1" x="274.43" y="118.04" font-size="14" font-weight="700" fill="currentColor">3か月</text></g></svg><figcaption style="margin-top:.5em;font-size:.85em;line-height:1.6;text-align:center">上の表の『期間』をグラフにしたもの</figcaption></figure>
+<p>フォームの項目を減らした行より、証拠となる情報を足した2行のほうが件数の伸びは大きく出ました。ただし会社も期間も違うため、施策どうしの優劣ではなく、<strong>項目を減らすだけでは伸びに限りがある</strong>ことの目安として読んでください。自社で前後を比べるときも、まず問い合わせの件数をフォームの通知メールで数えておけば、GA4の設定が無くても始められます。</p>
 <div class="caution-box"><span class="box-title">注意: 訪問数だけを追う改善はNG</span><br>訪問数や表示回数だけを見て満足していると、離脱要因を放置したまま広告費だけが積み上がります。CVRという受け皿側の指標を必ず併せて確認してください。</div>
 
 <h2 id="btob-cvr5">BtoB CVR改善の5つの施策</h2>
 <p>CVR改善の主な施策は、フォーム最適化・LP構成の見直し・事例と数値の追加・CTA導線の改善・チャット対応の5つです。</p>
 <p>資料請求という着地点そのものを増やす施策は、<a href="/ai-marketing/shiryoseikyu-fuyasu-hoho/">資料請求を増やす方法とは？6つの施策と見直す順序</a>にまとめています。</p>
-<p><a href="https://www.formstack.com/blog/form-conversion-tips" target="_blank" rel="noopener">Formstack社が紹介する調査</a>では、<strong>フォームから項目を1つ減らすだけでコンバージョンが50%増加した</strong>事例が報告されています。項目数を絞るほど入力の心理的な負担が下がるためです。</p>
+<p><a href="https://www.formstack.com/blog/form-conversion-tips" target="_blank" rel="noopener">Formstack社が紹介する調査</a>では、<strong>フォームから項目を1つ減らすだけでコンバージョンが50%増加した</strong>事例が報告されています。項目数を絞るほど入力の心理的な負担が下がるためです。一方、当社の支援先で項目を減らした1〜2社では、減らした後3か月の申し込みは減らす前の1.5倍未満で、この海外の事例ほどは伸びていません。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th style="text-align: left;">施策</th>
 <th style="text-align: left;">具体的な内容</th>
-<th style="text-align: left;">効果が出るまで</th>
+<th style="text-align: left;">効果が出るまで（当社の目安・実測ではない）</th>
 </tr>
 </thead>
 <tbody>
@@ -550,9 +558,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">展示会の名刺へのフォロー</td>
+<td style="text-align: left;">展示会の名刺へのフォロー（当社の支援は2件）</td>
+<td style="text-align: left;">1回の展示会で集めた名刺</td>
+<td style="text-align: left;">50〜99枚</td>
+</tr>
+<tr>
+<td style="text-align: left;">同じ名刺フォロー</td>
 <td style="text-align: left;">集めた名刺 → 商談（打ち合わせ）</td>
-<td style="text-align: left;">よくある回で5〜9%（支援は1〜4件）</td>
+<td style="text-align: left;">よくある回で5〜9%</td>
 </tr>
 <tr>
 <td style="text-align: left;">ウェビナー（当社と支援先で10回以上）</td>
@@ -566,12 +579,18 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 <tr>
 <td style="text-align: left;">同じウェビナー</td>
+<td style="text-align: left;">参加 → 個別の相談・商談</td>
+<td style="text-align: left;">よくある回で3〜4割</td>
+</tr>
+<tr>
+<td style="text-align: left;">同じウェビナー</td>
 <td style="text-align: left;">申し込みがいちばん多く来た経路</td>
 <td style="text-align: left;">自社サイト・記事</td>
 </tr>
 </tbody>
 </table></div>
-<p>ウェビナーの申し込みがいちばん多く来た経路が自社サイト・記事だったことは、LPやフォームの受け皿を整える意味を裏づけています。名刺から商談に進む割合が5%を下回る回が続くなら、フォローの文面より先に、フォロー先のLPに事例と数字があるかを確かめてください。</p>
+<p>ウェビナーの申し込みがいちばん多く来た経路が自社サイト・記事だったことは、LPやフォームの受け皿を整える意味を裏づけています。名刺から商談に進む割合が5%を下回る回が続くなら、フォローの文面より先に、フォロー先のLPに事例と数字があるかを確かめてください。ウェビナーの参加者から個別の相談に進む人が3割を下回る回が続くなら、申し込みのフォームより先に、当日の内容と相談の案内を見直します。</p>
+<p>当社が2026年7月〜11月に受けたBtoB・SaaS・資料請求・展示会・ウェビナーの相談83件のうち、個別対応まで進めたのは49件、初回相談・情報提供で終わったのは34件でした（受付票で確認）。問い合わせの件数だけでなく、その先で個別の対応に進んだ件数まで数えておくと、CVRが上がったときに質の低いリードが増えただけかどうかを見分けられます。</p>
 <p>計測には、ヒートマップ・録画型のツールを併用すると、入力欄で手が止まっている様子を画面上で確かめられます。</p>
 <p>改善後の反響をリード獲得の他施策と組み合わせる方法は<a href="/ai-marketing/btob-lead-kakutoku-hoho/">BtoBリード獲得の方法とは？</a>でも解説しています。</p>
 <h2 id="aibtob-cvr">AI検索時代のBtoB CVR改善で見られるポイント</h2>
@@ -582,8 +601,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>AI検索対策の基礎は<a href="/aio/btob-llmo-taisaku/">BtoB AI検索対策（LLMO）とは？</a>、指名検索からの流入強化は<a href="/aio/saas-shimei-kensaku-fuyashikata/">SaaS指名検索の増やし方｜AI時代に効く5つの施策</a>で詳しく解説しています。</p>
 <p>AI経由の訪問者が増えても、CVR改善の考え方自体は変わりません。フォーム最適化や証拠情報の追加といった従来の施策に加え、<mark>AI経由の訪問者が最初に見る情報に数値ファクトと事例を厚く配置する</mark>ことが、これまで以上に重要になっています。</p>
 <p>当社は2026年10月に、3つのAI（ChatGPT・Gemini・Claude）へIT・SaaSに関する質問を50問聞き、答えの出典959件を種類ごとに数えました（<a href="https://ai.7senses.co.jp/research/saas-ai-sources/">業種調査</a>）。IT企業を探す質問では、出典の19.3%が比較・口コミサイト、36.6%がIT企業の公式サイトでした。</p>
-<p>当社は2026年10月のIT・SaaS 50問の調べを、出典の件数ではなく回答の数でも数えました。IT企業を探す質問では、IT企業の公式サイトを出典にした回答が90.0%、比較・口コミサイトを出典にした回答が60.0%でした。</p>
-<p>1つの回答が両方を出典にすることがあるため、出典の件数の割合とは数字が合いません。公式サイトはほとんどの回答で出典になるため、公式サイトの事例ページを先に整えるのが当社の判断です。</p>
+<p>当社は2026年10月のIT・SaaS 50問の調べを、出典の件数ではなく回答の数でも数えました。IT企業を探す質問では、IT企業の公式サイトを出典にした回答が90.0%、比較・口コミサイトを出典にした回答が60.0%でした。1つの回答が公式サイトと比較・口コミサイトの両方を出典にすることがあるため、同じ調べを出典の件数で数えた割合（公式サイト36.6%・比較・口コミサイト19.3%）とは数字が合いません。公式サイトはほとんどの回答で出典になるため、公式サイトの事例ページを先に整えるのが当社の判断です。</p>
 <p>当社が2026年11月にGeminiへBtoB CVR改善の論点を聞いた調べでは、AI検索以外の論点を聞いた答え5件のうち、『AI検索時代』に触れたものは0件でした。AIの答えだけでAI経由の訪問者向けの設計を決めず、自社の流入経路を計測して確かめてください。</p>
 <p>流入経路別にファーストビューを出し分けられるサイトなら、AI経由の訪問者には事例ページへ誘導できます。検索広告経由の訪問者には料金・機能ページへ誘導する調整も、CVRを底上げする現実的な打ち手です。</p>
 <h2 id="btob-cvr3_1">BtoB CVR改善を始める3ステップ</h2>
@@ -594,7 +612,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>GA4で、LPの表示数・フォームの表示数（到達）・送信完了ページの表示数（完了）の3つを同じ期間で並べ、どの段で数が大きく減るかを特定します。</p>
 <p>今日やることは次の3つです。</p>
 <ol>
-<li>GA4の「レポート」→「エンゲージメント」→「ページとスクリーン」で期間を直近4週間にし、LP・フォーム・送信完了ページの表示回数を書き出す</li>
+<li>GA4の「レポート」→「エンゲージメント」→「ページとスクリーン」で期間を直近4週間にし、LP・フォーム・送信完了ページの表示回数を書き出す（GA4が無い会社や、フォームが外部のサービスで送信完了ページを数えられない会社は、直近4週間のフォームの通知メールの件数を数える）</li>
 <li>フォームを自分で開き、必須項目の数を数える</li>
 <li>過去の問い合わせについて、どの経路（検索・広告・AI・紹介）から来たかを受付の記録で確かめる</li>
 </ol>
@@ -646,13 +664,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>迷ったら、必須項目が5つを超えているならEFOから始めます。事例が1本も無いなら、事例の追加から始めます。</p>
 <p>2つ以上に当てはまるなら、先に経路の欄を足し、次にEFO、その次に事例の順で進めてください。経路が分からないと前後比較ができず、EFOは事例より早く作れるためです。フォーム到達が月に数件しかなく、1件で完了率が大きく動くなら、CVR改善は後回しにして集客を先に進めてください。</p>
 <h3 id="3">ステップ3: 改修前後を比較し効果の出た施策を広げる</h3>
-<p>2〜4週間の前後比較でフォーム完了率と商談化率がどちらも改修前を下回らなければ残し、同じ直しを他のLPにも広げます。</p>
-<p>2〜4週間の前後比較で、フォーム完了率や商談化率が改修前を下回ったら、改修を元に戻して次の候補の段に移ってください。数が少なく差が判断できないときは、比較期間を延ばします。</p>
+<p>2〜4週間の前後比較でフォーム完了率が改修前を下回らなければ残し、同じ直しを他のLPにも広げます。</p>
+<p>2〜4週間では、問い合わせから商談まで進んだかがまだ見えない件が多く残ります。残すか戻すかはフォーム完了率で決め、商談化率は改修から3か月たった時点で改めて確かめてください。当社の支援先でフォームの項目を減らした1〜2社も、件数の前後は3か月で比べました。3か月の時点で商談化率が改修前を下回っていたら、増えたのが質の低い申し込みだったと考え、外した項目のうち営業に要るものを任意の項目として戻します。</p>
+<p>2〜4週間の前後比較で、フォーム完了率が改修前を下回ったら、改修を元に戻して次の候補の段に移ってください。数が少なく差が判断できないときは、比較期間を延ばします。</p>
 <div class="cta-box"><p>自社のLPやフォームにどれだけ改善余地があるか、無料で確認しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_1">よくある質問</h2>
 <div class="faq">
-<details><summary>BtoB CVR改善で最初に着手すべき施策は何ですか？</summary><p class="faq-a">フォーム項目を減らすEFOが低コストかつ即効性が高く、最初の一手に向いています。</p></details>
+<details><summary>BtoB CVR改善で最初に着手すべき施策は何ですか？</summary><p class="faq-a">必須項目が5つを超えるならEFOからです。当社の支援先で項目を減らした1〜2社は、3か月の申し込みが1.5倍未満でした（2026年12月時点）。</p></details>
 <details><summary>BtoBのCVR平均値はどのくらいですか？</summary><p class="faq-a">海外のFirst Page Sage社の調査（83社）では、ページ種別ごとに1.1〜3.5%の幅があります。</p></details>
 <details><summary>CVRを改善すればリード数は必ず増えますか？</summary><p class="faq-a">必ずではありません。CVRが上がっても、訪問数が減れば件数は増えないためです。訪問数も同じ期間で確かめてください。</p></details>
 <details><summary>フォームの入力項目はいくつまで減らすべきですか？</summary><p class="faq-a">当社は、必須を氏名・会社名・メールアドレスの3つに絞り、部署名や電話番号は任意にすることを勧めています。</p></details>

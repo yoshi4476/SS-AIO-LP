@@ -1,0 +1,127 @@
+{
+ "v": 2,
+ "slug": "seikotsuin-hiyou-iryouhikojo",
+ "ok": true,
+ "date": "2026-12-05",
+ "questions": [
+  "整骨院 費用 医療費控除について教えてください",
+  "整骨院 費用 医療費控除について、「整骨院の費用は医療費控除の対象になる？基本の判断基準」を教えてください",
+  "整骨院 費用 医療費控除について、「医療費控除の対象になる施術・対象外になる施術の違い」を教えてください",
+  "整骨院 費用 医療費控除について、「骨盤矯正・自由診療メニューは医療費控除の対象になるか」を教えてください",
+  "整骨院 費用 医療費控除について、「医療費控除でいくら戻る？計算方法と対象になる金額」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "整骨院の費用は医療費控除の対象になる？基本の判断基準",
+   "words": [
+    "判断基準",
+    "対象"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "医療費控除の対象になる施術・対象外になる施術の違い",
+   "words": [
+    "対象外",
+    "対象",
+    "施術"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "骨盤矯正・自由診療メニューは医療費控除の対象になるか",
+   "words": [
+    "自由診療メニュー",
+    "骨盤矯正",
+    "対象"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "医療費控除でいくら戻る？計算方法と対象になる金額",
+   "words": [
+    "計算方法",
+    "対象",
+    "金額"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "医療費控除の申請方法｜確定申告での書き方3ステップ",
+   "words": [
+    "申請方法",
+    "確定申告"
+   ],
+   "hits": 4,
+   "of": 5
+  },
+  {
+   "topic": "医療費控除に関するよくある失敗例",
+   "words": [
+    "失敗例"
+   ],
+   "hits": 0,
+   "of": 5
+  },
+  {
+   "topic": "整骨院の費用・医療費控除情報をAI検索にも伝わりやすく書くコツ",
+   "words": [
+    "AI検索",
+    "コツ"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "柔道整復師法",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "biz.moneyforward.com": "peer",
+  "detail.chiebukuro.yahoo.co.jp": "media",
+  "e-igaku.com": "peer",
+  "futaba2005.co.jp": "peer",
+  "hoken-all.co.jp": "portal",
+  "hokepon.com": "media",
+  "inari-sekkotu.com": "peer",
+  "job-medley.com": "portal",
+  "jp-life.japanpost.jp": "peer",
+  "jrkenpo.or.jp": "peer",
+  "keisan.nta.go.jp": "public",
+  "kenzo-seikotsu.com": "peer",
+  "keyaki-kameari.com": "peer",
+  "manekomi.tmn-anshin.co.jp": "peer",
+  "nta.go.jp": "public",
+  "ogura-seikotsu.com": "peer",
+  "shiodomegc.com": "peer",
+  "shiruporuto.jp": "public",
+  "vertexaisearch.cloud.google.com": "peer",
+  "zenjukyo.gr.jp": "public"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 5,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 7520,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、国税庁の資料にある「柔道整復師法」に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは専門家への相談は0件、進め方の手順は1件、費用の金額（◯円）は2件でした。",
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは20件で、公的機関・学会・業界団体が4件、ニュース・メディア・まとめが2件、ポータル・比較サイトが2件でした。"
+ ]
+}

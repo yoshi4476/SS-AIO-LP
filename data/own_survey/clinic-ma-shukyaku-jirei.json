@@ -1,0 +1,149 @@
+{
+ "v": 2,
+ "slug": "clinic-ma-shukyaku-jirei",
+ "ok": true,
+ "date": "2026-12-05",
+ "questions": [
+  "クリニック m&a 事例について教えてください",
+  "クリニック m&a 事例について、「クリニックM&Aで集患が落ちる最大の原因はGBPの作り直し」を教えてください",
+  "クリニック m&a 事例について、「新規アカウント開設が引き起こす2つの損失」を教えてください",
+  "クリニック m&a 事例について、「口コミ数の推移を定点観測する」を教えてください",
+  "クリニック m&a 事例について、「名称変更と口コミ対応、承継前後で変わること」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "クリニックM&Aで集患が落ちる最大の原因はGBPの作り直し",
+   "words": [
+    "GBP",
+    "集患",
+    "最大"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "新規アカウント開設が引き起こす2つの損失",
+   "words": [
+    "新規アカウント開設",
+    "損失"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "口コミ数の推移を定点観測する",
+   "words": [
+    "口コミ数",
+    "推移"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "名称変更と口コミ対応、承継前後で変わること",
+   "words": [
+    "口コミ対応",
+    "名称変更",
+    "承継前後"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "患者に混乱を与えないための情報発信",
+   "words": [
+    "情報発信",
+    "患者",
+    "混乱"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "クリニックM&Aの実態｜引き継ぎには1年前後の準備期間",
+   "words": [
+    "準備期間",
+    "実態"
+   ],
+   "hits": 1,
+   "of": 5
+  },
+  {
+   "topic": "ホームページ・SEO記事も同時に見直す",
+   "words": [
+    "ホームページ",
+    "SEO記事",
+    "同時"
+   ],
+   "hits": 2,
+   "of": 5
+  },
+  {
+   "topic": "集患再建でよくある失敗3パターン",
+   "words": [
+    "集患再建"
+   ],
+   "hits": 0,
+   "of": 5
+  },
+  {
+   "topic": "M&A後の集患を軌道に乗せる3ステップ",
+   "words": [
+    "A後",
+    "集患",
+    "軌道"
+   ],
+   "hits": 3,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "2004foryou.jp": "peer",
+  "biz.moneyforward.com": "peer",
+  "buysidebank.co.jp": "peer",
+  "clius.jp": "peer",
+  "cuc-jpn.com": "peer",
+  "gcf.co.jp": "peer",
+  "gmotech.jp": "peer",
+  "koshimizu-law.com": "peer",
+  "leadplus.co.jp": "media",
+  "lifewithraga.com": "peer",
+  "ma-platform.com": "peer",
+  "ma.funaisoken.co.jp": "peer",
+  "med-a-p.co.jp": "peer",
+  "med-pro.jp": "portal",
+  "medicallives.com": "peer",
+  "medicalplus.info": "peer",
+  "meditex.jp": "peer",
+  "mirahos.jp": "peer",
+  "mitsukijapan.com": "peer",
+  "nktax.or.jp": "peer",
+  "note.com": "video",
+  "phchd.com": "peer",
+  "shoukei.mplat.jp": "peer",
+  "sokuraku-doctor.com": "peer",
+  "support.google.com": "peer",
+  "toc-solutions.net": "peer",
+  "upp-medical.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 3,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 11358,
+ "claims": [
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『新規アカウント開設』に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『準備期間』に触れたものは1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、進め方の手順は1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは28件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、ポータル・比較サイトが1件、動画・SNS・ブログが1件でした。"
+ ]
+}
