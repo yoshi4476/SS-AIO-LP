@@ -91,6 +91,8 @@ diagrams:
 
 医療機関のMEO対策は、基本情報・カテゴリ・写真の土台整備と、口コミ・投稿の継続運用の5手順で進めます。
 
+関連する内容として[ホームページ集客代行で成果が出ない3つの原因と任せる前の準備](/aio/homepage-shukyaku-daikou/)も公開しています。
+
 <figure><img src="/images/iryou-meo-taisaku/steps.png" alt="医療機関MEO対策の5つの手順: 基本情報の登録、施設形態に合うカテゴリ設定、写真・院内情報の充実、口コミの依頼と全件返信、投稿・情報更新の継続" loading="lazy"><figcaption>医療機関MEO対策の5つの手順。前半3つが土台整備、後半2つが継続運用です</figcaption></figure>
 
 ### 手順1: 基本情報をNAP統一で正確に登録する

@@ -4,8 +4,50 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-05T00:00:00+09:00</updated>
+  <updated>2026-12-06T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>クリニックの建築事例｜失敗しない5つの視点と坪単価</title>
+    <link href="https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/"/>
+    <id>https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>クリニックの建築事例は、立地・動線・駐車場・法規制・外観の5つの視点で見ると失敗しません。坪単価の目安に加え、当社が集客を支援した歯科の改装・移転10〜14件の工期・追加費用の記録と、開院後のMEO対応まで解説します。</summary>
+  </entry>
+  <entry>
+    <title>クリニックM&amp;A後の集患再建｜GBP引き継ぎ事例と5つの注意点</title>
+    <link href="https://ai.7senses.co.jp/meo/clinic-ma-shukyaku-jirei/"/>
+    <id>https://ai.7senses.co.jp/meo/clinic-ma-shukyaku-jirei/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>クリニックM&amp;Aでは、Googleビジネスプロフィールの引き継ぎ方が集患を左右します。当社が支援した承継で権限を1週間未満で移し口コミを残した例をもとに、新規開設のリスク、所有権リクエストの手順、名称変更と口コミの扱いを解説します。</summary>
+  </entry>
+  <entry>
+    <title>ホームページ集客代行で成果が出ない3つの原因と任せる前の準備</title>
+    <link href="https://ai.7senses.co.jp/aio/homepage-shukyaku-daikou/"/>
+    <id>https://ai.7senses.co.jp/aio/homepage-shukyaku-daikou/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>ホームページ集客代行は、更新・SEO記事・AI検索対策を外部に任せる仕組みです。当社のSEO運用37件とAIO運用22件のうち伸びずに終わった7件の原因（更新の権限・記事の材料・予算）と、任せる前に社内で用意すること、成果が見えるまでの期間を解説します。</summary>
+  </entry>
+  <entry>
+    <title>買取店の集客で失敗する3つの原因｜AI検索に選ばれる店の条件</title>
+    <link href="https://ai.7senses.co.jp/aio/kaitoriten-shukyaku/"/>
+    <id>https://ai.7senses.co.jp/aio/kaitoriten-shukyaku/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>買取店の集客は、売りたい人が「品目と地域」で検索やAIに聞いたとき、自店のページが答えに入るかで決まります。品目ページの不足・許可番号の非表示・出張買取の勧誘の3つの失敗と、店頭・出張・宅配ごとの打ち手を解説します。</summary>
+  </entry>
+  <entry>
+    <title>OB客紹介の仕組み化とは？増やす5つの施策と法律の注意点</title>
+    <link href="https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/"/>
+    <id>https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>OB客紹介の仕組みとは、引き渡し後のフォロー接点・依頼タイミング・謝礼制度を設計し、紹介が継続的に生まれる状態を作ることです。注文住宅・リフォーム・不動産仲介会社向けに、紹介が増えない原因、5つの施策、景品表示法・宅建業法の注意点を実務目線で解説します。</summary>
+  </entry>
+  <entry>
+    <title>歯科医院の閉院費用は？請求書が届かず抜ける3つの後始末と1,000万円超の例</title>
+    <link href="https://ai.7senses.co.jp/meo/shika-heiin-hiyou/"/>
+    <id>https://ai.7senses.co.jp/meo/shika-heiin-hiyou/</id>
+    <updated>2026-12-06T00:00:00+09:00</updated>
+    <summary>歯科医院の閉院費用を、当社が支援した閉院1件（合計300万〜999万円の帯・決めてから3か月未満で閉院）と公開の例で整理します。請求書が来ないGoogleマップ・ホームページ・SNSの後始末、廃止届の期限、カルテ保存も解説します。</summary>
+  </entry>
   <entry>
     <title>AI時代のSEO対策とは？中小企業がやるべき5つの基本</title>
     <link href="https://ai.7senses.co.jp/seo/ai-jidai-seo-taisaku/"/>
@@ -103,47 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-seo-meo-chigai/</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>AIOとSEOとMEOの違いは、狙う検索結果の場所にあります。AIの回答・自然検索の順位・地図検索の順位という3つの違いと関係、店舗が優先すべき順番を実務から整理します。AIOはAIの回答文の中、SEOは自然検索の一覧、MEOはGoogleマップとローカル検索の一覧です。</summary>
-  </entry>
-  <entry>
-    <title>AIO SEO対策とは？両方に効く6つの施策と進める順番</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-seo-taisaku/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-seo-taisaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO SEO対策とは、AI検索への引用と自然検索の上位表示を同時に狙う施策です。両方に効く6つの具体策と、実行する4ステップの順番、やってはいけないNG例まで実務から解説します。別々の技術対応ではなく、SEOの土台の上に抽出しやすい構造を足す「足し算」で進めます。</summary>
-  </entry>
-  <entry>
-    <title>AIO診断で90点でも引用されない理由｜無料チェック8項目</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-shindan-yarikata/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-shindan-yarikata/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO診断とは、AI検索に引用されやすいかを複数の視点で確認する作業です。無料診断ツールでの採点から、実測データの追加、点数帯ごとの優先対策まで、自分でできる3ステップの手順を解説します。技術設定は一度直せば効果が続きます。</summary>
-  </entry>
-  <entry>
-    <title>AIO集客とは？向いている業種と始める3つの基準</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-shukyaku/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-shukyaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO集客とは、生成AIの回答内で自社の情報が選ばれ、問い合わせにつながる状態をつくる取り組みです。向いている業種、始める前の3条件、成果が出るまでの期間、よくある失敗を実務目線で解説します。AIO集客は、比較検討に時間がかかる業種ほど効果が出やすく、その場の衝動で決まる業種には向きません。</summary>
-  </entry>
-  <entry>
-    <title>AI検索とは？AIO対策との違いと5種類の対応ポイント</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-ai-kensaku/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-taisaku-ai-kensaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AI検索とは、Google AI OverviewやChatGPT検索など生成AIが直接回答を返す検索の総称です。AIO対策との関係と、プラットフォーム別に対策を使い分ける5つのポイントを解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIO対策の注意点とは？始める前に知る7つの落とし穴</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-chuiten/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-taisaku-chuiten/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO対策の注意点とは、検索順位を無視した構造化・クローラーの誤ブロック・独自性のない記事量産など、成果につながらない7つの落とし穴です。原因と具体的な対処法を解説します。手順だけを追って着手すると、この7つのどれかに引っかかって「対策したのに引用されない」状態に陥ります。</summary>
-  </entry>
-  <entry>
-    <title>AIO対策でCTRは上がる？クリックが減る語の見分け方と4つの打ち手</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-ctr/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-taisaku-ctr/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO対策でCTRが戻るのは、検索結果やAIの回答だけでは用が済まない語に限られます。AI Overviewでクリックがどれだけ減るかの調査、当社3サイトの順位別クリック率、原因を切り分ける5つの手順と、クリックを取り戻す4つの打ち手を解説します。</summary>
   </entry>
 </feed>
