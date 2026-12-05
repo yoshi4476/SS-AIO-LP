@@ -59,7 +59,9 @@ faq:
 
 デメリットを踏まえてもなお外注すべきか判断に迷う場合は、[経理外注の判断基準5つ｜自社に向いているかのチェックリスト](https://corp.7senses.co.jp/blog/keiri-gaichuu-handan-kijun/)もあわせて確認してください。メリットとリスクの両方を見比べてこそ、後悔のない判断。
 
-近い論点は[経理派遣の時給相場は1,600〜2,500円](/blog/keiri-haken-jikyu-souba/)と[バックオフィスアウトソーシングの5つのメリット](/blog/backoffice-outsourcing-merit/)で扱っています。選ぶときの基準は[経理アウトソーシング導入事例｜3パターンで見る選び方](/blog/keiri-outsourcing-donyu-jirei/)で整理しています。
+近い論点は[経理派遣の時給相場は1,600〜2,500円](/blog/keiri-haken-jikyu-souba/)と[バックオフィスアウトソーシングの5つのメリット](/blog/backoffice-outsourcing-merit/)で扱っています。
+
+選ぶときの基準は[経理アウトソーシング導入事例｜3パターンで見る選び方](/blog/keiri-outsourcing-donyu-jirei/)で整理しています。
 
 ## デメリット①：情報漏洩・機密情報の流出リスク
 

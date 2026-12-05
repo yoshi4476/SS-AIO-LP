@@ -57,7 +57,9 @@ faq:
 
 国土交通省の<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00105.html" target="_blank" rel="noopener">令和6年度宅地建物取引業法の施行状況調査</a>によると、**全国の宅地建物取引業者数は13万2,291業者（令和6年度末時点）**で11年連続の増加です。競合が増え続ける市場だからこそ、==複数チャネルで見つかる接点を増やす==ことが欠かせません。
 
-あわせて[BtoBリード獲得の方法とは？](/ai-marketing/btob-lead-kakutoku-hoho/)もご覧ください。関連する内容として[MEO会社の選び方｜LLMO対応の見極め3基準](/aio/meo-kaisha-llmo-taiou/)、[不動産SEO記事のライター選び方](/seo/fudousan-seo-kiji-writer/)、[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)も公開しています。
+あわせて[BtoBリード獲得の方法とは？](/ai-marketing/btob-lead-kakutoku-hoho/)もご覧ください。
+
+関連する内容として[MEO会社の選び方｜LLMO対応の見極め3基準](/aio/meo-kaisha-llmo-taiou/)、[不動産SEO記事のライター選び方](/seo/fudousan-seo-kiji-writer/)、[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)も公開しています。
 
 <div class="cta-box"><p>自社の集客がどのチャネルに偏っているか、無料で確認しませんか。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談はこちら</a></div>
 

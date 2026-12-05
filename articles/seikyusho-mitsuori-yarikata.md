@@ -170,7 +170,9 @@ faq:
 
 依頼先は、請求書システムの会社の発行代行と、経理BPOの会社の2つから探せます。
 
-発送業務そのものを含めて経理業務全体を外部に任せる場合は、[経理BPOとは？メリット3つと費用相場をわかりやすく解説](/blog/keiri-bpo-toha/)で任せられる範囲を確認できます。請求書の発行にかかる手数料相場は、[請求書発行の手数料相場依頼先別の料金と内訳](/blog/seikyusho-hakko-tesuryo-souba/)で解説しています。経理の作業時間全体を減らす方法は、[経理の残業を減らす7つの方法](/blog/keiri-zangyo-herasu/)にまとめています。
+発送業務そのものを含めて経理業務全体を外部に任せる場合は、[経理BPOとは？メリット3つと費用相場をわかりやすく解説](/blog/keiri-bpo-toha/)で任せられる範囲を確認できます。
+
+請求書の発行にかかる手数料相場は、[請求書発行の手数料相場依頼先別の料金と内訳](/blog/seikyusho-hakko-tesuryo-souba/)で解説しています。経理の作業時間全体を減らす方法は、[経理の残業を減らす7つの方法](/blog/keiri-zangyo-herasu/)にまとめています。
 
 <div style="text-align:center;margin:32px 0;"><a href="https://corp.7senses.co.jp/contact?s=keiri-bpo" class="cta-button" target="_blank" rel="noopener">経理BPOの無料相談</a></div>
 

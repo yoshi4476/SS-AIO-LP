@@ -57,7 +57,9 @@ faq:
 
 摘要欄の表示は銀行ごとに省略の仕方が違うため、初めて見る表示は取引履歴の詳細画面で正式名称を確認しておくと、後から仕訳を直す手間が減ります。銀行口座の記帳は、金額の大小より先に摘要欄を確かめるところから始めます。
 
-ゆうちょ口座の送金と振込の見分け方は、[記帳のやり方に迷うゆうちょ口座｜送金と振込の見分け方](/blog/yucho-kicho-yarikata/)で扱っています。関連する内容として[自営業の経理のやり方](/blog/jieigyou-keiri-yarikata/)、[記帳代行のやり方｜依頼から完了までの5ステップ](/blog/kichodaiko-yarikata/)、[請求書照合の自動化と導入4ステップ](/blog/seikyusho-shougou-jidoka/)も公開しています。
+ゆうちょ口座の送金と振込の見分け方は、[記帳のやり方に迷うゆうちょ口座｜送金と振込の見分け方](/blog/yucho-kicho-yarikata/)で扱っています。
+
+関連する内容として[自営業の経理のやり方](/blog/jieigyou-keiri-yarikata/)、[記帳代行のやり方｜依頼から完了までの5ステップ](/blog/kichodaiko-yarikata/)、[請求書照合の自動化と導入4ステップ](/blog/seikyusho-shougou-jidoka/)も公開しています。
 
 帳簿の保存義務そのものについては、国税庁が公開する<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/kojin_jigyo/index.htm" target="_blank" rel="noopener">「個人で事業を行っている方の記帳・帳簿等の保存について」</a>でも整理されています。銀行口座の明細も、この記帳・保存の対象に含まれます。
 

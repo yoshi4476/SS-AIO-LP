@@ -197,7 +197,11 @@ faq:
 
 なお、48社のうち31社は継続中です。任せると決めてから当社が最初の月次の締めを出すまでは、多くの会社で1〜2か月かかります。
 
-記帳代行を依頼する際の任せられる範囲や選び方は、[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)で解説しています。依頼から完了までの流れは[記帳代行のやり方｜依頼から完了までの5ステップ](/blog/kichodaiko-yarikata/)、税理士にしか頼めない範囲は[記帳代行は税理士法違反？3つの独占業務とNG事例](/blog/kichodaiko-zeirishihou-ihan/)にまとめています。経理業務全体をどこまで外部に任せられるかを知りたい場合は、[経理BPOとは？メリット3つと費用相場をわかりやすく解説](/blog/keiri-bpo-toha/)もあわせてご確認ください。
+記帳代行を依頼する際の任せられる範囲や選び方は、[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)で解説しています。
+
+依頼から完了までの流れは[記帳代行のやり方｜依頼から完了までの5ステップ](/blog/kichodaiko-yarikata/)、税理士にしか頼めない範囲は[記帳代行は税理士法違反？3つの独占業務とNG事例](/blog/kichodaiko-zeirishihou-ihan/)にまとめています。
+
+経理業務全体をどこまで外部に任せられるかを知りたい場合は、[経理BPOとは？メリット3つと費用相場をわかりやすく解説](/blog/keiri-bpo-toha/)もあわせてご確認ください。
 
 <div style="text-align:center;margin:32px 0;"><a href="https://corp.7senses.co.jp/contact?s=keiri-bpo" class="cta-button" target="_blank" rel="noopener">経理BPOの無料相談</a></div>
 

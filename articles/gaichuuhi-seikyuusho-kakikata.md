@@ -77,7 +77,9 @@ faq:
 
 源泉徴収は、支払う側が源泉徴収義務者の場合の話です。国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2502.htm" target="_blank" rel="noopener">源泉徴収義務者とは</a>によると、給与所得について源泉徴収義務を負う個人以外の個人が支払う弁護士報酬などの報酬・料金は、源泉徴収をする必要がありません。
 
-外注費の請求書の記帳と確認は、次の記事でも扱っています。受け取る側が源泉や登録番号の有無でどう処理を変えるかは[外注費の請求書の仕訳で起きる誤り](/blog/gaichuuhi-seikyuusho-shiwake/)、計上日は[請求書の記帳で間違えやすい計上日](/blog/kicho-seikyusho)、個人の外注先の請求書は[個人事業主の外注費の請求書で見落とす3点](/blog/kojinjigyonushi-gaichuuhi-seikyusho)と[請求書の書き方｜個人が押さえる基本6項目と源泉徴収](/blog/seikyusho-kakikata-kojin/)、要件の全体は[適格請求書の要件は6項目](/blog/tekikaku-seikyusho-youken/)です。読み取りと仕訳の自動化は[AI OCRの請求書読み取りで防げない誤り4つ](/blog/ai-ocr-seikyusho)と[sweeepの請求書処理（現 freee支出管理 受取請求書）](/blog/sweeep-seikyusho)、郵送の封筒は[請求書封筒の書き方｜宛名・在中表記・差出人の3つの基本](/blog/seikyusho-fuutou-kakikata/)にまとめています。
+外注費の請求書の記帳と確認は、次の記事でも扱っています。受け取る側が源泉や登録番号の有無でどう処理を変えるかは[外注費の請求書の仕訳で起きる誤り](/blog/gaichuuhi-seikyuusho-shiwake/)、計上日は[請求書の記帳で間違えやすい計上日](/blog/kicho-seikyusho)、個人の外注先の請求書は[個人事業主の外注費の請求書で見落とす3点](/blog/kojinjigyonushi-gaichuuhi-seikyusho)と[請求書の書き方｜個人が押さえる基本6項目と源泉徴収](/blog/seikyusho-kakikata-kojin/)、要件の全体は[適格請求書の要件は6項目](/blog/tekikaku-seikyusho-youken/)です。
+
+読み取りと仕訳の自動化は[AI OCRの請求書読み取りで防げない誤り4つ](/blog/ai-ocr-seikyusho)と[sweeepの請求書処理（現 freee支出管理 受取請求書）](/blog/sweeep-seikyusho)、郵送の封筒は[請求書封筒の書き方｜宛名・在中表記・差出人の3つの基本](/blog/seikyusho-fuutou-kakikata/)にまとめています。
 
 この記事で使う当社の数字は、次の5つの集まりから数えたものです。集まりごとに母数と期間が違うため、数字どうしを足したり比べたりしないでください。
 
