@@ -6,7 +6,7 @@ keyword: 請求書 書き方 個人
 category: keiri-jitsumu
 date: 2026-09-22
 modified: 2026-12-05
-depth: standard
+depth: quick
 score: 94
 score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 18, aio: 19}
 eyecatch: /images/seikyusho-kakikata-kojin/eyecatch.png
@@ -177,7 +177,7 @@ faq:
 
 会社向けの型を使うときは、[個人事業主が請求書テンプレートで直す4つの欄](/blog/seikyusho-template-kojinjigyonushi/)を先に確かめてください。
 
-郵送かメールかで迷ったら、取引先に指定がない限りPDFのメール送付で足ります。当社が2023年4月から2026年9月までに請求書の発行代行を担当した18社（会社）のうち、担当している間に郵送からPDF・メールでの送付に切り替えた会社は14〜16社です。
+郵送かメールかで迷ったら、取引先に指定がない限りPDFのメール送付で足ります。当社が2023年4月から2026年9月までに請求書の発行代行を担当した18社（会社）は、紙の請求書を郵送していた会社が1社で、ほかの17社は担当を始めた時点からPDF・メールで送っていました。その1社も担当している間にPDF・メールに切り替え、2026年12月時点で郵送している会社は0社です。
 
 郵送の手間も測っており、2026年5月に3社・300通分を作業記録で測ったところ、印刷・封入・宛名確認・投函で1通あたり約4分でした。郵送するときの封筒の折り方は[請求書の三つ折りのやり方](/blog/seikyusho-mitsuori-yarikata/)で扱っています。
 
