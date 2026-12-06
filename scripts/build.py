@@ -72,6 +72,7 @@ FOOTER_NAV_DEFAULT = [
     {"label": "用語集", "url": "/glossary/"},
     {"label": "比較表から探す", "url": "/compare/"},
     {"label": "無料ツール一覧", "url": "/tools/"},
+    {"label": "Webサイト健康診断（11分野・67項目）", "url": "/tools/site-health/"},
     {"label": "URL診断（サイトの14項目を採点）", "url": "/tools/url-check/"},
     {"label": "AI診断（AIにどう紹介されているか）", "url": "/tools/ai-check/"},
     {"label": "AIO診断（AI検索の対応度・30秒）", "url": "/tools/aio-check/"},
@@ -237,7 +238,7 @@ CATEGORIES = {
 
 # privacy/tokushoho は sitemap に載せない（検索で探されるページではない。2026-12-04 に noindex は外した）
 # glossary/ は build_sitemap の生成ページのループが出す（ここにも書くと2回載る）
-STATIC_PAGES = ["", "aio/", "seo/", "meo/", "ai-marketing/", "about/", "contact/", "download/", "lp/", "blog/", "tools/", "faq/", "tools/url-check/", "tools/ai-check/", "tools/aio-check/", "tools/kuchikomi-henshin/", "tools/meo-check/", "author/haraguchi/", "start/", "editorial-policy/", "lab/", "data/", "research/"]
+STATIC_PAGES = ["", "aio/", "seo/", "meo/", "ai-marketing/", "about/", "contact/", "download/", "lp/", "blog/", "tools/", "faq/", "tools/site-health/", "tools/site-health/sample/", "tools/url-check/", "tools/ai-check/", "tools/aio-check/", "tools/kuchikomi-henshin/", "tools/meo-check/", "author/haraguchi/", "start/", "editorial-policy/", "lab/", "data/", "research/"]
 
 
 def jp_date(iso: str) -> str:

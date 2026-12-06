@@ -14,6 +14,7 @@
  */
 // 業種の候補・案内のキーへの対応づけ・自由入力の確かめは functions/_industries.js の1か所（画面の候補もそこから返す）
 import { GROUPS, keyOf, searchWord, cleanWord } from "../_industries.js";
+import { partnerOf, withCors, preflight } from "../_partners.js";
 const LP = { dental: "medical", clinic: "medical", fudosan: "fudosan", koumuten: "koumuten", reform: "koumuten",
   zeirishi: "shigyou", sharoushi: "shigyou", gyousei: "shigyou", shihou: "shigyou", bengoshi: "shigyou" };
 // 予約・比較・紹介のサイト（調査 industry_ai_sources.py で多かったもの）
@@ -54,22 +55,6 @@ async function ask(env, q) {
 // お客様の名前・ドメインを書かないため。deploy.yml が GitHub Secrets から入れる）。部品は同じ Turnstile（許可ドメインに
 // そのサイトを足す）で、ロボットよけの答えと回数の上限（利用者の回線とメール）はこれまでと同じに効かせる。
 // CORS は * にせず、その Origin だけを返す。ほかの Origin・Origin なしはこれまでどおり
-function partnerOf(request, env) {
-  const origin = request.headers.get("Origin") || "";
-  if (!origin) return null;
-  let map = {};
-  try { map = JSON.parse(env.AI_CHECK_PARTNERS || "{}") || {}; } catch (_) { map = {}; }
-  const site = Object.prototype.hasOwnProperty.call(map, origin) ? map[origin] : "";
-  return typeof site === "string" && /^[a-z0-9-]{1,40}$/.test(site) ? { origin, site } : null;
-}
-
-function withCors(res, origin) {
-  const h = new Headers(res.headers);
-  h.set("Access-Control-Allow-Origin", origin);
-  h.append("Vary", "Origin");
-  return new Response(res.body, { status: res.status, headers: h });
-}
-
 export async function onRequestPost(context) {
   const partner = partnerOf(context.request, context.env || {});
   const res = await check(context, partner);
@@ -80,16 +65,7 @@ export async function onRequestPost(context) {
 export async function onRequestOptions(context) {
   const partner = partnerOf(context.request, context.env || {});
   if (!partner) return context.next();
-  return new Response(null, {
-    status: 204,
-    headers: {
-      "Access-Control-Allow-Origin": partner.origin,
-      "Access-Control-Allow-Methods": "POST",
-      "Access-Control-Allow-Headers": "Content-Type",
-      "Access-Control-Max-Age": "86400",
-      Vary: "Origin",
-    },
-  });
+  return preflight(partner);
 }
 
 async function check({ request, env }, partner) {

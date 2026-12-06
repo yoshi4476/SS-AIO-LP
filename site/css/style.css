@@ -1676,6 +1676,8 @@ main.article .article-body a.cta-button:hover { background: var(--blue-deep); tr
 .tools-main { max-width: 1180px; margin: 0 auto; padding: 1rem var(--gutter) 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.4rem; }
 .tool-card { display: flex; flex-direction: column; gap: .8rem; padding: 1.8rem 1.6rem; border: 1.5px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow-md); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--ease-out); }
 .tool-card:hover { border-color: var(--blue); transform: translateY(-2px); }
+/* Webサイト健康診断は11分野をまとめて見る入口なので、2つの札の上に横いっぱいで置く */
+.tool-card--wide { grid-column: 1 / -1; border-color: var(--blue); }
 .tool-card .tool-tag { align-self: flex-start; background: var(--navy); color: #fff; font-weight: 800; font-size: 1rem; padding: .35em .9em; border-radius: 8px; letter-spacing: .04em; }
 .tool-card h2, .tool-card h3 { font-size: 1.25rem; line-height: 1.55; margin: 0; color: var(--navy); }
 .tool-card p { margin: 0; line-height: 1.85; font-size: .95rem; }
@@ -1766,6 +1768,9 @@ main.article .article-body a.cta-button:hover { background: var(--blue-deep); tr
 .tool-card .tool-photo { display: block; margin: -1.8rem -1.6rem .4rem; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; }
 .tool-card .tool-photo img { display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; transition: transform .8s var(--ease-out); }
 .tool-card:hover .tool-photo img { transform: scale(1.04); }
+.tool-card--wide .tool-photo img { aspect-ratio: 16 / 5; }
+/* 横いっぱいの札の下は2つの札で幅を分ける（3列になると右が空く） */
+.top-tools:has(.tool-card--wide) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); }
 .ind-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; max-width: 1180px; margin: 0 auto; }
 @media (max-width: 900px) { .ind-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .ind-card { position: relative; display: block; overflow: hidden; border-radius: 16px; aspect-ratio: 4 / 3; background: var(--navy); color: #fff; text-decoration: none; box-shadow: var(--shadow-md); }

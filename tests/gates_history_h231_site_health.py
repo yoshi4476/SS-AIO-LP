@@ -1,0 +1,68 @@
+# -*- coding: utf-8 -*-
+"""2026-12-06 Webサイト健康診断（11分野・67項目）を AI集客ラボ・コーポレート・CONFLUX・提携先に置いた。
+
+- その場の判定（/api/health）は外から見えるものだけで決める。誤りやすかった所を門で押さえる:
+  0円や補助金の上限額を料金と読まない・本文で WooCommerce に触れただけで EC と読まない・
+  generator の印だけの WordPress も見つける・別のドメインへのリンクを読みに行かない
+- 見本（架空の会社）は資料と同じ数字（総合42点・D・危険18／注意39／良好10）。前は EC を45点と写し違え、総合が41点になっていた
+- 申込み（/api/health-apply）は署名した結果だけを受け取り、選択肢・オプションは決まった語だけ、競合の URL は3つまでで
+  内側のアドレスを除く。ロボットよけの欄に入った送信は管制塔へ渡さない
+- ページの題に混ぜた <script> を返さない。提携先の Origin にだけ CORS を返す
+"""
+import json
+import shutil
+import subprocess
+
+from test_gates import check, ROOT
+
+
+def _run():
+    node = shutil.which("node")
+    if not node:
+        return None
+    r = subprocess.run([node, str(ROOT / "tests" / "health_harness.mjs"), str(ROOT)], capture_output=True, text=True,
+                       encoding="utf-8", timeout=120)
+    lines = [x for x in r.stdout.splitlines() if x.strip()]
+    if r.returncode != 0 or not lines:
+        print("  NG の明細:", (r.stderr or "")[-600:])
+        return {}
+    return json.loads(lines[-1])
+
+
+def test_site_health():
+    o = _run()
+    if o is None:
+        print("  WARN  node が無いため確かめられません")
+        return
+    check("試験の道具が最後まで動く", bool(o), True)
+    if not o:
+        return
+    check("PHP: 7.4 は危険・8.2 は注意（期限まで1年以内）・8.4 は良好・見えなければ保留", o["php"], ["danger", "warn", "good", "pending"])
+    check("WordPress: 古い版は危険・generator の印だけでも見つける・最新は良好・静的は対象外", o["cms"], ["danger", "warn", "good", "na"])
+    check("プラグイン: 配布終了は危険・古い版は注意・最新は良好", o["plugins"], ["danger", "warn", "good"])
+    check("プラグインの名前と版をページから拾う（同じものは1つ）", o["pluginsOf"], [{"slug": "contact-form-7", "ver": "5.9"}])
+    check("クロール: noindex・GPTBot の拒否は危険、403 とサイトマップ無しは注意", o["crawl"], ["danger", "danger", "warn", "warn", "good"])
+    check("メール: SPF・DMARC・DKIM の判定（+all は危険）", o["mail"],
+          [["danger", "danger", "warn"], ["good", "warn", "good"], ["danger", "good", "warn"]])
+    check("No.1 の表示は根拠（調査の時期・対象）が無ければ危険", o["no1"], ["danger", "good", "good"])
+    check("0円・補助金の上限額は料金と読まない。税込の書き方を見る", o["price"], ["na", "na", "good", "warn"])
+    check("EC は作りで見分ける（本文で触れただけは対象外）・特商法の表記", o["ec"], ["na", "danger", "good"])
+    check("プライバシーポリシー: 無い・2022年の改正の前は危険", o["privacy"], ["danger", "danger", "good"])
+    check("別のドメインへのリンクは読みに行かない", o["findLinkOther"], "")
+    check("証明書: 自動更新は良好・1年ものは注意・http は危険", o["cert"], ["good", "warn", "danger"])
+    check("速度: LCP 4.8秒・TBT 700ms は危険、CLS 0.05 は良好、測れない項目は対象外", o["speed"],
+          {"lcp": "danger", "inp": "danger", "cls": "good", "contrast": "warn", "labels": "na"})
+    check("67項目・分野ごとの数（資料と同じ）・名前の重複なし", [o["items"], o["perField"], o["ids"]],
+          [67, [9, 6, 5, 7, 7, 5, 6, 5, 6, 5, 6], 67])
+    check("見本の判定の数は資料と同じ（危険18／注意39／良好10・67項目）で、式で出してもD", o["sample"], [41, "D", 18, 39, 10, 67])
+    check("見本に出す点数は資料の値（分野の平均＝総合42点。EC は62点）、目標の平均は91", o["sampleFixed"], [42, 42, 91])
+    check("何も測れていなければ全部保留", o["empty"], 67)
+    check("署名: 読める・別の種類／別の合言葉／書き換えは読まない", o["token"], [True, "danger", None, None, None])
+    check("API: 判定を返し、題に混ぜた <script>・<img> を返さず、署名をつける", o["api"], [200, "danger", False, True])
+    check("内側のアドレスは調べない", o["apiPrivate"], 400)
+    check("決まった先（対象・DNS・証明書・ドメイン・WordPress）の外へ通信しない", o["apiOtherHost"], [])
+    check("提携先の Origin にだけ CORS を返す", o["cors"], ["https://partner.example", None])
+    check("申込み: 診断として管制塔へ・紹介元・選択肢だけ・内側と4つ目以降の競合とオプション以外は渡さない・採点し直す",
+          o["apply"], [200, "diagnosis", "zz-partner", True, False, False, False, True, False, 60, "C（改善が必要）"])
+    check("申込み: 偽の署名・URL のお名前は 400", [o["applyBadToken"], o["applyUrlName"]], [400, 400])
+    check("申込み: ロボットよけの欄に入った送信は管制塔へ渡さない", o["applyBot"], [200, None])

@@ -108,6 +108,8 @@ def run_harness(path=FN):
         f.write_text(Path(path).read_text(encoding="utf-8"), encoding="utf-8")
         ind = Path(path).parent.parent / "_industries.js"
         shutil.copy(ind if ind.is_file() else ROOT / "functions" / "_industries.js", Path(d) / "_industries.js")
+        par = Path(path).parent.parent / "_partners.js"
+        shutil.copy(par if par.is_file() else ROOT / "functions" / "_partners.js", Path(d) / "_partners.js")
         r = subprocess.run([node, str(h), str(f), PARTNER], capture_output=True, text=True, encoding="utf-8", timeout=60)
     if r.returncode != 0:
         raise AssertionError("検査が動かない: " + r.stderr.strip()[-300:])
@@ -165,12 +167,18 @@ def test_h84_ai_check_from_partner_site_keeps_guards():
     js = FN.read_text(encoding="utf-8")
     check("ほかの操作は開けない: AI紹介チェックが台帳に頼むのは回数の確認と記録だけ",
           sorted(set(re.findall(r'action: "(\w+)"', js))), ["ai_check_log", "ai_check_quota"])
-    others = [p.name for p in (ROOT / "functions").rglob("*.js") if p != FN and "AI_CHECK_PARTNERS" in p.read_text(encoding="utf-8")]
-    check("ほかの操作は開けない: 許可したサイトを読むのは AI紹介チェックの受け口だけ", others, [])
+    # 2026-12-06 から Webサイト健康診断（health・health-apply）も同じ許可を使う。一覧を読むのは _partners.js の1か所、
+    # 許可を使う受け口は決まった3つだけ（ほかの受け口が黙って別のサイトに開かないように）
+    fns = list((ROOT / "functions").rglob("*.js"))
+    readers = sorted(p.name for p in fns if "AI_CHECK_PARTNERS" in p.read_text(encoding="utf-8").replace("// AI_CHECK_PARTNERS", "")
+                     and "env.AI_CHECK_PARTNERS" in p.read_text(encoding="utf-8"))
+    users = sorted(p.name for p in fns if "partnerOf(" in p.read_text(encoding="utf-8") and p.name != "_partners.js")
+    check("ほかの操作は開けない: 許可したサイトの一覧を読むのは _partners.js だけ・使う受け口は AI紹介チェックと健康診断だけ",
+          (readers, users), (["_partners.js"], ["ai-check.js", "health-apply.js", "health.js"]))
     check("CORS は * にしない", bool(re.search(r"Access-Control-Allow-Origin\"?\s*[,:]\s*\"\*\"", js)), False)
     wf = (ROOT / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
     check("許可したサイトの一覧を、配信のたびに Cloudflare に入れる（鍵の一覧にも載せる）",
-          ("AI_CHECK_PARTNERS: ${{ secrets.AI_CHECK_PARTNERS }}" in wf and "TURNSTILE_SECRET AI_CHECK_PARTNERS; do" in wf,
+          ("AI_CHECK_PARTNERS: ${{ secrets.AI_CHECK_PARTNERS }}" in wf and "TURNSTILE_SECRET AI_CHECK_PARTNERS" in wf,
            '"AI_CHECK_PARTNERS"' in (ROOT / "scripts" / "set_secrets.py").read_text(encoding="utf-8")), (True, True))
 
 
@@ -185,6 +193,7 @@ def test_h84_detector_catches_wildcard_cors():
         # 受付は業種の一覧（functions/_industries.js）を ../ から読むので、同じ並びで写す
         (Path(d) / "api").mkdir()
         shutil.copy(ROOT / "functions" / "_industries.js", Path(d) / "_industries.js")
+        shutil.copy(ROOT / "functions" / "_partners.js", Path(d) / "_partners.js")
         p = Path(d) / "api" / "ai-check.js"
         p.write_text(bad, encoding="utf-8")
         o = run_harness(p)

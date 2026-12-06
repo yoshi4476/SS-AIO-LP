@@ -314,7 +314,8 @@ def test_h51_download_ends_on_its_own_thanks_page():
     check("資料の項目数は1つ（34項目。「約25項目」が混ざっていた）",
           (sorted({n for t in texts for n in re.findall(r"約?\d+項目", t)}), PE.CHECKLIST_ITEMS), (["34項目"], 34))
     page = (ROOT / "site" / "download" / "index.html").read_text(encoding="utf-8")
-    check("資料ダウンロードのページの項目数がそろう", sorted(set(re.findall(r"約?\d+項目", page)) - {"14項目"}), ["34項目"])
+    # 14項目・67項目はフッターのツールの名前（URL診断・Webサイト健康診断）
+    check("資料ダウンロードのページの項目数がそろう", sorted(set(re.findall(r"約?\d+項目", page)) - {"14項目", "67項目"}), ["34項目"])
     try:
         import pypdf
     except Exception:
