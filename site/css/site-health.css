@@ -32,6 +32,8 @@
 .sh-meta div { display: flex; gap: .7rem; align-items: baseline; }
 .sh-meta dt { flex: none; white-space: nowrap; font-size: .75rem; font-weight: 700; letter-spacing: .1em; color: rgba(255, 255, 255, .65); }
 .sh-meta dd { margin: 0; overflow-wrap: anywhere; }
+/* 対象の URL は長さが読めないので1行を使う（狭い列に入れると途中で折れた） */
+.sh-meta div:first-child { grid-column: 1 / -1; }
 
 .sh-sum { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(18rem, 1.6fr); gap: 1rem; }
 .sh-sum > div { padding: 1.25rem; border: 1px solid var(--sh-line); border-radius: var(--sh-radius); background: var(--sh-bg); }
