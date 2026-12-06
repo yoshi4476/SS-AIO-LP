@@ -68,6 +68,33 @@ def test_site_health():
     check("決まった先（対象・DNS・証明書・ドメイン・WordPress）の外へ通信しない", o["apiOtherHost"], [])
     check("提携先の Origin にだけ CORS を返す", o["cors"], ["https://partner.example", None])
     check("申込み: 診断として管制塔へ・紹介元・選択肢だけ・内側と4つ目以降の競合とオプション以外は渡さない・採点し直す",
-          o["apply"], [200, "diagnosis", "zz-partner", True, False, False, False, True, False, 60, "C（改善が必要）"])
+          o["apply"], [200, "diagnosis", "zz-partner", True, False, False, False, True, False, 54, "D（要対策）"])
+    # 2026-12-07 「詳しい版で確かめます」の項目を、その場で判定に入れた（運用者「ほか未確認のところを全て対応」）
+    check("TLS: 古い版でつながれば注意・断れば良好・Cloudflare 経由と試せないときは保留・http は対象外", o["tls"],
+          ["warn", "good", "pending", "pending", "na"])
+    check("TLS の試し: TLS 1.0 の記録で TLS 1.1 を名乗る ClientHello", o["tlsHello"], [22, 3, 1, 1, 3, 2])
+    check("TLS の応答: ServerHello の版で 1.0/1.1、警告と無応答は断った、ほかは分からない", o["tlsVerdict"], ["TLS 1.0", "TLS 1.1", "", "", None])
+    check("スマホのメニュー: 開閉のボタン（名前・ヘッダーの aria）か少ない項目は良好、よくある質問の開閉はメニューと見ない、viewport 無しは注意",
+          o["menu"], ["good", "good", "good", "warn", "warn"])
+    check("キーボード: PageSpeed の自動の確認で、名前の無いボタンは箇所の数を出す・監査が無ければ判定しない", o["keyboard"],
+          ["good", "名前の無いボタン 2か所", None])
+    check("計測のタグ: 同じサイトの JS で入れていても見つける", o["analytics"], ["warn", "good"])
+    check("更新の新しさ: 30日以内は良好・半年以内は注意・それより前は危険・日付が無ければ保留", o["cupdate"], ["good", "warn", "danger", "pending"])
+    check("サイトマップ: いちばん新しい lastmod（未来の日付は数えない）・入れ子は子の URL", o["sitemapInfo"],
+          [{"latest": "2026-12-01", "child": ""}, {"latest": "", "child": "https://zz.example/s1.xml"}])
+    check("ページの更新日（dateModified）を拾う", o["modifiedOf"], "2026-10-02")
+    check("聞き取り: 決済の答えを判定に入れる・ショップを運営していれば特商法は保留に戻す・運営していなければ対象外・"
+          "自動返信は届いていても SPF が無ければ注意・PR の答えが広告なしより先・選択肢に無い答えは使わない", o["answers"],
+          [{"tds": "danger", "card": "good", "tokusho": "pending"},
+           {"tds": "na", "card": "na", "tamper": "na", "ecver": "na", "member": "na"},
+           {"spf": "danger", "dmarc": "good", "autoreply": "warn"}, {"pr": "danger"}, {}])
+    check("EC の分野: 答えがあれば点を出し、運営していなければ対象外", o["ecField"], [100, True])
+    check("競合: 3社中2位で平均以上は注意・速さは平均以内で注意・更新は30日以内で良好・競合が無ければ何も足さない", o["comp"],
+          ["warn", "70点・3社中2位", "warn", "good", 0])
+    check("AIの回答: 出典にサイトか、回答に名前があれば良好", o["aiVerdict"], ["good", "good", "warn"])
+    check("API 競合: 点・LCP・更新日と署名だけを返す（項目の明細は返さない）", o["apiComp"], ["number", False, True])
+    check("API AI: 1問だけ聞き回数を残す・地域に URL は 400・月の上限に近ければ聞かない（503）", o["apiAi"],
+          [200, "good", [["site_health_ai", 2]], 400, 503, 1])
+    check("申込み: 競合（偽の証明は捨てる）と AI の結果を署名から読み、文と点に入れる", o["applyMore"], [200, True, True, True])
     check("申込み: 偽の署名・URL のお名前は 400", [o["applyBadToken"], o["applyUrlName"]], [400, 400])
     check("申込み: ロボットよけの欄に入った送信は管制塔へ渡さない", o["applyBot"], [200, None])

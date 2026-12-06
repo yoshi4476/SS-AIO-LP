@@ -18,6 +18,7 @@ const table = (head, rows) => h("div", { class: "sh-tablewrap" }, h("table", { c
   h("tbody", {}, rows.map((r) => h("tr", {}, r.map((c, i) => (i ? h("td", { "data-label": head[i] }, c) : h("th", { scope: "row" }, c))))))));
 
 const D = window.__DRAFT;
+const secs = (v) => (v === null || v === undefined || v === "" ? "未計測" : typeof v === "number" ? `${v}秒` : String(v));
 const root = document.getElementById("report");
 const s = score(D.results);
 
@@ -35,7 +36,7 @@ const comp = D.comps && D.comps.length ? sec("13", "競合との比較",
   table(["比べるもの", "貴社", ...D.comps.map((c) => c.label)],
     [["総合スコア（外から測れた項目）", `${s.total}`, ...D.comps.map((c) => c.total === null ? "取得できず" : `${c.total}`)],
       ["判定", s.rank, ...D.comps.map((c) => c.rank || "—")],
-      ["スマホ表示（LCP）", D.selfLcp || "未計測", ...D.comps.map((c) => c.lcp || "未計測")],
+      ["スマホ表示（LCP）", secs(D.selfLcp), ...D.comps.map((c) => secs(c.lcp))],
       ["サイトマップの最終更新", D.selfUpdated || "不明", ...D.comps.map((c) => c.updated || "不明")]])) : null;
 
 const opts = D.options && D.options.length ? sec("14", "オプション診断",

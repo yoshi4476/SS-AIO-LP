@@ -3,16 +3,18 @@
  * 取りに行く処理は api/health.js、ここは取ってきた材料から判定するだけ（node の門で架空の HTML を当てて確かめる）。
  *
  * 11分野・67項目。測り方は4つ:
- *   quick … その場で外から測る（ページ・ヘッダー・DNS・証明書の公開記録・WordPress.org）
+ *   quick … その場で外から測る（ページ・ヘッダー・DNS・証明書の公開記録・WordPress.org・TLS の版・サイトマップの更新日）
  *   speed … Google の PageSpeed で測る（鍵が無い・上限のときは「詳しい版で確認」）
- *   deep  … 詳しい版で管制塔が測る（TLS・複数ページ・競合・AIの答え）
- *   ask   … 申込みの聞き取りか、人の確認が要る（バックアップ・決済の設定など。外から測れない・測ると攻撃に近い）
+ *   comp  … 利用者が入れた競合の URL を同じ物差しで測って比べる（part: "comp"）
+ *   ai    … 利用者が入れた地域と業種で、AI（Gemini と Google 検索）に1問だけ聞く（part: "ai"。月の上限の内）
+ *   ask   … 利用者の聞き取りの答え（バックアップ・決済の設定など。外から測れない・測ると攻撃に近い）
+ *   deep  … 詳しい版で担当が測る（検索順位。無料で測る手段が無い）
  * 判定は 危険(0点)・注意(50点)・良好(100点)。分野の点は重みつきの平均、総合は測れた分野の平均。
  * 測れなかった項目（pending）と対象外（na）は点に入れない。外から推定した判定は「推定」と書き、断定しない。
  */
 import { sign, read } from "./_sign.js";
-import { FIELDS, ITEMS, ASK, OPTIONS, RANKS, PTS, R, score } from "../site/js/health-core.js";
-export { FIELDS, ITEMS, ASK, OPTIONS, RANKS, score };
+import { FIELDS, ITEMS, ASK, OPTIONS, RANKS, PTS, R, score, applyAnswers, compResults, freshness } from "../site/js/health-core.js";
+export { FIELDS, ITEMS, ASK, OPTIONS, RANKS, score, applyAnswers, compResults, freshness };
 
 // php.net の supported-versions・eol（2026-12-06 に確認）。セキュリティの修正が届く最後の日
 export const PHP_EOL = { "7.4": "2022-11-28", "8.0": "2023-11-26", "8.1": "2025-12-31", "8.2": "2026-12-31",
@@ -92,6 +94,66 @@ export function pluginsOf(html, max = 6) {
   return [...out].map(([slug, ver]) => ({ slug, ver }));
 }
 
+// スマホのメニュー（書き方から判定。画面は開かない）。開閉のボタン（ヘッダーの aria-expanded・aria-controls か、menu などの名前）か、
+// 項目の少ないナビ（そのまま並べられる）があれば良好。JavaScript で後から作るメニューは書き方に出ないので、断定しない。
+// aria-expanded はページのどこでも数えない（よくある質問の開閉を、メニューと取り違える）
+const TOGGLE_NAME = /<(button|a|label|summary|div|span|input)\b[^>]*\b(class|id|aria-label|data-[a-z-]+)=["'][^"']*(hamburger|burger|drawer|nav-?toggle|navbar-toggler|offcanvas|menu[-_]?(toggle|btn|button|open|trigger|icon)|(toggle|btn|open|sp|js)[-_]?menu|メニュー)/i;
+export function menuOf(html, viewportOk) {
+  const s = String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/gi, " ");
+  if (!viewportOk) return R("warn", "スマホ表示の設定なし", "スマホでPC向けのメニューが縮小されて表示されます");
+  const top = (s.match(/<header\b[\s\S]*?<\/header>/gi) || []).join(" ") + " " + (s.match(/<nav\b[\s\S]*?<\/nav>/gi) || []).join(" ");
+  const toggle = TOGGLE_NAME.test(s) || /<(button|a|summary)\b[^>]*\baria-(expanded|controls)=/i.test(top) || /<summary[^>]*>[^<]*(メニュー|menu)/i.test(s);
+  const nav = (s.match(/<nav\b[\s\S]*?<\/nav>/i) || s.match(/<header\b[\s\S]*?<\/header>/i) || [""])[0];
+  const links = (nav.match(/<a\b/gi) || []).length;
+  if (toggle) return R("good", "開閉のメニューあり", "スマホでメニューを開くボタンがあります（書き方から判定）");
+  if (links && links <= 5) return R("good", `メニュー${links}項目`, "項目が少なく、スマホでもそのまま並べられます（書き方から判定）");
+  if (!links) return R("warn", "メニューが見つかりません", "ページの上部にメニューが見つかりません。スマホで目的のページへ進めるかを確かめてください");
+  return R("warn", "開閉のボタンが見つかりません", `メニュー${links}項目に対して、スマホで開閉するボタンが見つかりません（JavaScript で後から作る場合は見つかりません）`);
+}
+
+/** ページに書かれた更新日（構造化データの dateModified・article:modified_time）。サイトマップに無いときに使う */
+export function modifiedOf(html) {
+  const m = String(html || "").match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})|article:modified_time["'][^>]*content=["'](\d{4}-\d{2}-\d{2})/i);
+  return m ? m[1] || m[2] : "";
+}
+
+/** サイトマップの lastmod のうち、いちばん新しい日（未来の日付は数えない）。入れ子なら子のサイトマップの URL も返す */
+export function sitemapInfo(xml, now = new Date()) {
+  const s = String(xml || "");
+  const today = new Date(now).toISOString().slice(0, 10);
+  const days = [...s.matchAll(/<lastmod>\s*(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]).filter((d) => d <= today).sort();
+  const child = /<sitemapindex/i.test(s) ? ((s.match(/<loc>\s*([^<\s]+)/) || [])[1] || "") : "";
+  return { latest: days.length ? days[days.length - 1] : "", child };
+}
+
+// TLS 1.0/1.1 だけを名乗る ClientHello。相手が ServerHello を返せば古い版が残っている、警告（alert）なら断った
+export function tlsHello(host) {
+  const enc = new TextEncoder();
+  const u16 = (n) => [(n >> 8) & 255, n & 255];
+  const name = [...enc.encode(host)];
+  const ext = (type, body) => [...u16(type), ...u16(body.length), ...body];
+  const exts = [
+    ...ext(0, [...u16(name.length + 3), 0, ...u16(name.length), ...name]),   // SNI
+    ...ext(10, [...u16(6), 0, 29, 0, 23, 0, 24]),                            // 曲線: x25519・P-256・P-384
+    ...ext(11, [1, 0]),                                                      // 点の形式
+    ...ext(0xff01, [0]),                                                     // 再ネゴシエーションの情報
+  ];
+  const ciphers = [0xc013, 0xc014, 0xc009, 0xc00a, 0x002f, 0x0035, 0x000a].flatMap(u16);
+  const random = [...crypto.getRandomValues(new Uint8Array(32))];
+  const hello = [3, 2, ...random, 0, ...u16(ciphers.length), ...ciphers, 1, 0, ...u16(exts.length), ...exts];
+  const hs = [1, (hello.length >> 16) & 255, ...u16(hello.length), ...hello];
+  return new Uint8Array([22, 3, 1, ...u16(hs.length), ...hs]);
+}
+
+/** 相手の最初の応答（バイト列）から、古い版で接続できたか。"TLS 1.0"／"TLS 1.1"＝できた、""＝断った、null＝分からない */
+export function tlsVerdict(bytes) {
+  const b = bytes || [];
+  if (!b.length) return "";                     // 何も返さず閉じた＝断った
+  if (b[0] === 21) return "";                   // alert
+  if (b[0] === 22 && b.length >= 11 && b[5] === 2) return b[9] === 3 && b[10] === 1 ? "TLS 1.0" : b[9] === 3 && b[10] === 2 ? "TLS 1.1" : "";
+  return null;
+}
+
 // 自動更新（ACME）が普通の発行元。それ以外でも有効期間が100日以下なら自動とみなす
 const ACME = /let'?s encrypt|google trust services|zerossl|amazon|cloudflare|buypass/i;
 
@@ -99,7 +161,7 @@ const ACME = /let'?s encrypt|google trust services|zerossl|amazon|cloudflare|buy
  * その場で測る項目の判定。c は api/health.js が集めた材料:
  * { finalUrl, status, headers(小文字のキー), html, robots{ok,text}, sitemapOk, gptbotStatus, wpLogin{status,html},
  *   wpLatest, plugins[{slug,ver,latest,closed,closedDate}], dns{spf[],dmarc[],dkim[],mx[]}, cert{issuer,notBefore,notAfter},
- *   domainExpires, privacy{html}, contact{html}, now }
+ *   domainExpires, privacy{html}, contact{html}, scripts[同じサイトの JS の文], tls{old}|{cf}|null, updated, now }
  */
 export function analyzeQuick(c) {
   const out = {};
@@ -180,6 +242,14 @@ export function analyzeQuick(c) {
       : R("warn", "手動の更新と推定", `有効期間${days}日（発行元 ${cert.issuer || "不明"}）。期間が短くなるため自動の更新が要ります`);
   }
 
+  const t = c.tls;
+  if (!https) out.tls = R("na", "対象外", "https ではありません");
+  else if (t && typeof t.old === "string") out.tls = t.old ? R("warn", `${t.old} で接続できる`, "古い暗号方式が残っています。TLS 1.2 以上に限定します")
+    : R("good", "TLS 1.2 以上", "古い暗号方式（TLS 1.0・1.1）での接続は断られました");
+  // Cloudflare を通るサイトには、診断の仕組み（Cloudflare の上で動く）から直接つなげない。初期値は TLS 1.0 を受け付ける
+  else if (t && t.cf) out.tls = R("pending", "Cloudflare の設定しだい", "Cloudflare の SSL/TLS の「最小 TLS バージョン」が 1.2 以上かを確かめてください（初期値は 1.0）");
+  else out.tls = R("pending", "確かめられませんでした", "古い暗号方式で接続を試せませんでした");
+
   // --- スマホ
   const vp = (html.match(/<meta[^>]+name=["']viewport["'][^>]*content=["']([^"']*)["']/i) || html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']viewport["']/i) || [])[1];
   out.viewport = vp && /width\s*=\s*device-width/i.test(vp) ? R("good", "対応済み", "スマホの画面幅に合わせる設定があります")
@@ -189,6 +259,7 @@ export function analyzeQuick(c) {
   const telLink = /href=["']tel:/i.test(html);
   out.tel = telLink ? R("good", "対応済み", "タップで発信できます")
     : hasTel ? R("warn", "未対応", "電話番号はありますが、タップで発信できません") : R("na", "電話番号の掲載なし", "");
+  out.menu = menuOf(html, Boolean(vp && /width\s*=\s*device-width/i.test(vp)));
 
   // --- AIO・SEO
   const ld = [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).join(" ");
@@ -241,8 +312,10 @@ export function analyzeQuick(c) {
     const left = Math.floor((new Date(c.domainExpires) - now) / DAY);
     out.domain = R(left < 60 ? "warn" : "good", `${String(c.domainExpires).slice(0, 10)}まで`, left < 60 ? `残り${left}日です。自動更新か確かめてください` : "契約の名義は詳しい版で確かめます");
   } else out.domain = R("pending", "確かめられませんでした", "このドメインは公開の記録から期限を取れません。詳しい版で確かめます");
-  const ga4 = /G-[A-Z0-9]{6,}|googletagmanager\.com\/gtm\.js|GTM-[A-Z0-9]{4,}/.test(html);
-  const ua = /UA-\d{4,}-\d+/.test(html);
+  // 計測のタグを同じサイトの JS から読み込むサイトがある（ページの HTML だけ見て「見つかりません」と誤った。2026-12-07）
+  const code = html + " " + (c.scripts || []).join(" ");
+  const ga4 = /G-[A-Z0-9]{6,}|googletagmanager\.com\/(gtm|gtag)|GTM-[A-Z0-9]{4,}/.test(code);
+  const ua = /UA-\d{4,}-\d+/.test(code);
   out.analytics = ga4 ? R("good", "設定あり", "Google のタグが入っています（成果の数え方は詳しい版で確かめます）")
     : ua ? R("warn", "旧設定のまま", "終了した旧版のアナリティクスのタグだけが残っています") : R("warn", "見つかりません", "アクセスや問い合わせの数を測る仕組みが見当たりません");
 
@@ -306,7 +379,7 @@ export function analyzeQuick(c) {
     out.privacy = latest >= 2022 || (modern && !latest) ? R("good", latest ? `${latest}年の改定` : "改正後の内容", "2022年施行の改正に沿った記載があります")
       : latest ? R("danger", `${latest}年版`, "2022年施行の改正個人情報保護法の前の版です") : R("warn", "改定日なし", "改定日が書かれておらず、改正への対応を確かめられません");
   }
-  const tags = /googletagmanager|google-analytics|gtag\(|connect\.facebook\.net|fbq\(|clarity\.ms|yjtag|ytag|line-scdn|analytics\.tiktok/i.test(html);
+  const tags = /googletagmanager|google-analytics|gtag\(|connect\.facebook\.net|fbq\(|clarity\.ms|yjtag|ytag|line-scdn|analytics\.tiktok/i.test(code);
   const notice = /外部送信|Cookie[^。]{0,60}(送信|第三者|Google)|(Google|送信先|第三者)[^。]{0,60}(Cookie|クッキー)/i.test(pv2 + " " + text);
   out.extsend = !tags ? R("na", "計測・広告のタグなし", "外部へ送るタグが見当たりません")
     : notice ? R("good", "公表あり", "外部送信の内容の説明があります") : R("warn", "記載なし", "計測・広告のタグがありますが、外部送信の公表が見つかりません");
@@ -326,7 +399,10 @@ export function analyzeQuick(c) {
   out.price = !yen ? R("na", "料金の掲載なし", "")
     : /税込|税込み|（税\s?\d|税\s?\d+%込/.test(text) ? R("good", "税込表示", "総額表示に対応しています")
     : R("warn", "総額表示が見当たらない", "税込みの総額が書かれていない料金の表示があります（一般のお客様向けの価格は総額表示が必要です）");
-  const sp = text.match(/業界最安|最安値|日本一|業界No|業界初|地域一番|最高品質|地域最安/);
+
+  // --- 競合比較のうち、自社だけで決まるもの（更新の新しさ。競合と並べるのは画面の「競合と比べる」）
+  out.cupdate = freshness(c.updated, now);
+  const sp =text.match(/業界最安|最安値|日本一|業界No|業界初|地域一番|最高品質|地域最安/);
   out.superl = sp ? R("warn", `「${sp[0]}」あり`, "比べた相手と時点の根拠を示せない表現は見直しが必要です") : R("good", "該当なし", "");
 
   return out;
@@ -367,7 +443,30 @@ export function analyzeSpeed(psi) {
   bin("target-size", "tap", "押しやすい大きさ", "小さい・近すぎるボタン");
   bin("color-contrast", "contrast", "基準を満たす", "基準未満");
   bin("label", "labels", "ラベルあり", "ラベルなし");
+  // キーボード操作（自動の確認。今いる場所の目印の見え方は、画面で Tab を押して確かめる詳しい版で見る）
+  const keys = [["tabindex", "移る順番の乱れ"], ["button-name", "名前の無いボタン"], ["link-name", "名前の無いリンク"], ["bypass", "本文へ飛ぶ手段なし"]]
+    .filter(([k]) => a[k] && typeof a[k].score === "number");
+  if (keys.length) {
+    const bad = keys.filter(([k]) => a[k].score < 0.9).map(([k, n]) => {
+      const c = a[k].details && Array.isArray(a[k].details.items) ? a[k].details.items.length : 0;
+      return c ? `${n} ${c}か所` : n;
+    });
+    out.keyboard = bad.length ? R("warn", bad.join("・"), "キーボードや読み上げで使う人が、どこにいるか・何のボタンかが分からなくなります（自動の確認）")
+      : R("good", "問題なし（自動の確認）", "移る順番と、ボタン・リンクの名前に問題はありません");
+  }
   return out;
+}
+
+/** AIの回答での言及（1問）。出典にそのサイトがある、か、回答の文にサイトの名前がある、を「挙がった」とする */
+export function aiVerdict({ host, name, text, hosts, question }) {
+  const norm = (s) => String(s || "").toLowerCase().replace(/[\s　・（）()「」]/g, "");
+  const own = String(host || "").replace(/^www\./, "").toLowerCase();
+  const cited = (hosts || []).some((h) => h === own || h.endsWith("." + own) || own.endsWith("." + h));
+  const named = norm(name).length >= 2 && norm(text).includes(norm(name));
+  const others = (hosts || []).filter((h) => h !== own && !h.endsWith("." + own)).slice(0, 4);
+  const q = `「${question}」で`;
+  if (cited || named) return R("good", cited && named ? "出典と回答の両方に登場" : cited ? "出典に登場" : "回答に名前が登場", `${q}AIの回答に挙がりました（1問だけの確認）`);
+  return R("warn", "挙がりませんでした", `${q}AIの回答に挙がりませんでした（1問だけの確認）。${others.length ? "出典になったのは: " + others.join("・") : ""}`);
 }
 
 
@@ -378,16 +477,20 @@ const TTL = 3 * 3600 * 1000;
 const J2C = { good: "g", warn: "w", danger: "d", na: "n", pending: "p" };
 const C2J = Object.fromEntries(Object.entries(J2C).map(([k, v]) => [v, k]));
 
-export async function signHealth(secret, kind, url, results) {
+// kind は quick・speed・comp（競合1社）・ai（AIの1問）。x は比べるのに要る値（総合点 t・LCP の秒 l・更新日 d）。
+// ai は判定に加えて結果の文（v）も持つ（申込みの文に載せる）
+export async function signHealth(secret, kind, url, results, x = {}) {
   const j = {};
   for (const it of ITEMS) if (results[it.id] && J2C[results[it.id].j]) j[it.id] = J2C[results[it.id].j];
-  return sign(secret, "ss-health-" + kind, { u: String(url).slice(0, 300), j }, TTL);
+  const keep = {};
+  for (const k of ["t", "l", "d", "v"]) if (x[k] !== undefined && x[k] !== null && x[k] !== "") keep[k] = typeof x[k] === "string" ? x[k].slice(0, 200) : x[k];
+  return sign(secret, "ss-health-" + kind, { u: String(url).slice(0, 300), j, ...keep }, TTL);
 }
 
 export async function readHealth(secret, kind, token) {
   const p = await read(secret, "ss-health-" + kind, token);
   if (!p || !/^https?:\/\//.test(String(p.u)) || !p.j || typeof p.j !== "object") return null;
   const results = {};
-  for (const it of ITEMS) if (C2J[p.j[it.id]]) results[it.id] = R(C2J[p.j[it.id]], "");
-  return { url: p.u, results };
+  for (const it of ITEMS) if (C2J[p.j[it.id]]) results[it.id] = R(C2J[p.j[it.id]], it.id === "cai" && p.v ? p.v : "");
+  return { url: p.u, results, total: typeof p.t === "number" ? p.t : null, lcp: typeof p.l === "number" ? p.l : null, updated: p.d || "" };
 }

@@ -14,7 +14,9 @@
 置き場は非公開の reports/site-health/<日付>-<印>/（private_store.reports_dir）。お客様の URL・社名・答えを含むため、
 公開のリポジトリにもログにも出さない（ログは件数だけ）。お客様へ送るのは、担当が確認表の項目を埋めてから。
 最後の行: SITE_HEALTH_DRAFTS=<作った件数>（検査が動かなかったときだけ終了コード1）
-有料の API は使わない（運用者の決定「無料で測れるものだけ自動」）。AI の回答での言及と検索順位は担当が確かめる。
+有料の API は使わない（運用者の決定「無料で測れるものだけ自動」）。AI の回答での言及は、簡易版の画面で利用者が聞いた1問の結果
+（申込みの文の「AIの回答」）を使い、無ければ担当が確かめる。検索順位は担当が確かめる。
+聞き取りと競合の比較の判定は、公開の診断と同じ health-core.js を node で呼ぶ（judge。判定を2か所に持たない）。
 """
 import argparse
 import datetime as dt
@@ -47,7 +49,7 @@ OWN_PROVIDER = {"ai-lab": "セブンセンシズ株式会社", "corporate": "セ
 
 def parse_message(text):
     """health-apply.js が組み立てた文から、対象・聞き取り・競合・オプション・申込み元を取り出す"""
-    out = {"url": "", "answers": {}, "comps": [], "options": [], "src": ""}
+    out = {"url": "", "answers": {}, "comps": [], "options": [], "src": "", "ai": None}
     part = ""
     for line in str(text or "").splitlines():
         line = line.strip()
@@ -66,72 +68,36 @@ def parse_message(text):
                 out["comps"].append(body.strip())
             elif part == "オプション":
                 out["options"].append(body.strip())
+            elif part.startswith("AIの回答") and body.startswith("判定: "):
+                m = re.match(r"判定: (\S+?)（(.*)）$", body)
+                if m and m.group(1) in J_OF:
+                    out["ai"] = R(J_OF[m.group(1)], m.group(2), "簡易版の画面で、地域と業種の1問をAIに聞いた結果です")
     out["comps"] = out["comps"][:3]
     return out
 
 
-# ---------- 聞き取りの答え → 判定 ----------
+# ---------- 聞き取りの答え・競合の比較 → 判定（公開の診断と同じ health-core.js を node で呼ぶ） ----------
 
 R = lambda j, v, d: {"j": j, "v": v, "d": d}  # noqa: E731
-ANSWER_RULES = {
-    "q_login": ("login", {
-        "2段階認証がある": R("good", "2段階認証あり", "ログインに2段階認証があります"),
-        "パスワードだけ": R("danger", "パスワードだけ", "パスワードが漏れると管理画面に入られます。2段階認証と試行回数の制限を入れます"),
-        "わからない": R("warn", "不明", "設定を担当が確かめます")}),
-    "q_backup": ("backup", {
-        "自動で定期的に取っている": R("good", "自動・定期", "定期的なバックアップがあります（戻せるかの試しも年1回は行います）"),
-        "不定期・手動": R("warn", "不定期・手動", "取り忘れると、改ざんや故障のときに戻せません。自動の定期バックアップにします"),
-        "取っていない": R("danger", "なし", "改ざん・故障・誤操作のときに元に戻せません"),
-        "わからない": R("warn", "不明", "バックアップの有無と戻し方を担当が確かめます")}),
-    "q_store": ("stored", {
-        "メールに届くだけ": R("good", "メールのみ", "サーバーに問い合わせの内容を残していません"),
-        "サーバーにも残る": R("warn", "サーバーにも保存", "保存の期間・見られる人・消し方を決め、古いものは消します"),
-        "わからない": R("warn", "不明", "保存先を担当が確かめます")}),
-    "q_gbp": ("gbp", {
-        "登録して更新している": R("good", "登録・更新あり", "地図とAIの答えに使われる情報が新しく保たれています"),
-        "登録したが更新していない": R("warn", "更新なし", "営業時間・写真・投稿が古いと、地図とAIの答えで古い情報が出ます"),
-        "登録していない": R("danger", "未登録", "地図の検索とAIの答えに出る機会を逃しています"),
-        "わからない": R("warn", "不明", "登録の有無を担当が確かめます")}),
-}
-EC_ITEMS = ("tds", "card", "tamper", "ecver", "member")
+J_OF = {"危険": "danger", "注意": "warn", "良好": "good", "対象外": "na"}
 SECOND_LEVEL = {"co", "or", "ne", "ac", "go", "ed", "gr", "lg", "com", "net", "org"}
 
 
-def worsen(results, iid, new):
-    """測った結果より悪いときだけ聞き取りで上書きする（外から測れた事実を、答えで良くはしない）"""
-    rank = {"danger": 3, "warn": 2, "good": 1, "na": 0, "pending": -1}
-    cur = results.get(iid)
-    if cur is None or rank.get(new["j"], 0) > rank.get(cur.get("j"), 0):
-        results[iid] = new
-
-
-def apply_answers(results, answers, ask):
-    """答え（質問の文 → 選んだ答え）を判定へ。答えの無い・決めきれない項目は確認中のまま"""
+def answer_ids(answers, ask):
+    """申込みの文の答え（質問の文 → 答え）を、質問の id → 答え へ"""
     by_q = {q["q"]: q["id"] for q in ask}
-    a = {by_q[q]: v for q, v in answers.items() if q in by_q}
-    for qid, (iid, rule) in ANSWER_RULES.items():
-        if a.get(qid) in rule:
-            results[iid] = dict(rule[a[qid]])
-    owner, upd = a.get("q_owner"), a.get("q_update")
-    if owner == "担当がいない" or upd == "1年以上前":
-        results["owner"] = R("danger", "担当なし" if owner == "担当がいない" else "更新が1年以上前",
-                             "更新が止まると、脆弱性の修正が入らないまま公開が続きます。担当と更新の頻度を決めます")
-    elif owner in ("社内に担当がいる", "制作会社に任せている") and upd == "3か月以内":
-        results["owner"] = R("good", f"{owner}・3か月以内に更新", "担当と更新の流れがあります")
-    elif owner or upd:
-        results["owner"] = R("warn", "・".join(x for x in (owner, upd) if x), "担当と更新の頻度（月1回が目安）を決めます")
-    if a.get("q_ec") == "運営していない":
-        for iid in EC_ITEMS:
-            results[iid] = R("na", "ネットショップなし", "カード決済の項目は対象外です")
-    if a.get("q_cms") == "HTMLだけ" and results.get("php", {}).get("j") in (None, "pending"):
-        results["php"] = R("na", "CMSなし", "CMS（PHPで動く仕組み）を使っていないため対象外です")
-    if a.get("q_ads") == "出していない":
-        results["pr"] = R("na", "広告なし", "広告の表記の項目は対象外です")
-    if a.get("q_mail") == "フリーメールも使う":
-        worsen(results, "sender", R("warn", "フリーメールも使う", "会社のドメインのアドレスにそろえると、なりすましと見分けやすくなります"))
-    if a.get("q_contract") == "個人・退職した人の名義":
-        worsen(results, "domain", R("danger", "名義が個人・退職者", "更新の連絡が届かずに失効すると、サイトとメールが止まります。会社の名義へ移します"))
-    return a
+    return {by_q[q]: v for q, v in answers.items() if q in by_q}
+
+
+def judge(results, answers, me=None, comps=(), today=None):
+    """聞き取りと競合の比較を足した判定（画面・申込みと同じ applyAnswers・compResults）。answers は質問の id → 答え"""
+    x = {"results": results, "answers": answers, "me": me or {}, "comps": list(comps),
+         "now": (today or dt.date.today()).isoformat() + "T12:00:00Z"}
+    r = subprocess.run(["node", str(ROOT / "scripts" / "site_health_run.mjs"), str(ROOT), "--judge"], input=json.dumps(x, ensure_ascii=False),
+                       capture_output=True, text=True, encoding="utf-8", timeout=60)
+    if r.returncode != 0 or not r.stdout.strip():
+        raise RuntimeError("判定を走らせられません: " + r.stderr.strip()[-300:])
+    return json.loads(r.stdout.strip().splitlines()[-1])
 
 
 # ---------- 外から無料で確かめる検査 ----------
@@ -168,24 +134,6 @@ def fetch(url, limit=600_000):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=12) as r:
         return r.read(limit).decode(r.headers.get_content_charset() or "utf-8", "replace")
-
-
-def sitemap_updated(url):
-    """サイトマップ（入れ子なら最初の子も）の lastmod のうち一番新しい日"""
-    base = re.match(r"https?://[^/]+", url).group(0)
-    try:
-        xml = fetch(base + "/sitemap.xml", 2_000_000)
-    except Exception:
-        return None
-    days = re.findall(r"<lastmod>\s*(\d{4}-\d{2}-\d{2})", xml)
-    if not days and "<sitemapindex" in xml:
-        child = re.search(r"<loc>\s*([^<\s]+)", xml)
-        if child:
-            try:
-                days = re.findall(r"<lastmod>\s*(\d{4}-\d{2}-\d{2})", fetch(child.group(1), 2_000_000))
-            except Exception:
-                days = []
-    return max(days) if days else None
 
 
 def registrable(host):
@@ -297,43 +245,6 @@ def meta():
     return json.loads(r.stdout.strip().splitlines()[-1])
 
 
-def lcp_of(res):
-    v = ((res.get("speed") or {}).get("results") or {}).get("lcp", {}).get("v", "")
-    return v if res.get("speed", {}).get("results") else None
-
-
-def comp_results(self_res, comps, today):
-    """競合の比較（総合・LCP・更新の新しさ）。AIでの言及と順位は担当が確かめる"""
-    out = {"cai": R("pending", "", "担当が、地域と業種の質問でAIの回答を確かめます"),
-           "crank": R("pending", "", "担当が、主要な語の検索順位を確かめます")}
-    if not comps:
-        for iid in ("cscore", "cspeed", "cupdate"):
-            out[iid] = R("pending", "", "比べる競合を担当が選んで確かめます")
-        return out
-    me = self_res["total"]
-    totals = [c["total"] for c in comps if c["total"] is not None]
-    if me is not None and totals:
-        place = 1 + sum(t > me for t in totals)
-        n = len(totals) + 1
-        j = "good" if place == 1 else "warn" if me >= sum(totals) / len(totals) else "danger"
-        out["cscore"] = R(j, f"{me}点・{n}社中{place}位", "・".join(f"{c['label']} {c['total']}点" for c in comps if c["total"] is not None))
-    sec = lambda v: float(re.search(r"[\d.]+", v).group(0)) if v and re.search(r"[\d.]+", v) else None  # noqa: E731
-    mine = sec(self_res.get("lcp"))
-    others = [sec(c.get("lcp")) for c in comps]
-    others = [x for x in others if x is not None]
-    if mine is not None and others:
-        j = "good" if mine <= min(others) else "warn" if mine <= sum(others) / len(others) else "danger"
-        out["cspeed"] = R(j, f"{mine}秒", "競合: " + "・".join(f"{x}秒" for x in others))
-    upd = self_res.get("updated")
-    if upd:
-        days = (today - dt.date.fromisoformat(upd)).days
-        j = "good" if days <= 30 else "warn" if days <= 180 else "danger"
-        out["cupdate"] = R(j, f"最終更新 {upd}", "競合: " + "・".join(f"{c['label']} {c.get('updated') or '不明'}" for c in comps))
-    for iid in ("cscore", "cspeed", "cupdate"):
-        out.setdefault(iid, R("pending", "", "担当が確かめます"))
-    return out
-
-
 # ---------- 描く（公開の部品と同じ描き方） ----------
 
 def render(draft, outdir, pdf=True, page=None):
@@ -414,16 +325,20 @@ def build_one(app, out_root, page, pdf=True, today=None):
         results["tls"] = t
     results.update(browser_checks(page, url))
     answers = app.get("answers", {})
-    apply_answers(results, answers, m["ask"])
-    self_res = {"total": res["total"], "lcp": lcp_of(res), "updated": sitemap_updated(url)}
+    ids = answer_ids(answers, m["ask"])
+    self_res = {"total": res["total"], "lcp": (res.get("speed") or {}).get("lcp"), "updated": res["quick"].get("updated")}
     comps = []
     for k, cu in enumerate(app.get("comps", [])[:3]):
+        label = f"競合{'ABC'[k]}"
         try:
             cr = engine(cu)
-            comps.append({"label": f"競合{'ABC'[k]}", "url": cu, "total": cr["total"], "rank": cr["rank"], "lcp": lcp_of(cr), "updated": sitemap_updated(cu)})
+            comps.append({"label": label, "url": cu, "total": cr["total"], "rank": cr["rank"],
+                          "lcp": (cr.get("speed") or {}).get("lcp"), "updated": (cr.get("quick") or {}).get("updated")})
         except Exception:
-            comps.append({"label": f"競合{'ABC'[k]}", "url": cu, "total": None, "rank": None, "lcp": None, "updated": None})
-    results.update(comp_results(self_res, comps, today))
+            comps.append({"label": label, "url": cu, "total": None, "rank": None, "lcp": None, "updated": None})
+    results = judge(results, ids, self_res, [c for c in comps if c["total"] is not None], today)
+    if app.get("ai"):
+        results["cai"] = app["ai"]
     for i in m["items"]:
         results.setdefault(i["id"], R("pending", "", ""))
     try:

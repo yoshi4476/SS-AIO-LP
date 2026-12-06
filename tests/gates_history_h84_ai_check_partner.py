@@ -110,6 +110,8 @@ def run_harness(path=FN):
         shutil.copy(ind if ind.is_file() else ROOT / "functions" / "_industries.js", Path(d) / "_industries.js")
         par = Path(path).parent.parent / "_partners.js"
         shutil.copy(par if par.is_file() else ROOT / "functions" / "_partners.js", Path(d) / "_partners.js")
+        gem = Path(path).parent.parent / "_gemini.js"
+        shutil.copy(gem if gem.is_file() else ROOT / "functions" / "_gemini.js", Path(d) / "_gemini.js")
         r = subprocess.run([node, str(h), str(f), PARTNER], capture_output=True, text=True, encoding="utf-8", timeout=60)
     if r.returncode != 0:
         raise AssertionError("検査が動かない: " + r.stderr.strip()[-300:])
@@ -194,6 +196,7 @@ def test_h84_detector_catches_wildcard_cors():
         (Path(d) / "api").mkdir()
         shutil.copy(ROOT / "functions" / "_industries.js", Path(d) / "_industries.js")
         shutil.copy(ROOT / "functions" / "_partners.js", Path(d) / "_partners.js")
+        shutil.copy(ROOT / "functions" / "_gemini.js", Path(d) / "_gemini.js")
         p = Path(d) / "api" / "ai-check.js"
         p.write_text(bad, encoding="utf-8")
         o = run_harness(p)

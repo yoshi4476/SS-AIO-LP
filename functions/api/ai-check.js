@@ -15,41 +15,13 @@
 // 業種の候補・案内のキーへの対応づけ・自由入力の確かめは functions/_industries.js の1か所（画面の候補もそこから返す）
 import { GROUPS, keyOf, searchWord, cleanWord } from "../_industries.js";
 import { partnerOf, withCors, preflight } from "../_partners.js";
+import { ask, hub, host } from "../_gemini.js";
 const LP = { dental: "medical", clinic: "medical", fudosan: "fudosan", koumuten: "koumuten", reform: "koumuten",
   zeirishi: "shigyou", sharoushi: "shigyou", gyousei: "shigyou", shihou: "shigyou", bengoshi: "shigyou" };
 // 予約・比較・紹介のサイト（調査 industry_ai_sources.py で多かったもの）
 const PORTAL = /epark|tokyo-doctors|iqrafudosan|ieagent|ielove|town-life|chintai|homemate|eheya|yeay|ieuri|mansion-navi|t23m-navi|sumaity|haisha-yoyaku|caloo|byoinnavi|doctorsfile|qlife|medicaldoc|fdoc\.jp|hospita|clinic\.mynavi|jidv|haisha-doc|ekiten|teech|proreco|shika-pro|mrso|suumo|homes\.co\.jp|athome|ieul|home4u|sumai-step|rehome-navi|homepro|nuri-kae|reform-guide|hapisumu|meetsmore|zehitomo|biz\.ne\.jp|imitsu|zeiri4|bengo4|minnano-zeirishi|i-sozoku|all-senmonka|tabelog|hotpepper|retty/;
 
 const norm = (s) => String(s || "").toLowerCase().replace(/[\s　・（）()「」]/g, "");
-const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, "").toLowerCase(); } catch (_) { return ""; } };
-
-async function realHost(uri, title) {
-  // Gemini の出典は中継アドレス。題がドメインならそれを使い、違えば行き先を1回だけ見る
-  if (/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(String(title || "").trim())) return String(title).trim().toLowerCase().replace(/^www\./, "");
-  try {
-    const r = await fetch(uri, { method: "HEAD", redirect: "manual" });
-    return host(r.headers.get("location") || uri);
-  } catch (_) { return host(uri); }
-}
-
-async function ask(env, q) {
-  const model = env.GEMINI_MODEL || "gemini-3.6-flash";
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${env.GEMINI_API_KEY}`, {
-    method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ contents: [{ parts: [{ text: q }] }], tools: [{ google_search: {} }] }),
-  });
-  if (r.status === 429) throw new Error("quota");
-  if (!r.ok) throw new Error("http" + r.status);
-  const d = await r.json();
-  const c = (d.candidates || [])[0] || {};
-  const text = ((c.content || {}).parts || []).map((p) => p.text || "").join("");
-  const chunks = ((c.groundingMetadata || {}).groundingChunks || []).map((x) => x.web || {}).filter((w) => w.uri);
-  const hosts = [...new Set(await Promise.all(chunks.slice(0, 12).map((w) => realHost(w.uri, w.title))))].filter(Boolean);
-  // 料金は「実際に行われた検索」1回ごと（1つの質問で何回も検索されうる）。台帳に残して月の上限に使う
-  const searches = Math.max(1, ((c.groundingMetadata || {}).webSearchQueries || []).length);
-  return { text, hosts, searches };
-}
-
 // 運用者が許可した別事業のサイトのページから、利用者のブラウザが直接呼ぶ（2026-10-11 運用者の承認）。
 // 許すサイトは Cloudflare の環境変数 AI_CHECK_PARTNERS（{"<Origin>": "<台帳のサイトID>"}。公開のリポジトリに
 // お客様の名前・ドメインを書かないため。deploy.yml が GitHub Secrets から入れる）。部品は同じ Turnstile（許可ドメインに
@@ -176,17 +148,6 @@ export async function onRequestGet({ request, env }) {
                               industries: GROUPS });
   const partner = partnerOf(request, env || {});
   return partner ? withCors(res, partner.origin) : res;
-}
-
-async function hub(env, body) {
-  if (!env.GAS_WEBHOOK_URL) return null;
-  try {
-    const r = await fetch(env.GAS_WEBHOOK_URL, {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...body, secret: env.GAS_SHARED_SECRET || "" }),
-    });
-    return await r.json().catch(() => null);
-  } catch (_) { return null; }
 }
 
 async function record(env, request, x) {

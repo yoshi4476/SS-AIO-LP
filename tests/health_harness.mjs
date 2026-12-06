@@ -43,6 +43,42 @@ out.speed = H.analyzeSpeed({ lighthouseResult: { audits: { "largest-contentful-p
   "total-blocking-time": { numericValue: 700 }, "color-contrast": { score: 0, details: { items: [1, 2] }, title: "x" }, label: { scoreDisplayMode: "notApplicable" } } } });
 out.speed = Object.fromEntries(Object.entries(out.speed).map(([k, v]) => [k, v.j]));
 
+// --- 2026-12-07 その場で足した判定（TLS・メニュー・キーボード・計測タグ・更新日・聞き取り・競合・AI）
+const ok = { finalUrl: "https://zz.example/" };
+out.tls = [q({ ...ok, tls: { old: "TLS 1.0" } }).tls.j, q({ ...ok, tls: { old: "" } }).tls.j, q({ ...ok, tls: { cf: true } }).tls.j, q({ ...ok, tls: null }).tls.j,
+  q({ finalUrl: "http://zz.example/" }).tls.j];
+const sh = [...H.tlsHello("zz.example")];
+out.tlsHello = [sh[0], sh[1], sh[2], sh[5], sh[9], sh[10]];
+out.tlsVerdict = [H.tlsVerdict([22, 3, 1, 0, 50, 2, 0, 0, 46, 3, 1]), H.tlsVerdict([22, 3, 2, 0, 50, 2, 0, 0, 46, 3, 2]), H.tlsVerdict([21, 3, 1, 0, 2, 2, 70]),
+  H.tlsVerdict([]), H.tlsVerdict([72, 84, 84, 80])];
+const vp = '<meta name="viewport" content="width=device-width">';
+const navOf = (n) => "<nav>" + Array.from({ length: n }, (_, i) => `<a href="/p${i}/">p${i}</a>`).join("") + "</nav>";
+out.menu = [q({ html: vp + '<header><button class="menu-toggle" aria-label="メニュー">≡</button></header>' + navOf(8) }).menu.j,
+  q({ html: vp + '<header><button aria-expanded="false" aria-controls="gnav">≡</button></header>' + navOf(8) }).menu.j,
+  q({ html: vp + navOf(4) }).menu.j, q({ html: vp + navOf(8) + '<details><summary aria-expanded="false">よくある質問</summary></details>' }).menu.j,
+  q({ html: navOf(8) }).menu.j];
+const kbAudit = (score, n = 0) => ({ score, details: { items: Array(n).fill({}) } });
+out.keyboard = [H.analyzeSpeed({ lighthouseResult: { audits: { tabindex: kbAudit(1), "button-name": kbAudit(1), "link-name": kbAudit(1) } } }).keyboard.j,
+  H.analyzeSpeed({ lighthouseResult: { audits: { tabindex: kbAudit(1), "button-name": kbAudit(0, 2) } } }).keyboard.v,
+  H.analyzeSpeed({ lighthouseResult: { audits: {} } }).keyboard];
+out.analytics = [q({ html: "<p>x</p>" }).analytics.j, q({ html: "<p>x</p>", scripts: ["gtag('config','G-ABCDEF1234')"] }).analytics.j];
+out.cupdate = [q({ updated: "2026-11-30" }).cupdate.j, q({ updated: "2026-08-01" }).cupdate.j, q({ updated: "2025-01-01" }).cupdate.j, q({}).cupdate.j];
+out.sitemapInfo = [H.sitemapInfo("<url><lastmod>2026-11-01</lastmod></url><url><lastmod>2026-12-01T00:00:00+09:00</lastmod></url><url><lastmod>2027-05-01</lastmod></url>", NOW),
+  H.sitemapInfo('<sitemapindex><sitemap><loc>https://zz.example/s1.xml</loc></sitemap></sitemapindex>', NOW)];
+out.modifiedOf = H.modifiedOf('<script type="application/ld+json">{"dateModified": "2026-10-02T00:00:00Z"}</script>');
+const A = (answers, base = {}) => C.applyAnswers(base, answers);
+out.answers = [A({ q_ec: "運営している", q_tds: "導入していない", q_card: "決済会社の画面・部品で入力する" }),
+  A({ q_ec: "運営していない", q_tds: "導入していない" }), A({ q_autoreply: "受信トレイに届いている" }, { spf: { j: "danger" }, dmarc: { j: "good" } }),
+  A({ q_pr: "表示していない", q_ads: "出していない" }), A({ q_tds: "勝手な答え" })]
+  .map((r) => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, v.j])));
+out.ecField = [C.score(A({ q_ec: "運営している", q_tds: "導入している" }, { tokusho: { j: "na" } })).fields.find((f) => f.key === "ec").score,
+  C.score(A({ q_ec: "運営していない" }, { tokusho: { j: "na" } })).fields.find((f) => f.key === "ec").na];
+const cr = C.compResults({ total: 70, lcp: 2.0, updated: "2026-12-01" }, [{ label: "競合A", total: 80, lcp: 1.5, updated: "" }, { label: "競合B", total: 50, lcp: "4.0秒", updated: "2026-06-01" }], new Date(NOW));
+out.comp = [cr.cscore.j, cr.cscore.v, cr.cspeed.j, cr.cupdate.j, Object.keys(C.compResults({ total: 70 }, [], new Date(NOW))).length];
+out.aiVerdict = [H.aiVerdict({ host: "www.zz.example", name: "ゼットゼット歯科", text: "おすすめはA歯科です", hosts: ["zz.example", "a.example"], question: "大阪 歯医者 おすすめ" }).j,
+  H.aiVerdict({ host: "zz.example", name: "ゼットゼット歯科", text: "ゼットゼット 歯科が人気", hosts: [], question: "q" }).j,
+  H.aiVerdict({ host: "zz.example", name: "ゼットゼット歯科", text: "A歯科", hosts: ["a.example"], question: "q" }).j];
+
 // --- 採点・項目の数・見本
 out.items = C.ITEMS.length;
 out.perField = C.FIELDS.map((f) => C.ITEMS.filter((i) => i.f === f.key).length);
@@ -64,8 +100,11 @@ out.token = [Boolean(r1), r1 && r1.results.php.j, await H.readHealth(sec, "speed
 // --- API（偽の fetch）
 const pages = {
   "https://zz.example/": { body: '<html><head><title>&lt;img src=x onerror=alert(1)&gt;<script>alert(1)</script>題</title><meta name="viewport" content="width=device-width"></head><body><h1>x</h1><a href="/privacy/">プライバシーポリシー</a></body></html>', headers: { "x-powered-by": "PHP/7.4.33" } },
+  "https://rival.example/": { body: '<html><head><title>競合</title></head><body><h1>競合</h1></body></html>', headers: {} },
 };
 let gasBody = null;
+let usage = 10, geminiCalls = 0;
+const geminiLog = [];
 const calls = [];
 globalThis.fetch = async (url, init = {}) => {
   const u = new URL(String(url)).href;
@@ -73,7 +112,14 @@ globalThis.fetch = async (url, init = {}) => {
   if (u.startsWith("https://gas.example/")) {
     gasBody = JSON.parse(init.body);
     if (gasBody.action === "rate_hit") return new Response(JSON.stringify({ ok: true, allowed: true }));
+    if (gasBody.action === "gemini_usage") return new Response(JSON.stringify({ ok: true, total: usage, batch: 0, monthCap: 5000, batchCap: 2000 }));
+    if (gasBody.action === "gemini_log") geminiLog.push(gasBody);
     return new Response(JSON.stringify({ ok: true }));
+  }
+  if (u.startsWith("https://generativelanguage.googleapis.com/")) {
+    geminiCalls++;
+    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: "おすすめは題の歯科です" }] },
+      groundingMetadata: { groundingChunks: [{ web: { uri: "https://r.example/x", title: "zz.example" } }], webSearchQueries: ["a", "b"] } }] }));
   }
   const p = pages[u];
   const res = new Response(p ? p.body : "nf", { status: p ? 200 : 404, headers: p ? p.headers : {} });
@@ -92,6 +138,17 @@ const cors = await api.onRequestPost({ request: post("/api/health", { url: "zz.e
 const nocors = await api.onRequestPost({ request: post("/api/health", { url: "zz.example" }, { Origin: "https://evil.example" }), env });
 out.cors = [cors.headers.get("Access-Control-Allow-Origin"), nocors.headers.get("Access-Control-Allow-Origin")];
 
+// 競合1社（総合点・LCP・更新日だけ）と AI の1問（上限の内だけ聞き、聞いたら回数を残す）
+const comp = await (await api.onRequestPost({ request: post("/api/health", { url: "rival.example", part: "comp" }), env })).json();
+out.apiComp = [typeof comp.total, "results" in comp, typeof comp.token === "string" && comp.token.length > 20];
+const aiEnv = { ...env, GEMINI_API_KEY: "k" };
+const aiRes = await api.onRequestPost({ request: post("/api/health", { url: "zz.example", part: "ai", area: "大阪市", industry: "歯科医院" }), env: aiEnv });
+const aiJ = await aiRes.json();
+const aiBad = await api.onRequestPost({ request: post("/api/health", { url: "zz.example", part: "ai", area: "https://evil.example", industry: "歯科医院" }), env: aiEnv });
+usage = 4990;
+const aiFull = await api.onRequestPost({ request: post("/api/health", { url: "zz.example", part: "ai", area: "大阪市", industry: "歯科医院" }), env: aiEnv });
+out.apiAi = [aiRes.status, aiJ.results && aiJ.results.cai.j, geminiLog.map((g) => [g.job, g.searches]), aiBad.status, aiFull.status, geminiCalls];
+
 // --- 申込み
 const apply = await load("functions/api/health-apply.js");
 const good = { quick: j.token, company: "例示株式会社", name: "山田", email: "a@zz.example", answers: { q_backup: "取っていない", q_ec: "好きな文を入れる" },
@@ -100,6 +157,11 @@ res = await apply.onRequestPost({ request: post("/api/health-apply", good, { Ori
 const d = gasBody && gasBody.data;
 out.apply = [res.status, d && d.type, d && d.ref, d && /取っていない/.test(d.message), d && /好きな文/.test(d.message), d && /10\.0\.0\.1/.test(d.message),
   d && /d\.example/.test(d.message), d && /偽サイト/.test(d.message), d && /evil/.test(d.message), d && d.diagnosis.total, d && d.diagnosis.grade];
+// 聞き取り・競合・AI の結果も、署名から画面と同じ順で採点し直す。偽の競合の証明は使わない
+res = await apply.onRequestPost({ request: post("/api/health-apply", { ...good, answers: { q_backup: "取っていない", q_ec: "運営していない" },
+  compTokens: [comp.token, "x.y"], ai: aiJ.token }), env });
+const d2 = gasBody && gasBody.data;
+out.applyMore = [res.status, d2 && /■ AIの回答（簡易版で1問）\n・判定: 良好（/.test(d2.message), d2 && /・https:\/\/rival\.example\//.test(d2.message), d2 && d2.diagnosis.total !== d.diagnosis.total];
 res = await apply.onRequestPost({ request: post("/api/health-apply", { ...good, quick: "x.y" }), env });
 out.applyBadToken = res.status;
 res = await apply.onRequestPost({ request: post("/api/health-apply", { ...good, name: "https://evil.example" }), env });

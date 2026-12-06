@@ -51,21 +51,20 @@ def test_site_health_report():
           S.parse_message("対象: https://x.zz.example/\n■ 聞き取り\n（回答なし）\n■ 比べる競合\n（指定なし。こちらで選ぶ）")["answers"], {})
 
     res = {"sender": {"j": "danger", "v": "測定", "d": ""}, "domain": {"j": "good", "v": "測定", "d": ""}, "php": {"j": "warn", "v": "8.2", "d": ""}}
-    S.apply_answers(res, p["answers"], m["ask"])
+    today = dt.date(2026, 12, 7)
+    # 判定は公開の診断と同じ health-core.js（node）。Python に規則の写しを持たない
+    res = S.judge(res, S.answer_ids(p["answers"], m["ask"]), {"total": 70, "lcp": 2.0, "updated": "2026-12-01"},
+                  [{"label": "競合A", "total": 80, "lcp": 1.5, "updated": None}, {"label": "競合B", "total": 50, "lcp": 4.0, "updated": None}], today)
     j = {k: res[k]["j"] for k in ("owner", "backup", "login", "tds", "member", "pr", "sender", "domain", "php")}
     check("聞き取り → 判定: 担当なし・バックアップなし・パスワードだけは危険、EC と広告なしは対象外",
           [j["owner"], j["backup"], j["login"], j["tds"], j["member"], j["pr"]], ["danger", "danger", "danger", "na", "na", "na"])
     check("聞き取りで測った結果を良くしない（送信元は危険のまま）・名義は悪くする・測れた PHP は HTMLだけ でも消さない",
           [j["sender"], j["domain"], j["php"]], ["danger", "danger", "warn"])
-
-    today = dt.date(2026, 12, 7)
-    c = S.comp_results({"total": 70, "lcp": "2.0秒", "updated": "2026-12-01"},
-                       [{"label": "競合A", "total": 80, "lcp": "1.5秒", "updated": None},
-                        {"label": "競合B", "total": 50, "lcp": "4.0秒", "updated": None}], today)
-    check("競合の比較: 3社中2位で平均以上は注意・速さは平均以内で注意・更新は30日以内で良好・AIと順位は担当",
-          [c["cscore"]["j"], c["cscore"]["v"], c["cspeed"]["j"], c["cupdate"]["j"], c["cai"]["j"], c["crank"]["j"]],
-          ["warn", "70点・3社中2位", "warn", "good", "pending", "pending"])
-    check("競合の指定が無ければ比較の項目は担当が選んで確かめる", S.comp_results({"total": 70}, [], today)["cscore"]["j"], "pending")
+    check("競合の比較: 3社中2位で平均以上は注意・速さは平均以内で注意・更新は30日以内で良好（node の compResults）",
+          [res["cscore"]["j"], res["cscore"]["v"], res["cspeed"]["j"], res["cupdate"]["j"]], ["warn", "70点・3社中2位", "warn", "good"])
+    check("規則の写しを Python に持たない", [hasattr(S, n) for n in ("ANSWER_RULES", "apply_answers", "comp_results")], [False, False, False])
+    ai = S.parse_message("対象: https://x.zz.example/\n■ AIの回答（簡易版で1問）\n・判定: 注意（挙がりませんでした（大阪市 歯医者 おすすめ））")["ai"]
+    check("申込みの文の AI の1問を、判定と結果の文で読む", [ai["j"], ai["v"]], ["warn", "挙がりませんでした（大阪市 歯医者 おすすめ）"])
     check("似たドメインは登録の単位で作る", [S.registrable("ai.zz.co.jp"), S.registrable("www.zz.example"), S.registrable("zz.com")],
           [("zz", "co.jp"), ("zz", "example"), ("zz", "com")])
 

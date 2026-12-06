@@ -152,6 +152,10 @@
 .sh-optlist label:has(input:checked) { border-color: var(--sh-accent); }
 .sh-consent { font-size: .82rem; color: var(--sh-muted); }
 .sh-msg { font-weight: 700; color: var(--sh-ink); min-height: 1.5em; }
+/* 結果のあとで判定を足す欄（聞き取り・競合・AIの1問） */
+.sh-apply.sh-more { border-width: 1px; border-color: var(--sh-line); background: var(--sh-soft); }
+.sh-more .sh-btn { justify-self: start; }
+.sh-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .6rem; }
 
 @media (max-width: 720px) {
   .sh-sum { grid-template-columns: 1fr; }
