@@ -150,6 +150,15 @@ jobs:
           [ -n "$ok" ] || { echo "::error::3回ともデプロイ失敗"; exit 1; }
           echo "デプロイ完了。公開URLは上のログ（https://ss-aio-lp.pages.dev または deployment URL）を確認"
 
+      # 版の番号（?v=）が変わった直後の最初の1回だけ遅い（2026-12-07、別のサイトで配信の直後の PageSpeed が LCP 3.9秒・その後は 1.7秒）。
+      # トップが読むファイルを1回ずつ読んで配信の拠点のキャッシュに載せる（載るのは Actions の実行環境に近い拠点だけ）。
+      # 読めないファイルは知らせるが、配信は済んでいるので手順は止めない
+      - name: 配信の拠点のキャッシュに載せる
+        run: |
+          out=$(python3 scripts/cache_warm.py --base https://ai.7senses.co.jp --page /) || { echo "::warning::キャッシュに載せる処理が動きませんでした"; echo "$out"; exit 0; }
+          echo "$out"
+          echo "$out" | grep -q '^WARM_OK=no' && echo "::warning::トップが参照しているのに読めないファイルがあります（上の明細）" || true
+
       # この回に書いた・直したお客様の社の記事・画像・台本・記録を非公開のリポジトリへ残す（公開側の git には入れない。
       # 公開側に commit が無い回も残す。門 gates_history_h77）
       - uses: ./.github/actions/private-data
