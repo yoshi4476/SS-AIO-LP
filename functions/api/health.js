@@ -132,7 +132,8 @@ async function speed(target, env) {
   if (key) q.set("key", key);
   try {
     const r = await fetch("https://www.googleapis.com/pagespeedonline/v5/runPagespeed?" + q, { signal: AbortSignal.timeout(60000) });
-    if (!r.ok) return { error: "表示速度の計測が混み合っています。速度は詳しい版で測ります。" };
+    // 番号を添える: 混雑（429）と鍵の断り（400・403）が同じ文で区別できず、本番で鍵が効かない原因を追えなかった
+    if (!r.ok) return { error: `表示速度の計測ができませんでした（Google の応答 ${r.status}）。速度は詳しい版で測ります。` };
     return { results: analyzeSpeed(await r.json()) };
   } catch (_) {
     return { error: "表示速度の計測が時間内に終わりませんでした。速度は詳しい版で測ります。" };
