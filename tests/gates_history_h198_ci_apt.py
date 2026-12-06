@@ -90,7 +90,7 @@ def test_ci_apt_survives_mirror_flake():
     check("apt-get update && ... の形が残るワークフロー", bad, [])
     uses = sorted(p.name for p in WF.glob("*.yml") if "bash scripts/ci_apt.sh" in p.read_text(encoding="utf-8"))
     check("ci_apt.sh で入れるワークフロー（数え違いの検知）", uses,
-          ["daily-video.yml", "deploy.yml", "focus-mode.yml", "monthly-report.yml", "pipeline-multi.yml",
+          ["daily-kpi.yml", "daily-video.yml", "deploy.yml", "focus-mode.yml", "monthly-report.yml", "pipeline-multi.yml",
            "pipeline.yml", "research.yml", "selfheal.yml", "weekly-optimize.yml"])
 
     # 記事を書く工程は毎回 apt で取りに行き、配布元が16分応答しなかった日（2026-12-04 09:07）に3回とも失敗して止まった。

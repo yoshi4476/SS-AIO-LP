@@ -361,3 +361,68 @@ jobs:
         if: always()
         with: {mode: save}
 
+
+  # Webサイト健康診断の詳しい版の申込み（2026-12-07）。問い合わせ台帳の新しい申込みごとに、公開の診断と同じ判定・聞き取りの答え・
+  # 外から無料で確かめられる検査（TLS・スマホのメニュー・キーボード・競合・似たドメイン）でレポートの下書き（HTML・PDF）と
+  # 担当の確認表を作り、非公開の reports/site-health/ に置く。お客様の URL・社名はログに出さない（件数だけ。門 h232）
+  site-health:
+    needs: sched
+    if: ${{ !cancelled() && needs.sched.outputs.go != 'no' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/private-data
+        id: priv
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN || secrets.SITE_PUSH_TOKEN }}
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: "22"
+
+      - name: 依存インストール
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          bash scripts/ci_apt.sh fonts-noto-cjk
+
+      # 非公開のデータが取れない回は作らない（下書きにお客様の答えが入るため、手元の reports/ に置いて消える形にしない）
+      - name: 詳しい版の下書きを作る
+        if: steps.priv.outputs.ok == 'yes'
+        env:
+          GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          LEAD_FROM_EMAIL: ${{ secrets.LEAD_FROM_EMAIL }}
+          NOTIFY_TO_EMAIL: info.ai@7senses.co.jp
+        run: |
+          if [ -z "$GCP_SERVICE_ACCOUNT_JSON" ]; then
+            echo "::warning::GCP_SERVICE_ACCOUNT_JSON が未設定のため台帳を読めません"
+            exit 0
+          fi
+          printf '%s' "$GCP_SERVICE_ACCOUNT_JSON" > indexing-service-account.json
+          python scripts/site_health_report.py --pending | tee "$RUNNER_TEMP/sh.log"
+          n=$(sed -n 's/^SITE_HEALTH_DRAFTS=//p' "$RUNNER_TEMP/sh.log")
+          if [ "${n:-0}" -gt 0 ]; then
+            python scripts/notify_slack.py --routine "要対応: Webサイト健康診断の詳しい版の下書きが ${n}件 できました。非公開の reports/site-health/ の checklist.md の項目を確かめてから、お客様へ送ってください" || true
+          fi
+          if grep -q '^要対応:' "$RUNNER_TEMP/sh.log"; then
+            python scripts/notify_slack.py --routine "$(grep '^要対応:' "$RUNNER_TEMP/sh.log" | head -1)" || true
+          fi
+
+      - name: 鍵の後始末
+        if: always()
+        run: rm -f indexing-service-account.json
+
+      - uses: ./.github/actions/private-data
+        if: always()
+        with: {mode: save}

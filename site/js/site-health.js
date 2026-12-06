@@ -32,6 +32,11 @@ function h(tag, attrs, ...kids) {
 // まだ測っていない項目の説明（測り方ごと）
 const HOW = { quick: "詳しい版で確かめます", speed: "Googleの計測（PageSpeed）で測ります。混み合っているときは詳しい版で測ります",
   deep: "詳しい版で測ります", ask: "詳しい版で、聞き取りと担当の確認で確かめます" };
+// 詳しい版のレポート（opts.detail）では、まだの項目を「担当が確認」と書く（「詳しい版で」と書くと自分を指してしまう）
+const PEND = { short: "詳しい版", label: "詳しい版で確認", how: null,
+  note: "総合スコアは、測れた項目だけで出した点です。詳しい版で残りの項目を加えると変わります。" };
+const PEND_DETAIL = { short: "確認中", label: "担当が確認", how: "担当が確認します",
+  note: "総合スコアは、判定できた項目だけで出した点です。担当が確認中の項目は、確認のあとで点数に加えます。" };
 
 const badge = (j) => h("span", { class: `sh-j sh-j-${j}` }, JL[j] || j);
 
@@ -40,21 +45,22 @@ function rankScale(rank) {
     RANKS.map((r) => h("li", { class: r.r === rank ? "is-on" : "", "aria-current": r.r === rank ? "true" : null }, h("b", {}, r.r), h("small", {}, r.label))));
 }
 
-function fieldBars(s, target) {
+function fieldBars(s, target, P = PEND) {
   return h("div", { class: "sh-bars" }, s.fields.map((f) => {
     const sc = f.score;
     const tgt = target && target[f.key];
     return h("div", { class: "sh-bar" },
       h("span", { class: "sh-bar-name" }, `${f.no}. ${f.name}`),
-      h("span", { class: "sh-bar-track", role: "img", "aria-label": sc === null ? `${f.name}: ${f.na ? "対象外" : "詳しい版で確認"}` : `${f.name}: ${sc}点` },
+      h("span", { class: "sh-bar-track", role: "img", "aria-label": sc === null ? `${f.name}: ${f.na ? "対象外" : P.label}` : `${f.name}: ${sc}点` },
         sc === null ? null : h("span", { class: `sh-bar-fill ${sc < 35 ? "is-d" : sc < 70 ? "is-w" : "is-g"}`, style: `width:${sc}%` }),
         tgt ? h("span", { class: "sh-bar-target", style: `left:${tgt}%`, title: `改善後の目標 ${tgt}点` }) : null),
-      h("span", { class: "sh-bar-num" }, sc === null ? (f.na ? "対象外" : "詳しい版") : `${sc}`));
+      h("span", { class: "sh-bar-num" }, sc === null ? (f.na ? "対象外" : P.short) : `${sc}`));
   }));
 }
 
 function summary(s, opts) {
   const c = s.count;
+  const P = opts.detail ? PEND_DETAIL : PEND;
   return h("section", { class: "sh-sum", "aria-label": "診断結果のまとめ" },
     h("div", { class: "sh-total" },
       h("p", { class: "sh-k" }, "総合スコア"),
@@ -63,9 +69,9 @@ function summary(s, opts) {
       rankScale(s.rank),
       h("ul", { class: "sh-count" },
         h("li", { class: "is-d" }, h("b", {}, c.danger), "危険"), h("li", { class: "is-w" }, h("b", {}, c.warn), "注意"),
-        h("li", { class: "is-g" }, h("b", {}, c.good), "良好"), opts.sample ? null : h("li", { class: "is-p" }, h("b", {}, c.pending), "詳しい版で確認")),
-      !opts.sample && c.pending ? h("p", { class: "sh-note" }, "総合スコアは、測れた項目だけで出した点です。詳しい版で残りの項目を加えると変わります。") : null),
-    h("div", { class: "sh-fields" }, h("p", { class: "sh-k" }, "分野別スコア"), fieldBars(s, opts.target),
+        h("li", { class: "is-g" }, h("b", {}, c.good), "良好"), opts.sample ? null : h("li", { class: "is-p" }, h("b", {}, c.pending), P.label)),
+      !opts.sample && c.pending ? h("p", { class: "sh-note" }, P.note) : null),
+    h("div", { class: "sh-fields" }, h("p", { class: "sh-k" }, "分野別スコア"), fieldBars(s, opts.target, P),
       opts.target ? h("p", { class: "sh-legend" }, h("span", { class: "sh-legend-now" }), "現状　", h("span", { class: "sh-legend-target" }), "改善後の目標") : null),
     s.key.length ? h("div", { class: "sh-key" }, h("p", { class: "sh-k" }, "特に重要な3つのポイント"),
       h("ol", {}, s.key.map((k) => h("li", {}, badge(k.j), h("b", {}, k.name), h("span", {}, plain(k.v)), h("small", {}, plain(k.d)))))) : null);
@@ -86,7 +92,7 @@ function fieldSection(f, s, opts) {
       h("thead", {}, h("tr", {}, h("th", { scope: "col" }, "診断項目"), h("th", { scope: "col" }, "結果"), h("th", { scope: "col" }, "判定"), h("th", { scope: "col" }, "解説"))),
       h("tbody", {}, its.map((i) => {
         const r = s.items[i.id];
-        const how = HOW[i.how] || HOW.deep;
+        const how = (opts.detail && PEND_DETAIL.how) || HOW[i.how] || HOW.deep;
         return h("tr", { class: `is-${r.j}` },
           h("th", { scope: "row" }, i.name),
           h("td", { "data-label": "結果" }, plain(r.v) || (r.j === "pending" ? "未計測" : "")),
