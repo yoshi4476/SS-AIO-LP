@@ -183,8 +183,10 @@ def test_h51_windows_reads_medium_weight():
     check("Windows: 端末の Yu Gothic Medium を名前で呼ぶ（ファイルは読まない）",
           (len(medium), any("url(" in f for f in faces)), (1, False))
     check("Windows: 太字は Bold を同じ名前で", any('local("Yu Gothic Bold")' in f and "font-weight: 700" in f for f in faces), True)
-    for var in ("--sans", "--head"):
-        check(f"文字の指定（{var}）: Hiragino の次に YuGothicM", '"Hiragino Sans", "YuGothicM", "Yu Gothic"' in (_decl(css, ":root", var) or ""), True)
+    check("文字の指定（--sans）: Hiragino の次に YuGothicM", '"Hiragino Sans", "YuGothicM", "Yu Gothic"' in (_decl(css, ":root", "--sans") or ""), True)
+    # 見出しは A案（2026-12-07 承認）で端末の明朝に変えた。Web フォントは読まず、Windows は Yu Mincho を名前で呼ぶ
+    check("文字の指定（--head）: 端末の明朝（--serif）で、Windows の Yu Mincho を先に呼ぶ",
+          (_decl(css, ":root", "--head"), (_decl(css, ":root", "--serif") or "").startswith('"Yu Mincho"')), ("var(--serif)", True))
 
 
 def test_h51_small_text_has_a_floor():
@@ -199,7 +201,8 @@ def test_h51_small_text_has_a_floor():
 
 def test_h51_phone_header_is_small_and_tools_band_only_where_needed():
     css = _css()
-    nav = _media(css, "(max-width: 1260px)")
+    # 畳む幅は A案（2026-12-07 承認・README 6章）で 1260px から 1240px に変えた
+    nav = _media(css, "(max-width: 1240px)")
     check("スマホのヘッダー: 上下の余白 .5rem・ボタン 42px（全体 約59px）",
           (_decl(nav, ".site-header .inner", "padding-top"), _decl(nav, ".nav-toggle", "height")), (".5rem", "42px"))
     reserve = [sels for sels, body in _rules(nav) if "padding-bottom" in body and any(":has(.nav-tool)" in s for s in sels)]
@@ -219,8 +222,9 @@ def test_h51_markers_and_buttons_are_calm():
     check("黄色の帯は文字の下 3割まで（42%を塗っていた）・濃い #ffe873 を使わない",
           (bool(pct) and int(pct.group(1)) >= 70, "#ffe873" in re.sub(r"/\*.*?\*/", "", css, flags=re.S)), (True, False))
     check("見出し直下の1文結論の中の太字には帯を重ねない", _decl(css, "main.article .article-body h2 + p strong", "background"), "none")
+    # A案（2026-12-07 承認）では従のボタンを墨の 1.5px の枠で描く。ブラウザ既定の 2px の黒枠は出さない
     check("<button class=\"btn\"> にブラウザ既定の黒枠と小さい文字を出さない",
-          (_decl(css, ".btn", "border"), _decl(css, ".btn", "font")), ("0", "inherit"))
+          (_decl(css, ".btn", "border"), _decl(css, ".btn", "font")), ("1.5px solid var(--ink)", "inherit"))
 
 
 def test_h51_first_view_on_phones():
