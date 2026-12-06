@@ -177,6 +177,11 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     },
     {
      "@type": "Thing",
+     "name": "Gemini",
+     "sameAs": "https://gemini.google.com/"
+    },
+    {
+     "@type": "Thing",
      "name": "検索エンジン最適化（SEO）",
      "sameAs": "https://ja.wikipedia.org/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%9C%80%E9%81%A9%E5%8C%96"
     }
@@ -283,7 +288,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "検索地点から遠い店舗でも上位に表示されますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "表示されます。関連性と視認性の高さが十分なら、距離の不利を補える場合があります。"
+      "text": "表示される場合はありますが、距離は順位を決める3要素の1つなので、不利は残ります。"
      }
     },
     {
@@ -388,7 +393,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="meo3">MEOのアルゴリズムとは？順位を決める3つの要素</h2>
 <p><strong>MEOアルゴリズムの攻略は、3要素のうち距離を除いた関連性と視認性の高さに絞って手をかけることです。</strong>MEOのアルゴリズムは、関連性・距離・視認性の高さの組み合わせでローカル検索の順位を決めます。</p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/meo/meo-algorithm-kouryaku/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>あわせて<a href="/ai-marketing/obkyaku-shoukai-shikumi/">OB客紹介の仕組み化とは？</a>もご覧ください。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -424,15 +428,17 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
 <figure><img src="/images/meo-algorithm-kouryaku/san-yoso.png" alt="MEOの順位を決める3つの要素を関連性・距離・視認性の高さで示した図" loading="lazy"><figcaption>MEOの順位を決める3つの要素</figcaption></figure>
 
-<p>同ヘルプには「より良い順位をリクエストしたり、支払ったりすることはできない」とも書かれています。<mark>順位を金銭で買う手段は存在しない</mark>という前提で施策を組み立ててください。基本の設定手順は<a href="/meo/meo-settei-guide/">MEO設定の始め方</a>にまとめています。</p>
+<p>同ヘルプには「より良い順位をリクエストしたり、支払ったりすることはできない」とも書かれています。<mark>順位を金銭で買う手段は存在しない</mark>という前提で施策を組み立ててください。</p>
+<p>基本の設定手順は<a href="/meo/meo-settei-guide/">MEO設定の始め方</a>にまとめています。あわせて<a href="/ai-marketing/obkyaku-shoukai-shikumi/">OB客紹介の仕組み化とは？</a>もご覧ください。</p>
 <h2 id="meo">MEOアルゴリズムで動かせる要素と動かせない要素</h2>
 <p><strong>MEO攻略の第一歩は、関連性・距離・視認性の高さを「動かせる」「動かせない」に分け、動かせる関連性と視認性の高さだけに手をかけることです。</strong>距離を嘆く時間を、カテゴリ設定の見直しに回すほうが順位は動きます。</p>
-<p>関連する内容として<a href="/meo/byoin-kuchikomi-henshin-reibun/">病院・クリニックの口コミ返信</a>も公開しています。</p>
 <figure><img src="/images/meo-algorithm-kouryaku/ugoku.png" alt="MEOアルゴリズムで動かせる要素と動かせない要素を対比した図" loading="lazy"><figcaption>MEOアルゴリズムで動かせる要素と動かせない要素</figcaption></figure>
 
 <p>動かせないのは、検索する人と店舗の距離、検索語そのものの需要、そして競合店の動きです。この3つは受け入れる前提で商圏を設計します。駅から遠い店が「駅名＋業種」で1位を狙い続けるのは、費用対効果が合いません。</p>
 <p>動かせるのは、カテゴリ・説明文・営業時間の精度、口コミの件数と返信の速さ、自社サイトと外部掲載の情報の一貫性です。<span class="txt-blue">この3つはすべて店舗の手元で完結します</span>。着手した翌週から反映が始まる項目も含まれています。</p>
 <p>私たちがG-ranの運用現場で最初に見るのは、メインカテゴリの設定です。「レストラン」と登録されている焼肉店は、「焼肉店」に変えるだけで表示される検索語が増える可能性があります。カテゴリは関連性の評価に直結する項目。ここを曖昧にしたまま口コミだけを集めても、狙った検索語では拾われません。</p>
+<p>G-ranで支援した飲食店の店舗（大阪市）では、2025年4月に運用を始め、カテゴリの見直しから着手しました。写真20枚の追加、週1回の投稿と口コミへの返信も続けています。主要キーワード「大阪 居酒屋」の順位は、2025年4月から10月の6か月で12位から3位に上がりました。1店舗の例で、測定地点の記録は本記事に載せていません。再現できると読まず、施策の順番の参考にしてください。</p>
+<p>関連する内容として<a href="/meo/byoin-kuchikomi-henshin-reibun/">病院・クリニックの口コミ返信</a>も公開しています。</p>
 <div class="cta-box"><p>自店のカテゴリ設定と情報整備がどこまで進んでいるか、無料で確認しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">会社情報（電話番号・所在地）は、AIと検索に読める形ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">Googleマップの整備度を測るなら <a href="/tools/meo-check/" data-cta="article_mid_meo_quiz">マップ集客の整備度チェック（8問・30秒）</a></p></aside>
@@ -488,12 +494,17 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>2つ以上に当てはまるなら、オーナー確認と重複プロフィールを先に片づけてください。情報が壊れたまま口コミを集めても、評価が分かれてしまうからです。G-ranで2025年10月〜2026年9月にオーナー確認を支援した40店舗では、表示が更新されないまま1週間を過ぎた店が8店舗ありました。その8店舗のうち、Googleのサポートへ問い合わせて動いたのは6店舗です。</p>
+<p>2つ以上に当てはまるなら、オーナー確認と重複プロフィールを先に片づけてください。情報が壊れたまま口コミを集めても、評価が分かれてしまうからです。</p>
+<p>G-ranで2025年10月〜2026年9月にオーナー確認を支援した40店舗では、表示が更新されないまま1週間を過ぎた店が8店舗ありました。その8店舗のうち、Googleのサポートへ問い合わせて動いたのは6店舗です。ここでの「動いた」は、問い合わせの後に更新が進んだ店舗を指します。</p>
 <p>1週間たっても動かなければ、待たずにサポートへ問い合わせてください。</p>
 <p>自店でやるか外部に任せるかは、条件の数で分けます。2025年10月〜2026年9月に代行を依頼された20店舗のうち14店舗は、「複数店舗がある」「オーナー確認が止まっている」「設定後の運用まで任せたい」の3条件のうち2つ以上に当てはまっていました。</p>
 <p>1つ以下なら、まず自店で5手順を回してください。2つ以上なら、任せる範囲を相談する価値があります。</p>
+<p>担当者が一人の店は、工数から逆算すると着手点が決まります。仮に使える時間が週1時間なら、月4時間です。この場合は、手順1の記録と手順3のNAP確認までを最初の1か月で終えます。手順4の仕組み化は翌月に回して構いません。</p>
+<p>仮に月10時間をかけられるなら、6か月で60時間です。当社の判断では、その時間で手順1〜4を一巡できない見込みなら、任せる範囲を相談してください。</p>
 <h2 id="_3">口コミが「視認性の高さ」に効く根拠と目標水準</h2>
-<p><strong>口コミは視認性の高さを構成する要素であり、売上そのものへの影響も研究で確認されています。</strong>件数を追う前に、返信の速さと質を先に整えてください。</p>
+<p><strong>口コミの目標水準は、運用開始から6か月で100件以上増やすことです。</strong>100件以上増えた店舗は60%、100件未満は48%が12か月以内に主要キーワードの順位を上げていたためです。口コミは売上への影響も研究で確認されており、件数を追う前に返信の速さと質を整えてください。</p>
+<p>当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『目標水準』に触れたものは5件でした。数えたのは語に触れたかどうかだけで、目標の件数を示したかは確かめていません。目標の件数は、次の段落以降で自店の業種の件数と見比べて決めてください。</p>
+<p>業種で見ると、100件は飲食店（6か月で平均135件増）や美容室（同105件）の水準です。クリニックは61件、整骨院・接骨院は53件で、100件には届きません。当社の判断では、自店の業種の平均件数を最初の目標に置き、6か月でそれに届かないなら依頼の場面を見直します。業種別の件数は1,000店舗の集計で、順位を見た800店舗とは対象が別です。</p>
 <p><a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=41233" target="_blank" rel="noopener">ハーバードビジネススクールのMichael Luca氏の研究</a>では、Yelpの星評価が1つ上がると、レストランの売上が<strong>5〜9%増加</strong>すると報告されています。効果はチェーン店より個人経営店で大きく出ました。</p>
 <p><a href="https://www.brightlocal.com/research/local-consumer-review-survey-2025/" target="_blank" rel="noopener">BrightLocalのLocal Consumer Review Survey 2025</a>（米国の成人1,026人）では、口コミを探す場所としてGoogleを使う人が<strong>84%</strong>にのぼりました。さらに<strong>48%</strong>がAIによる口コミ要約を先に読み、<strong>18%</strong>は要約だけで判断してよいと答えています。</p>
 <p>2つの調査は米国が対象で、扱うのもYelpとGoogleの口コミです。Googleマップの順位そのものを測ったものではありません。読み取るべきは、<mark>評価が売上と選択に影響する構造</mark>があるという点に絞ってください。</p>
@@ -539,7 +550,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>4つのどれにも当てはまらず、施策を始めて順位が動かないだけなら、急落ではなく「まだ動いていない」段階です。G-ranで12か月追えた800店舗の集計では、主要キーワードの順位が上がった店舗の割合は次のとおりでした。</p>
+<p>4つのどれにも当てはまらず、施策を始めて順位が動かないだけなら、急落ではなく「まだ動いていない」段階です。ここでの「順位が上がった」は、運用開始時より主要キーワードの順位が上がった店舗を数えたものです。G-ranで12か月追えた800店舗では、その割合は下の表のとおりでした。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -557,7 +568,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <tr>
 <td style="text-align: left;">3か月以内</td>
 <td style="text-align: left;">254店舗（31.8%）</td>
-<td style="text-align: left;">手順2・3の抜けを点検する</td>
+<td style="text-align: left;">メインカテゴリ・説明文・NAPの3点を点検する</td>
 </tr>
 <tr>
 <td style="text-align: left;">6か月以内</td>
@@ -572,10 +583,9 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tbody>
 </table></div>
 <p>3か月以内に順位が上がったのは、800店舗のうち254店舗にとどまります。焦って施策を毎月変えるより、表の目安の時期に見直してください。</p>
+<p>投資を止める条件も決めておきます。当社の判断では、12か月たっても主要キーワードが上がらない店が374店舗（46.8%）あったため、12か月続けても圏外のままの検索語は、そこで手を引くのが妥当です。駅から遠い店なら、駅名を含む語は諦め、町名を含む語に時間を移してください。</p>
 <h2 id="meo3_1">MEOアルゴリズム攻略でやってはいけない3つの行為</h2>
 <p><strong>MEOでやってはいけないのは、実在しない住所での登録、口コミの売買、店名へのキーワード詰め込みの3つで、どれも店の実態と違う情報で順位を取りに行く行為だからです。</strong>いずれもGoogleのガイドライン違反にあたり、プロフィールの停止につながります。</p>
-<p>あわせて<a href="/aio/llmo-tenpo-shukyaku/">LLMO店舗集客とは？</a>もご覧ください。</p>
-<p>実際の進め方については、<a href="/aio/aio-taisaku-yattewaikenai/">AIO対策でやってはいけない5つのNG行動と正しい進め方</a>にまとめています。</p>
 <p><span class="txt-red">実体のない住所でのプロフィール登録はNG</span>です。バーチャルオフィスや、スタッフが常駐しない場所での登録は認められていません。発覚するとプロフィールが停止され、積み上げた口コミも表示されなくなります。</p>
 <p>口コミの購入と自作自演も禁止されています。星評価の平均だけを見て、短期で数字を作ろうとする店を見かけますが、削除されれば残るのは不自然な評価推移だけです。時間をかけて集めた口コミのほうが、結果的に長く残ります。</p>
 <p>口コミを買いたくなる背景には、順位が早く動かない焦りがあります。G-ranの800店舗でも、6か月以内に順位が上がったのは47.1%でした。12か月以内では53.3%です。半年で順位が上がらない店が半数を超えるのは普通のことで、買った口コミで近道はできません。</p>
@@ -583,11 +593,13 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>同じ1,000店舗の集計で、6か月の増加は整骨院・接骨院154店舗で53件、クリニック125店舗で61件、歯科医院72店舗で76件でした。業種で幅はありますが、依頼の場面を仕組みにすれば、件数は買わずに積み上がります。</p>
 <p>店名への地域名やサービス名の詰め込みも違反です。「○○整体院｜梅田駅前・肩こり専門」のような登録は、実際の店舗名と一致していなければ修正対象になります。関連性は説明文と属性で高めてください。</p>
 <p>私たちは2020年3月の創業から、大阪市東成区を拠点に店舗集客を支援してきました。店名に地域名を足すと、修正の対象になったときに積み上げた評価まで失うおそれがあります。短期で効いて見える工夫ほど、戻されたときの反動が大きい。看板の文言を触る前に、カテゴリと説明文を埋め切ってください。</p>
+<p>あわせて<a href="/aio/llmo-tenpo-shukyaku/">LLMO店舗集客とは？</a>もご覧ください。実際の進め方は、<a href="/aio/aio-taisaku-yattewaikenai/">AIO対策でやってはいけない5つのNG行動と正しい進め方</a>にまとめています。</p>
 <div class="cta-box"><p>順位が落ちた原因の切り分けを、無料で一緒に整理しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <p>口コミや店舗情報のどこから直すべきかは、<a href="/tools/meo-check/">マップ集客の整備度チェック（無料・30秒）</a>で確かめられます。登録なしで、その場で点数が表示されます。</p>
 <h2 id="aimeo">AI検索時代にMEOアルゴリズム対策が持つ意味</h2>
-<p><strong>MEOの情報整備は、AIが店を紹介するときの回答素材づくりを兼ねています。</strong>「この駅の近くで個室のある店を教えて」という相談に、AIが答える場面が増えました。</p>
+<p><strong>営業時間・席数・対応人数・支払い方法を数字つきでプロフィールに書くと、MEO対策とAI検索対策を同時に進められます。</strong>「この駅の近くで個室のある店を教えて」という相談に、AIが答える場面が増えました。</p>
+<p>同じ調べでは、Geminiのほかの論点を聞いた答え5件のうち、『AI検索時代』に触れたものは0件でした。この件数は語に触れたかだけの数えで、この対策が見落とされると言い切る根拠にはなりません。当社の判断では、答えに出にくい項目ほど自店のプロフィールで先に数字を書く価値があります。</p>
 <p>当社は自社サイト「AI集客ラボ」自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています。そこで見えてきたのは、AIが引き写しやすいのは具体語で書かれた情報だという傾向です。</p>
 <p>店舗情報も同じです。「駐車場あり」より「駐車場5台（うち軽自動車専用1台）」のほうが、条件付きの質問に対する回答素材として使われます。営業時間・席数・対応可能人数・支払い方法は、数字まで書き切ってください。</p>
 <p>3要素のうち関連性を高める作業は、そのままAI検索対策になります。順位対策とAI対策を別々に考える必要はありません。AI検索側の考え方は<a href="/aio/llmo-shukyaku/">LLMO集客の導線設計</a>で詳しく整理しています。</p>
@@ -597,7 +609,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <details><summary>MEOのアルゴリズムは公開されていますか？</summary><p class="faq-a">関連性・距離・視認性の高さの3要素は公開されていますが、詳細な計算方法は非公開です。順位の売買もできません。</p></details>
 <details><summary>お金を払えばMEOの順位を上げられますか？</summary><p class="faq-a">上げられません。Googleは順位のリクエストも購入もできないと公式に明記しています。</p></details>
 <details><summary>口コミの件数と星評価だけでMEOの順位は決まりますか？</summary><p class="faq-a">決まりません。口コミは視認性の高さの一部で、関連性と距離の評価も同時に働きます。</p></details>
-<details><summary>検索地点から遠い店舗でも上位に表示されますか？</summary><p class="faq-a">表示されます。関連性と視認性の高さが十分なら、距離の不利を補える場合があります。</p></details>
+<details><summary>検索地点から遠い店舗でも上位に表示されますか？</summary><p class="faq-a">表示される場合はありますが、距離は順位を決める3要素の1つなので、不利は残ります。</p></details>
 <details><summary>MEOの順位はどのくらいの期間で変わりますか？</summary><p class="faq-a">店舗情報の修正は数日で反映されますが、視認性の高さは数ヶ月単位でしか動きません。</p></details>
 <details><summary>投稿や写真の更新頻度は順位に影響しますか？</summary><p class="faq-a">更新頻度そのものより、情報の正確さと網羅性が効きます。放置による情報の陳腐化は避けてください。</p></details>
 </div>

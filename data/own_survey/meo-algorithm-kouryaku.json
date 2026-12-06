@@ -1,0 +1,122 @@
+{
+ "v": 2,
+ "slug": "meo-algorithm-kouryaku",
+ "ok": true,
+ "date": "2026-12-06",
+ "questions": [
+  "meo アルゴリズム攻略について教えてください",
+  "meo アルゴリズム攻略について、「MEOのアルゴリズムとは？順位を決める3つの要素」を教えてください",
+  "meo アルゴリズム攻略について、「MEOアルゴリズムで動かせる要素と動かせない要素」を教えてください",
+  "meo アルゴリズム攻略について、「なぜ同じ店でも検索する人によって順位が変わるのか」を教えてください",
+  "meo アルゴリズム攻略について、「MEOアルゴリズムを攻略する5つの手順」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "MEOのアルゴリズムとは？順位を決める3つの要素",
+   "words": [
+    "アルゴリズム",
+    "順位",
+    "要素"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "MEOアルゴリズムで動かせる要素と動かせない要素",
+   "words": [
+    "要素",
+    "要素"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "なぜ同じ店でも検索する人によって順位が変わるのか",
+   "words": [
+    "順位"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "口コミが「視認性の高さ」に効く根拠と目標水準",
+   "words": [
+    "目標水準",
+    "口コミ",
+    "視認性",
+    "根拠"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "MEOの順位が急に落ちたときに疑う4つの原因",
+   "words": [
+    "順位",
+    "原因"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "MEOアルゴリズム攻略でやってはいけない3つの行為",
+   "words": [
+    "行為"
+   ],
+   "hits": 2,
+   "of": 5
+  },
+  {
+   "topic": "AI検索時代にMEOアルゴリズム対策が持つ意味",
+   "words": [
+    "AI検索時代",
+    "意味"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai-market.co.jp": "peer",
+  "colet-lab.jp": "peer",
+  "discoverywork.co.jp": "peer",
+  "fly-er.jp": "peer",
+  "leadcreation.co.jp": "peer",
+  "libera-inc.jp": "peer",
+  "livalest.com": "peer",
+  "local-mieruca.com": "peer",
+  "marketing-essentials.jp": "peer",
+  "media.meo-taisaku.com": "peer",
+  "meo.omotenashi.com": "peer",
+  "mieru-ca.com": "media",
+  "peakmanager.jpn.org": "peer",
+  "storepad.jp": "media",
+  "support.google.com": "peer",
+  "tayori.com": "peer",
+  "tplus2017.co.jp": "peer",
+  "uiestate.co.jp": "peer",
+  "unisrv.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "webma.xscore.co.jp": "peer",
+  "xn--meo-5q0fn79k.net": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 11271,
+ "claims": [
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『AI検索時代』に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え5件のうち、『行為』に触れたものは2件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は0件、専門家への相談は0件、費用の金額（◯円）は1件でした。",
+  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは22件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件でした。"
+ ]
+}
