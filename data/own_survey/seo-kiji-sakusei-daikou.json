@@ -1,0 +1,98 @@
+{
+ "v": 2,
+ "slug": "seo-kiji-sakusei-daikou",
+ "ok": true,
+ "date": "2026-12-07",
+ "questions": [
+  "SEO記事 作成代行について教えてください",
+  "SEO記事 作成代行について、「SEO記事の作成代行とは？1本の料金に入る作業の3つの型」を教えてください",
+  "SEO記事 作成代行について、「SEO記事の作成代行が納品で止まると伸びない理由」を教えてください",
+  "SEO記事 作成代行について、「作成代行の見積もりで確かめる4項目」を教えてください",
+  "SEO記事 作成代行について、「作成代行の記事がAIの答えの出典に入る条件」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "SEO記事の作成代行とは？1本の料金に入る作業の3つの型",
+   "words": [
+    "作業"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "SEO記事の作成代行が納品で止まると伸びない理由",
+   "words": [
+    "納品"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "作成代行の見積もりで確かめる4項目",
+   "words": [
+    "見積"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "作成代行の記事がAIの答えの出典に入る条件",
+   "words": [
+    "AI",
+    "出典",
+    "条件"
+   ],
+   "hits": 6,
+   "of": 8
+  }
+ ],
+ "official": [],
+ "sources": {
+  "biz.moneyforward.com": "peer",
+  "blogs.bing.com": "peer",
+  "bridge-world.jp": "peer",
+  "catalydesign.com": "peer",
+  "cloudcircus.jp": "peer",
+  "desse-web.com": "peer",
+  "developers.google.com": "peer",
+  "dmcj.jp": "peer",
+  "extage-marketing.co.jp": "peer",
+  "forbesjapan.com": "media",
+  "four-design.co.jp": "peer",
+  "geo-code.co.jp": "peer",
+  "help.openai.com": "peer",
+  "it-trend.jp": "portal",
+  "meetsmore.com": "portal",
+  "odima.jp": "peer",
+  "onamae.com": "peer",
+  "paddledesign.co.jp": "peer",
+  "plan-b.co.jp": "peer",
+  "probsol.co.jp": "peer",
+  "qiita.com": "media",
+  "quartet-communications.com": "peer",
+  "rebranding.co.jp": "peer",
+  "seo.extrahands.co.jp": "peer",
+  "trilia.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "web-kanji.com": "media",
+  "webma.xscore.co.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 4,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 1,
+  "専門家への相談": 9
+ },
+ "chars": 18957,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『納品』に触れたものは4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは進め方の手順は1件、期間（◯か月・◯日など）は2件、費用の金額（◯円）は4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは28件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが3件、ポータル・比較サイトが2件でした。"
+ ]
+}
