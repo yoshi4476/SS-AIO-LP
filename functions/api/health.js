@@ -93,9 +93,14 @@ async function plugin(slug) {
   return j.version ? { latest: j.version } : {};
 }
 
-/** TLS 1.0/1.1 だけを名乗って1回つなぐ。Cloudflare を通るサイトにはつなげない（{ cf: true }）。分からなければ null */
+/**
+ * TLS 1.0/1.1 だけを名乗って1回つなぐ。相手の応答（ServerHello か警告）を読めたらそれで決める。
+ * Cloudflare を通るサイトにはつなげないので、応答を読めず、応答の見出しが Cloudflare なら { cf: true }。分からなければ null。
+ * 応答の見出しだけで先に Cloudflare と決めると、本番では取得の応答に Cloudflare の印が付き、GitHub まで Cloudflare と出た（2026-12-07）
+ */
 async function tlsProbe(host, headers) {
-  if (/cloudflare/i.test(headers.server || "") || headers["cf-ray"]) return { cf: true };
+  const cfLike = /cloudflare/i.test(headers.server || "") || Boolean(headers["cf-ray"]);
+  const unread = cfLike ? { cf: true } : null;
   let sock;
   const wait = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error("timeout")), ms))]);
   try {
@@ -104,16 +109,18 @@ async function tlsProbe(host, headers) {
     sock = connect({ hostname: host, port: 443 });
     await wait(sock.opened, 5000);
   } catch (_) {
-    return null;
+    return unread;
   }
   try {
     const w = sock.writable.getWriter();
     await w.write(tlsHello(host));
     const first = await wait(sock.readable.getReader().read(), 5000);
-    const v = tlsVerdict(first.done ? [] : first.value);
-    return v === null ? null : { old: v };
+    if (first.done || !first.value || !first.value.length) return cfLike ? unread : { old: "" };   // 何も返さず閉じた＝断った
+    const v = tlsVerdict(first.value);
+    return v === null ? unread : { old: v };
   } catch (e) {
-    return e && e.message === "timeout" ? null : { old: "" };   // つないだあとに切られた＝古い版を断った
+    if (cfLike || (e && e.message === "timeout")) return unread;
+    return { old: "" };   // つないだあとに切られた＝古い版を断った
   } finally {
     try { sock.close(); } catch (_) {}
   }
