@@ -170,6 +170,12 @@ ORG_NUMBER = "3120001227825"
 ORG_ADDRESS = {"postal": "537-0003", "region": "大阪府", "city": "大阪市東成区",
                "street": "神路1丁目7-4 コンフォートビル901・902"}
 ORG_TEL = "06-4305-7547"
+# ヘッダーの上の細い帯（電話の行。A案 2026-12-07）。文言はフッターの電話の行と同じにする。
+# 生成ページ（記事・一覧）はここから、固定ページは sync_nav.py が同じ形を差し込む
+UTILITY_HTML = ('  <div class="utility">\n    <div class="utility-in">\n'
+                f'      <p class="utility-tel"><a href="tel:{ORG_TEL.replace("-", "")}" data-cta="tel_header">'
+                f'TEL {ORG_TEL}（9:00〜20:00 / 土日祝休）</a></p>\n'
+                '    </div>\n  </div>')
 ORG_SAME_AS = [
     "https://x.com/sevensensece",   # 会社のXアカウント
     f"https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo={ORG_NUMBER}",
@@ -1089,6 +1095,7 @@ def build_article(path: Path, template: str, related: str = "", unpublished_urls
         "{{OG_IMAGE}}": SITE_URL + meta.get("eyecatch", "/images/ogp-default.png"),
         "{{SITE_NAME}}": SITE_NAME,
         "{{NAV}}": _nav("nav", NAV_DEFAULT),
+        "{{UTILITY}}": UTILITY_HTML,
         "{{FOOTER_NAV}}": _nav("footer_nav", FOOTER_NAV_DEFAULT),
         "{{FOOTER_CREDIT}}": _footer_credit(),
         "{{CAT_NAME}}": cat_name,
@@ -1578,6 +1585,7 @@ window.addEventListener('load',function(){{if(navigator.webdriver)return;setTime
 <body>
 
 <header class="site-header">
+{utility}
   <div class="inner">
     <a class="brand" href="/">
       <img class="brand-logo" src="/images/company/logo.png" alt="SEVEN SENSES" width="371" height="147">
@@ -1688,7 +1696,7 @@ def page_shell(h1="記事一覧", desc="", more=(), kicker=None, cta=None, top="
         title += "｜記事と実例のまとめ"
     elif title.endswith("の記事"):
         title += "まとめ｜集客の手順と実例"
-    return dict(site=SITE_NAME, url=SITE_URL, nav=_nav("nav", NAV_DEFAULT),
+    return dict(site=SITE_NAME, url=SITE_URL, nav=_nav("nav", NAV_DEFAULT), utility=UTILITY_HTML,
                 footer_nav=_nav("footer_nav", FOOTER_NAV_DEFAULT),
                 footer_credit=_footer_credit(),
                 h1=_html_escape(h1), title=_html_escape(title), desc=_html_escape(desc),
