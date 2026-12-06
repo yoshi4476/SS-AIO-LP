@@ -1,0 +1,99 @@
+{
+ "v": 2,
+ "slug": "freee-keihi-seisan-yarikata",
+ "ok": true,
+ "date": "2026-12-06",
+ "questions": [
+  "freee 経費精算 やり方について教えてください",
+  "freee 経費精算 やり方について、「freeeの経費精算とは？できることの全体像」を教えてください",
+  "freee 経費精算 やり方について、「freeeで経費精算を始める前の初期設定3つ」を教えてください",
+  "freee 経費精算 やり方について、「経費精算を申請する基本4ステップ」を教えてください",
+  "freee 経費精算 やり方について、「交通費はICカード連携でどう楽になるか」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "freeeの経費精算とは？できることの全体像",
+   "words": [
+    "全体像"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "交通費はICカード連携でどう楽になるか",
+   "words": [
+    "ICカード連携",
+    "交通費"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "承認者側の処理の流れと申請経路の設定",
+   "words": [
+    "承認者側",
+    "申請経路",
+    "処理",
+    "設定"
+   ],
+   "hits": 9,
+   "of": 10
+  },
+  {
+   "topic": "freeeの経費精算でよくある失敗と対処法",
+   "words": [
+    "対処法"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "使い始める前に、社内のルールを決める",
+   "words": [
+    "ルール",
+    "社内"
+   ],
+   "hits": 4,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "arkthree.co.jp": "peer",
+  "aspicjapan.org": "public",
+  "aurant-technologies.com": "media",
+  "dobatax.com": "video",
+  "freee.co.jp": "peer",
+  "handbook.geolonia.com": "peer",
+  "it-trend.jp": "portal",
+  "itreview.jp": "portal",
+  "otsuka-shokai.co.jp": "peer",
+  "play.google.com": "peer",
+  "sc-keiri.co.jp": "peer",
+  "sirs.co.jp": "peer",
+  "support.freee.co.jp": "peer",
+  "tokyo-smile-seturitu.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "y-itax.com": "video",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 5,
+  "専門家への相談": 0
+ },
+ "chars": 12240,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『全体像』に触れたものは0件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え10件のうち、『ルール』に触れたものは4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは期間（◯か月・◯日など）は0件、専門家への相談は0件、注意点・失敗・リスクは1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは17件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが1件、ポータル・比較サイトが2件、動画・SNS・ブログが3件でした。"
+ ]
+}
