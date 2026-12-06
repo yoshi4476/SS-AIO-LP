@@ -31,6 +31,10 @@ out.ec = [q({ html: "<p>WooCommerce の使い方</p>" }).tokusho.j, q({ html: '<
   q({ html: '<button>カートに入れる</button><a href="/law/">特定商取引法に基づく表記</a>' }).tokusho.j];
 out.privacy = [q({ html: "" }).privacy.j, q({ privacy: { url: "https://zz.example/privacy/", html: "<p>2019年4月1日 制定</p>" } }).privacy.j,
   q({ privacy: { url: "https://zz.example/privacy/", html: "<p>2023年6月1日 改定。安全管理措置を講じます。</p>" } }).privacy.j];
+const deco = '<div class="strip" aria-hidden="true"><div><img src="a.webp" alt=""><img src="b.webp" alt=""></div></div>';
+const content = '<img src="c.webp" alt="写真"><img src="d.webp" alt="">';
+out.alt = [q({ html: deco + content }), q({ html: '<svg aria-hidden="true"/><div aria-hidden="true"></div>' + content }),
+  q({ html: '<img src="e.webp" role="presentation" alt=""><img src="f.webp" alt="写真">' })].map((r) => [r.alt.j, r.alt.d]);
 out.findLinkOther = H.findLink('<a href="https://evil.example/privacy">プライバシー</a>', "https://zz.example/", /プライバシー/);
 out.cert = [q({ cert: { issuer: "Let's Encrypt", notBefore: "2026-11-01T00:00:00Z", notAfter: "2027-01-30T00:00:00Z" } }).sslrenew.j,
   q({ cert: { issuer: "Sectigo", notBefore: "2026-01-01T00:00:00Z", notAfter: "2027-01-01T00:00:00Z" } }).sslrenew.j,

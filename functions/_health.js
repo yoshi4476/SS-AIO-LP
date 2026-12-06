@@ -44,6 +44,32 @@ export function findLink(html, base, re) {
   return "";
 }
 
+// ページの画像と、読み上げから外した飾り（aria-hidden="true" の中・role="presentation"）かどうか。
+// 飾りは説明を空にするのが正しい書き方で、数えると「説明が無い」と誤って出た（流れる写真の帯・最初の演出のロゴ。2026-12-07）
+const VOID = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"]);
+export function imgTags(html) {
+  const s = String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/gi, " ");
+  const out = [];
+  let hidden = "";
+  let depth = 0;
+  for (const m of s.matchAll(/<(\/?)([a-z][a-z0-9-]*)\b([^>]*)>/gi)) {
+    const [tag, close, raw, attrs] = m;
+    const name = raw.toLowerCase();
+    if (name === "img") {
+      out.push({ tag, deco: Boolean(hidden) || /\baria-hidden=["']true["']|\brole=["'](presentation|none)["']/i.test(attrs) });
+      continue;
+    }
+    if (hidden) {
+      if (name === hidden && !VOID.has(name) && !/\/\s*$/.test(attrs)) depth += close ? -1 : 1;
+      if (depth === 0) hidden = "";
+    } else if (!close && !VOID.has(name) && !/\/\s*$/.test(attrs) && /\baria-hidden=["']true["']/i.test(attrs)) {
+      hidden = name;
+      depth = 1;
+    }
+  }
+  return out;
+}
+
 export const isWordPress = (html) => /\/wp-content\/|\/wp-includes\/|name=["']generator["'][^>]+content=["']WordPress/i.test(String(html));
 
 export function wpVersion(html) {
@@ -241,11 +267,14 @@ export function analyzeQuick(c) {
   else out.tokusho = tok ? R("good", "記載あり", "表記のページがあります") : R("danger", "見つかりません", "通信販売では表記が必要です");
 
   // --- アクセシビリティ
-  const imgs = html.match(/<img\b[^>]*>/gi) || [];
+  const all = imgTags(html);
+  const imgs = all.filter((i) => !i.deco).map((i) => i.tag);
+  const deco = all.length - imgs.length;
   const withAlt = imgs.filter((t) => /\balt=["'][^"']+["']/i.test(t)).length;
   const rate = imgs.length ? withAlt / imgs.length : 1;
+  const decoNote = deco ? `（読み上げから外した飾りの${deco}枚は数えていません）` : "";
   out.alt = R(rate >= 0.8 ? "good" : "warn", imgs.length ? `${Math.round((1 - rate) * 100)}%が未設定` : "画像なし",
-    imgs.length ? `${imgs.length}枚中${imgs.length - withAlt}枚に説明がありません` : "");
+    imgs.length ? `${imgs.length}枚中${imgs.length - withAlt}枚に説明がありません${decoNote}` : decoNote);
   const noZoom = vp && (/user-scalable\s*=\s*(no|0)/i.test(vp) || /maximum-scale\s*=\s*1(\.0)?\b/i.test(vp));
   out.zoom = R(noZoom ? "warn" : "good", noZoom ? "拡大を禁止" : "拡大できます", noZoom ? "スマホで指で広げて拡大できません" : "");
 
