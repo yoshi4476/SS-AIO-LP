@@ -268,6 +268,17 @@ def main():
                 raise SystemExit(
                     "BLOCKED(同じ検索): 同じサイトの公開済みの記事が同じ検索を狙っているため配信しません"
                     "（既存の記事を書き足す）。\n  この後の kw_gate --after が articles/_conflicted/ へ隔離します")
+            # 新しい記事の分野を決めている社（コーポレートは 2026-12-07 から「新しい記事はシステム開発だけ」）。
+            # category は書く AI が選ぶので、ずれたらここでそろえる（後の cta_fill がその分野の相談へ送る）
+            nc = cfg.get("new_article_category")
+            if nc in (cfg.get("categories") or {}) and str(meta.get("category") or "") != nc:
+                src = ROOT / "articles" / f"{slug}.md"
+                raw = src.read_text(encoding="utf-8")
+                fixed = re.sub(r"^category:.*$", f"category: {nc}", raw, count=1, flags=re.M)
+                if fixed != raw:
+                    src.write_text(fixed, encoding="utf-8")
+                    print(f"新しい記事の分野を {nc} にそろえました（{meta.get('category') or '未記載'} → {nc}）")
+                    meta["category"] = nc
 
     import editorial_review
 

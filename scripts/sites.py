@@ -237,6 +237,15 @@ def category_name(cfg, slug):
     return cfg.get("categories", {}).get(slug, slug)
 
 
+def cta_for(cfg, category=""):
+    """その記事のカテゴリの相談の入口 {label, note, url}。設定の cta_by_category に無ければ社の cta。
+    コーポレートは 2026-12-07 にシステム開発の記事を始め、社の cta（経理BPOの相談）のままだとシステム開発の記事の
+    相談ボタンが相談フォームで経理BPOを選んで開いた"""
+    base = dict(cfg.get("cta") or {})
+    own = (cfg.get("cta_by_category") or {}).get(category) if category and not str(category).startswith("_") else None
+    return dict(base, **own) if isinstance(own, dict) else base
+
+
 def valid_categories(cfg):
     return list(cfg.get("categories", {}).keys())
 
