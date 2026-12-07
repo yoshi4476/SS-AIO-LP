@@ -160,7 +160,7 @@ def hero(key, c):
                  f'<small>{_e(label)}・{hl["questions"]}問×4つのAI</small></div>'
                  f'<div class="lx-stat"><b>{_e(first[0])}</b><span>{_e(first[1])}</span></div>'
                  f'<div class="lx-stat"><b>{hl["oa"]}%</b><span>{_e(T["other_short"])}を調べる質問で、回答が{_e(T["owner_site"])}を1つ以上出典にしていた割合</span></div>'
-                 f'<p class="lx-console-foot"><a href="/research/{r}-ai-sources/" style="color:#8fb7ff" data-cta="lp_{key}_hero_research">調査の詳細を見る（{hl["date"]}）</a></p></div>')
+                 f'<p class="lx-console-foot"><a href="/research/{r}-ai-sources/" data-cta="lp_{key}_hero_research">調査の詳細を見る（{hl["date"]}）</a></p></div>')
         break
     if not stats:
         items = "".join(f'<li class="lx-item"><span class="mk" aria-hidden="true"></span><span>{_e(t)}</span></li>' for t, _ in c["fixes"])
