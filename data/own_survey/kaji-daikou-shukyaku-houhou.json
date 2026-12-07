@@ -1,0 +1,114 @@
+{
+ "v": 2,
+ "slug": "kaji-daikou-shukyaku-houhou",
+ "ok": true,
+ "date": "2026-12-08",
+ "questions": [
+  "家事代行 集客方法について教えてください",
+  "家事代行 集客方法について、「家事代行の集客方法とは？依頼者は「地域」と「料金・範囲」で探す」を教えてください",
+  "家事代行 集客方法について、「家事代行の集客で使う4つの経路と向き不向き」を教えてください",
+  "家事代行 集客方法について、「ポータル任せの家事代行が集客で失敗する3つの理由」を教えてください",
+  "家事代行 集客方法について、「AIの答えに家事代行の公式サイトが選ばれる5つの書き方」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "家事代行の集客方法とは？依頼者は「地域」と「料金・範囲」で探す",
+   "words": [
+    "依頼者",
+    "地域"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "家事代行の集客で使う4つの経路と向き不向き",
+   "words": [
+    "集客",
+    "経路"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "ポータル任せの家事代行が集客で失敗する3つの理由",
+   "words": [
+    "集客"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "AIの答えに家事代行の公式サイトが選ばれる5つの書き方",
+   "words": [
+    "公式サイト",
+    "AI"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "家事代行の定期契約はどう増やすか？問い合わせからの絞り込みを数える",
+   "words": [
+    "定期契約"
+   ],
+   "hits": 4,
+   "of": 10
+  },
+  {
+   "topic": "自社で進める・任せる・まだ始めない家事代行会社の条件",
+   "words": [
+    "条件"
+   ],
+   "hits": 5,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "advance1997.co.jp": "peer",
+  "c-b-un.com": "peer",
+  "call.omnidatabank.jp": "peer",
+  "culty-japan.com": "peer",
+  "curama.jp": "portal",
+  "developers.google.com": "peer",
+  "developers.openai.com": "peer",
+  "doc-lead.jp": "peer",
+  "freelance-kou.com": "peer",
+  "housecleaning.pc-k.co.jp": "peer",
+  "iegoto.pasona-lc.co.jp": "peer",
+  "kaji-japan.com": "peer",
+  "leadplus.co.jp": "media",
+  "lifestage-service.go.jp": "public",
+  "local-mp.co.jp": "peer",
+  "meti.go.jp": "public",
+  "mhlw.go.jp": "public",
+  "minimaid.co.jp": "peer",
+  "my-best.com": "portal",
+  "shop.curama.jp": "portal",
+  "shopowner-support.net": "media",
+  "shouhiseikatu.metro.tokyo.lg.jp": "public",
+  "sungrove.co.jp": "peer",
+  "support.google.com": "peer",
+  "taskaji.jp": "peer",
+  "tonari-sitter.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 5,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 6,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 19672,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『公式サイト』に触れたものは1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは専門家への相談は0件、期間（◯か月・◯日など）は2件、進め方の手順は2件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは27件で、公的機関・学会・業界団体が4件、ニュース・メディア・まとめが2件、ポータル・比較サイトが3件でした。"
+ ]
+}

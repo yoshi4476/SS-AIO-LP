@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-07T00:00:00+09:00</updated>
+  <updated>2026-12-08T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>家事代行の集客方法は？ポータル任せで失敗する3つの理由</title>
+    <link href="https://ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/"/>
+    <id>https://ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/</id>
+    <updated>2026-12-08T00:00:00+09:00</updated>
+    <summary>家事代行の集客方法は、ポータル・自社サイト・地図・紹介の4つの経路を役割で分けることです。当社が3つのAIへ50問を聞いた調査では、業者を探す質問の回答の93.3%が事業者の公式サイトを出典にしていました。ポータル任せの失敗と自社サイトの書き方を解説します。</summary>
+  </entry>
   <entry>
     <title>SEO記事の作成代行は納品で終わると伸びない？見積もりで見る4項目</title>
     <link href="https://ai.7senses.co.jp/seo/seo-kiji-sakusei-daikou/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-mojisuu/</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>AIOの文字数は、当社が全記事に一律の下限を課した結果、同じ長さの記事が並び、前置きの水増しも起きました。Googleは優先する文字数は無いと説明しています。検索意図別の長さの目安と、冒頭・1文結論の整え方、既存記事の見直し手順を解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIO無料相談で聞く5つのこと｜診断の中身と断る判断基準</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-muryou-soudan/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-muryou-soudan/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO無料診断は、設定の有無など機械で数えられる基本の状態を確かめるもので、AIO無料相談は自社の数字を見て打つ手を決める場です。両者の違い、相談前の準備、当日聞く5つの質問、売り込みの見抜き方を解説します。</summary>
   </entry>
 </feed>
