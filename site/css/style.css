@@ -494,6 +494,14 @@ tbody th { background: var(--paper-2); font-weight: 700; white-space: nowrap; }
 tbody tr:nth-child(even) td { background: #fff; }
 .th-hl { background: var(--paper-2) !important; color: var(--ink) !important; }
 td.td-hl { background: var(--paper-2) !important; font-weight: 700; }
+/* 運営者情報の会社の表。見出しの「コーポレートサイト」が折れずに列が広がり、スマホで表が横に 41px はみ出して
+   右の列が切れていた。スマホでは見出しの上・中身の下に縦に積む */
+@media (max-width: 600px) {
+  .tbl-company, .tbl-company tbody, .tbl-company tr, .tbl-company th, .tbl-company td { display: block; width: auto; }
+  .tbl-company tr { border-bottom: 1px solid var(--rule); }
+  .tbl-company th { white-space: normal; border-bottom: 0; padding: 10px 14px 6px; }
+  .tbl-company td { border-bottom: 0; padding: 8px 14px 14px; overflow-wrap: anywhere; }
+}
 
 figure { margin: 1.8em 0; text-align: center; }
 figcaption { font-size: .78rem; color: var(--muted); margin-top: .6em; }
