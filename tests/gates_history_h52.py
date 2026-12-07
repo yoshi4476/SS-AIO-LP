@@ -150,7 +150,8 @@ def test_corporate_entry_links_open_a_named_choice_without_redirect():
     import tool_links as TL
     choices = _corp_choices()
     corp = {k: v[0] for k, v in TL.OFFER.items() if "corp.7senses.co.jp" in v[0]}
-    check("コーポレートの入口がある", sorted(corp), ["backoffice", "keiri-bpo", "keiri-jitsumu"])
+    # system-dev は 2026-12-07 から（運用者「新しい記事はシステム開発だけ」。相談フォームでシステム開発を選んで開く）
+    check("コーポレートの入口がある", sorted(corp), ["backoffice", "keiri-bpo", "keiri-jitsumu", "system-dev"])
     bad = {}
     for k, url in corp.items():
         u = urlparse(url)
