@@ -282,7 +282,8 @@ def range_svg(ds):
     """95%の範囲を横線で見せる。表の数字だけでは「幅が広い＝まだ当てにできない」が伝わらない"""
     rows = ds["rows"]
     h = 44 * len(rows) + 40
-    x0, w = 150, 420
+    # 項目名は14字×12px＝168px。150 から図を始めると「士業（税理士・社労士ほか）」の閉じ括弧が点に隠れた
+    x0, w = 180, 420
     p = [f'<svg viewBox="0 0 640 {h}" width="100%" role="img" '
          f'aria-label="項目ごとの95%の範囲" style="max-width:640px;font-family:inherit">']
     for g in range(0, 101, 25):                       # 目盛り
@@ -311,18 +312,21 @@ def timeline_svg(ds):
     obs = [(r, span_months(r["row_start"], r["row_end"])) for r in rows]
     mx = max(max(m for _, m in obs), max((r.get("months") or 0) for r in rows)) or 1
     h = 52 * len(rows) + 34
-    x0, w = 150, 400
+    x0, w = 180, 380
+    # 本文が「青が観測できている期間」と色で説明している。墨にすると文と図が合わない。
+    # 押してほしいボタンの青（#2563eb）とは分け、落ち着いた青にする
+    obs_c = "#3e6db5"
     p = [f'<svg viewBox="0 0 640 {h}" width="100%" role="img" '
          f'aria-label="観測できている期間と判定期間" style="max-width:640px;font-family:inherit">',
-         '<rect x="150" y="4" width="12" height="10" fill="#0d1b33"></rect>'
-         '<text x="168" y="13" font-size="11" fill="#243">観測できている期間</text>'
-         '<rect x="290" y="4" width="12" height="10" rx="2" fill="#f3b23f"></rect>'
-         '<text x="308" y="13" font-size="11" fill="#243">判定期間</text>']
+         f'<rect x="{x0}" y="4" width="12" height="10" fill="{obs_c}"></rect>'
+         f'<text x="{x0 + 18}" y="13" font-size="11" fill="#243">観測できている期間</text>'
+         f'<rect x="{x0 + 140}" y="4" width="12" height="10" rx="2" fill="#f3b23f"></rect>'
+         f'<text x="{x0 + 158}" y="13" font-size="11" fill="#243">判定期間</text>']
     for i, (r, m) in enumerate(obs):
         y = 28 + i * 52
         wo = max(3, w * m / mx)
         p.append(f'<text x="0" y="{y + 12}" font-size="12" fill="#243">{html.escape(r["label"][:14])}</text>'
-                 f'<rect x="{x0}" y="{y}" width="{wo:.0f}" height="16" fill="#0d1b33"></rect>'
+                 f'<rect x="{x0}" y="{y}" width="{wo:.0f}" height="16" fill="{obs_c}"></rect>'
                  f'<text x="{x0 + wo + 8:.0f}" y="{y + 13}" font-size="11" fill="#123">{m}か月</text>')
         wm = r.get("months")
         if wm:
