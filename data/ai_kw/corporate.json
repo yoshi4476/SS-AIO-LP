@@ -1,41 +1,85 @@
 {
-  "date": "2026-11-30",
-  "asked": 0,
+  "date": "2026-12-07",
+  "asked": 8,
   "items": [
     {
       "kw": "バックオフィス 事務 違い",
-      "imp": 170,
-      "pos": 28.2,
+      "imp": 227,
+      "pos": 25.2,
       "src": "gsc",
       "written": false,
-      "ai": null,
-      "score": 8.2
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
+      "score": 8.4
     },
     {
       "kw": "財務と経理の違い",
-      "imp": 6,
-      "pos": 13.8,
+      "imp": 8,
+      "pos": 13.1,
       "src": "gsc",
       "written": false,
-      "ai": null,
-      "score": 6.8
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
+      "score": 7.0
     },
     {
       "kw": "バックオフィス コーポレート 違い",
-      "imp": 37,
+      "imp": 39,
       "pos": 1.8,
       "src": "gsc",
       "written": true,
-      "ai": null,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
       "score": 6.6
     },
     {
       "kw": "コーポレート バックオフィス 違い",
-      "imp": 29,
-      "pos": 3.4,
+      "imp": 31,
+      "pos": 3.3,
       "src": "gsc",
       "written": true,
-      "ai": null,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
       "score": 6.5
     },
     {
@@ -44,26 +88,88 @@
       "pos": 1.4,
       "src": "gsc",
       "written": true,
-      "ai": null,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
       "score": 6.1
     },
     {
+      "kw": "bpo 比較",
+      "imp": 7,
+      "pos": 26.9,
+      "src": "gsc",
+      "written": true,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
+      "score": 5.9
+    },
+    {
       "kw": "請求書 銀行振込 やり方",
-      "imp": 28,
+      "imp": 38,
+      "pos": 6.3,
+      "src": "gsc",
+      "written": true,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
+      "score": 5.6
+    },
+    {
+      "kw": "bpo業界とは",
+      "imp": 19,
+      "pos": 11,
+      "src": "gsc",
+      "written": true,
+      "ai": {
+        "answered": false,
+        "ours": false,
+        "sources": [],
+        "engines": {
+          "Gemini": {
+            "answered": false,
+            "ours": false,
+            "sources": []
+          }
+        }
+      },
+      "score": 3.3
+    },
+    {
+      "kw": "経理補助とは",
+      "imp": 161,
       "pos": 6.2,
       "src": "gsc",
       "written": true,
       "ai": null,
-      "score": 5.5
-    },
-    {
-      "kw": "経理補助とは",
-      "imp": 138,
-      "pos": 6.4,
-      "src": "gsc",
-      "written": false,
-      "ai": null,
-      "score": 3.1
+      "score": 3.2
     }
   ]
 }

@@ -1,33 +1,119 @@
 {
-  "date": "2026-11-30",
-  "asked": 0,
+  "date": "2026-12-07",
+  "asked": 3,
   "items": [
     {
       "kw": "aio 導入 メリット 費用",
-      "imp": 33,
-      "pos": 14.9,
+      "imp": 27,
+      "pos": 12,
       "src": "gsc",
       "written": false,
-      "ai": null,
-      "score": 8.5
+      "ai": {
+        "answered": true,
+        "ours": false,
+        "sources": [
+          "conmark.jp",
+          "geo-code.co.jp",
+          "malna.co.jp",
+          "media-growth.co.jp",
+          "seo-best.jp",
+          "vertexaisearch.cloud.google.com",
+          "wreath-ent.co.jp"
+        ],
+        "engines": {
+          "Gemini": {
+            "answered": true,
+            "ours": false,
+            "sources": [
+              "conmark.jp",
+              "geo-code.co.jp",
+              "malna.co.jp",
+              "media-growth.co.jp",
+              "seo-best.jp",
+              "vertexaisearch.cloud.google.com",
+              "wreath-ent.co.jp"
+            ]
+          }
+        }
+      },
+      "score": 11.4
     },
     {
       "kw": "aio 外注 依頼 注意点",
-      "imp": 50,
-      "pos": 21.6,
+      "imp": 52,
+      "pos": 21.7,
       "src": "gsc",
       "written": true,
-      "ai": null,
-      "score": 7.7
+      "ai": {
+        "answered": true,
+        "ours": false,
+        "sources": [
+          "awoo.ai",
+          "crosswish.com",
+          "curumi.co.jp",
+          "ecmarketing.co.jp",
+          "hakuhodody-one.co.jp",
+          "magalglobal.com",
+          "malinovsky.io",
+          "note.com",
+          "piftee.co.jp",
+          "seedinc.jp",
+          "vertexaisearch.cloud.google.com"
+        ],
+        "engines": {
+          "Gemini": {
+            "answered": true,
+            "ours": false,
+            "sources": [
+              "awoo.ai",
+              "crosswish.com",
+              "curumi.co.jp",
+              "ecmarketing.co.jp",
+              "hakuhodody-one.co.jp",
+              "magalglobal.com",
+              "malinovsky.io",
+              "note.com"
+            ]
+          }
+        }
+      },
+      "score": 10.7
     },
     {
       "kw": "aio 対策 費用",
-      "imp": 12,
-      "pos": 5.8,
+      "imp": 10,
+      "pos": 5.9,
       "src": "gsc",
       "written": true,
-      "ai": null,
-      "score": 7.1
+      "ai": {
+        "answered": true,
+        "ours": false,
+        "sources": [
+          "allview.jp",
+          "atoz-design.jp",
+          "branding-works.jp",
+          "conmark.jp",
+          "seedinc.jp",
+          "sienca.jp",
+          "sunsee.jp"
+        ],
+        "engines": {
+          "Gemini": {
+            "answered": true,
+            "ours": false,
+            "sources": [
+              "allview.jp",
+              "atoz-design.jp",
+              "branding-works.jp",
+              "conmark.jp",
+              "seedinc.jp",
+              "sienca.jp",
+              "sunsee.jp"
+            ]
+          }
+        }
+      },
+      "score": 10.0
     }
   ]
 }
