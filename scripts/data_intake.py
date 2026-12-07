@@ -296,7 +296,7 @@ def range_svg(ds):
         xv = x0 + w * r["value"] / 100
         p.append(f'<text x="0" y="{y + 4}" font-size="12" fill="#243">{html.escape(r["label"][:14])}</text>'
                  f'<line x1="{xl:.0f}" y1="{y}" x2="{xh:.0f}" y2="{y}" stroke="#9db8e8" stroke-width="8" stroke-linecap="round"></line>'
-                 f'<circle cx="{xv:.0f}" cy="{y}" r="6" fill="#1a73e8"></circle>'
+                 f'<circle cx="{xv:.0f}" cy="{y}" r="6" fill="#0d1b33"></circle>'
                  f'<text x="0" y="{y + 20}" font-size="10" fill="#667">{lo:.1f}〜{hi:.1f}%（{r["den"]}件）</text>')
     p.append(f'<text x="{x0}" y="{h - 4}" font-size="10" fill="#8a97a8">'
              f'● は集計値、横線は95%の範囲。母数が小さいほど横線が長くなります</text></svg>')
@@ -314,7 +314,7 @@ def timeline_svg(ds):
     x0, w = 150, 400
     p = [f'<svg viewBox="0 0 640 {h}" width="100%" role="img" '
          f'aria-label="観測できている期間と判定期間" style="max-width:640px;font-family:inherit">',
-         '<rect x="150" y="4" width="12" height="10" rx="2" fill="#1a73e8"></rect>'
+         '<rect x="150" y="4" width="12" height="10" fill="#0d1b33"></rect>'
          '<text x="168" y="13" font-size="11" fill="#243">観測できている期間</text>'
          '<rect x="290" y="4" width="12" height="10" rx="2" fill="#f3b23f"></rect>'
          '<text x="308" y="13" font-size="11" fill="#243">判定期間</text>']
@@ -322,7 +322,7 @@ def timeline_svg(ds):
         y = 28 + i * 52
         wo = max(3, w * m / mx)
         p.append(f'<text x="0" y="{y + 12}" font-size="12" fill="#243">{html.escape(r["label"][:14])}</text>'
-                 f'<rect x="{x0}" y="{y}" width="{wo:.0f}" height="16" rx="3" fill="#1a73e8"></rect>'
+                 f'<rect x="{x0}" y="{y}" width="{wo:.0f}" height="16" fill="#0d1b33"></rect>'
                  f'<text x="{x0 + wo + 8:.0f}" y="{y + 13}" font-size="11" fill="#123">{m}か月</text>')
         wm = r.get("months")
         if wm:
@@ -386,7 +386,7 @@ def stack_svg(ds):
     h = 46 * len(rows) + 34
     p = [f'<svg viewBox="0 0 640 {h}" width="100%" role="img" '
          f'aria-label="{html.escape(lab)}と{html.escape(neg)}の件数" style="max-width:640px;font-family:inherit">',
-         f'<rect x="170" y="4" width="12" height="12" rx="3" fill="#1a73e8"></rect>'
+         f'<rect x="170" y="4" width="12" height="12" fill="#0d1b33"></rect>'
          f'<text x="188" y="14" font-size="11" fill="#243">{html.escape(lab)}</text>'
          f'<rect x="240" y="4" width="12" height="12" rx="3" fill="#d0d7e4"></rect>'
          f'<text x="258" y="14" font-size="11" fill="#243">{html.escape(neg)}</text>']
@@ -397,7 +397,7 @@ def stack_svg(ds):
         p.append(f'<text x="0" y="{y + 14}" font-size="12" fill="#243">{html.escape(r["label"][:14])}</text>'
                  f'<text x="0" y="{y + 30}" font-size="10" fill="#667">{r["den"]}{html.escape(ds.get("n_unit", ""))}</text>'
                  f'<rect x="170" y="{y}" width="{w:.0f}" height="22" rx="4" fill="#d0d7e4"></rect>'
-                 f'<rect x="170" y="{y}" width="{wn:.0f}" height="22" rx="4" fill="#1a73e8"></rect>'
+                 f'<rect x="170" y="{y}" width="{wn:.0f}" height="22" fill="#0d1b33"></rect>'
                  f'<text x="{170 + w + 8:.0f}" y="{y + 16}" font-size="12" fill="#123">'
                  f'{r["num"]} / {r["den"]}（{r["value"]:g}%）</text>')
     p.append("</svg>")
@@ -425,7 +425,7 @@ def counts_table(ds):
                     f'<td style="text-align:right">{100 / r["den"]:.1f}pt</td></tr>')
     tn, td = totals(ds)
     lo, hi = wilson(tn, td)
-    body.append(f'<tr style="background:#f3f7ff;font-weight:700"><td>合計</td>'
+    body.append(f'<tr style="background:#f3f5f8;font-weight:700"><td>合計</td>'
                 f'<td style="text-align:right">{td}</td><td style="text-align:right">{tn}</td>'
                 f'<td style="text-align:right">{td - tn}</td>'
                 f'<td style="text-align:right">{tn / td * 100:.1f}%</td>'
@@ -486,7 +486,7 @@ def chart_svg(rows, unit):
         y = 10 + i * 30
         w = max(2, 380 * r["value"] / mx)
         parts.append(f'<text x="0" y="{y + 15}" font-size="12" fill="#243">{html.escape(r["label"][:16])}</text>'
-                     f'<rect x="150" y="{y}" width="{w:.0f}" height="20" rx="4" fill="#1a73e8"></rect>'
+                     f'<rect x="150" y="{y}" width="{w:.0f}" height="20" fill="#0d1b33"></rect>'
                      f'<text x="{150 + w + 6:.0f}" y="{y + 15}" font-size="12" fill="#123">{html.escape(_fmt(r["value"], unit))}</text>')
     parts.append("</svg>")
     return "".join(parts)
@@ -590,7 +590,7 @@ def page_html(ds):
 
 <section class="section">
 <h2>要点（引用用）</h2>
-<blockquote style="border-left:5px solid #1a73e8;padding:.8em 1.2em;background:#f3f7ff;border-radius:0 12px 12px 0;"><p style="margin:0;font-weight:700;">{e(ds["sentence"])}</p></blockquote>
+<blockquote style="border-left:2px solid #0d1b33;padding:.8em 1.2em;background:#f3f5f8;"><p style="margin:0;font-weight:700;">{e(ds["sentence"])}</p></blockquote>
 <p style="font-size:.9rem;color:#556;">引用される際は「出典: {ORG}「{e(ds["title"])}」（{url}）」と明記してください。このデータは <a href="{LICENSE_URL}" rel="license noopener" target="_blank">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a> で提供しています。出典を明記すれば、転載・加工・商用利用ができます。</p>
 </section>
 
