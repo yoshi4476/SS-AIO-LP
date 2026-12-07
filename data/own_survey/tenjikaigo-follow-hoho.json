@@ -1,0 +1,101 @@
+{
+ "v": 2,
+ "slug": "tenjikaigo-follow-hoho",
+ "ok": true,
+ "date": "2026-12-07",
+ "questions": [
+  "展示会後 フォローについて教えてください",
+  "展示会後 フォローについて、「展示会後フォローとは」を教えてください",
+  "展示会後 フォローについて、「なぜ今、展示会後フォローの精度を上げる必要があるのか」を教えてください",
+  "展示会後 フォローについて、「展示会後フォローがうまくいかない3つの原因」を教えてください",
+  "展示会後 フォローについて、「展示会後フォローで商談化率を上げる5つの施策」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "なぜ今、展示会後フォローの精度を上げる必要があるのか",
+   "words": [
+    "精度"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "展示会後フォローがうまくいかない3つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "展示会後フォローで商談化率を上げる5つの施策",
+   "words": [
+    "商談化率",
+    "施策"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "フォローのタイミングと商談化率の関係",
+   "words": [
+    "タイミング",
+    "商談化率",
+    "関係"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "生成AI時代の展示会後フォローで押さえるポイント",
+   "words": [
+    "生成AI時代"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "3peace-jpn.com": "peer",
+  "ad-lp.news.mynavi.jp": "media",
+  "blog.kairosmarketing.net": "peer",
+  "docodoco.jp": "peer",
+  "eventhub.jp": "peer",
+  "freshtown.co.jp": "peer",
+  "fukakachi.biz": "peer",
+  "guide.q-pass.jp": "peer",
+  "hdt.co.jp": "peer",
+  "kbinfo.co.jp": "peer",
+  "lp.leadpad.io": "peer",
+  "nagoya-nsc.co.jp": "peer",
+  "note.com": "video",
+  "persol-bd.co.jp": "peer",
+  "promote.list-finder.jp": "peer",
+  "sairu.co.jp": "peer",
+  "sakuraarukas.jp": "peer",
+  "t-mark.info": "peer",
+  "tenjikaicollege.com": "peer",
+  "tenjikaieigyo.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "wsf-is.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 5,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 3,
+  "専門家への相談": 0
+ },
+ "chars": 10335,
+ "claims": [
+  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『原因』に触れたものは0件でした。",
+  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『精度』に触れたものは1件でした。",
+  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、注意点・失敗・リスクは1件でした。",
+  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは22件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、動画・SNS・ブログが1件でした。"
+ ]
+}
