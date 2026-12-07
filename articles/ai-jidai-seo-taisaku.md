@@ -30,6 +30,8 @@ faq:
 
 AI時代のSEO対策とは、検索順位とAI引用の両方をゴールに置いた検索最適化です。
 
+関連する内容は[SEO記事の作成代行は納品で終わると伸びない？](/seo/seo-kiji-sakusei-daikou/)で整理しています。
+
 関連する内容は[コンテンツSEOの外注で薄い記事が届く原因は？](/seo/contents-seo-gaichuu/)で整理しています。
 
 <div class="definition-box"><span class="term">SEO（Search Engine Optimization）とは</span>、検索エンジンの検索結果で自社ページが上位に表示されるよう最適化することです。AI時代には、この上位表示が「AIの回答に引用されるための前提条件」という新しい役割も持ちます。</div>
