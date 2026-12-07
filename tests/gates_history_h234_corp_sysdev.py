@@ -150,7 +150,12 @@ def test_targets_are_writable_buyer_words():
     import kw_plan
     print("\n■ 狙う語（kw_seeds.targets）はシステム開発の買い手の語で、ラッコを使わずに台帳へ足せる")
     t = _cfg()["kw_seeds"]["targets"]
-    check("30語以上", len(t) >= 30, True)
+    # 2026-12-07 運用者の決定: ラッコの検索数が空だった10語を外した（31語→21語）。外した語を戻さない
+    check("20語以上", len(t) >= 20, True)
+    empty = {"システム開発 外注 流れ", "システム開発 外注 メリット デメリット", "システム開発 ベンダー 比較", "在庫管理システム 開発会社",
+             "販売管理システム 開発費用", "社内システム 開発 費用", "社内システム 開発会社", "起業 アプリ開発 外注",
+             "システム改修 見積 妥当性", "システム改修 依頼書"}
+    check("検索数が空と分かった語を狙う語に戻さない", sorted(empty & set(t)), [])
     check("全部が新しく書ける語", [k for k in t if kw_fit.judge_new(k, "corporate")[0]], [])
     check("全部が買い手の語", [k for k in t if not kw_intent.is_buyer(k)], [])
     toks = lambda k: set(k.lower().split())
