@@ -57,14 +57,16 @@
   .home .lx-hero .wrap { max-width: 1520px; padding: 0 var(--hpad); }
   .home .hero-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(40px, 4.5vw, 96px); }
   .home .lx-hero .lx-h1 { font-size: max(var(--fs-h1), min(4.5rem, 3.75vw)); }
-  .home .hero-figure { min-height: clamp(520px, 34vw, 640px); }
+  .home .hero-figure { min-height: clamp(540px, 34vw, 656px); }
 }
-/* 1600px 以上は説明文（40字で折れる）が列の幅を使い切るので、写真を半分まで広げて文字と写真の間を空けすぎない */
-@media (min-width: 1600px) { .home .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(56px, 4vw, 80px); } }
+/* 動画をもう一段大きく（運用者の指示 2026-12-07）。1200px 以上は半分、1600px 以上は写真の側を広く。
+   文字の列は説明（40字で折れる）と入力欄（620px）が収まる幅を残す。1920×1080 で実績の数字まで最初の画面に入る高さ */
+@media (min-width: 1200px) { .home .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 4vw, 72px); } }
+@media (min-width: 1600px) { .home .hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
 
-/* マーカー: 最初の画面で一番伝えたい2か所（見出しの「選ばれる会社」と説明の太字）だけに引く。
-   引く所を増やすと目立たなくなるので、ほかの節の太字（薄い --mark）は変えない。墨の文字との対比は 13:1 以上 */
-.home .lx-hero { --hl: #fde68a; }
+/* マーカー（--hl）: 最初の画面の2か所（見出しの「選ばれる会社」と説明の太字）と、節の要点の文・監修者の実績にだけ引く。
+   引く所を増やすと目立たなくなるので、ほかの太字（薄い --mark）は変えない。動きは最初の画面だけ */
+.home .section-head .sub strong, .home .person-body p strong { background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 94%, transparent 94%); }
 .home .lx-hero .lx-h1 em, .home .lx-hero .lx-lead strong {
   background-image: linear-gradient(var(--hl), var(--hl)); background-repeat: no-repeat;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;

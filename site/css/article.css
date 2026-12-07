@@ -56,7 +56,8 @@ main.article h4 { font-family: var(--sans); font-weight: 700; font-size: 1.0625r
 main.article h4::before { content: none; }
 /* H2 の直下の1文結論は、太字（strong）の帯で示す（見本のとおり。段落を大きく・紺にはしない） */
 main.article .article-body h2 + p { font-size: inherit; font-weight: 400; color: var(--ink); }
-main.article .article-body h2 + p strong { background: linear-gradient(transparent 70%, var(--mark) 70%); }
+/* 1文結論は記事の要点なので黄色のマーカー（運用者の指示 2026-12-07）。ほかの太字は薄い帯のまま（全部に引くと効かない） */
+main.article .article-body h2 + p strong { background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 94%, transparent 94%); }
 main.article .article-body ul, main.article .article-body ol { padding-left: 1.4em; margin: 0 0 1.4em; }
 main.article .article-body li { margin: 0 0 .4em; }
 main.article em { color: var(--ink); border-bottom-color: var(--ink-2); }

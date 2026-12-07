@@ -316,7 +316,7 @@ body:not(.home) .lx-kicker li:not(:last-child) { margin-right: 14px; padding-rig
 body:not(.home) .lx-h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 1.1rem + 2.6vw, 3.25rem); line-height: 1.38; letter-spacing: .02em; color: var(--ink); margin: 0 0 var(--s3); }
 body:not(.home) .lx-h1 em { font-style: normal; color: var(--ink); }
 body:not(.home) .lx-lead { color: var(--ink-2); font-size: var(--fs-body); line-height: 1.85; max-width: 38em; margin: 0 0 var(--s3); }
-body:not(.home) .lx-lead strong { color: var(--ink); background: linear-gradient(transparent 70%, var(--mark) 70%); }
+body:not(.home) .lx-lead strong { color: var(--ink); background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 94%, transparent 94%); }
 body:not(.home) .lx-alt, body:not(.home) .lx-ind { color: var(--ink-2); font-size: .9375rem; }
 body:not(.home) .lx-hero .lx-alt a, body:not(.home) .lx-hero .lx-ind a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 body:not(.home) .lx-ind { gap: 0 .9em; }
