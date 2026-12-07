@@ -49,6 +49,36 @@
 .home .lx-proof .l { margin-top: 10px; font-size: .9375rem; font-weight: 700; line-height: 1.6; color: var(--ink); }
 .home .lx-proof .s { margin-top: 4px; font-size: var(--fs-note); line-height: 1.6; color: var(--mute); }
 
+/* 最初の画面を広く（運用者の指示 2026-12-07「もっとワイドに・フル画面で釣り合いを」）。
+   本文の幅 1240px のままだと、1920px の画面でヘッダー（1520px・左右 --hpad）より内側に縮み、左右が空いて見えた。
+   ヘッダーと同じ端にそろえ、写真の列を広げ、広い画面では見出しも一段大きくする。読み込むものは増やさない（CSS だけ） */
+@media (min-width: 961px) {
+  .home .lx-hero { padding: clamp(48px, 3.6vw, 72px) 0 var(--s5); }
+  .home .lx-hero .wrap { max-width: 1520px; padding: 0 var(--hpad); }
+  .home .hero-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(40px, 4.5vw, 96px); }
+  .home .lx-hero .lx-h1 { font-size: max(var(--fs-h1), min(4.5rem, 3.75vw)); }
+  .home .hero-figure { min-height: clamp(520px, 34vw, 640px); }
+}
+/* 1600px 以上は説明文（40字で折れる）が列の幅を使い切るので、写真を半分まで広げて文字と写真の間を空けすぎない */
+@media (min-width: 1600px) { .home .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(56px, 4vw, 80px); } }
+
+/* マーカー: 最初の画面で一番伝えたい2か所（見出しの「選ばれる会社」と説明の太字）だけに引く。
+   引く所を増やすと目立たなくなるので、ほかの節の太字（薄い --mark）は変えない。墨の文字との対比は 13:1 以上 */
+.home .lx-hero { --hl: #fde68a; }
+.home .lx-hero .lx-h1 em, .home .lx-hero .lx-lead strong {
+  background-image: linear-gradient(var(--hl), var(--hl)); background-repeat: no-repeat;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.home .lx-hero .lx-h1 em { background-size: 100% .3em; background-position: 0 88%; padding: 0 .04em; }
+.home .lx-hero .lx-lead strong { background-size: 100% .5em; background-position: 0 92%; }
+/* 引く動き: 読み込みの後に左から1回だけ（背景の大きさだけを動かすので、配置は動かず CLS も出ない） */
+@media (prefers-reduced-motion: no-preference) {
+  .home .lx-hero .lx-h1 em { animation: hl-draw-h1 .7s .35s cubic-bezier(.2, .7, .2, 1) both; }
+  .home .lx-hero .lx-lead strong { animation: hl-draw-lead .8s .7s cubic-bezier(.2, .7, .2, 1) both; }
+}
+@keyframes hl-draw-h1 { from { background-size: 0 .3em; } }
+@keyframes hl-draw-lead { from { background-size: 0 .5em; } }
+
 /* ---------- 章と節: 左の欄に節の名、右に見出しと説明（雑誌の欄外の見出し） ---------- */
 .home .chapter { padding: var(--s8) 0 0; }
 .home main .section, .home .flat-sec > .section { max-width: calc(var(--wrap) + var(--gutter) * 2); margin: 0 auto; padding: var(--s7) var(--gutter) 0; }
