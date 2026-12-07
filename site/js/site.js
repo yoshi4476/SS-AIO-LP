@@ -910,3 +910,12 @@ document.querySelectorAll(".slide-viewer").forEach(function (v) {
     document.querySelectorAll("form[data-ts]").forEach(function (f) { if (f._ts != null) renew(f); });
   });
 })();
+
+/* 横に流れる表（.table-wrap・調査ページの .rs-tbl）: 指でもキーボードでも横に動かせるよう、はみ出しているときだけ tabindex と名前を付ける
+ * （影で「続きがある」と見せるのは style.css の「仕上げ」） */
+document.querySelectorAll(".table-wrap, .rs-tbl").forEach(function (w) {
+  if (w.scrollWidth <= w.clientWidth + 1 || w.hasAttribute("tabindex")) return;
+  w.setAttribute("tabindex", "0");
+  w.setAttribute("role", "region");
+  w.setAttribute("aria-label", "表（横に動かせます）");
+});

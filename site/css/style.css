@@ -2400,3 +2400,102 @@ body:not(.home) .enrich-who li, body:not(.home) .lab-callout { border-left: 2px 
 body:not(.home) .voice { border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; }
 body:not(.home) .voice-metric .m-arw, body:not(.home) .voice-metric .m-to { color: var(--ink); }
 body:not(.home) .voice .voice-term { border-radius: 0; background: var(--paper-2); color: var(--ink-2); }
+
+/* ============================================================
+   仕上げ: 余白の段・要点のマーカー・スマホ（運用者の指示 2026-12-07「サービスページから全ての余白のバランスとマーカーを、スマホで見たときの最適化も」）
+   直す前に 28 種類のページを 1440px・390px・360px で測った（節の間・見出しの下・押す所の高さ・字の大きさ）。値は --s1〜--s8 の段だけを使う
+   ============================================================ */
+
+/* ---- 節の間: スマホ 64px（--s6）〜広い画面 96px（--s7）。前はスマホで 56px（段の外） ---- */
+.section, .section-full { padding-top: clamp(var(--s6), 7vw, var(--s7)); padding-bottom: clamp(var(--s6), 7vw, var(--s7)); }
+/* 白い節が続くと上下の余白が足され、間が 192px（スマホ 112px）空いていた（/lp/ の他社比較・データの各節・調査）。
+   後ろの節の上を 0 にして、間を1段にする。前の節の下を詰めている所（中に書いた padding-bottom・調査の上の帯）は除く */
+.section:not([style*="padding-bottom"]):not(.rsh-top):not(.rsx-sec) + .section { padding-top: 0; }
+/* 見出しと本文の間: スマホ 32px・広い画面 48px */
+.section-head { margin-bottom: clamp(var(--s4), 4vw, var(--s5)); }
+/* 節の最後の要素の下の余白（段落 1.4em・表 1.8em）が節の余白に足され、間が 118〜127px にばらついていた。節の端は節の余白だけにする */
+.section > :last-child, .section > :last-child > :last-child, .section > :last-child > :last-child > :last-child, .hero > :last-child { margin-bottom: 0; }
+/* 誘いの帯（.cta・墨の地）が節の頭・終わりにあると、帯の外の余白 3em が節の余白に足されて 147〜211px 空いていた */
+.section > .cta:first-child { margin-top: 0; }
+/* 下層の最初の見出し（.hero）と最初の節の間: 48px＋96px＋段落の余白で 138〜169px あった。合わせてスマホ 64px・広い画面 96px に */
+.hero + .section:not([style*="padding-top"]) { padding-top: clamp(var(--s2), 7vw - var(--s5), var(--s5)); }
+/* フッターの上の余白 96px が、最後の節の余白 96px に足されて 192〜256px あった。最後が節なら節の余白だけにする */
+main:has(> .section:not([style*="padding-bottom"]):last-child) ~ .site-footer,
+main:has(> :is(.ilp-band, .enrich):last-child) ~ .site-footer,
+.section:not([style*="padding-bottom"]) + .site-footer { margin-top: 0; }
+/* 調査の一覧（.rsx-sec の下は 48px）の後ろの節 */
+.section.rsx-sec + .section { padding-top: var(--s5); }
+/* ページの中に書いた上の 1rem・2rem が、前の節の下の余白に足されていた（調査・ツールのページ） */
+:is(.section:not([style*="padding-bottom"]), .enrich) + .section[style*="padding-top:1rem"] { margin-top: -1rem; }
+/* 使い方・よくある質問の囲み（.enrich）: 節の後ろで 154〜167px 空き、見出しと中身は 6〜19px で付いていた。
+   囲みの中の区切りも節と同じ 64〜96px に。後ろの節の上の 2rem（ページの中に書いた値）は囲みの余白と重ねる */
+.section ~ .enrich { padding-top: 0; }
+.enrich-block { margin-bottom: clamp(var(--s6), 7vw, var(--s7)); }
+.enrich-block > :last-child { margin-bottom: 0; }
+.enrich + .section[style*="padding-top:2rem"] { margin-top: -2rem; }
+.enrich h2 { margin-bottom: var(--s3); }
+.enrich-steps, .enrich-learn, .enrich-who { margin-top: 0; }
+.tools-others { margin-top: 0; }
+/* データのページ（/data/）: 見出しのすぐ下に本文・図が 0〜4px で付いていた */
+main.lab .section > h2 { margin-bottom: var(--s2); }
+main.lab .section > h2 + :not(p) { margin-top: var(--s3); }
+
+/* ---- カードの内側: 19〜29px の半端な値を 24px（--s3）にそろえる ---- */
+.voice, .enrich-steps li, .media-card { padding: var(--s3); }
+.check-list li { padding: var(--s3) var(--s3) var(--s3) 3.5em; }
+.lead-band { padding: var(--s3) clamp(var(--s3), 2.5vw, var(--s4)); }
+.definition-box { padding: var(--s3); }
+
+/* ---- 要点のマーカー（--hl）: そのページで一番伝えたい1文にだけ引く。ほかの太字は薄い帯（--mark）のまま ---- */
+/* 無料ツール・各ツール・はじめての方へ: 最初の画面の説明の太字（LP と同じ考え）。
+   記事カテゴリの一覧: カテゴリの柱を言う1文。運営者情報の実績・監修者の紹介の1文（トップの監修者の実績と同じ） */
+.tools-head .lead strong, .hero .lead strong,
+.section > .section-head + div[style] > p:first-child > strong:first-child,
+main .tbl-company strong, main.article:has(.tbl-history) > header + p > strong:first-child {
+  background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 94%, transparent 94%);
+}
+
+/* ---- 開閉の質問（FAQ）: 押せる行が 29px しかなかった。余白を質問の行に移して 44px 以上に ---- */
+.enrich-faq details { padding: 0; }
+.enrich-faq summary { padding: var(--s2) 0; }
+.enrich-faq details p { margin: 0 0 var(--s2); }
+
+/* ---- 表: 横に流れる表の両端に影を出し、続きがあることを見せる（端まで動かすと影が消える）。
+   はみ出している表だけ（site.js が tabindex を付ける）。表の白い地が影を隠すので、その表だけ地を透かす ---- */
+:is(.table-wrap, .rs-tbl)[tabindex] > table { background: transparent; }
+:is(.table-wrap, .rs-tbl)[tabindex] {
+  background:
+    linear-gradient(to right, #fff 30%, rgba(255, 255, 255, 0)) left center / 32px 100% no-repeat local,
+    linear-gradient(to left, #fff 30%, rgba(255, 255, 255, 0)) right center / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(13, 27, 51, .2), transparent) left center / 12px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(13, 27, 51, .2), transparent) right center / 12px 100% no-repeat scroll;
+}
+:is(.table-wrap, .rs-tbl):focus-visible { outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 2px; }
+
+/* ---- スマホ（760px 以下） ---- */
+@media (max-width: 760px) {
+  /* 下に固定の帯（約 68px）の下に、移動の行き先・入力欄が潜らないように */
+  html { scroll-padding-bottom: 84px; }
+  /* 押す所を 44px 以上に（題字・メニュー・フッターの一覧・SNS・パンくず・絞り込み・目次の札） */
+  .brand { min-height: 44px; }
+  .nav-toggle { width: 44px; height: 44px; }
+  .nav-toggle span { top: 19.5px; }
+  .site-footer nav a, .site-footer li > a { min-height: 44px; }
+  .social-links a { width: 44px; height: 44px; }
+  .breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+  .hdr-tools a, .enrich-more a, .faq-groups a, .qa-toc a, .gl-toc a, .cat-filter button, .rsx-filter button,
+  .cat-head .more, .rsx-sort select { min-height: 44px; }
+  .gl-toc a, .qa-toc a, .cat-head .more { display: inline-flex; align-items: center; }
+  /* 記事の目次・共有・一覧の札・ツールの表の名前・運営者情報の表のリンク */
+  .toc a, .share-btn, .hub-list li > a { min-height: 44px; align-content: center; }
+  .hub-list li > a { align-items: center; }
+  .tools-table th a, .tbl-company td > a, main.article dd > a[href^="tel:"], main.article:has(.tbl-history) li > a { display: inline-block; padding-block: 11px; }
+  /* 申し込みの箱の内側 42px で入力欄が狭かった。データの引用の箱は左右 40px ずつ空いて1行9字ほどになっていた。
+     データの表は1列目が1行4字で折れていた（表は横に流し、影で続きを見せる） */
+  .form-panel { padding: var(--s3); }
+  main.lab blockquote { margin-inline: 0; }
+  main.lab .table-wrap :is(td, th):first-child { min-width: 8em; }
+  /* 本文の字: 14px（注記）より小さい注記は 14px に、カードの説明（14.4〜15.2px）は本文の 16px に */
+  .hub-note, .gl-rel, .addr, .form-note, .rsx-stat-l { font-size: var(--fs-note); }
+  .tool-card p, .hub-lead, .tools-consult, .voice-metric, .check-list li { font-size: 1rem; }
+}

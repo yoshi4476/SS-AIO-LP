@@ -495,3 +495,39 @@ body:not(.home) .ilp-faq details:first-of-type { border-top: 1px solid var(--rul
 body:not(.home) .ilp-console .lx-stat { border-top: 1px solid var(--rule); }
 body:not(.home) .ilp-console .lx-stat b { font-family: var(--serif); font-weight: 600; color: var(--ink); }
 body:not(.home) .ilp-console .lx-stat span { color: var(--ink-2); }
+
+/* ============================================================
+   仕上げ（2026-12-07）: LP の余白・要点のマーカー・スマホ。全ページの共通分は style.css の最後の「仕上げ」
+   ============================================================ */
+
+/* ---- /lp/ のマーカー: 最初の画面の説明の太字に加え、4つの節の要点の1文にだけ引く（なぜ今か・4つの施策・進め方の比較・料金の結論）。
+   ほかの節の太字（注記・表の中・カードの中）は薄い帯のまま。暗い地の節は無い ---- */
+body.lp-doc:not(.home) :is(#service, #approach, #price, [data-area-id="whynow"]) .section-head .sub strong {
+  color: var(--ink); background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 94%, transparent 94%);
+}
+
+/* ---- 業種別LP: 節の間を 64px（スマホ）〜96px にそろえる。最後の要素の下の余白（段落の 1.4em）が足され、間が 92〜134px にばらついていた ---- */
+body:not(.home) .ilp { gap: clamp(var(--s6), 7vw, var(--s7)); }
+body:not(.home) .ilp > * > :last-child, body:not(.home) .ilp-faq-grid > div > :last-child { margin-bottom: 0; }
+/* 写真・今の時期の特集・本文の左右の端を本文の幅（1120px）にそろえる（前は 1083px・1180px・1120px で端がずれていた） */
+body:has(.ilp) .scene-band { max-width: calc(1120px + var(--gutter) * 2); margin-bottom: var(--s5); }
+body:has(.ilp) .season-in { max-width: 1120px; }
+body:has(.ilp) .season-box { padding-top: 0; padding-bottom: calc(clamp(var(--s6), 7vw, var(--s7)) - 1rem); }
+/* /lp/ の誘いの帯（節と節の間の .lead-band）: 上 98〜127px・下 144px で釣り合っていなかった。上下とも節の間の1段に */
+body.lp-doc .lead-band { margin-bottom: clamp(var(--s6), 7vw, var(--s7)); }
+body.lp-doc .section:has(> .lead-band) + .section { padding-top: 0; }
+/* 調査の数字: 1つ目（この業種の要点の数字）にだけマーカー */
+body:not(.home) .ilp-data .ilp-card:first-child .ilp-n { width: fit-content; background: linear-gradient(transparent 62%, var(--hl) 62%, var(--hl) 92%, transparent 92%); }
+/* よくある質問: 押せる行が 29px しかなかった。余白を質問の行に移す */
+body:not(.home) .ilp-faq details { padding: 0; }
+body:not(.home) .ilp-faq summary { padding: var(--s2) 0; }
+body:not(.home) .ilp-faq details p { margin: 0 0 var(--s2); }
+@media (max-width: 760px) {
+  /* カードの説明が 14.88px・出典 13.12px だった。本文は 16px、注記は 14px に */
+  body:not(.home) .ilp-card p, body:not(.home) .ilp-proof { font-size: 1rem; }
+  body:not(.home) .ilp-stat .ilp-src, body:not(.home) .season-kicker, body:not(.home) .lx-console-foot { font-size: var(--fs-note); }
+  /* 出典・チェックリストの文字リンクを 44px の高さで押せるように（行の高さは変えず、上下に当たりを広げる） */
+  body:not(.home) .ilp-src a, body:not(.home) .lx-console-foot a, body:not(.home) .ilp-faq details p > a:only-child { display: inline-block; padding: 10px 0; }
+  body:not(.home) .ilp-band { padding: var(--s6) var(--s3); }
+  body:not(.home) .ilp-data { padding: var(--s5) var(--s3); }
+}
