@@ -51,7 +51,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <main>
 
 <section class="hero" style="text-align:center;padding-bottom:1rem;">
-  <div style="font-family:var(--en);font-weight:700;font-size:clamp(4rem,10vw,7rem);color:var(--sky-2);line-height:1;">404</div>
+  <!-- 飾りの数字でも読めるよう、白地で 3:1 以上（#7d889c は 3.58）にする。--sky-2 は 1.39 で読めなかった -->
+  <div style="font-family:var(--en);font-weight:700;font-size:clamp(4rem,10vw,7rem);color:#7d889c;line-height:1;">404</div>
   <h1>ページが見つかりません</h1>
   <p class="lead" style="margin-left:auto;margin-right:auto;">URLが変更されたか、ページが削除された可能性があります。以下からお探しください。</p>
   <div class="btn-row" style="justify-content:center;">
