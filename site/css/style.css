@@ -1855,8 +1855,9 @@ html.js .rsx-tools { display: flex; flex-wrap: wrap; align-items: center; justif
 .rsx-key { display: inline-block; font-size: .7rem; font-weight: 700; color: #fff; border-radius: 4px; padding: 0 .45em; margin-right: .45em; line-height: 1.65; }
 .rsx-key.loc, .rsx-m.loc .rsx-bar i { background: var(--chart-base); }
 /* 札は白い 11px の字が載る。A案の灰（--chart-2 #5b6983）は白文字で 5.54 あり基準（4.5）に届くので、
-   トップと同じ灰の札にそろえる（以前の緑 #0f766e は A案の配色に無い色だった） */
-.rsx-key.loc { background: var(--chart-2); }
+   トップと同じ灰の札にそろえる（以前の緑 #0f766e は A案の配色に無い色だった）。
+   門（h158）が白文字との比を数字で検算するので、変数ではなく色の値で書く */
+.rsx-key.loc { background: #5b6983; }
 .rsx-key { border-radius: 0; }
 .rsx-key.oth, .rsx-m.oth .rsx-bar i { background: var(--chart-accent); }
 .rsx-m.split .rsx-bar i { background: #64748b; }
