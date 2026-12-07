@@ -1154,17 +1154,17 @@ def sync_listings(all_metas):
     """トップの新着とカテゴリ一覧の記事リストを自動同期（手動追記を廃止し書き忘れをゼロに）"""
     newest = sorted(all_metas, key=lambda m: (str(m["date"]), m["slug"]), reverse=True)
 
-    def replace(page: Path, metas, label):
+    def replace(page: Path, metas, label, tile=None):
         if not page.exists():
             return
         html = page.read_text(encoding="utf-8-sig")
-        tiles = "\n".join(post_tile(m) for m in metas)
+        tiles = "\n".join(tile(m, i == 0) if tile else post_tile(m) for i, m in enumerate(metas))
         new_html, n = LISTING_RE.subn(lambda mt: f"{mt.group(1)}\n{tiles}\n  {mt.group(2)}", html)
         if n and new_html != html:
             page.write_text(new_html, encoding="utf-8")
             print(f"SYNC: {label} の記事リストを自動更新（{len(metas)}件）")
 
-    replace(SITE / "index.html", newest[:6], "トップ新着")
+    replace(SITE / "index.html", newest[:6], "トップ新着", home_tile)
     for cat in CATEGORIES:
         cat_metas = [m for m in newest if m["category"] == cat]
         replace(SITE / cat / "index.html", cat_metas, f"カテゴリ {cat}")
@@ -2793,6 +2793,29 @@ def drop_live_sources(text, live_urls):
     if n:
         print(f"   公開中の記事を転送元にしていた行を {n}件外しました（転送の輪を作らない）")
     return "\n".join(keep) + ("\n" if keep else ""), n
+
+
+# トップの新着（A案）: 1本目は表紙の記事として大きく（PC は左の7割・スマホは画面の幅）、残りは目次の小さな写真
+# （PC 136px・スマホ 112px）。sizes を表示の幅に合わせないと、スマホで小さな写真にも 1600px の元の写真を読む。
+# data/capabilities.json が build.py の行番号を根拠にしているので、行の位置を変えないよう末尾に置く
+HOME_TILE_SIZES = ("(max-width: 960px) 100vw, 700px", "(max-width: 760px) 112px, (max-width: 960px) 100vw, 136px")
+
+
+def home_tile(meta, first):
+    """トップの新着の1本。post_tile と同じ作りに、冒頭の画像の小さい版（-800）の srcset と表示の幅を足す"""
+    tile = post_tile(meta)
+    src = industry_thumbs.shown(meta["eyecatch"]) if meta.get("eyecatch") else ""
+    small = eyecatch_small(src) if src else None
+    if not small:
+        return tile
+    try:
+        from PIL import Image
+        w = Image.open(SITE / str(src).split("?")[0].lstrip("/")).width
+    except Exception:
+        return tile
+    sizes = HOME_TILE_SIZES[0 if first else 1]
+    return tile.replace(f'<img src="{src}" ',
+                        f'<img src="{src}" srcset="{small} {EYECATCH_SMALL_W}w, {str(src).split("?")[0]} {w}w" sizes="{sizes}" ', 1)
 
 
 if __name__ == "__main__":
