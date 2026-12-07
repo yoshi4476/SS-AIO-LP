@@ -162,13 +162,15 @@ def judge_new(kw, site):
     """新しく書く語の判定。judge に加え、sites/<id>.json の kw_require（どれか1つに当たる語だけ新しく書く）を見る。
     既存の記事の書き直し・配信は judge のまま（書いた記事を配信から外さない）。
     2026-10-19 運用者の決定: AI集客ラボの新しい記事は「業種＋依頼する人の語」だけ。AIO・LLMO の一般語は
-    28日で表示の約6割（2,720回）なのにクリック率0.22%で、問い合わせにつながっていなかった"""
+    28日で表示の約6割（2,720回）なのにクリック率0.22%で、問い合わせにつながっていなかった。
+    2026-12-07 運用者の決定: コーポレートの新しい記事はシステム開発を頼む人の語だけ（経理の記事は書き直しで磨く）"""
     lv, why = judge(kw, site)
     if lv >= 2:
         return lv, why
     R = _rules(site)
     if R and R["require"] and not R["require"].search(norm(kw)) and not R["require"].search(flat(kw)):
-        return 2, "新しく書く語の決まり（kw_require: 業種か依頼する人の語）に当たらない"
+        # 決まりの中身は社ごとに違う（AI集客ラボは業種か依頼する人の語、コーポレートはシステム開発を頼む人の語。2026-12-07）
+        return 2, "新しく書く語の決まり（kw_require）に当たらない"
     return lv, why
 
 

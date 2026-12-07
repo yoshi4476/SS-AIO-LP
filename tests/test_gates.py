@@ -455,8 +455,9 @@ def test_next_keyword_prefers_main_offer():
     """
     sys.path.insert(0, str(ROOT / "scripts"))
     import hub_client
+    # コーポレートの主力は 2026-12-07 運用者の決定で経理BPOからシステム開発へ（新しい記事はシステム開発だけ）
     for site, must in (("ai-lab", "aio"), ("subsidy", "ai導入補助金"),
-                       ("corporate", "bpo")):
+                       ("corporate", "開発会社")):
         pat = hub_client._main_offer_pattern(site)
         check(f"{site} の主力の目印がある", bool(pat), True)
         check(f"{site} の目印が主力を含む", must in pat, True)

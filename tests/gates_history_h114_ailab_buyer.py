@@ -25,7 +25,9 @@ def test_ailab_new_keywords_need_industry_or_buyer_words():
           {"aio やり方": 2, "aio とは": 2, "llmo 対策 やり方": 2, "歯科 ai 集客": 0, "aio対策 費用": 0,
            "インバウンド 集客 ai検索": 0})
     check("既存の記事の判定（judge）は一般語でも担当領域のまま", kw_fit.judge("aio やり方", "ai-lab")[0], 0)
-    check("kw_require の無い社は judge と同じ", kw_fit.judge_new("経理 代行 費用", "corporate"), kw_fit.judge("経理 代行 費用", "corporate"))
+    # コーポレートは 2026-12-07 から kw_require を持つ（新しい記事はシステム開発だけ）。持たない補助金で見る
+    check("kw_require の無い社は judge と同じ", kw_fit.judge_new("ai導入補助金 申請 費用", "subsidy"),
+          kw_fit.judge("ai導入補助金 申請 費用", "subsidy"))
     cfg = json.loads((ROOT / "sites" / "ai-lab.json").read_text(encoding="utf-8"))
     check("実際に相談が来た業種を優先に加えた",
           all(x in cfg["kw_seeds"]["priority"] for x in ("インバウンド飲食店", "買取店", "人材紹介会社")), True)

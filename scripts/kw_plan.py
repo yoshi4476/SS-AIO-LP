@@ -1438,8 +1438,11 @@ def stock_for_plan(site_id):
         rows = hub_client.all_kw(strict=True)
     except Exception:  # noqa: BLE001  読めなければ課金しない（在庫不明として扱う）
         return None, "買い手の語の未着手"
+    # 新しく書けない語（kw_fit.judge_new の判定2。next_kw が飛ばす）は数えない。コーポレートは 2026-12-07 に新しい記事を
+    # システム開発だけにし、経理の買い手の語が未着手に残る。数えると、書ける語が尽きても積み足さない（stock と同じ数え方）
     return (sum(1 for r in rows or [] if r.get("site") == site_id and str(r.get("status", "")).strip() == "未着手"
-                and kw_intent.is_buyer(r.get("keyword", ""))), "買い手の語の未着手")
+                and kw_intent.is_buyer(r.get("keyword", ""))
+                and kw_fit.judge_new(r.get("keyword", ""), site_id)[0] < 2), "買い手の語の未着手")
 
 
 def _drop_rejects(cands, S, sheet_fate):
@@ -1494,10 +1497,16 @@ def sheet_fill(site_id):
         return 0
     S = KD.site_config(site_id)
     main = {k.lower() for k in ((private_store.read_json(site_id, "brief.json", {}) or {}).get("keyword") or {}).get("main") or []}
+    # 社の設定の狙う語（kw_seeds.targets）もシートの語と同じく足す。自社のサイトはシートの語を持たず、
+    # 2026-12-07 にコーポレートの新しい記事をシステム開発に替えたとき、狙う語を台帳へ入れる口が課金の計画しか無かった
+    targets = own_targets(S)
+    main |= {t.lower() for t in targets}
+    words = sheet_terms(site_id)[0]
+    words += [t for t in targets if t.lower() not in {w.lower() for w in words}]
     corpus, arts = own_corpus(site_id) if S["cfg"].get("kw_overlap_ok") else (written_corpus(), load_articles())
     toks = lambda k: set(k.lower().split())
     why, items = defaultdict(int), []
-    for kw in sheet_terms(site_id)[0]:
+    for kw in words:
         if ledger_keys(kw) & st["keys"]:
             why["台帳にある"] += 1
         elif any(toks(kw) <= toks(x) for x in st["todo"] + [i["keyword"] for i in items]):
@@ -1699,7 +1708,8 @@ def main():
     ap.add_argument("--main-first", type=int, default=0, metavar="N",
                     help="主力の語だけを最大N本、優先度Aで積み足す（今の未着手は消さない。手で使う）")
     ap.add_argument("--sheet-fill", action="store_true",
-                    help="シートの狙う語のうち台帳に無い語を、ラッコを使わずに足す（--site と使う。月1回の組みとは数えない）")
+                    help="シートの狙う語と社の設定の狙う語（kw_seeds.targets）のうち台帳に無い語を、ラッコを使わずに足す"
+                         "（--site と使う。月1回の組みとは数えない）")
     a = ap.parse_args()
     if a.sheet_fill:
         import sites as S_
