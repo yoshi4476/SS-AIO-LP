@@ -2197,6 +2197,8 @@ figure.layers { margin: clamp(2.2rem, 4vw, 3.2rem) 0 0; text-align: left; }
 .tool-spec li::before { content: ""; display: inline-block; width: 5px; height: 5px; margin-right: 8px; background: var(--ink); vertical-align: middle; }
 .tool-spec { gap: 4px 18px; }
 .form-panel label .req { color: var(--ink); border: 1px solid var(--ink); padding: 0 .5em; font-size: .75rem; }
+/* 矢印の線が札の文字の上を通るので、置いてある節（.bg-deep）と同じ地の色で線を隠す */
+.layer-join span { background: var(--paper-2); padding: .2em .8em; }
 .qa-chip.qa-clinic, .qa-chip.qa-portal { background: none; color: var(--ink); }
 .share-btn, .cat-filter button, .rsx-filter button, .qa-toc a, .gl-toc a, .faq-groups a, .enrich-more a, .spec-table .spec-lnk a, .access-actions a {
   border-radius: 4px; box-shadow: none;
