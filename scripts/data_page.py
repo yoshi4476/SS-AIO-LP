@@ -138,12 +138,12 @@ def build_body(days=28):
 <p>AI検索から自社サイトに何人来ているかを、参照元ドメインで数えた実数です。
 <strong>母数は同じ期間の全セッション{all_tot:,}件</strong>で、そのうちAI経由は{ai_sum:,}件
 （{ai_sum / all_tot * 100 if all_tot else 0:.1f}%）でした。</p>
-<table><thead><tr><th>生成AI</th><th>セッション数</th><th>全体に占める割合</th></tr></thead><tbody>''']
+<div class="table-wrap"><table><thead><tr><th>生成AI</th><th>セッション数</th><th>全体に占める割合</th></tr></thead><tbody>''']
     for name in AI_SOURCES:
         n = ai_tot[name]
         pct = n / all_tot * 100 if all_tot else 0
         h.append(f"<tr><td>{esc(name)}</td><td>{n:,}</td><td>{pct:.2f}%</td></tr>")
-    h.append('''</tbody></table>
+    h.append('''</tbody></table></div>
 <p>母数が小さいため、割合は参考値です。実数をそのまま載せているのは、
 割合だけでは規模が分からず、比較に使えないためです。</p>
 </section>
@@ -153,12 +153,12 @@ def build_body(days=28):
 <p>自社3サイトの記事ページを、Search Consoleの平均掲載順位で分けて集計しました。
 <strong>一般に公開されているCTR表とは値が異なります</strong>。AI Overviewの表示や
 検索語の性質によって、同じ順位でもクリック率は変わります。</p>
-<table><thead><tr><th>順位帯</th><th>ページ数</th><th>表示回数</th><th>クリック</th><th>クリック率</th></tr></thead><tbody>''')
+<div class="table-wrap"><table><thead><tr><th>順位帯</th><th>ページ数</th><th>表示回数</th><th>クリック</th><th>クリック率</th></tr></thead><tbody>''')
     for n, _, _ in B:
         p_, i_, c_ = agg[n]
         h.append(f"<tr><td>{esc(n)}</td><td>{p_}</td><td>{i_:,}</td><td>{c_:,}</td>"
                  f"<td>{c_ / i_ * 100 if i_ else 0:.2f}%</td></tr>")
-    h.append('''</tbody></table>
+    h.append('''</tbody></table></div>
 <p>ページ数が少ない帯の数値は揺れます。判断に使う場合は表示回数の欄も併せてご覧ください。</p>
 </section>
 

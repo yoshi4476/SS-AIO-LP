@@ -1310,6 +1310,27 @@ def quality_checks(all_metas):
 LINK_WHITELIST = {"/api/lead"}
 
 
+def sync_data_pages():
+    """公開中の一次データのページ（site/data/<slug>/index.html）を、data/datasets の元データから描き直す。
+
+    2026-12-07: 週次（data_auto）が新しい数字でページを書いた後、同じ時間に組み立て直した別の工程と
+    同じページで衝突し、自動の解き方が本番側を残した。元データと CSV は新しく、ページだけ11/30の数字のまま
+    公開されていた（門「一次データの全ページで値と単位が元データどおり」で発覚）。組み立てのたびに描き直す。
+    まだ無いページは作らない（新しく出すのは data_intake の仕事で、一次情報の登録と一覧の更新が伴う）。
+    """
+    import data_intake as DI
+    n = 0
+    for ds in DI.public_all():
+        p = SITE / "data" / ds["slug"] / "index.html"
+        if not p.is_file():
+            continue
+        new = DI.page_html(ds)
+        if new != p.read_text(encoding="utf-8"):
+            p.write_text(new, encoding="utf-8", newline="\n")
+            n += 1
+    return n
+
+
 def stamp_assets():
     """CSS/JSのURLに内容ハッシュを付ける（キャッシュ事故の防止）
 
@@ -2690,6 +2711,7 @@ def main():
     if n:
         print(f"一覧の画像: 同じ画像が3回以上並ぶ一覧を {n}ページで直しました")
     warns += quality_checks(all_metas)
+    sync_data_pages()   # 版の印より前に描き直す（描き直したページにも新しい印が付く）
     stamp_assets()
     warns += link_check()
     warns += prefix_link_check()
