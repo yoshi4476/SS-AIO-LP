@@ -1,0 +1,193 @@
+/* ============================================================
+   記事のページ（A案「編集部・メディア型」。運用者の決定 2026-12-07）
+   templates/article.html だけが style.css の後に読む。style.css の記事の部品（前の版の青い帯・角の丸い箱・紺の段階色の箱）を
+   A案の見本（dp/A/article.html）の形に上書きする。お客様に配る記事（external_article.html）は読まない。
+   - PC（1100px 以上）: 左の欄に「相談 → 目次 → 補助金」、右に題・写真・本文。最初の画面に相談の入口を出す
+   - 1099px 以下: 本番と同じく、目次を本文の前、相談と補助金を本文の後ろ
+   ============================================================ */
+
+/* ---------- 枠と題 ---------- */
+main.article { max-width: calc(var(--wrap) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter) var(--s8); font-size: var(--fs-body); }
+.article-header { display: grid; max-width: none; padding-top: var(--s5); }
+.article-header .cat-badge { justify-self: start; }
+.article-header h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.875rem, 1rem + 2.4vw, 3rem); line-height: 1.45; letter-spacing: .02em; margin: var(--s3) 0; max-width: 21em; text-wrap: balance; }
+.article-meta { gap: 6px 22px; font-size: var(--fs-note); color: var(--ink-2); padding-bottom: var(--s3); }
+.share-row { margin-left: auto; gap: 8px; }
+.share-btn { min-height: 34px; padding: 0 12px; border: 1px solid var(--rule); border-radius: 2px; background: #fff; color: var(--ink-2); font-size: .8125rem; }
+.share-btn:hover { border-color: var(--ink); color: var(--ink); transform: none; }
+.article-eyecatch { margin: var(--s3) 0 0; overflow: hidden; }
+.article-eyecatch img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 35%; }
+
+/* ---------- 左の欄（相談・目次・補助金） ---------- */
+.article-side .side-sticky { position: sticky; top: calc(var(--hdr) + 24px); display: grid; gap: var(--s4); }
+.side-cta { padding: var(--s3) 0 0; background: none; color: var(--ink); text-align: left; border-top: 2px solid var(--ink); }
+.side-cta .t { font-family: var(--serif); font-weight: 600; font-size: 1.125rem; line-height: 1.6; margin-bottom: var(--s2); color: var(--ink); }
+.side-cta .btn { width: 100%; padding: 0 1em; font-size: 1rem; }
+.side-cta .s { font-size: .8125rem; color: var(--mute); margin-top: 10px; }
+.side-banner { display: grid; gap: 4px; margin: 0; padding: var(--s3) 0 0; background: none; color: var(--ink); border-top: 1px solid var(--rule); text-decoration: none; }
+.side-banner:hover .sb-sub { color: var(--ink); }
+.side-banner .sb-kicker { margin: 0; font-size: .8125rem; font-weight: 700; letter-spacing: .04em; color: var(--mute); }
+.side-banner .sb-title { font-family: var(--serif); font-weight: 600; font-size: 1.125rem; line-height: 1.5; }
+.side-banner .sb-sub { margin: 0; font-size: .8125rem; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+
+/* 目次: 番号つきの罫の一覧。見ている見出し（site.js の .toc-active）は墨の太字と左の印 */
+main.article .toc { margin: 0; padding: 0; border: 0; background: none; }
+.toc details { border-top: 2px solid var(--ink); }
+.toc .toc-title { display: flex; align-items: baseline; gap: 12px; padding: 12px 0; font-size: .9375rem; font-weight: 700; letter-spacing: .04em; cursor: pointer; }
+.toc .toc-title::before { content: none; }
+.toc .toc-n { font-size: .8125rem; font-weight: 400; color: var(--mute); }
+.toc summary::after { content: "開く"; margin-left: auto; font-size: .8125rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.toc details[open] > summary::after { content: "閉じる"; }
+main.article .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: t; font-size: .8125rem; }
+main.article .toc li { counter-increment: t; margin: 0; font-size: .8125rem; }
+main.article .toc a { display: grid; grid-template-columns: 1.8em minmax(0, 1fr); padding: 8px 0; border-top: 1px solid var(--rule); font-size: .8125rem; line-height: 1.6; color: var(--ink-2); text-decoration: none; }
+.toc a::before { content: counter(t); font-family: var(--serif); font-weight: 600; color: var(--mute); background: none; }
+main.article .toc a.toc-active { color: var(--ink); font-weight: 700; box-shadow: inset 3px 0 0 var(--ink); padding-left: 10px; grid-template-columns: 1.8em minmax(0, 1fr); }
+.toc a.toc-active::before { color: var(--ink); background: none; }
+
+/* ---------- 本文: 17px・行送り 1.95・1行 40字前後（42em） ---------- */
+main.article .article-body { max-width: 42em; font-size: var(--fs-body); line-height: 1.95; }
+main.article .article-body > p:first-child { font-size: 1.1875rem; line-height: 1.9; }
+main.article p { margin: 0 0 1.4em; }
+main.article .article-body a { text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: var(--ink-2); }
+main.article h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2rem); line-height: 1.55; letter-spacing: .02em; margin: var(--s7) 0 var(--s3); padding: var(--s3) 0 0; background: none; border: 0; border-top: 2px solid var(--ink); border-radius: 0; }
+main.article h3 { font-family: var(--serif); font-weight: 600; font-size: var(--fs-h3); line-height: 1.6; margin: var(--s5) 0 var(--s2); padding: 0; border: 0; }
+main.article h4 { font-family: var(--sans); font-weight: 700; font-size: 1.0625rem; margin: var(--s4) 0 var(--s1); color: var(--ink); }
+main.article h4::before { content: none; }
+/* H2 の直下の1文結論は、太字（strong）の帯で示す（見本のとおり。段落を大きく・紺にはしない） */
+main.article .article-body h2 + p { font-size: inherit; font-weight: 400; color: var(--ink); }
+main.article .article-body h2 + p strong { background: linear-gradient(transparent 70%, var(--mark) 70%); }
+main.article .article-body ul, main.article .article-body ol { padding-left: 1.4em; margin: 0 0 1.4em; }
+main.article .article-body li { margin: 0 0 .4em; }
+main.article em { color: var(--ink); border-bottom-color: var(--ink-2); }
+
+.target-reader { margin: 0 0 var(--s3); padding: var(--s2) 0 var(--s2) var(--s3); border: 0; border-left: 2px solid var(--ink); border-radius: 0; background: none; font-size: .9375rem; color: var(--ink-2); line-height: 1.8; }
+main.article .freshness { font-size: var(--fs-note); color: var(--mute); }
+.definition-box { margin: var(--s4) 0; padding: var(--s4); border: 0; background: var(--paper-2); font-size: 1rem; line-height: 1.9; }
+.definition-box::before, .caution-box::before { content: none; }
+.definition-box .term { font-family: var(--serif); font-weight: 600; font-size: 1.125rem; margin-right: .2em; color: var(--ink); }
+.caution-box { margin: var(--s4) 0; padding: var(--s3) var(--s4); border: 1.5px solid var(--ink); background: #fff; font-size: .9875rem; line-height: 1.85; }
+.caution-box .box-title { font-weight: 700; color: var(--ink); }
+.lead-summary { margin: var(--s4) 0; padding: var(--s3) 0 var(--s2); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+main.article .lead-summary .lst-title { margin: 0 0 var(--s1); font-weight: 700; }
+main.article .lead-summary ul { margin: 0; }
+main.article .article-body .table-wrap { margin: var(--s4) 0; }
+main.article .article-body pre { background: var(--ink); color: #e6ebf2; padding: var(--s3); font-size: .875rem; line-height: 1.7; }
+main.article .article-body code { font-size: .9em; }
+main.article .article-body p code { background: var(--paper-2); padding: 1px 6px; }
+main.article .article-body figure { margin: var(--s5) 0; }
+main.article .article-body figure img { width: 100%; border: 1px solid var(--rule); }
+main.article .article-body figcaption { font-size: .8125rem; color: var(--mute); margin-top: 8px; }
+
+/* 表の下の横棒グラフ（table_charts.py の SVG）: 主系列は墨、2系列目は --chart-2。青はボタンだけに残す */
+.table-chart .tc-bar.tc-s1, .table-chart rect[fill="#2563EB"] { fill: var(--ink); }
+.table-chart .tc-bar.tc-s2, .table-chart rect[fill="currentColor"] { fill: var(--chart-2); }
+
+/* ---------- 本文の中の入口（最初の章の入力欄・途中の診断欄・本文の箱・調査の案内） ---------- */
+.inline-tool, .scan-box, main.article .article-body .cta-box { margin: var(--s5) 0; padding: var(--s4); border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); box-shadow: none; }
+main.article .article-body .inline-tool .it-head, main.article .scan-box .sb-head { margin: 0 0 8px; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.6; color: var(--ink); text-wrap: pretty; }
+main.article .article-body .inline-tool .it-sub, main.article .scan-box .sb-sub { margin: 0 0 var(--s2); font-size: .9375rem; line-height: 1.8; color: var(--ink-2); }
+main.article .scan-box .sb-kicker { margin: 0 0 8px; font-size: .8125rem; font-weight: 700; letter-spacing: .04em; color: var(--ink-2); }
+.inline-tool .it-form, .scan-box .sb-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.inline-tool .it-form input[type=url], .scan-box .sb-form input[type=url], .nl-form input[type="email"] {
+  width: 100%; min-width: 0; height: 56px; padding: 0 16px; font: 400 1.0625rem var(--sans); color: var(--ink);
+  background: #fff; border: 1.5px solid var(--ink-2); border-radius: 4px; box-shadow: none;
+}
+.inline-tool .it-form input[type=url]:focus, .scan-box .sb-form input[type=url]:focus, .nl-form input[type="email"]:focus { outline: 3px solid rgba(37,99,235,.35); outline-offset: 0; border-color: var(--accent); box-shadow: none; }
+.inline-tool .it-form .btn, .scan-box .sb-form .btn { min-height: 56px; cursor: pointer; }
+main.article .scan-box .sb-alt { margin: var(--s2) 0 0; font-size: .875rem; color: var(--ink-2); }
+main.article .article-body .scan-box .sb-alt a { color: var(--ink); }
+main.article .article-body .cta-box p { margin: 0 0 var(--s2); font-weight: 700; color: var(--ink); }
+main.article .article-body a.cta-button { display: inline-flex; min-height: 52px; padding: 0 1.6em; border-radius: 4px; background: var(--accent); color: #fff; text-decoration: none; box-shadow: none; }
+main.article .article-body a.cta-button:hover { background: var(--accent-press); color: #fff; }
+.scan-box .btn, main.article .article-body .scan-box a.btn { text-decoration: none; }
+main.article .article-body .scan-box a.btn-primary { color: #fff; }
+/* 調査の案内: 白地に墨の枠。従のボタンは墨の枠（前の版の紺地用の白文字のままだと見えない） */
+.scan-box.research-box { background: #fff; border: 1.5px solid var(--ink); border-top-width: 2px; }
+main.article .article-body .research-box .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+main.article .article-body .research-box .btn-ghost:hover { background: var(--ink); color: #fff; }
+.research-box .rb-bars li { color: var(--ink); }
+.research-box .rb-bar { background: var(--paper-2); border-radius: 0; }
+.research-box .rb-bar i { background: var(--ink); border-radius: 0; }
+.scan-box.scan-bottom { margin-top: var(--s7); padding: var(--s5); }
+main.article .scan-box.scan-bottom .sb-head { font-size: 1.625rem; }
+
+/* ---------- よくある質問（罫の一覧は style.css の A案のまま）・関連・前後・最後の箱 ---------- */
+main.article .faq .faq-a { margin: 0; }
+main.article .related { margin-top: var(--s6); }
+main.article .related h2 { font-size: 1.375rem; margin: 0 0 var(--s2); padding-top: var(--s2); }
+main.article .datasets ul { padding-left: 1.2em; font-size: .9375rem; color: var(--ink-2); }
+main.article .datasets a { color: var(--ink); font-weight: 700; }
+main.article .related .post-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); padding-left: 0; margin: 0; }
+main.article .related .post-list li { margin: 0; }
+main.article .related .post-list a { text-decoration: none; }
+main.article .related .post-list h3 { font-family: var(--serif); font-size: 1rem; line-height: 1.65; margin: 0; padding: 0; border: 0; }
+main.article .industry-box li { border-bottom: 1px solid var(--rule); }
+.prev-next { gap: var(--s3); margin: var(--s6) 0 0; }
+.prev-next .pn { display: grid; gap: 6px; align-content: start; padding: var(--s3) 0; border: 0; border-top: 1px solid var(--ink); border-radius: 0; background: none; color: var(--ink); }
+.prev-next .pn-empty { border-top: 0; }
+.prev-next .pn span { margin: 0; font-size: .8125rem; font-weight: 400; color: var(--mute); }
+.prev-next .pn strong { font-family: var(--serif); font-weight: 600; font-size: 1rem; line-height: 1.6; }
+main.article section.cta { margin: var(--s6) 0 0; padding: var(--s5); }
+main.article section.cta .cta-copy { font-size: 1.5rem; line-height: 1.6; margin: 0 0 var(--s3); }
+main.article section.cta .cta-sub { margin: var(--s2) 0 0; }
+.author-box { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: var(--s3); margin-top: var(--s6); padding: var(--s4) 0 0; border: 0; border-top: 1px solid var(--rule); background: none; }
+.author-box .avatar { width: 88px; height: 88px; border-radius: 0; }
+.author-box .name { font-family: var(--serif); font-weight: 600; font-size: 1.375rem; }
+.author-box .role { font-size: var(--fs-note); color: var(--ink-2); margin-bottom: 10px; }
+main.article .author-box p { font-size: .9375rem; line-height: 1.85; margin: .5em 0 0; }
+main.article .author-box p.how-made { font-size: var(--fs-note); color: var(--mute); border-top: 0; padding-top: 0; }
+.newsletter-box { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s3); align-items: center; margin-top: var(--s5); padding: var(--s4); border: 1px solid var(--rule); background: #fff; color: var(--ink); }
+.newsletter-box .nl-text strong { display: block; margin: 0 0 4px; font-family: var(--serif); font-weight: 600; font-size: 1.125rem; color: var(--ink); background: none; }
+.newsletter-box .nl-text span { font-size: .875rem; color: var(--ink-2); }
+.nl-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; max-width: none; }
+.nl-form .btn { min-height: 56px; cursor: pointer; }
+.nl-form .nl-msg, .nl-form .nl-done { grid-column: 1 / -1; }
+
+/* ---------- 広い画面: 左の欄を題の横から始め、最初の画面に相談の入口を出す ---------- */
+@media (min-width: 1100px) {
+  main.article { display: grid; grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: var(--s6); align-items: start; }
+  .article-header, .article-layout { display: contents; }
+  .article-header > * { grid-column: 2; }
+  .article-header .cat-badge { margin-top: var(--s5); }
+  .article-side { grid-column: 1; grid-row: 1 / span 5; align-self: stretch; padding-top: var(--s5); }
+  .article-side .side-cta { order: -1; }
+  main.article .article-body { grid-column: 2; grid-row: 5; margin-top: var(--s6); }
+  /* 追従する欄が画面より高いと、下の項目と補助金の案内に届かない（目次10項目で約1,000px）。欄の中だけ動かす */
+  .article-side .side-sticky { max-height: calc(100vh - var(--hdr) - 48px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-bottom: var(--s2); }
+  .toc .toc-n { margin-left: auto; }
+  .toc details > summary::after, .toc details[open] > summary::after { content: none; }
+}
+
+/* ---------- 1099px 以下: 目次を本文の前、相談と補助金を本文の後ろ（本番の決まり） ---------- */
+@media (max-width: 1099.98px) {
+  .article-layout { display: flex; flex-direction: column; gap: 0; margin-top: var(--s4); }
+  .article-side, .article-side .side-sticky { display: contents; }
+  .article-side .toc { order: -1; margin: 0 0 var(--s4); }
+  .article-side .side-cta, .article-side .side-banner { order: 1; margin: var(--s4) 0 0; max-width: 42em; }
+  .article-eyecatch { margin: var(--s3) 0 0; }
+}
+
+@media (max-width: 760px) {
+  .article-header { padding-top: var(--s4); }
+  .article-header h1 { font-size: 1.75rem; line-height: 1.5; margin: var(--s2) 0; }
+  .article-meta { gap: 4px 18px; padding-bottom: var(--s2); }
+  /* 1段に収める（style.css の決まり。2段に折れると最初の画面に本文が出ない） */
+  .share-row { margin-left: 0; gap: 5px; }
+  .share-row .share-btn { padding: 0 9px; }
+  .article-eyecatch { margin-left: calc(var(--gutter) * -1); margin-right: calc(var(--gutter) * -1); }
+  main.article .article-body > p:first-child { font-size: 1.0625rem; }
+  main.article h2 { font-size: 1.4375rem; margin-top: var(--s6); }
+  .inline-tool, .scan-box, main.article .article-body .cta-box { padding: var(--s3); }
+  .scan-box.scan-bottom { padding: var(--s4) var(--s3); }
+  main.article .scan-box.scan-bottom .sb-head { font-size: 1.375rem; }
+  .inline-tool .it-form, .scan-box .sb-form, .nl-form, .newsletter-box { grid-template-columns: minmax(0, 1fr); }
+  main.article .article-body a.cta-button { display: flex; width: 100%; justify-content: center; text-align: center; padding: 10px 1em; }
+  main.article .related .post-list, .prev-next { grid-template-columns: minmax(0, 1fr); }
+  .prev-next .pn-next { text-align: left; }
+  main.article section.cta { padding: var(--s4) var(--s3); }
+  main.article section.cta .cta-copy { font-size: 1.25rem; }
+  main.article section.cta .btn, main.article .article-body .research-box .btn { width: 100%; }
+  main.article .article-body .research-box .btn + .btn { margin-top: 8px; }
+  .author-box { gap: var(--s2); }
+}
