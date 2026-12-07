@@ -483,6 +483,11 @@ body:not(.home) .ilp-band h2 { font-family: var(--serif); font-weight: 600; colo
 body:not(.home) .ilp-band p { color: #c9d1de; }
 body:not(.home) .ilp-band .btn-ghost { border-color: #c9d1de; color: #fff; background: transparent; }
 body:not(.home) .ilp-band .btn-ghost:hover { background: #fff; color: var(--ink); }
+/* スマホで3つのボタンが文字の長さなりの幅になり、ふぞろいだった。縦に積むときは同じ幅にそろえる */
+@media (max-width: 600px) {
+  body:not(.home) .ilp-band .btns { justify-self: stretch; }
+  body:not(.home) .ilp-band .btns .btn { flex: 1 1 100%; padding-inline: .8em; }
+}
 body:not(.home) .ilp-faq-ph { border-radius: 0; box-shadow: none; }
 body:not(.home) .ilp-faq details { border-bottom-color: var(--rule); }
 body:not(.home) .ilp-faq details:first-of-type { border-top: 1px solid var(--rule); }

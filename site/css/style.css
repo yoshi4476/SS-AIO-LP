@@ -98,6 +98,22 @@ h1, h2, h3, h4 { font-family: var(--head); font-weight: 600; line-height: 1.5; l
 /* 見出しは文節で折る（対応しないブラウザは keep-all で句読点の後ろだけで折る） */
 h1, h2, h3 { word-break: keep-all; overflow-wrap: anywhere; }
 @supports (word-break: auto-phrase) { h1, h2, h3 { word-break: auto-phrase; } }
+/* 最後の行に「い。」「る」のような1〜2字だけが落ちないよう、最後の数行の折り返しを整える。
+   対応しないブラウザは今までどおりの折り返しになるだけで崩れない */
+body { text-wrap: pretty; }
+/* ボタン・札・図の項目名のような短い文は、語の途中（「相談す/る」「買い/物」）で折らず文節で折る。
+   対応しないブラウザは keep-all（句読点の後ろで折り、収まらなければどこでも折る） */
+.btn, .cta-button, button, dt, summary, figcaption, .box-title, .nl-text strong, .site-footer nav a, .vz-l, .lx-proof .s, .lx-proof .l, .lead, .step-title {
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+@supports (word-break: auto-phrase) {
+  .btn, .cta-button, button, dt, summary, figcaption, .box-title, .nl-text strong, .site-footer nav a, .vz-l, .lx-proof .s, .lx-proof .l, .lead, .step-title { word-break: auto-phrase; }
+  /* 表の見出し（「中央/値」）。overflow-wrap: anywhere を付けると列の最小幅が1字まで縮み、
+     スマホの表で数字や語が1字ずつ折れたので、表には付けない。対応しないブラウザは今の折り返しのまま */
+  th { word-break: auto-phrase; }
+}
+.btn, .cta-button { text-wrap: balance; }
+.tbl-history td:first-child { white-space: nowrap; }   /* 監修者の経歴の「2020年3/月」 */
 .en-num, .kicker { font-family: var(--sans); }
 a { color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1px; }
 p { margin: 0 0 1.4em; }
