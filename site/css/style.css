@@ -2295,3 +2295,78 @@ body .sh-btn:hover { filter: none; background: var(--accent-press); }
 body .sh .sh-hint a, body .sh .sh-consent a, body .sh .sh-link { color: var(--ink); }
 body .sh .sh-apply { border-color: var(--ink); }
 body .sh .sh-bar-target, body .sh .sh-legend-target { background: var(--ink); }
+
+/* ============================================================
+   A案: ページの型（2026-12-07）
+   トップと記事以外のページ（無料ツール・固定ページ・調査・データ）の、ページの中に書いた <style> の部品を A案に寄せる。
+   中の <style> は同じ詳細度だと後から読まれて勝つので、body を付けて上書きする。動き（JS が付ける class）は変えない。
+   LP・業種別LP・調査の最初の画面は lp-v2.css の「A案: ページの型」
+   ============================================================ */
+
+/* ---- 無料ツールの入力の箱（AI診断 .ac・口コミ返信文 .kt・URL診断 .audit-panel）: 角の丸い影つきの箱 → 上に墨の罫の紙面 ---- */
+body .ac, body .kt, body .audit-panel { border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; background: #fff; }
+body .ac label, body .kt label { color: var(--ink); }
+body .ac select, body .ac input, body .kt select, body .kt input, body .kt textarea, body .audit-form input {
+  border: 1.5px solid var(--ink-2); border-radius: 4px; background: #fff; color: var(--ink);
+}
+body .ac select:focus, body .ac input:focus, body .kt select:focus, body .kt input:focus, body .kt textarea:focus, body .audit-form input:focus {
+  outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 0; border-color: var(--accent); background: #fff;
+}
+body .audit-form input { min-height: 56px; }
+body .audit-form button { min-height: 56px; border-radius: 4px; }
+body .ac-rules { border: 0; border-left: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .ac-wait, body .ac-err, body .kt-warn, body .kt-note { border-radius: 0; }
+body .ac-wait, body .kt-warn, body .kt-note { background: var(--paper-2); }
+body .ac-sum { background: var(--ink); border-radius: 0; }
+body .ac-sum p { color: #c9d1de; }
+body .ac-big { font-family: var(--serif); font-weight: 600; }
+body .ac-card, body .kt-card { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .ac-q { font-family: var(--serif); font-weight: 600; }
+body .ac-mk span, body .ac-src .tag { border-radius: 0; }
+body .kt .kt-text { border: 1px solid var(--rule); border-radius: 0; }
+body .kt-text mark { border-radius: 0; background: var(--mark); }
+body .kt-check { border-top-color: var(--rule); }
+body .check-row .st { border-radius: 0; }
+body .audit-score .num { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+
+/* ---- 業種別の調査の本文（industry_ai_sources の <style>）: 面の色の丸い箱・青い棒 → 上に墨の罫・墨の棒 ---- */
+body .rs-key { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .rs h2 { font-family: var(--serif); font-weight: 600; }
+body .rs-t { border-radius: 0; background: var(--paper-2); }
+body .rs-t span { border-radius: 0; background: var(--ink); }
+body .rs-v { font-family: var(--serif); font-weight: 600; }
+body .rs-cite { border-left: 2px solid var(--ink); }
+
+/* ---- 引用の箱（research_cite.box_html）: 青い枠・丸いボタン → 面の色に墨の罫・四角い枠のボタン ---- */
+body .cite-box { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .cite-box h3 { font-family: var(--serif); font-weight: 600; }
+body .cite-text, body .cite-fig img, body .cite-fig textarea { border: 1px solid var(--rule); border-radius: 0; }
+body .cite-copy { border: 1.5px solid var(--ink); border-radius: 4px; background: #fff; color: var(--ink); min-height: 44px; }
+body .cite-copy:hover { background: var(--ink); color: #fff; }
+
+/* ---- 固定ページ（運営者情報・プライバシー・特商法・編集方針・監修者）の見出し: 面の色の帯と左の青い線 → 上の墨の罫と明朝 ---- */
+main.article:not(:has(.article-body)) h2 {
+  margin: var(--s6) 0 var(--s3); padding: var(--s2) 0 0; border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none;
+  font-family: var(--serif); font-weight: 600; font-size: clamp(1.375rem, 1.1rem + .9vw, 1.75rem); line-height: 1.55;
+}
+main.article:not(:has(.article-body)) h3 { padding: 0; border: 0; font-family: var(--serif); font-weight: 600; font-size: var(--fs-h3); }
+
+/* ---- Webサイト健康診断（ページと見本）: site-health.css に直接書いた角と強調の青を、このサイトの値に（お客様に送るレポートの PDF は site-health.css のまま） ---- */
+body .sh-tag, body .sh-rank b, body .sh-scale li, body .sh-count li, body .sh-key li, body .sh-j, body .sh-plain, body .sh-fix, body .sh-panel,
+body .sh-steps li, body .sh-card, body .sh-apply fieldset, body .sh-optlist label, body .sh-bar-track, body .sh-bar-fill, body .sh-legend-now { border-radius: 0; }
+body .sh-opts label, body .sh-apply input, body .sh-apply select, body .sh-apply textarea { border-radius: 4px; }
+body .sh .sh-no { color: var(--ink); font-family: var(--serif); }
+body .sh .sh-fix { background: var(--paper-2); border-left: 2px solid var(--ink); }
+body .sh .sh-tag { color: #c9d1de; }
+body .sh-opts label:has(input:checked), body .sh-optlist label:has(input:checked) { border-color: var(--ink); background: var(--paper-2); }
+
+/* ---- 実装ラボ（/lab/）の関連記事: 角の丸い枠の札 → 罫で区切る目次の行 ---- */
+.lab-links { gap: 0; border-top: 1px solid var(--ink); }
+.lab-links a { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 16px 0; font-family: var(--serif); font-weight: 600; }
+.lab-links a:hover { border-color: var(--rule); transform: none; text-decoration: underline; text-underline-offset: 5px; }
+
+/* ---- 左に青い太線で右の角が丸い札（向いている方・お客様の声・ラボの注記）→ 左に墨の2pxの線の角の札 ---- */
+body:not(.home) .enrich-who li, body:not(.home) .lab-callout { border-left: 2px solid var(--ink); border-radius: 0; box-shadow: none; }
+body:not(.home) .voice { border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; }
+body:not(.home) .voice-metric .m-arw, body:not(.home) .voice-metric .m-to { color: var(--ink); }
+body:not(.home) .voice .voice-term { border-radius: 0; background: var(--paper-2); color: var(--ink-2); }
