@@ -2803,15 +2803,321 @@
     }
    },
    "cited": true
+  },
+  "fudousan-baikyaku-shukyaku": {
+   "checked": "2026-12-07",
+   "site": "ai-lab",
+   "kw": "不動産 売却 集客",
+   "published": "2026-10-31",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ampup.co.jp",
+      "facilo.jp",
+      "media.time-value.jp",
+      "miraie-net.com",
+      "no-lang.com",
+      "ostance.com",
+      "ss-j.co.jp",
+      "t23m-navi.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "allgrit.givertakeall.com",
+      "f-mikata.jp",
+      "facilo.jp",
+      "i-sheep.jp",
+      "j-s-p.com",
+      "meiseisouken.jp",
+      "migoeito.com",
+      "mkdesign-office.com"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "fudousan-shukyaku-homepage": {
+   "checked": "2026-12-07",
+   "site": "ai-lab",
+   "kw": "不動産 集客 ホームページ",
+   "published": "2026-10-31",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "digital-gorilla.co.jp",
+      "docodoor.co.jp",
+      "es-service.net",
+      "fc.housedo.co.jp",
+      "ieul.jp",
+      "miraie-net.com",
+      "no-lang.com",
+      "rals.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "blog.roundtoss.com",
+      "chaco-web.com",
+      "es-service.net",
+      "fc.era-japan.com",
+      "fc.housedo.co.jp",
+      "gohp.jp",
+      "miraie-net.com",
+      "mobinc.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "invoice-seikyusho-template-muryou": {
+   "checked": "2026-12-07",
+   "site": "corporate",
+   "kw": "インボイス制度 請求書 テンプレート 無料",
+   "published": "2026-10-31",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "bridgeinvoice.jp",
+      "clears.jp",
+      "emmus.net",
+      "freee.co.jp",
+      "hub.jmshinhwa.org",
+      "template-free.jp",
+      "templatebank.com",
+      "webharu.com"
+     ]
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "bizocean.jp",
+      "fastaccounting.jp",
+      "freee.co.jp",
+      "makeleaps.com",
+      "robotpayment.co.jp",
+      "template.the-board.jp",
+      "templatebank.com"
+     ]
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "adobe.com",
+      "biz.moneyforward.com",
+      "freee.co.jp",
+      "microsoft.com",
+      "ntt-finance.co.jp",
+      "template.the-board.jp",
+      "templatebank.com",
+      "yayoi-kk.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "biz.moneyforward.com",
+      "freee.co.jp",
+      "jpinvoice.com",
+      "keihi.com",
+      "microsoft.com",
+      "romsearch.officestation.jp",
+      "shigyo-ai.com",
+      "zestyoga.net"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "bpo-keihi-sakugen": {
+   "checked": "2026-12-07",
+   "site": "corporate",
+   "kw": "bpo 経費削減",
+   "published": "2026-11-01",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "goodcall.com",
+      "ibm.com",
+      "insights.conduent.com",
+      "isg-one.com",
+      "kimonservices.com",
+      "monday.com",
+      "theofficegurus.com",
+      "unity-connect.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "4stella.co.jp",
+      "atena.co.jp",
+      "cct-inc.co.jp",
+      "debono.jp",
+      "ma-inc.jp",
+      "mfloow.com",
+      "next-sfa.jp",
+      "rakus.co.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "fudousan-hp-tesuryo-setsumei": {
+   "checked": "2026-12-07",
+   "site": "ai-lab",
+   "kw": "不動産会社 ホームページ 手数料 説明",
+   "published": "2026-11-01",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "housing-success.co.jp",
+      "mlit.go.jp",
+      "vertexaisearch.cloud.google.com"
+     ]
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://ai.7senses.co.jp/aio/fudousan-hp-tesuryo-setsumei/",
+      "https://ai.7senses.co.jp/aio/fudousan-hp-yokuaru-shitsumon/"
+     ],
+     "sources": [
+      "ai.7senses.co.jp",
+      "assist-plus-nagoya.co.jp",
+      "homes.co.jp",
+      "hp.cloud-office.jp",
+      "jpc-ltd.co.jp",
+      "morioka-ai.com",
+      "sell.yeay.jp",
+      "sitepick.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "athome.co.jp",
+      "conone.jp",
+      "facilo.jp",
+      "gro-bels.co.jp",
+      "ieul.jp",
+      "jitsumu-guide.com",
+      "rehouse.co.jp",
+      "sumitas.jp"
+     ]
+    }
+   },
+   "cited": true
+  },
+  "getsuji-kessan-bunseki-houhou": {
+   "checked": "2026-12-07",
+   "site": "corporate",
+   "kw": "月次決算 分析 方法",
+   "published": "2026-11-01",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Gemini": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://corp.7senses.co.jp/blog/getsuji-kessan-bunseki-houhou"
+     ],
+     "sources": [
+      "biz.moneyforward.com",
+      "career.jusnet.co.jp",
+      "corp.7senses.co.jp",
+      "ebis.obda.or.jp",
+      "ht-tax.or.jp",
+      "katsuko-office.jp",
+      "morimurakaikei.com",
+      "sapporotax.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ht-tax.or.jp",
+      "style-management.net",
+      "tomishita-tax.com",
+      "zeiken.co.jp",
+      "zeirisi-selection.funaisoken.co.jp"
+     ]
+    }
+   },
+   "cited": true
   }
  },
  "last_run": {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "state": "ok",
   "checked": 8,
   "failed": 0,
   "engines": [
    "ChatGPT",
+   "Gemini",
    "Perplexity",
    "Claude"
   ],

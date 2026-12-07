@@ -635,6 +635,792 @@
       "Perplexity",
       "Claude"
     ],
-    "sites": {}
+    "sites": {
+      "ai-lab": {
+        "queries": 5,
+        "asked": 5,
+        "cited": 2,
+        "items": [
+          {
+            "kw": "クリニック 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aisync.biz",
+                  "business.ntt-east.co.jp",
+                  "clinic-keiei-lab.com",
+                  "habiny.co.jp",
+                  "lany.co.jp",
+                  "leosophia.co.jp",
+                  "no-lang.com",
+                  "rockvil.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "assist-centering.co.jp",
+                  "biz.service.ntt-east.co.jp",
+                  "clasic.jp",
+                  "coomil.co.jp",
+                  "digikar.m3.com",
+                  "e-pace.co.jp",
+                  "gmotech.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "自由診療 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "clinic.s-suteki.co.jp",
+                  "gentosha-go.com",
+                  "grill.co.jp",
+                  "leadplus.co.jp",
+                  "leosophia.co.jp",
+                  "m-p-h.jp",
+                  "paraworks.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "cl-mirai-lab.doctorsfile.jp",
+                  "clinic.s-suteki.co.jp",
+                  "coomil.co.jp",
+                  "digikar.m3.com",
+                  "grill.co.jp",
+                  "gvalaw.jp",
+                  "m-p-h.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio チェック",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bring-flower.com",
+                  "btobmarketing.tmedia.co.jp",
+                  "note.com",
+                  "sitescouter.net",
+                  "ui.userlocal.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/tools/aio-check/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aioptcheck.com",
+                  "aiopulse.jp",
+                  "aioscan.com",
+                  "benchmarq.io",
+                  "officen-jp.com",
+                  "semrush.com"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aiopulse.jp",
+                  "analyzer.aiosoken.com",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aioチェッカー",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio-check.ai",
+                  "bring-flower.com",
+                  "devo.jp",
+                  "gptzero.me",
+                  "grammarly.com",
+                  "ui.userlocal.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "zerogpt.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aiochecker.solskedelabs.com.br",
+                  "aioptcheck.com",
+                  "check.aeojs.org",
+                  "devo.jp",
+                  "godaio.com",
+                  "indiehackers.com"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp",
+                  "note.com",
+                  "prov.co.jp",
+                  "sungrove.co.jp",
+                  "unomas.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio診断",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio-check.ai",
+                  "aioscore.jp",
+                  "atoz-design.jp",
+                  "dreamteller.biz",
+                  "hakuhodody-one.co.jp",
+                  "prtimes.jp",
+                  "ui.userlocal.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-hack.co.jp",
+                  "analyzer.aiosoken.com",
+                  "digimarl.com",
+                  "icrossborderjapan.com",
+                  "jiji.com",
+                  "mc.oro.com",
+                  "note.com",
+                  "officen-jp.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-hack.co.jp",
+                  "aio-check.ai",
+                  "aio.solgeo.co.jp",
+                  "aiogeoscan.com",
+                  "aiopulse.jp",
+                  "analyzer.aiosoken.com",
+                  "dolphinx.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      },
+      "corporate": {
+        "queries": 5,
+        "asked": 5,
+        "cited": 1,
+        "items": [
+          {
+            "kw": "経理課",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.hakodate.hokkaido.jp",
+                  "city.nagasaki.lg.jp",
+                  "city.yokosuka.kanagawa.jp",
+                  "pref.shizuoka.jp",
+                  "shigoto.mhlw.go.jp",
+                  "takashimadaira-hospital.jp",
+                  "tanesei.com",
+                  "tochigi.hospital-shinoyama.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "freee.co.jp",
+                  "mypage.otsuka-shokai.co.jp",
+                  "shigoto.mhlw.go.jp",
+                  "yayoi-kk.co.jp",
+                  "yoganbe.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経費精算 業務委託",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bill-one.com",
+                  "biz.moneyforward.com",
+                  "freee.co.jp",
+                  "hrmos.co",
+                  "keihi.com",
+                  "money.offers.jp",
+                  "persol-bd.co.jp",
+                  "rakus.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bill-one.com",
+                  "biz.moneyforward.com",
+                  "cloudbuddy.biz",
+                  "freelance-concierge.jp",
+                  "invox.jp",
+                  "keihi.com",
+                  "media.invoice.ne.jp",
+                  "nta.go.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "バックオフィス bpo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "backofficeforce.jp",
+                  "bod-grp.com",
+                  "gigabpo.com",
+                  "kanri-pro.com",
+                  "niftel.com",
+                  "office-expo.jp",
+                  "persol-group.co.jp",
+                  "scskslx.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/backoffice-bpo-toha"
+                ],
+                "sources": [
+                  "bewith.net",
+                  "corp.7senses.co.jp",
+                  "fujiko-san.com",
+                  "kantec.ne.jp",
+                  "pasona-ns.co.jp",
+                  "pasona.co.jp",
+                  "persol-bd.co.jp",
+                  "solution.bell24.co.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "業務委託 交通費",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "go.invoy.jp",
+                  "kannaikaikei.jp",
+                  "magazine.sokudan.work",
+                  "mikagecpa.com",
+                  "zeiri4.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "freelance-concierge.jp",
+                  "freelance.levtech.jp",
+                  "itpropartners.com",
+                  "lassic.co.jp",
+                  "money.offers.jp",
+                  "nomaris.laplas.co.jp",
+                  "relax-job.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "enterprise.goworkship.com",
+                  "freelance-concierge.jp",
+                  "gaichubase.com",
+                  "itpropartners.com",
+                  "lassic.co.jp",
+                  "onamae.com",
+                  "zeiri4.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経理補助とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "note.com",
+                  "ntvpc.co.jp",
+                  "rogcareer.co.jp",
+                  "sanotaku-ad.com",
+                  "staff.jusnet.co.jp",
+                  "tax-sano.com",
+                  "tax.yoshidakazuhito.net"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "chigai2.fromation.co.jp",
+                  "haken-kachigumi.com",
+                  "jmsc.co.jp",
+                  "staff.jusnet.co.jp",
+                  "word-sharing.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      },
+      "subsidy": {
+        "queries": 5,
+        "asked": 5,
+        "cited": 3,
+        "items": [
+          {
+            "kw": "農業補助金 返済不要",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
+                ],
+                "sources": [
+                  "be-farmer.jp",
+                  "grantos.jp",
+                  "hojyokin-portal.jp",
+                  "jfc.go.jp",
+                  "lp.7senses.co.jp",
+                  "maff.go.jp",
+                  "note.com",
+                  "sanchi.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "afj.or.jp",
+                  "agri.mynavi.jp",
+                  "fujino-gyosei.jp",
+                  "grantos.jp",
+                  "hojyokin-portal.jp",
+                  "j-support.jp",
+                  "koyano-cpa.gr.jp",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "agripick.com",
+                  "f11n.com",
+                  "grantos.jp",
+                  "hojokin-hub.ai",
+                  "hojyokin-concierge.com",
+                  "mietv.com",
+                  "no1pac.com",
+                  "ummkt.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "ベンダー登録とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/vendor-touroku-toha/"
+                ],
+                "sources": [
+                  "hojokin-office.essencimo.co.jp",
+                  "ironbird.jp",
+                  "lp.7senses.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "bidsinfo.com",
+                  "hojyokin-migiude.info",
+                  "hyperbots.com",
+                  "nationgraph.com",
+                  "onefinops.com",
+                  "planbase.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "hojokin-office.essencimo.co.jp",
+                  "ichidokiri.co.jp",
+                  "ja.helpleft.com",
+                  "job-q.me",
+                  "nozaki-gyousei-office.com",
+                  "planbase.co.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "個人事業主 車購入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.fukuoka.lg.jp",
+                  "city.nagoya.jp",
+                  "jcb.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
+                ],
+                "sources": [
+                  "hj-biz.web-fan.info",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojokin-kaigyo.com",
+                  "lp.7senses.co.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.hekinan.lg.jp",
+                  "grantos.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojokin-kaigyo.com",
+                  "hojokinmatch.jp",
+                  "logibuddy.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "article.hojokin-times.com",
+                  "carconnect.jp",
+                  "corporate.ai-con.lawyer",
+                  "ev-charge-enechange.jp",
+                  "gion-deliveryservice.co.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojyokin-concierge.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "美容室 レジ 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "beauty-pos.jp",
+                  "salog.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "beauty-pos.jp",
+                  "bireki.jp",
+                  "carearc.co.jp",
+                  "catalog.monex.co.jp",
+                  "ex.salonanswer.com",
+                  "hojyokin-portal.jp",
+                  "note.com",
+                  "postas.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bireki.jp",
+                  "blog.hypersoft.co.jp",
+                  "carearc.co.jp",
+                  "register-pos-navi.com",
+                  "rsvia.co.jp",
+                  "sagasukun.jp",
+                  "syatyoshien.jp",
+                  "tol-app.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "11consul.com",
+                  "carearc.co.jp",
+                  "ex.salonanswer.com",
+                  "local-mp.co.jp",
+                  "physical-ai-hojokin.jp",
+                  "rsvia.co.jp",
+                  "salon-grant.com",
+                  "shop-reform.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "エクセル 開発 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "mirasapo-plus.go.jp",
+                  "sangyo-rodo.metro.tokyo.lg.jp",
+                  "sei-info.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ans-net.co.jp",
+                  "corp.tanso-man.com",
+                  "handk-inc.co.jp",
+                  "hnavi.co.jp",
+                  "msystem.m-newsletter.com",
+                  "note.com",
+                  "softcampus.co.jp",
+                  "upgrade.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.fukui-sakai.lg.jp",
+                  "city.matsue.lg.jp",
+                  "info.gbiz.go.jp",
+                  "kyodo.co.jp",
+                  "mext.go.jp",
+                  "minna-systems.co.jp",
+                  "pref.miyagi.jp",
+                  "pref.saitama.lg.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "financeinjapan.com",
+                  "msystm.co.jp",
+                  "probel.jp",
+                  "sucsak.com",
+                  "tomodahinata.com",
+                  "vasemgt.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      }
+    }
   }
 }

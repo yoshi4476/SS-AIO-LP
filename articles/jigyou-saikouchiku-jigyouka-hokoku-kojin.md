@@ -153,7 +153,7 @@ faq:
 
 事業拡大にともない法人化を検討している場合、報告義務がどう引き継がれるかも早めに確認しておきたい点です。**法人成り後の手続きは[事業再構築補助金は法人成り後も続く？承継に必要な4つの手続き](https://lp.7senses.co.jp/blog/jigyou-saikouchiku-kojinjigyonushi-houjinnari/)にまとめています。**
 
-補助事業の完了時期によって報告義務がいつまで続くかを知りたい方は[事業再構築補助金は個人事業主もいつまで？後継3制度の使い方](https://lp.7senses.co.jp/blog/jigyou-saikouchiku-kojinjigyonushi-itsumade/)もあわせて確認してください。
+補助事業の完了時期によって報告義務がいつまで続くかを知りたい方は[事業再構築補助金は個人事業主もいつまで？後継3制度の使い方](https://lp.7senses.co.jp/blog/invoice-hojokin-kojinjigyonushi-itsumade/)もあわせて確認してください。
 
 他の給付金・補助金制度を横断で知りたい場合は個人事業主の給付金・補助金｜申請方法と使える4つの制度が参考になります。
 
