@@ -122,6 +122,28 @@ def test_bpo_categories_remain_and_new_articles_use_sysdev():
           (True, True))
 
 
+def test_month_budget_adds_only_in_that_month():
+    import rakko
+    print("\n■ ラッコ: その月だけ足す枠（rakko_budget_month）は、その月の目的の枠だけを増やす（社と全体の上限は変えない）")
+    cfg = {"rakko_budget_month": {"2026-12": {"volume": 15}}}
+    with mock.patch.object(rakko, "_site_cfg", return_value=cfg):
+        with mock.patch.object(rakko, "this_month", return_value="2026-12"):
+            check("足した月", (rakko.budget_split("x")["volume"], rakko.site_cap("x")), (45.0, 150.0))
+        with mock.patch.object(rakko, "this_month", return_value="2027-01"):
+            check("悪い例: 翌月には効かない", rakko.budget_split("x")["volume"], 30.0)
+    check("コーポレートの足した枠は12月の一括検索数1回分（最低料金）だけ",
+          _cfg()["rakko_budget_month"], {"2026-12": {"volume": rakko.BULK_MIN}})
+
+
+def test_manufacturing_is_an_industry():
+    print("\n■ 業種に製造業（システム開発のページの「製造業・卸売業」）")
+    cfg = _cfg()
+    check("起点と主要クエリの業種", ("製造業" in cfg["kw_seeds"]["industries"], "製造業" in cfg["key_queries"]["industries"],
+                            "製造業" in cfg["key_queries"]["industry_terms"]), (True, True, True))
+    groups = (len(cfg["key_queries"]["industries"]) + 1) * len(cfg["key_queries"]["services"])
+    check("主要クエリの上限は 組の数×3（1組3語は必ず残す）", cfg["key_queries"]["max"], groups * 3)
+
+
 def test_targets_are_writable_buyer_words():
     import kw_fit
     import kw_intent
