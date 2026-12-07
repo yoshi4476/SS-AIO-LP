@@ -713,6 +713,12 @@
         "言葉様"
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    },
+    "short": {
+      "date": "2026-12-07",
+      "sec": 45,
+      "title": "提案書にAIOとあったら何を見る？",
+      "youtube": "EuHef-BcCYQ"
     }
   },
   "aio-itsukara": {
@@ -1685,5 +1691,15 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/gaiheki-ai-sources/",
     "youtube": "CCbMF68xAHY"
+  },
+  "research-hoken": {
+    "site": "ai-lab",
+    "kind": "research",
+    "date": "2026-12-07",
+    "sec": 197,
+    "mp4": "automation/video/research-hoken.mp4",
+    "format": "duo",
+    "url": "https://ai.7senses.co.jp/research/hoken-ai-sources/",
+    "youtube": "ILIw_xE-yas"
   }
 }
