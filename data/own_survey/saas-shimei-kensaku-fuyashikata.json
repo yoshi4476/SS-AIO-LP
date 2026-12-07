@@ -1,0 +1,94 @@
+{
+ "v": 2,
+ "slug": "saas-shimei-kensaku-fuyashikata",
+ "ok": true,
+ "date": "2026-12-07",
+ "questions": [
+  "SaaS 指名検索 増やし方について教えてください",
+  "SaaS 指名検索 増やし方について、「SaaS指名検索とは」を教えてください",
+  "SaaS 指名検索 増やし方について、「なぜ今SaaS企業に指名検索の強化が必要なのか」を教えてください",
+  "SaaS 指名検索 増やし方について、「SaaS指名検索が伸びない3つの原因」を教えてください",
+  "SaaS 指名検索 増やし方について、「SaaS指名検索を増やす5つの施策」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "なぜ今SaaS企業に指名検索の強化が必要なのか",
+   "words": [
+    "強化"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "SaaS指名検索が伸びない3つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "SaaS指名検索を増やす5つの施策",
+   "words": [
+    "施策"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "SaaS指名検索とAI引用（LLMO）の関係",
+   "words": [
+    "AI引用",
+    "LLMO",
+    "関係"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "SaaS指名検索の伸びを測るKPIの見方",
+   "words": [
+    "KPI",
+    "見方"
+   ],
+   "hits": 2,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "6sense.com": "peer",
+  "adchecker.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "axis-corp.com": "peer",
+  "business.linkedin.com": "peer",
+  "developers.google.com": "peer",
+  "local-mp.co.jp": "peer",
+  "lupina.jp": "peer",
+  "pewresearch.org": "peer",
+  "ppc-log.com": "peer",
+  "sairu.co.jp": "peer",
+  "sedesign.co.jp": "peer",
+  "support.google.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 2,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 16047,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え10件のうち、『AI引用』に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『強化』に触れたものは1件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、進め方の手順は1件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは14件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}

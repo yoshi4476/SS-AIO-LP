@@ -52,3 +52,9 @@
 {"date": "2026-11-30", "site": "corporate", "url": "https://corp.7senses.co.jp/blog/shiwake-jidoka-houhou", "strategy": "mobile", "source": "lab", "LCP": 1951.0134810691318, "CLS": 0, "INP": null, "score": 98}
 {"date": "2026-11-30", "site": "subsidy", "url": "https://lp.7senses.co.jp/", "strategy": "mobile", "source": "lab", "LCP": 1202.0012590659132, "CLS": 0, "INP": null, "score": 99}
 {"date": "2026-11-30", "site": "subsidy", "url": "https://lp.7senses.co.jp/blog/ai-donyu-hojokin-jirei/", "strategy": "mobile", "source": "lab", "LCP": 1051.0177121438935, "CLS": 0, "INP": null, "score": 98}
+{"date": "2026-12-07", "site": "ai-lab", "url": "https://ai.7senses.co.jp/", "strategy": "mobile", "source": "lab", "LCP": 1260.0335965963177, "CLS": 0, "INP": null, "score": 100}
+{"date": "2026-12-07", "site": "ai-lab", "url": "https://ai.7senses.co.jp/aio/zouen-shukyaku-daikou/", "strategy": "mobile", "source": "lab", "LCP": 1413.0576414644768, "CLS": 0, "INP": null, "score": 100}
+{"date": "2026-12-07", "site": "corporate", "url": "https://corp.7senses.co.jp/", "strategy": "mobile", "source": "lab", "LCP": 1062.0019442652138, "CLS": 0, "INP": null, "score": 100}
+{"date": "2026-12-07", "site": "corporate", "url": "https://corp.7senses.co.jp/blog/shiwake-jidoka-houhou", "strategy": "mobile", "source": "lab", "LCP": 2101.018575145897, "CLS": 0, "INP": null, "score": 99}
+{"date": "2026-12-07", "site": "subsidy", "url": "https://lp.7senses.co.jp/", "strategy": "mobile", "source": "lab", "LCP": 1149.0020669371152, "CLS": 0, "INP": null, "score": 99}
+{"date": "2026-12-07", "site": "subsidy", "url": "https://lp.7senses.co.jp/blog/ai-donyu-hojokin-jirei/", "strategy": "mobile", "source": "lab", "LCP": 1052.0048768316492, "CLS": 0, "INP": null, "score": 100}

@@ -49,6 +49,12 @@ faq:
 
 **IT導入補助金は、運送業が限られたドライバー数と稼働時間で配送を回す仕組みをつくるときに使える制度です。**紙の日報や電話でのやり取りをITツールに置き換える投資の後押しとして設計されています。
 
+近い論点を[農業の補助金は50歳以上でも使える？年齢要件の線引き](/blog/nogyo-hojokin-50sai-ijo/)で扱っています。
+
+関連する内容として[返済不要の農業補助金は？](/blog/nogyo-hojokin-hensai-fuyou/)も公開しています。
+
+関連する内容として[農業の補助金を世界と比較｜日本の3つの違いと使い方](/blog/nougyou-hojokin-sekai-hikaku/)も公開しています。
+
 関連記事として、[ものづくり補助金は運送業も使える？](/blog/monozukuri-hojokin-unsougyou/)、[運送業の実績報告書｜傭車の契約名義とデジタコ対応の壁](/blog/unsougyou-jissekihoukokusho/)、[農業用倉庫に補助金は使える？](/blog/monozukuri-hojokin-nougyou-souko/)も公開しています。
 
 <div class="definition-box"><span class="term">デジタル化・AI導入補助金とは</span>、中小企業庁が実施する「中小企業デジタル化・AI導入支援事業」の愛称です。ソフトウェアやクラウドサービスの導入費用の一部を補助し、業務効率化や生産性向上を後押しします。</div>

@@ -33,6 +33,9 @@ TALK_TAIL = "からご相談いただけます。ご契約を前提としたご�
 # 「ご相談内容」が空で届く（詳細も空だと受付で弾かれる）。/contact/ は /contact へ 308 で転送される
 # ので末尾のスラッシュを付けない（2026-10-07 の点検。134本が転送を1回挟んでいた）
 CORP_CONTACT = "https://corp.7senses.co.jp/contact?s=keiri-bpo"
+# システム開発の記事（2026-12-07 運用者「新しい記事はシステム開発だけ」）は、相談フォームでシステム開発を選んで開く
+# （services.ts の slug。sites/corporate.json の cta_by_category と同じ）
+CORP_SYSDEV_CONTACT = "https://corp.7senses.co.jp/contact?s=system-development"
 # 以前の行き先 → 今の行き先。入っている記事は --relink で差し替える（差し替えるまで main は二重に入れない）
 RETIRED = {
     "https://corp.7senses.co.jp/contact/?s=keiri-shindan": CORP_CONTACT,
@@ -66,6 +69,8 @@ OFFER = {
                       "自社の経理のどこに時間がかかっているかは、", TALK_TAIL),
     "backoffice": (CORP_CONTACT, "バックオフィスの現状分析（無料）",
                    "どの業務から整理すべきかは、", TALK_TAIL),
+    "system-dev": (CORP_SYSDEV_CONTACT, "システム開発の無料相談",
+                   "開発が要るのか、市販のツールで足りるのかの見極めは、", TALK_TAIL),
 }
 # 同じ一文を何十本にも貼ると、それ自体が量産の指紋になる（実測で1文が106本に並んでいた）。
 # 事実（無料・登録不要・その場で点数／契約が前提ではない）は変えず、言い回しだけを記事ごとに変える。
@@ -87,6 +92,8 @@ LEAD_ALT = {
                       "経理の手間が集中している作業の洗い出しは、"],
     "backoffice": ["どの業務から整理すべきかは、", "手放せるバックオフィス業務の見極めは、",
                    "総務・経理のどこに負担が偏っているかは、"],
+    "system-dev": ["開発が要るのか、市販のツールで足りるのかの見極めは、", "どの業務から仕組みにするかの切り分けは、",
+                   "最初に作る範囲と費用の目安は、"],
 }
 TAIL_ALT = {
     TOOL_TAIL: [TOOL_TAIL, "で確かめられます。登録なしで、その場で点数が表示されます。",

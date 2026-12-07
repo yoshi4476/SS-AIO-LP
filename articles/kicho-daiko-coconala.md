@@ -52,6 +52,12 @@ faq:
 
 **記帳代行で頼めるのは、領収書や通帳の情報を会計ソフトに入力して帳簿を作る作業までです。**
 
+近い論点を[請求書テンプレ無料の入手先4種と確認6点](/blog/seikyusho-template-muryou/)で扱っています。
+
+関連する内容として[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)も公開しています。
+
+あわせて[個人事業主の帳簿の付け方](/blog/kojin-jigyonushi-choubo-tsukekata/)もご覧ください。
+
 <div class="definition-box"><span class="term">記帳代行とは</span>、取引の記録を会計ソフトに入力し、帳簿を作る作業を代わりに行うサービスです。決算書や申告書の作成とは、別の業務として扱われます。</div>
 
 個人で事業を行う人は、確定申告の要否にかかわらず、記帳と帳簿書類の保存が必要です。国税庁は、事業所得・不動産所得・山林所得を生ずべき業務を行うすべての人を対象としています。帳簿の保存期間は、白色申告の法定帳簿で7年、任意帳簿と書類で5年です（国税庁・2026年10月確認）。青色申告の場合の保存期間は、国税庁の<a href="https://www.nta.go.jp/publication/pamph/koho/kurashi/html/01_2.htm" target="_blank" rel="noopener">記帳や帳簿等保存・青色申告のページ</a>で確かめられます。
@@ -72,6 +78,8 @@ faq:
 ## ココナラの個人出品と法人BPOの5つの違い
 
 **個人出品と法人BPOは、継続性・守秘・対応範囲・責任の所在・費用の5点が違います。**
+
+あわせて[請求書の書き方｜個人が押さえる基本6項目と源泉徴収](/blog/seikyusho-kakikata-kojin/)もご覧ください。
 
 <figure><img src="/images/kicho-daiko-coconala/hikaku.png" alt="ココナラの個人出品と法人の経理BPOを、継続性や守秘など5つの観点で比べた表"></figure>
 

@@ -348,6 +348,18 @@ def main():
         print(f"  → {cta.get('label', '')}")
         if cta.get("note"):
             print(f"     {cta['note']}")
+    # 分野ごとに相談の行き先が違う社（コーポレートのシステム開発・2026-12-07）。経理の相談へ送ると問い合わせが分野違いになる
+    for cat, own in (cfg.get("cta_by_category") or {}).items():
+        if cat.startswith("_") or not isinstance(own, dict):
+            continue
+        c = sites_mod.cta_for(cfg, cat)
+        print(f"  ※ category: {cat} の記事は → {c.get('label', '')}（{c.get('url', '')}）")
+        if c.get("note"):
+            print(f"     {c['note']}")
+    if cfg.get("new_article_category") in (cfg.get("categories") or {}):
+        nc = cfg["new_article_category"]
+        print(f"\n■ 新しい記事の分野: {nc}（{cfg['categories'][nc]}）"
+              "— 新しく書く記事の category は必ずこれにする（ほかの分野は既存の記事の書き直しだけ）")
 
     print("\n■ 次に書くKW")
     nxt = hub_client.next_kw(cfg["id"])

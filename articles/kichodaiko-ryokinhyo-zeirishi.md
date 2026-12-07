@@ -49,6 +49,12 @@ faq:
 
 **税理士の報酬は、各事務所が自分で決めているため、料金表の作りも事務所ごとに違います。**税理士会の会則にあった報酬の規定は、すでに廃止されています。
 
+近い論点を[請求書発行手数料の相場｜代行サービス4タイプの料金差](/blog/seikyusho-hakko-tesuryo-souba/)で扱っています。
+
+近い論点を[青色申告会で記帳代行は頼める？](/blog/aoiro-shinkokukai-kichodaiko/)で扱っています。
+
+あわせて[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)もご覧ください。
+
 <a href="https://www.kinzei.or.jp/sites/default/files/document/data13-4.pdf" target="_blank" rel="noopener">近畿税理士会のサイトで公開されている報酬に関する資料</a>によると、<strong>2001年の税理士法改正で税理士会の報酬規定は廃止</strong>されました。2002年4月以降は、税理士が自らの責任で報酬額を決める方式です。
 
 関連する内容として[コーポレートとバックオフィスの違いは？](/blog/corporate-backoffice-chigai/)も公開しています。地域ごとの依頼先は[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)と[記帳代行を沖縄で頼むなら？](/blog/kichodaiko-okinawa/)で整理しています。

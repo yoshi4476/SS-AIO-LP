@@ -53,6 +53,14 @@ faq:
 
 **フリーランスの経理のやり方は、請求書発行・入金確認・源泉徴収の仕訳を毎月同じ順で回すことが基本です。**
 
+関連する内容として[請求書の三つ折りのやり方｜向きを間違えない3ステップ](/blog/seikyusho-mitsuori-yarikata/)も公開しています。
+
+近い論点を[BPO事業とは？受託側の仕組みと断られる依頼3つ](/blog/bpo-jigyou-toha/)で扱っています。
+
+近い論点を[請求書を銀行振込で支払う手順](/blog/seikyusho-ginko-furikomi-yarikata/)で扱っています。
+
+関連する内容として[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)も公開しています。
+
 <figure><img src="/images/freelance-keiri-yarikata/step.png" alt="フリーランス経理の3ステップ: 請求書を発行する、入金を確認する、源泉徴収を仕訳する" loading="lazy"><figcaption>フリーランスの経理は3ステップで回す</figcaption></figure>
 
 <div class="definition-box"><span class="term">フリーランスの経理とは</span>、案件ごとの請求と入金を個人で管理しながら、報酬から差し引かれた源泉徴収税額を記帳・精算する一連の作業のことです。</div>
@@ -225,7 +233,6 @@ faq:
 
 **請求書の発行漏れや確認漏れが増えたら、外注を検討する段階に来ています。**
 
-
 外注を考えるサインは次の3つです。
 
 - 請求書の発行漏れが増える
@@ -259,7 +266,6 @@ faq:
 <details><summary>収入が変動する月はどう資金管理すればいいですか？</summary><p class="faq-a">平均月収を基準に予算化し、税金分を入金のたびに先へ取り分けてください。</p></details>
 <details><summary>経理を自分で回す限界はどう見極めますか？</summary><p class="faq-a">請求書の発行漏れや源泉徴収の確認漏れが増えたら、外注を検討するサインです。</p></details>
 </div>
-
 
 経理のどこに時間がかかっているかを整理したい方は、[経理の現状分析（無料）](https://corp.7senses.co.jp/contact?s=keiri-bpo)をご利用ください。契約を前提にしたご案内ではありません。
 

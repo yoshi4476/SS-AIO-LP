@@ -51,6 +51,8 @@ faq:
 
 **工務店のAI検索集客は、掲載料で他社と並ぶポータルと違い、AIの回答に自社の名前と根拠が出る状態を自社サイトの中身でつくる集客です。**
 
+あわせて[リフォーム会社のAIO対策](/aio/reform-kaisha-aio-taisaku/)もご覧ください。
+
 <div class="definition-box"><span class="term">AI検索集客とは</span>、GoogleのAI OverviewやAIモード、ChatGPT・Gemini・Perplexityなどが答えを作るとき、自社の情報が根拠や候補として使われ、そこから問い合わせにつなげる集客の考え方です。</div>
 
 住宅ポータルは、お金を払えば掲載された日から一覧に並びます。ただし施主は同じ画面で他社と見比べます。掲載をやめれば、その日から反響は止まります。
@@ -80,6 +82,8 @@ AIに選ばれる書き方そのものは、[工務店・注文住宅のAIO対�
 ## 自社がAIにどう紹介されているかを確かめる4ステップ
 
 **AI検索集客の最初の一手は、施主と同じ質問を4つのAIに聞き、自社の名前と紹介のされ方を表に残すことです。**
+
+あわせて[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)もご覧ください。
 
 <figure><img src="/images/koumuten-ai-kensaku-shukyaku/kakunin-steps.png" alt="自社がAIにどう紹介されているかを確かめる4ステップ" width="1200" height="700" loading="lazy"><figcaption>自社がAIにどう紹介されているかを確かめる4ステップ（当メディア作成）</figcaption></figure>
 

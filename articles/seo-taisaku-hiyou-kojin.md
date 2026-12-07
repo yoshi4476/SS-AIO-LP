@@ -52,6 +52,8 @@ quality_attempts: 1
 
 **個人事業主のSEO対策の費用は、外部に払うお金と、自分が使う時間の合計で比べます。**
 
+費用の目安を先に押さえるなら、[SEO対策の費用はGoogleに払う？](/seo/seo-taisaku-hiyou-google/)が参考になります。
+
 <div class="definition-box"><span class="term">個人のSEO対策の費用</span>とは、外注費・ツール代と、記事を書き直す自分の作業時間を足したものです。見積書の金額だけでは比べられません。</div>
 
 2026年10月時点の相場の見立ては、払い方ごとに次の4つです。

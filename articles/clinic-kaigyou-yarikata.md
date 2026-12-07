@@ -61,6 +61,8 @@ faq:
 
 クリニック開業は、コンセプト設計から集患準備・広報までの6ステップで進みます。
 
+関連する内容として[歯科医院の閉院費用は？](/meo/shika-heiin-hiyou/)も公開しています。
+
 <figure><img src="/images/clinic-kaigyou-yarikata/steps.png" alt="クリニック開業までの6ステップ: コンセプト設計、立地・物件選定、資金調達・許認可、内装・医療機器準備、スタッフ採用、集患準備・広報" loading="lazy"><figcaption>クリニック開業までの6ステップ</figcaption></figure>
 
 ### ステップ1: コンセプト設計

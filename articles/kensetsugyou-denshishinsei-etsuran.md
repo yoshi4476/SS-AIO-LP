@@ -49,6 +49,12 @@ faq:
 
 **建設業の電子申請を閲覧する方法は、申請書類を見る「JCIP電子閲覧システム」と経審の点数を見る「CIIC」の2つです。**同じ「経審」を指していても、見たい情報によって使う窓口が変わります。
 
+関連する内容として[個人事業主の開業届を電子申請](/blog/kojinjigyonushi-kaigyoutodoke-denshishinsei/)も公開しています。
+
+関連する内容は[建設業許可の電子申請](/blog/kensetsugyou-kyoka-denshishinsei/)で整理しています。
+
+関連する内容は、[建設業の電子申請は行政書士に依頼すべき？](/blog/kensetsugyou-denshishinsei-gyoseishoshi/)で解説しています。
+
 関連する内容として[建設業の助成金4制度｜補助金との違いと使う順番](/blog/kensetsugyou-joseikin-hikaku/)も公開しています。
 
 関連する内容については、建設業の電子申請は行政書士に依頼すべき？にまとめています。

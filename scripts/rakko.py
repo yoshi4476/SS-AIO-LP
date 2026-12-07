@@ -269,6 +269,11 @@ def budget_split(site):
     for p, v in (_site_cfg(site).get("rakko_budget") or {}).items():
         if p in out:
             out[p] = _num(v, out[p])
+    # その月だけ足す枠（rakko_budget_month: {"YYYY-MM": {目的: 足す数}}）。運用者が月を決めて足し、翌月には効かない
+    # （2026-12-07: コーポレートのシステム開発の狙う語の検索数を、枠を使い切った月に取るため）。社と全体の上限はそのまま
+    for p, v in ((_site_cfg(site).get("rakko_budget_month") or {}).get(this_month()) or {}).items():
+        if p in out:
+            out[p] = round(out[p] + _num(v, 0), 2)
     return out
 
 

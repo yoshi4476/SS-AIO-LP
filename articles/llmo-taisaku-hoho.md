@@ -30,6 +30,10 @@ faq:
 
 **LLMO対策とは、AIチャットの回答内で自社が引用元・推奨先として選ばれるための最適化施策で、AIOとは対象のAIが違うだけで作業の多くは共通です。**
 
+近い論点を[士業が地域名の検索で上位に出るには？](/seo/shigyou-chiikimei-kensaku-joui/)で扱っています。
+
+あわせて[インバウンド飲食店のAI検索](/aio/inbound-inshokuten-ai-kensaku/)もご覧ください。
+
 <div class="definition-box"><span class="term">LLMO（Large Language Model Optimization）とは</span>、ChatGPTやPerplexityなどの大規模言語モデルが回答を作るときに、自社の情報を参照・引用してもらうための最適化のことです。</div>
 
 よく混同される[AIO対策](/aio/aio-taisaku-guide/)との違いは「対象」です。AIOはGoogle検索の最上部に出るAI回答（AI Overview）が対象で、LLMOはAIチャット全般が対象です。施策の中身は重なる部分が多いため、両方をセットで進めるのが効率的です。
@@ -87,6 +91,8 @@ AIが自社を知らなければ、この入口からの新規客は増えませ
 ## ChatGPTに引用される7つの方法
 
 7つの方法は「読める状態にする→答えやすい形にする→選ばれる理由を作る」の3段階に分かれます。
+
+あわせて[不動産会社のAIO対策のやり方は？](/aio/fudousan-aio-taisaku-yarikata/)もご覧ください。
 
 <figure><img src="/images/llmo-taisaku-hoho/steps.png" alt="LLMO対策の3段階: AIが読める状態にする、答えやすい形にする、選ばれる理由をつくる" width="1200" height="400" loading="lazy"><figcaption>LLMO対策の3段階（当メディア作成）</figcaption></figure>
 

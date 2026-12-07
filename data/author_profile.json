@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "same_as": [
   "https://www.linkedin.com/in/yu-haraguchi",
   "https://note.com/yu_haraguchi",
@@ -8,18 +8,6 @@
  ],
  "mentions": [],
  "works": [
-  {
-   "kind": "動画",
-   "title": "research-clinic",
-   "url": "https://www.youtube.com/watch?v=nQbOv2DGj4U",
-   "date": "2026-10-12"
-  },
-  {
-   "kind": "動画",
-   "title": "リフォームの集客代行は何を任せる？AI検索まで見る依頼の線引き",
-   "url": "https://www.youtube.com/watch?v=1-M1hFo734s",
-   "date": "2026-10-16"
-  },
   {
    "kind": "動画",
    "title": "research-dental",
@@ -88,12 +76,6 @@
   },
   {
    "kind": "動画",
-   "title": "買取店の集客で失敗する3つの原因｜AI検索に選ばれる店の条件",
-   "url": "https://www.youtube.com/watch?v=3TDURXhbkWE",
-   "date": "2026-11-06"
-  },
-  {
-   "kind": "動画",
    "title": "不動産の集客アイデア9つ｜AIに外される3つの落とし穴と始める順番",
    "url": "https://www.youtube.com/watch?v=tc03u3NkzPs",
    "date": "2026-11-07"
@@ -127,6 +109,24 @@
    "title": "research-gaiheki",
    "url": "https://www.youtube.com/watch?v=CCbMF68xAHY",
    "date": "2026-11-30"
+  },
+  {
+   "kind": "動画",
+   "title": "工務店のAI検索集客｜来場予約までの導線を4ステップで確かめる",
+   "url": "https://www.youtube.com/watch?v=c8tT5Jz-qj8",
+   "date": "2026-12-05"
+  },
+  {
+   "kind": "動画",
+   "title": "買取店の集客で失敗する3つの原因｜AI検索に選ばれる店の条件",
+   "url": "https://www.youtube.com/watch?v=KBcGXscLOe4",
+   "date": "2026-12-06"
+  },
+  {
+   "kind": "動画",
+   "title": "research-hoken",
+   "url": "https://www.youtube.com/watch?v=ILIw_xE-yas",
+   "date": "2026-12-07"
   }
  ],
  "credentials": [],
@@ -257,9 +257,9 @@
   }
  ],
  "counts": {
-  "articles": 415,
+  "articles": 394,
   "datasets": 14,
-  "videos": 28,
+  "videos": 29,
   "research": 31
  }
 }

@@ -47,6 +47,10 @@ quality_attempts: 3
 
 リフォームの集客方法とは、施主が情報を集める複数の経路に自社の情報を置き、比較検討の土俵に乗るための一連の施策です。
 
+あわせて[SEO対策の成果報酬型は費用が膨らむ？](/seo/seo-taisaku-hiyou-seika-houshu/)もご覧ください。
+
+あわせて[造園の集客代行は成果報酬で選ぶ？](/aio/zouen-shukyaku-daikou/)もご覧ください。
+
 <div class="definition-box"><span class="term">リフォームの集客方法とは</span>、ポータルサイト（複数のリフォーム会社を一覧で比較できる情報サイト）・自社サイト・SNS・紹介・チラシ・Web広告といった複数のチャネルに、施工実績と信頼できる情報を継続的に発信し、施主からの問い合わせにつなげる一連の取り組みを指します。1つのチャネルに頼らず、経路を分散させることが本来の狙いです。</div>
 
 <a href="https://www.dreamnews.jp/press/0000356164" target="_blank" rel="noopener">矢野経済研究所の調査</a>によると、<strong>2025年の住宅リフォーム市場規模は前年比2.5%増の7兆5,119億円</strong>と推計されています。市場自体は拡大していますが、==パイの奪い合いは激しくなっており、待っているだけでは反響は増えません==。
@@ -78,6 +82,8 @@ quality_attempts: 3
 ## リフォームの集客方法6つ
 
 反響を増やす集客方法は、ポータルサイト・自社サイトのSEO・MEO・SNS・紹介・チラシ・Web広告の6つに整理できます。関連する内容は、[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)と[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)にまとめています。
+
+近い論点を[OB客紹介の仕組み化とは？](/ai-marketing/obkyaku-shoukai-shikumi/)で扱っています。
 
 <figure><img src="/images/reform-shukyaku-hoho/houhou.png" alt="リフォームの集客方法6つ: ポータルサイトへの掲載、自社サイトのSEO・MEO対策、SNSでの施工事例発信、OB客・紹介の仕組み化、チラシ・折込広告、Web広告の活用" loading="lazy"><figcaption>リフォームの集客方法6つ</figcaption></figure>
 
@@ -203,6 +209,8 @@ Web広告は、施工事例ページが整ってから出稿するなら即効�
 ## 生成AI検索時代のリフォーム集客で意識すべきこと
 
 生成AI検索の広がりにより、AIが会社名を挙げて回答する場面が増えており、正確な情報発信の積み重ねが最大の対策になります。
+
+関連する内容として[住宅会社のInstagram連携とは？](/ai-marketing/jutaku-instagram-renkei/)も公開しています。
 
 <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html" target="_blank" rel="noopener">総務省の令和7年版情報通信白書</a>によると、<strong>日本の個人の生成AI利用経験は26.7%</strong>です。「◯◯市 リフォーム 会社」のようにAIに候補を尋ねる施主も、今後増えていくと見込まれます。
 

@@ -56,7 +56,7 @@ faq:
 
 関連する内容を先に押さえるなら、[ものづくり補助金2025年度](/blog/monozukuri-hojokin-2025-kojinjigyonushi/)が参考になります。
 
-関連する内容は[事業再構築補助金は個人事業主もいつまで？](/blog/jigyou-saikouchiku-kojinjigyonushi-itsumade/)で整理しています。
+関連する内容は[事業再構築補助金は個人事業主もいつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)で整理しています。
 
 <div class="definition-box"><span class="term">個人事業主1人</span>とは、本人以外に給与を支払う雇用契約者がいない事業形態を指します。ものづくり補助金の23次公募は、この状態のままでは基本要件を満たせません。</div>
 

@@ -47,6 +47,8 @@ faq:
 
 記帳代行のやり方は、資料の準備・委託先への引き渡し・仕訳と入力・内容の確認・試算表の受け取りの5つのステップに分かれます。
 
+関連する内容として[ATM入出金の記帳のやり方](/blog/atm-kicho-yarikata/)も公開しています。
+
 <div class="definition-box"><span class="term">記帳代行のやり方</span>とは、レシートや通帳などの証憑を委託先に渡し、仕訳・入力を任せたうえで、試算表として受け取るまでの一連の進め方のことです。==準備の段階で渡す資料を整理しておくほど、委託先での確認作業が減り、試算表の完成も早まります。==</div>
 
 <figure><img src="/images/kichodaiko-yarikata/nagare.png" alt="記帳代行を依頼する5ステップ: 資料の準備、委託先へ引き渡し、仕訳・入力、内容の確認、試算表の受領" loading="lazy"><figcaption>記帳代行を依頼する5ステップ</figcaption></figure>

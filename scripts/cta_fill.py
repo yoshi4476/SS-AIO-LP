@@ -28,13 +28,13 @@ NEED = 2
 NL = chr(10)
 
 
-def cta_html(site_id):
-    """サイト設定の文言でCTAを1つ作る"""
+def cta_html(site_id, category=""):
+    """サイト設定の文言でCTAを1つ作る（記事のカテゴリに専用の入口があればそれ。sites.cta_for）"""
     import sites as S
     cfg = S.load_all().get(site_id) or {}
     # 設定は cfg["cta"] = {label, url, note} の形。ここを読み違えると
     # 3サイトとも同じ文言になり、サイトごとの売り物が伝わらない
-    c = cfg.get("cta") or {}
+    c = S.cta_for(cfg, category)
     label = c.get("label") or "無料で相談する"
     # /lp/ は AI集客ラボにしか無い。ほかの社の記事に入ると相談のボタンが 404 になる（2026-10-08: 2本）。
     # 配信先の見た目（お客様の社 の .cta-inline など）への読み替えは配信の時に publish.py が行う
@@ -98,6 +98,9 @@ def main():
         return relink(a.write)
 
     import sites as S
+    fitted = fit_category(a.write)
+    print(f"   カテゴリの相談の入口に{'そろえた' if a.write else 'そろえる候補'}: {len(fitted)}本（{sum(n for _, n in fitted)}か所）")
+    print("CTA_FIT=" + str(sum(n for _, n in fitted)))
     done = skip = 0
     for p in sorted((ROOT / "articles").glob("*.md")):
         if p.name.startswith("_"):
@@ -125,7 +128,7 @@ def main():
         if not ps:
             skip += 1
             continue
-        block = cta_html(sid)
+        block = cta_html(sid, cat.group(1))
         nb = body
         for pos in ps:                      # 後ろから入れる
             nb = (nb[:pos].rstrip(NL) + NL * 2 + block + NL * 2
@@ -198,10 +201,73 @@ def stale_links(write=False):
             continue
         t = p.read_bytes().decode("utf-8")
         cat = re.search(r"^category:\s*(\S+)", t, re.M)
-        cur = (((conf.get(S.find_category_owner(cat.group(1)) if cat else "") or {}).get("cta") or {}).get("url") or "")
+        cfg = conf.get(S.find_category_owner(cat.group(1)) if cat else "") or {}
+        cur = S.cta_for(cfg, cat.group(1) if cat else "").get("url") or ""
         if not cur.startswith("http"):
             continue
         new, n = _relink_text(t, cur)
+        if n:
+            out.append((p.stem, n))
+            if write:
+                p.write_bytes(new.encode("utf-8"))
+    return out
+
+
+# ── カテゴリに専用の相談の入口がある記事は、その入口へそろえる ────────────────────
+# 書く AI は社の cta（経理BPOの相談）を写すことがある。システム開発の記事（2026-12-07〜）の相談ボタンが、
+# 相談フォームで経理BPOを選んで開かないようにする。配信の前（publish_flow の cta_fill --write）で毎回そろえる
+_BUTTON = re.compile(r'(<a\b[^>]*\bclass="[^"]*\bcta-button\b[^"]*"[^>]*>)(.*?)</a>', re.S)
+
+
+def _same_form(href, url):
+    """href が url と同じ相談フォーム（同じホスト・同じパス。末尾の / と ?s= の違いは問わない）か"""
+    from urllib.parse import urlsplit
+    a, b = urlsplit(href), urlsplit(url)
+    return (a.scheme in ("http", "https") and a.netloc == b.netloc and not a.fragment
+            and a.path.rstrip("/") == b.path.rstrip("/"))
+
+
+def _fit_text(text, site, cur):
+    """相談ボタン（class="cta-button"）のうち、社の cta と同じ相談フォームを指すものを cur の行き先にする。
+    文言が社の cta の文言そのままなら cur の文言に、箱の説明が社の cta の説明そのままなら cur の説明にする。(新しい本文, 件数)"""
+    n = 0
+
+    def fix(m):
+        nonlocal n
+        tag, inner = m.group(1), m.group(2)
+        h = _HREF.search(tag)
+        if not h or h.group(1) == cur["url"] or not _same_form(h.group(1), site.get("url") or ""):
+            return m.group(0)
+        n += 1
+        if site.get("label") and cur.get("label") and inner.strip() == site["label"]:
+            inner = cur["label"]
+        return tag[:h.start(1)] + cur["url"] + tag[h.end(1):] + inner + "</a>"
+    new = _BUTTON.sub(fix, text)
+    note, cnote = (site.get("note") or "").rstrip("。"), (cur.get("note") or "").rstrip("。")
+    if n and note and cnote and note != cnote:
+        new = new.replace(f"<p>{note}。</p>", f"<p>{cnote}。</p>").replace(f"<p>{note}</p>", f"<p>{cnote}。</p>")
+    return new, n
+
+
+def fit_category(write=False):
+    """専用の相談の入口（sites の cta_by_category）を持つカテゴリの記事で、社の cta を指す相談ボタンを差し替える。[(slug, 件数)]"""
+    import sites as S
+    conf = S.load_all()
+    out = []
+    for p in sorted((ROOT / "articles").glob("*.md")):
+        if p.name.startswith("_"):
+            continue
+        t = p.read_bytes().decode("utf-8")
+        cat = re.search(r"^category:\s*(\S+)", t, re.M)
+        if not cat:
+            continue
+        cfg = conf.get(S.find_category_owner(cat.group(1)) or "") or {}
+        if not isinstance((cfg.get("cta_by_category") or {}).get(cat.group(1)), dict):
+            continue
+        cur = S.cta_for(cfg, cat.group(1))
+        if not str(cur.get("url") or "").startswith("http"):
+            continue
+        new, n = _fit_text(t, cfg.get("cta") or {}, cur)
         if n:
             out.append((p.stem, n))
             if write:

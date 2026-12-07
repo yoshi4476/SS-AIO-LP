@@ -280,7 +280,10 @@ def test_periphery_is_stopped_and_seeds_carry_context():
     corp = json.loads((ROOT / "sites" / "corporate.json").read_text(encoding="utf-8"))
     sub = json.loads((ROOT / "sites" / "subsidy.json").read_text(encoding="utf-8"))
     check("コーポレートの起点に「記帳」単独が無い（通帳の記帳を拾う）", "記帳" in corp["kw_seeds"]["industries"], False)
-    check("コーポレートの起点は記帳代行の文脈", any(s.startswith("記帳") and s != "記帳" for s in corp["kw_seeds"]["industries"]), True)
+    # 2026-12-07 から新しい記事はシステム開発だけ。起点は「記帳代行」からシステム開発の語へ替えた（記帳の語は積まない）
+    check("コーポレートの起点はシステム開発の文脈（記帳の語を起点にしない）",
+          (any("システム" in s or "開発" in s for s in corp["kw_seeds"]["industries"]),
+           any(s.startswith("記帳") for s in corp["kw_seeds"]["industries"])), (True, False))
     check("補助金の意図に「電子申請」単独が無い（建設業許可・社会保険の電子申請を拾う）", "電子申請" in sub["kw_seeds"]["intents"], False)
     check("補助金の意図は「補助金 電子申請」", "補助金 電子申請" in sub["kw_seeds"]["intents"], True)
     # 補助金の周辺（AI・IT以外の補助金）は続けるが、主力（AI導入・IT導入）より少ない配分にする

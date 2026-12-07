@@ -83,6 +83,10 @@ faq:
 
 不動産の集客方法は、ポータル・自社サイト・MEO・SNS・紹介・AI検索対応の6つに整理できます。
 
+あわせて[士業の制度解説記事で集客するには？](/aio/shigyou-seido-kaisetsu-kiji/)もご覧ください。
+
+関連する内容として[士業事務所が選ばれるホームページとは？](/aio/shigyou-erabareru-homepage/)も公開しています。
+
 <figure><img src="/images/fudousan-shukyaku-houhou/channels.png" alt="不動産の集客方法6つのチャネル: ポータルサイト、自社サイトSEO、MEO(地図検索)、SNS・ブログ、紹介の強化、AI検索対応" loading="lazy"><figcaption>不動産の集客方法6つのチャネル</figcaption></figure>
 
 **チャネル1: ポータルサイト。**SUUMO・athome・LIFULL HOME'Sなどへの掲載です。即効性は最も高い一方、掲載費に見合う反響が出ているかを定期的に見直してください。
@@ -222,6 +226,8 @@ SNS・紹介: 検索・紹介からの流入の有無
 ## AIに会社名を挙げてもらうために今できること
 
 生成AI検索の広がりにより、AIが会社名を挙げて物件相談に答える場面が増えており、正確な情報発信の積み重ねが対策になります。
+
+関連する内容として[GA4では見えないAIクローラー](/aio/aio-log-bunseki-tool-hikaku/)も公開しています。
 
 <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html" target="_blank" rel="noopener">総務省の令和7年版情報通信白書</a>によると、<strong>日本の個人の生成AI利用経験は26.7%</strong>です。「〇〇駅 賃貸 会社」のようにAIに候補を尋ねる利用者も、今後増えていくと見込まれます。
 

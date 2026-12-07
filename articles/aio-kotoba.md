@@ -45,6 +45,10 @@ faq:
 
 **Web集客でAIOと言えば、GoogleのAI回答に自社ページが出典として選ばれるための対策のことです。**
 
+近い論点を[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)で扱っています。
+
+あわせて[不動産のWeb集客で効かない更新2つと先に作る3ページ](/aio/fudousan-web-shukyaku/)もご覧ください。
+
 | 分野 | AIOが指すもの |
 |:--|:--|
 | Web集客 | AI検索への対策 |
@@ -144,6 +148,10 @@ AEOとGEOについては、<a href="https://developers.google.com/search/docs/fu
 
 **AIOとLLMOを別物と思い込み、同じ作業に2つの費用を払うのが最も多い失敗の型です。**
 
+関連する内容として[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)も公開しています。
+
+あわせて[不動産の集客アイデア9つ](/aio/fudousan-shukyaku-idea/)もご覧ください。
+
 言葉の取り違えから起きる失敗を、起きること・原因・避け方の3つで整理しました。
 
 | 起きること | 原因 | 避け方 |
@@ -162,7 +170,6 @@ AEOとGEOについては、<a href="https://developers.google.com/search/docs/fu
 支援先の新しい会社でも同じです。立ち上げた3つのサイトへの相談は、2026年8月1日から10月19日までに合計6件でした（売り込みとテストの送信を除く）。順位が上がっても、相談の数は別に見る必要があります。
 
 <span class="txt-red">表示回数だけを見て「AIOが効いた」と判断するのはNGです。</span>回答の中で社名やサービス名が読まれ、指名検索や相談につながっているかまで見てください。測り方は<a href="/aio/aio-taisaku-keisoku-houhou/">AIO対策の計測方法</a>で手順にしています。
-
 
 自社サイトがAI検索にどこまで対応できているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。登録なしで、その場で点数が表示されます。
 

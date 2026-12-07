@@ -830,5 +830,85 @@
       1.13
     ],
     "unknown": true
+  },
+  "monozukuri-hojokin-kyuyo-shikyu-sogaku@2026-10-31": {
+    "ratio": 0.62,
+    "control": 0.85,
+    "pos_gain": 3.4124999999999996,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "stuck"
+  },
+  "kichodaiko-hiyou-kanjoukamoku@2026-11-02": {
+    "ratio": 1.67,
+    "control": 1.813,
+    "pos_gain": 1.5619047619047617,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.64,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      1.84
+    ],
+    "unknown": true
+  },
+  "gaichuuhi-seikyuusho-kakikata@2026-11-02": {
+    "ratio": 0.54,
+    "control": 1.813,
+    "pos_gain": 1.6955128205128212,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.24,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      1.84
+    ],
+    "unknown": true
+  },
+  "aio-log-bunseki-tool-hikaku@2026-11-02": {
+    "ratio": 0.26,
+    "control": 1.813,
+    "pos_gain": -2.6376811594202896,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      2
+    ],
+    "exp_clk": 0.11,
+    "ctr": [
+      0.0,
+      33.33
+    ],
+    "ctrl_ctr": [
+      0.0,
+      1.84
+    ],
+    "unknown": true
   }
 }
