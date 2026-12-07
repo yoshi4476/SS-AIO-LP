@@ -53,7 +53,7 @@
    本文の幅 1240px のままだと、1920px の画面でヘッダー（1520px・左右 --hpad）より内側に縮み、左右が空いて見えた。
    ヘッダーと同じ端にそろえ、写真の列を広げ、広い画面では見出しも一段大きくする。読み込むものは増やさない（CSS だけ） */
 @media (min-width: 961px) {
-  .home .lx-hero { padding: clamp(48px, 3.6vw, 72px) 0 var(--s5); }
+  .home .lx-hero { padding: clamp(40px, 2.6vw, 56px) 0 var(--s5); }
   .home .lx-hero .wrap { max-width: 1520px; padding: 0 var(--hpad); }
   .home .hero-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(40px, 4.5vw, 96px); }
   .home .lx-hero .lx-h1 { font-size: max(var(--fs-h1), min(4.5rem, 3.75vw)); }
