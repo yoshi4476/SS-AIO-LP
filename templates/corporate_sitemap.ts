@@ -6,6 +6,7 @@ import { news } from "@/lib/news";
 import { posts, type BlogPost } from "@/lib/blog";
 import { themes } from "@/lib/themes";
 import { site } from "@/lib/site";
+import { children as sysdevChildren } from "@/lib/sysdevChildren";
 
 // 管制塔（SSオウンドメディア）の templates/corporate_sitemap.ts から配布している。ここを直さず管制塔側を直す。
 // 画像: https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps
@@ -83,9 +84,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
+    // システム開発の子のページ（業務システム・AI・製造業）
+    ...sysdevChildren.map((c) => ({
+      url: `${site.url}/services/system-development/${c.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     // 自社プロダクトのLP。契約獲得の入口なので事業ページと同じ優先度にする
     { url: `${site.url}/rakushift`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${site.url}/aio-agent`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${site.url}/stage`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${site.url}/company`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${site.url}/press/kit`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     { url: `${site.url}/news`, lastModified: now, changeFrequency: "weekly", priority: 0.6 },
@@ -99,6 +108,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/research/ai-answers`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${site.url}/blog/theme`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
     { url: `${site.url}/tools/keiri-check`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/tools/site-health`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/tools/site-health/sample`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${site.url}/tools/sysdev-check`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${site.url}/tools/sysdev-sheet`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${site.url}/tools/sysdev-estimate`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     ...themes.map((t) => ({
       url: `${site.url}/blog/theme/${t.slug}`,
       lastModified: now,
