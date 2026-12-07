@@ -83,6 +83,11 @@ def test_legal_claims_detector_and_all_public_pages():
     # つながって採択率の主張に見えた（2026-11-02。計算の事実を登録してからの誤検知）
     check("材料: 一次情報に当社の作成代行・支援社数の主張が無い",
           [(f.get("id"), LC.find(f.get("claim", ""))) for f in facts["facts"] if LC.find(f.get("claim", ""))], [])
+    # 2026-12-07 運用者の決定: 台帳で count_ok を付けた件数だけは出す。決めた語がそろわない支援社数は今までどおり止める
+    approved = "AIO・SEOを始めて半年で、会社名での検索（指名検索）が始める前より増えた支援先は6社以上です"
+    check("材料: 運用者が出すと決めた件数（count_ok）は止めず、ほかの支援社数は止める",
+          (LC.find(approved), bool(LC.find("AIO・SEOを始めて半年で、問い合わせが増えた支援先は6社以上です")),
+           bool(LC.find("当社はこれまでに6社以上の導入を支援しました"))), ([], True, True))
     sub = json.loads((ROOT / "sites" / "subsidy.json").read_text(encoding="utf-8"))
     check("材料: 補助金サイトの記事下の案内が作成代行と読めない",
           (LC.find(sub["cta_desc"]), "申請書類の準備まで" in sub["cta_desc"]), ([], False))

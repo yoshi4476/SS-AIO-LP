@@ -1,0 +1,125 @@
+{
+ "v": 2,
+ "slug": "getsuji-kessan-kabushiki-gaisha",
+ "ok": true,
+ "date": "2026-12-07",
+ "questions": [
+  "月次決算 株について教えてください",
+  "月次決算 株について、「株式会社に月次決算の義務はある？」を教えてください",
+  "月次決算 株について、「取締役会のある株式会社は3か月ごとの報告に何を使う？」を教えてください",
+  "月次決算 株について、「役員報酬の改定と中間申告で月次の数字が要るのはいつ？」を教えてください",
+  "月次決算 株について、「株の「月次」は上場会社の売上速報で別物」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "株式会社に月次決算の義務はある？",
+   "words": [
+    "株式会社",
+    "義務"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "取締役会のある株式会社は3か月ごとの報告に何を使う？",
+   "words": [
+    "取締役会",
+    "株式会社",
+    "報告"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "役員報酬の改定と中間申告で月次の数字が要るのはいつ？",
+   "words": [
+    "役員報酬",
+    "中間申告",
+    "改定",
+    "月次"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "株の「月次」は上場会社の売上速報で別物",
+   "words": [
+    "上場会社",
+    "売上速報",
+    "月次",
+    "別物"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "株式会社が月次決算を省いたときの失敗例",
+   "words": [
+    "株式会社",
+    "失敗例"
+   ],
+   "hits": 4,
+   "of": 10
+  }
+ ],
+ "official": [
+  {
+   "term": "会社法",
+   "org": "公的機関",
+   "of": 10,
+   "hits": 4
+  },
+  {
+   "term": "法人税法",
+   "org": "公的機関",
+   "of": 10,
+   "hits": 1
+  }
+ ],
+ "sources": {
+  "4649.ai": "peer",
+  "ashiyakaikei.com": "peer",
+  "biz.moneyforward.com": "peer",
+  "bk.mufg.jp": "peer",
+  "catalog.monex.co.jp": "media",
+  "crear-ac.co.jp": "peer",
+  "ey.com": "peer",
+  "govforum.jp": "peer",
+  "hrdev.jp": "peer",
+  "ics-kaikeiken.net": "peer",
+  "j-net21prod.smrj.go.jp": "public",
+  "kabubiz.com": "peer",
+  "kaihiro.jp": "peer",
+  "kigyoujitsumu.com": "media",
+  "legalus-staff.jp": "peer",
+  "media.paypay-sec.co.jp": "peer",
+  "nta.go.jp": "public",
+  "obc.co.jp": "peer",
+  "office-lso.com": "peer",
+  "onward-hd.co.jp": "peer",
+  "plant-co.jp": "peer",
+  "sogyotecho.jp": "media",
+  "sr-akatsuki.com": "peer",
+  "www2.jpx.co.jp": "peer",
+  "yayoi-kk.co.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 8,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 0,
+  "専門家への相談": 1
+ },
+ "chars": 12476,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、公的機関の資料にある「法人税法」に触れたものは1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、公的機関の資料にある「会社法」に触れたものは4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは進め方の手順は0件、費用の金額（◯円）は1件、専門家への相談は1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは25件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが3件でした。"
+ ]
+}
