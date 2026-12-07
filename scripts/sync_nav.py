@@ -32,6 +32,18 @@ F_RX = re.compile(r'(<nav aria-label="フッターナビゲーション"[^>]*>)(
 C_RX = re.compile(r'[ \t]*<div class="footer-credit">.*?</div>\n?', re.S)
 COPY_RX = re.compile(r'<div class="copyright">.*?</div>', re.S)
 FOOTER = '<footer class="site-footer">'
+# ヘッダーの上の細い帯（電話の行。A案 2026-12-07）。あれば作り直し、無ければ足す
+U_RX = re.compile(r'(<header class="site-header"[^>]*>)\n?(?:[ \t]*<div class="utility">.*?</div>\s*</div>\n?)?', re.S)
+
+
+def utility():
+    import build
+    return build.UTILITY_HTML
+
+
+def fix_utility(text, util):
+    """site-header の先頭に電話の行をそろえる（何度当てても同じ）"""
+    return U_RX.sub(lambda m: m.group(1) + "\n" + util + "\n", text, count=1)
 
 
 def wanted():
@@ -63,21 +75,24 @@ def fix_credit(text, cred):
     return text[:i] + body + text[j:]
 
 
-def fix(text, gnav, fnav, cred=None):
+def fix(text, gnav, fnav, cred=None, util=None):
     out = G_RX.sub(lambda m: m.group(1) + "\n" + gnav + "\n    " + m.group(3), text, count=1)
     out = F_RX.sub(lambda m: m.group(1) + "\n" + fnav + "\n    " + m.group(3), out, count=1)
+    if util is not None:
+        out = fix_utility(out, util)
     return fix_credit(out, cred) if cred is not None else out
 
 
 def apply_credit(site=SITE):
-    """制作表記だけを全ページに揃える（build.py が出力の最後に呼ぶ）。揃えたページ数を返す"""
+    """制作表記とヘッダーの電話の行を全ページに揃える（build.py が出力の最後に呼ぶ）。揃えたページ数を返す"""
     cred = credit()
+    util = utility()
     n = 0
     for p in sorted(Path(site).rglob("*.html")):
         t = p.read_text(encoding="utf-8", errors="surrogateescape")
         if FOOTER not in t:
             continue
-        u = fix_credit(t, cred)
+        u = fix_utility(fix_credit(t, cred), util)
         if u != t:
             p.write_text(u, encoding="utf-8", errors="surrogateescape", newline="\n")
             n += 1
@@ -87,12 +102,13 @@ def apply_credit(site=SITE):
 def run(write):
     gnav, fnav = wanted()
     cred = credit()
+    util = utility()
     changed = []
     for p in sorted(SITE.rglob("*.html")):
         t = p.read_text(encoding="utf-8", errors="surrogateescape")
         if not (G_RX.search(t) or F_RX.search(t) or FOOTER in t):
             continue
-        u = fix(t, gnav, fnav, cred)
+        u = fix(t, gnav, fnav, cred, util)
         if u != t:
             changed.append(p)
             if write:

@@ -170,6 +170,12 @@ ORG_NUMBER = "3120001227825"
 ORG_ADDRESS = {"postal": "537-0003", "region": "大阪府", "city": "大阪市東成区",
                "street": "神路1丁目7-4 コンフォートビル901・902"}
 ORG_TEL = "06-4305-7547"
+# ヘッダーの上の細い帯（電話の行。A案 2026-12-07）。文言はフッターの電話の行と同じにする。
+# 生成ページ（記事・一覧）はここから、固定ページは sync_nav.py が同じ形を差し込む
+UTILITY_HTML = ('  <div class="utility">\n    <div class="utility-in">\n'
+                f'      <p class="utility-tel"><a href="tel:{ORG_TEL.replace("-", "")}" data-cta="tel_header">'
+                f'TEL {ORG_TEL}（9:00〜20:00 / 土日祝休）</a></p>\n'
+                '    </div>\n  </div>')
 ORG_SAME_AS = [
     "https://x.com/sevensensece",   # 会社のXアカウント
     f"https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo={ORG_NUMBER}",
@@ -1089,6 +1095,7 @@ def build_article(path: Path, template: str, related: str = "", unpublished_urls
         "{{OG_IMAGE}}": SITE_URL + meta.get("eyecatch", "/images/ogp-default.png"),
         "{{SITE_NAME}}": SITE_NAME,
         "{{NAV}}": _nav("nav", NAV_DEFAULT),
+        "{{UTILITY}}": UTILITY_HTML,
         "{{FOOTER_NAV}}": _nav("footer_nav", FOOTER_NAV_DEFAULT),
         "{{FOOTER_CREDIT}}": _footer_credit(),
         "{{CAT_NAME}}": cat_name,
@@ -1147,17 +1154,17 @@ def sync_listings(all_metas):
     """トップの新着とカテゴリ一覧の記事リストを自動同期（手動追記を廃止し書き忘れをゼロに）"""
     newest = sorted(all_metas, key=lambda m: (str(m["date"]), m["slug"]), reverse=True)
 
-    def replace(page: Path, metas, label):
+    def replace(page: Path, metas, label, tile=None):
         if not page.exists():
             return
         html = page.read_text(encoding="utf-8-sig")
-        tiles = "\n".join(post_tile(m) for m in metas)
+        tiles = "\n".join(tile(m, i == 0) if tile else post_tile(m) for i, m in enumerate(metas))
         new_html, n = LISTING_RE.subn(lambda mt: f"{mt.group(1)}\n{tiles}\n  {mt.group(2)}", html)
         if n and new_html != html:
             page.write_text(new_html, encoding="utf-8")
             print(f"SYNC: {label} の記事リストを自動更新（{len(metas)}件）")
 
-    replace(SITE / "index.html", newest[:6], "トップ新着")
+    replace(SITE / "index.html", newest[:6], "トップ新着", home_tile)
     for cat in CATEGORIES:
         cat_metas = [m for m in newest if m["category"] == cat]
         replace(SITE / cat / "index.html", cat_metas, f"カテゴリ {cat}")
@@ -1578,6 +1585,7 @@ window.addEventListener('load',function(){{if(navigator.webdriver)return;setTime
 <body>
 
 <header class="site-header">
+{utility}
   <div class="inner">
     <a class="brand" href="/">
       <img class="brand-logo" src="/images/company/logo.png" alt="SEVEN SENSES" width="371" height="147">
@@ -1688,7 +1696,7 @@ def page_shell(h1="記事一覧", desc="", more=(), kicker=None, cta=None, top="
         title += "｜記事と実例のまとめ"
     elif title.endswith("の記事"):
         title += "まとめ｜集客の手順と実例"
-    return dict(site=SITE_NAME, url=SITE_URL, nav=_nav("nav", NAV_DEFAULT),
+    return dict(site=SITE_NAME, url=SITE_URL, nav=_nav("nav", NAV_DEFAULT), utility=UTILITY_HTML,
                 footer_nav=_nav("footer_nav", FOOTER_NAV_DEFAULT),
                 footer_credit=_footer_credit(),
                 h1=_html_escape(h1), title=_html_escape(title), desc=_html_escape(desc),
@@ -1852,7 +1860,7 @@ def build_research_pages(all_metas=()):
         # 調査の数字を見た直後に「御社の地域では？」の入口を置く（末尾の帯だけだと、最後まで読んだ人にしか届かない）
         _aic = {"dental": "dental", "clinic": "clinic", "fudosan": "fudosan", "koumuten": "koumuten", "shigyou": "zeirishi"}.get(ind, "")
         _entry = ('<section class="section" style="padding-top:0"><div style="max-width:1120px;margin:0 auto;padding:18px 22px;'
-                  'border:1px solid var(--line,#e3e7ee);border-radius:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">'
+                  'border-top:2px solid var(--ink,#0d1b33);border-bottom:1px solid var(--rule,#d5dbe5);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">'
                   '<p style="margin:0;font-weight:700">この調査は全国の質問です。御社の地域で、AIが何を出典にしているかを確かめませんか。</p>'
                   f'<a class="btn btn-primary" href="/tools/ai-check/{"?ind=" + _aic if _aic else ""}" data-cta="research_top_aicheck_{ind}">'
                   '御社の地域で確かめる（無料）</a></div></section>')
@@ -2785,6 +2793,29 @@ def drop_live_sources(text, live_urls):
     if n:
         print(f"   公開中の記事を転送元にしていた行を {n}件外しました（転送の輪を作らない）")
     return "\n".join(keep) + ("\n" if keep else ""), n
+
+
+# トップの新着（A案）: 1本目は表紙の記事として大きく（PC は左の7割・スマホは画面の幅）、残りは目次の小さな写真
+# （PC 136px・スマホ 112px）。sizes を表示の幅に合わせないと、スマホで小さな写真にも 1600px の元の写真を読む。
+# data/capabilities.json が build.py の行番号を根拠にしているので、行の位置を変えないよう末尾に置く
+HOME_TILE_SIZES = ("(max-width: 960px) 100vw, 700px", "(max-width: 760px) 112px, (max-width: 960px) 100vw, 136px")
+
+
+def home_tile(meta, first):
+    """トップの新着の1本。post_tile と同じ作りに、冒頭の画像の小さい版（-800）の srcset と表示の幅を足す"""
+    tile = post_tile(meta)
+    src = industry_thumbs.shown(meta["eyecatch"]) if meta.get("eyecatch") else ""
+    small = eyecatch_small(src) if src else None
+    if not small:
+        return tile
+    try:
+        from PIL import Image
+        w = Image.open(SITE / str(src).split("?")[0].lstrip("/")).width
+    except Exception:
+        return tile
+    sizes = HOME_TILE_SIZES[0 if first else 1]
+    return tile.replace(f'<img src="{src}" ',
+                        f'<img src="{src}" srcset="{small} {EYECATCH_SMALL_W}w, {str(src).split("?")[0]} {w}w" sizes="{sizes}" ', 1)
 
 
 if __name__ == "__main__":

@@ -72,35 +72,8 @@
     })(root);
   });
 
-  // マグネティックボタン: カーソルに吸い付く主要CTA（pointer:fineのみ）
-  if (!reduce && window.matchMedia('(pointer: fine)').matches) {
-    document.querySelectorAll('.btn-primary, .nav-cta').forEach(function (btn) {
-      btn.addEventListener('pointermove', function (e) {
-        var r = btn.getBoundingClientRect();
-        var dx = (e.clientX - r.left - r.width / 2) / r.width;
-        var dy = (e.clientY - r.top - r.height / 2) / r.height;
-        btn.style.transform = 'translate(' + (dx * 7).toFixed(1) + 'px,' + (dy * 5).toFixed(1) + 'px)';
-      });
-      btn.addEventListener('pointerleave', function () { btn.style.transform = ''; });
-    });
-
-    // カーソルグロー（青の残光がゆっくり追従）
-    var glow = document.createElement('div');
-    glow.className = 'cursor-glow';
-    glow.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(glow);
-    var gx = 0, gy = 0, tx = 0, ty = 0, glowOn = false;
-    document.addEventListener('pointermove', function (e) {
-      tx = e.clientX; ty = e.clientY;
-      if (!glowOn) { glow.style.opacity = '1'; glowOn = true; }
-    }, { passive: true });
-    (function loop() {
-      gx += (tx - gx) * 0.09;
-      gy += (ty - gy) * 0.09;
-      glow.style.transform = 'translate(' + gx.toFixed(1) + 'px,' + gy.toFixed(1) + 'px)';
-      requestAnimationFrame(loop);
-    })();
-  }
+  // ボタンがマウスに吸い付く動きと、マウスを追う青い光は A案では使わない（2026-12-07）。
+  // 光は画面の上を毎フレーム描き直していたので、外すと表示も軽くなる
 
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {

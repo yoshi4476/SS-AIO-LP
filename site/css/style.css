@@ -1,7 +1,8 @@
 /* ============================================================
-   AI集客ラボ v3｜セブンセンシズ株式会社
-   青 × 白 — クリーン / ワイド / タイル
-   見出し: Zen Kaku Gothic New / EN・数字: Outfit / 本文: Noto Sans JP
+   AI集客ラボ｜セブンセンシズ株式会社
+   A案「編集部・メディア型」（運用者の決定 2026-12-07）
+   白い紙面・墨の濃紺の文字・押してほしいボタンだけ青。丸い札・影・段階色・追従の光は使わない。
+   見出し: 端末の明朝（Webフォントを足さない）／本文: 端末のゴシック
    ============================================================ */
 
 /* Windows の本文を細く薄くしない（2026-10-08）。「Yu Gothic」の既定は細い Regular で、
@@ -12,34 +13,60 @@
 @font-face { font-family: "YuGothicM"; src: local("Yu Gothic Bold"), local("YuGothic-Bold"); font-weight: 700; }
 
 :root {
-  --navy: #0b2447;
-  --navy-deep: #071a38;
-  --blue: #2563eb;
-  --blue-deep: #1d4ed8;
-  --sky: #eaf2fe;
-  --sky-2: #dcebfd;
+  /* A案の色（コントラストは白の上の比。A案の README 2章で実測）。強調の青（--accent）は押してほしいボタンだけに使う */
+  --paper: #ffffff;
+  --paper-2: #f3f5f8;      /* 節を分ける面。紺に寄せた灰 */
+  --ink: #0d1b33;          /* 墨紺（文字・罫・図の主系列）: 17.19 */
+  --ink-2: #3b4862;        /* 本文の副・入力欄の縁: 9.17 */
+  --mute: #56627a;         /* 注記: 6.13 */
+  --rule: #d5dbe5;         /* 飾りの罫（情報を持たない） */
+  --mark: #e3e9f2;         /* 太字の下の薄い帯 */
+  --accent: #2563eb;       /* 押してほしいボタン: 白文字 5.17・墨の地に 3.33 */
+  --accent-press: #1d4ed8; /* 押した時: 白文字 6.70 */
+  --chart-2: #5b6983;      /* 図の2系列目 */
+  --serif: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Noto Serif JP", "Noto Serif CJK JP", "BIZ UDPMincho", serif;
+  /* 文字の段階: 14 注記 / 17 本文 / 21 小見出し / 28〜40 節の見出し / 36〜64 一言 */
+  --fs-note: 0.875rem;
+  --fs-body: 1.0625rem;
+  --fs-h3: 1.3125rem;
+  --fs-h2: clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem);
+  --fs-h1: clamp(2.25rem, 1.1rem + 3.4vw, 4rem);
+  /* 余白の段階 */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 136px;
+  --wrap: 1240px;
+  --hdr: 76px;
+  --hpad: clamp(20px, 2.2vw, 40px);
+
+  /* 前の版の名前は残し、値を A案に寄せる（全ページの部品がこの名前で色を読んでいる）。
+     --blue は「強調」ではなく墨として読む。ボタンの青は --accent で個別に当てる */
+  --navy: #0d1b33;
+  --navy-deep: #0d1b33;
+  --blue: #0d1b33;
+  --blue-deep: #0d1b33;
+  --sky: #f3f5f8;
+  --sky-2: #d5dbe5;
   --bg: #ffffff;
-  --bg-alt: #f5f8fc;
-  --line: #e3eaf3;
-  --text: #10203a;
-  --muted: #5b6b84;
-  --cat-aio: #2563eb;
-  --cat-seo: #4f46e5;
-  --cat-meo: #0d9488;
-  --cat-ai: #0284c7;
-  --chart-base: #0d9488;   /* グラフ基本色（CVD/コントラスト検証PASS・直接ラベル併用） */
-  --chart-accent: #2563eb; /* グラフ強調色 */
+  --bg-alt: #f3f5f8;
+  --line: #d5dbe5;
+  --text: #0d1b33;
+  --muted: #56627a;
+  --cat-aio: #0d1b33;
+  --cat-seo: #0d1b33;
+  --cat-meo: #0d1b33;
+  --cat-ai: #0d1b33;
+  --chart-base: #5b6983;   /* 図の2系列目（白文字の札 5.54） */
+  --chart-accent: #0d1b33; /* 図の主系列 */
   --max-article: 760px;
-  --max-wide: 1760px;
-  --gutter: clamp(1.25rem, 5vw, 6.5rem);
-  --head: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "YuGothicM", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", "BIZ UDPGothic", Meiryo, sans-serif;
+  --gutter: clamp(20px, 4vw, 48px);
+  --max-wide: calc(var(--wrap) + var(--gutter) * 2);
+  --head: var(--serif);
   --sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "YuGothicM", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", "BIZ UDPGothic", Meiryo, sans-serif;
-  --en: "Outfit", "Segoe UI", sans-serif;
+  --en: var(--sans);
   --ease-out: cubic-bezier(.19, 1, .22, 1);
-  --shadow-sm: 0 1px 2px rgba(11,36,71,.05), 0 4px 12px -4px rgba(11,36,71,.06);
-  --shadow-md: 0 2px 4px rgba(11,36,71,.05), 0 12px 32px -12px rgba(11,36,71,.14);
-  --shadow-lg: 0 24px 64px -24px rgba(11,36,71,.28);
-  --radius: 18px;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --radius: 0px;
   /* メインビジュアルの写真。ここの1行がトップとLPの両方に反映される。
      差し替えるときは site/images/home/ に置いてファイル名を変えるだけでよい */
   --mv-photo: image-set(url("/images/home/mv.webp") type("image/webp"),
@@ -49,149 +76,142 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 /* 行き先（/lp/#service・目次の見出しなど）が固定のヘッダーの下に潜らないように */
-html { scroll-padding-top: 84px; }
-@media (max-width: 1260px) { html { scroll-padding-top: 68px; } }
-::selection { background: var(--sky-2); color: var(--navy); }
-::-webkit-scrollbar { width: 12px; }
-::-webkit-scrollbar-track { background: var(--bg-alt); }
-::-webkit-scrollbar-thumb { background: #c3d2e8; border-radius: 6px; border: 3px solid var(--bg-alt); }
-::-webkit-scrollbar-thumb:hover { background: var(--blue); }
+/* 上の細い帯（電話）は流れ、題字の帯（76px）だけが残る。92px = 76px ＋ 16px の空き。畳む幅は約59px */
+html { scroll-padding-top: 92px; -webkit-text-size-adjust: 100%; }
+@media (max-width: 1240px) { html { scroll-padding-top: 76px; } }
+::selection { background: var(--mark); color: var(--ink); }
 
 body {
   margin: 0;
   font-family: var(--sans);
-  font-size: 16px;
-  line-height: 2;
-  color: var(--text);
-  background: var(--bg);
+  font-size: var(--fs-body);
+  line-height: 1.8;
+  letter-spacing: .02em;
+  color: var(--ink);
+  background: var(--paper);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+@media (max-width: 760px) { body { font-size: 1rem; } }
 
-h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; line-height: 1.45; letter-spacing: .01em; margin: 0; }
-.en-num, .kicker { font-family: var(--en); }
-a { color: var(--text); }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 600; line-height: 1.5; letter-spacing: .02em; margin: 0; }
+/* 見出しは文節で折る（対応しないブラウザは keep-all で句読点の後ろだけで折る） */
+h1, h2, h3 { word-break: keep-all; overflow-wrap: anywhere; }
+@supports (word-break: auto-phrase) { h1, h2, h3 { word-break: auto-phrase; } }
+/* 最後の行に「い。」「る」のような1〜2字だけが落ちないよう、最後の数行の折り返しを整える。
+   対応しないブラウザは今までどおりの折り返しになるだけで崩れない */
+body { text-wrap: pretty; }
+/* ボタン・札・図の項目名のような短い文は、語の途中（「相談す/る」「買い/物」）で折らず文節で折る。
+   対応しないブラウザは keep-all（句読点の後ろで折り、収まらなければどこでも折る） */
+.btn, .cta-button, button, dt, summary, figcaption, .box-title, .nl-text strong, .site-footer nav a, .vz-l, .lx-proof .s, .lx-proof .l, .lead, .step-title {
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+@supports (word-break: auto-phrase) {
+  .btn, .cta-button, button, dt, summary, figcaption, .box-title, .nl-text strong, .site-footer nav a, .vz-l, .lx-proof .s, .lx-proof .l, .lead, .step-title { word-break: auto-phrase; }
+  /* 表の見出し（「中央/値」）。overflow-wrap: anywhere を付けると列の最小幅が1字まで縮み、
+     スマホの表で数字や語が1字ずつ折れたので、表には付けない。対応しないブラウザは今の折り返しのまま */
+  th { word-break: auto-phrase; }
+}
+.btn, .cta-button { text-wrap: balance; }
+.tbl-history td:first-child { white-space: nowrap; }   /* 監修者の経歴の「2020年3/月」 */
+.en-num, .kicker { font-family: var(--sans); }
+a { color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1px; }
 p { margin: 0 0 1.4em; }
 img { max-width: 100%; height: auto; }
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+strong { font-weight: 700; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
-/* ---------- スクロール演出 ---------- */
-html.js .reveal {
-  opacity: 0;
-  transform: translateY(34px) scale(.985);
-  filter: blur(7px);
-  transition:
-    opacity .9s cubic-bezier(.16, 1, .3, 1) var(--d, 0ms),
-    transform .9s cubic-bezier(.16, 1, .3, 1) var(--d, 0ms),
-    filter .9s cubic-bezier(.16, 1, .3, 1) var(--d, 0ms);
-}
-html.js .reveal.in { opacity: 1; transform: none; filter: none; }
-html.js .reveal-d1 { transition-delay: .1s; }
-html.js .reveal-d2 { transition-delay: .2s; }
-html.js .reveal-d3 { transition-delay: .3s; }
+/* ---------- スクロール演出: A案では浮き上がりの演出をせず、常に見せる（site.js は .reveal を付けるが見た目は変えない） ---------- */
+html.js .reveal, html.js .reveal.in { opacity: 1; transform: none; filter: none; transition: none; }
 @media (prefers-reduced-motion: reduce) {
-  html.js .reveal { opacity: 1; transform: none; transition: none; }
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; }
 }
 
-/* ---------- ヘッダー ---------- */
-.site-header {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(255,255,255,.85);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
+/* ---------- ヘッダー（A案）: 上の細い帯（電話）＋ 題字の帯（ロゴ・メニュー10項目・無料ツール・無料相談） ----------
+   1241px 以上は10項目を1行で全部見せ、1240px 以下は開け閉めするメニューに畳む（A案の README 6章で各幅を測った）。
+   上の帯（36px）は流れ、題字の帯だけが画面の上に残る。HTML の作りは sync_nav.py と build.py がそろえる */
+.site-header { position: sticky; top: -37px; z-index: 50; display: flex; flex-direction: column; background: #fff; border-bottom: 1px solid var(--rule); }
+.utility { border-bottom: 1px solid var(--rule); background: var(--paper); }
+.utility-in { max-width: 1520px; margin: 0 auto; padding: 0 var(--hpad); display: flex; justify-content: flex-end; align-items: center; height: 36px; font-size: var(--fs-note); }
+.utility-tel { margin: 0; color: var(--ink-2); line-height: 1.4; }
+.utility-tel a { color: inherit; text-decoration: none; }
+.utility-tel a:hover { color: var(--ink); text-decoration: underline; }
+.site-header .inner { width: 100%; max-width: 1520px; margin: 0 auto; padding: 0 var(--hpad); height: var(--hdr); display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 14px; flex: none; text-decoration: none; color: var(--ink); }
+.brand-glyph { width: 36px; height: 36px; flex-shrink: 0; }
+.brand-logo { width: 84px; height: auto; flex-shrink: 0; }
+.brand .mark { display: flex; flex-direction: column; padding-left: 14px; border-left: 1px solid var(--rule); font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.2; letter-spacing: .04em; color: var(--ink); white-space: nowrap; }
+.brand .by { display: block; margin-top: 3px; font-family: var(--sans); font-weight: 400; font-size: .75rem; letter-spacing: .06em; color: var(--mute); white-space: nowrap; }
+.global-nav { margin-left: auto; flex: none; display: flex; align-items: center; gap: clamp(12px, 1.3vw, 22px); }
+.global-nav a { padding: 6px 0; border-bottom: 2px solid transparent; font-size: .9375rem; font-weight: 700; line-height: 1.4; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.global-nav a:hover { border-bottom-color: var(--ink); }
+/* 別事業・会社の2つ: メニューの中に置いたまま、外のサイトへ移ることを小さな角の印で示す */
+.global-nav a[target="_blank"]::after { content: ""; display: inline-block; width: 5px; height: 5px; margin-left: 5px; border-top: 1.5px solid var(--mute); border-right: 1.5px solid var(--mute); transform: translateY(-3px); }
+.global-nav .nav-tool { margin-left: 4px; padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 4px; }
+.global-nav .nav-tool:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.global-nav .nav-cta { padding: 10px 16px; border: 1.5px solid var(--accent); border-radius: 4px; background: var(--accent); color: #fff; }
+.global-nav .nav-cta:hover { background: var(--accent-press); border-color: var(--accent-press); color: #fff; }
+/* 1520px 未満は文字を 14px・間を詰めて1行に収める */
+@media (max-width: 1519.98px) {
+  .global-nav { gap: 14px; }
+  .global-nav a { font-size: .875rem; letter-spacing: .02em; }
+  .brand .by { display: none; }
 }
-.site-header .inner {
-  max-width: var(--max-wide); margin: 0 auto; padding: .8rem var(--gutter);
-  display: flex; align-items: center; gap: 1.5rem;
+@media (max-width: 1365.98px) {
+  .global-nav { gap: 12px; }
+  .global-nav a { letter-spacing: 0; }
+  .brand-logo { width: 72px; }
+  .global-nav .nav-tool, .global-nav .nav-cta { padding: 9px 12px; }
 }
-.brand { text-decoration: none; display: flex; align-items: center; gap: .8rem; }
-.brand-glyph { width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px; }
-.brand-logo { height: 34px; width: auto; flex-shrink: 0; }
-.footer-logo { height: 38px; width: auto; margin-bottom: .7rem; display: block; }
-.brand .mark { font-family: var(--head); font-weight: 900; font-size: 1.2rem; color: var(--navy); line-height: 1.15; }
-.brand .by { display: block; font-family: var(--sans); font-weight: 500; font-size: .6rem; color: var(--muted); letter-spacing: .14em; }
-.global-nav { margin-left: auto; display: flex; gap: 1.5rem; align-items: center; }
-/* 項目が増えても折り返さない。入り切らない幅では詰め、さらに狭ければメニューボタンに畳む */
-.global-nav a { white-space: nowrap; }
-.global-nav a { font-size: .86rem; font-weight: 600; text-decoration: none; color: var(--muted); padding: .3em 0; position: relative; transition: color .2s; }
-.global-nav a:not(.nav-cta):hover { color: var(--blue); }
-.global-nav a:not(.nav-cta)::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 100%; background: var(--blue); border-radius: 2px; transform: scaleX(0); transform-origin: right; transition: transform .3s var(--ease-out); }
-.global-nav a:not(.nav-cta):hover::after { transform: scaleX(1); transform-origin: left; }
-.global-nav .nav-cta { color: #fff; background: var(--blue); padding: .65em 1.5em; border-radius: 10px; font-weight: 700; box-shadow: var(--shadow-sm); transition: background .2s, transform .2s var(--ease-out); }
-.global-nav .nav-cta:hover { background: var(--blue-deep); transform: translateY(-1px); }
-/* パソコンのヘッダーを大きく（2026-11-15 運用者「ヘッダーが少し小さい」。高さ72px・ロゴ34px・文字13.8pxだった）。
-   スマホ（1260px以下）は画面の1割未満の決まりがあるので変えない。幅に応じて詰め、ロゴと社名は縮めない
-   （前は1280px前後で社名が3行に折れていた。狭い幅の指定は後ろの指定に負けて効いていなかった） */
-@media (min-width: 1261px) {
-  .site-header .inner { padding-top: 1.3rem; padding-bottom: 1.3rem; gap: 1.8rem; }
-  .brand { flex-shrink: 0; }
-  .brand-logo { height: 50px; }
-  .brand .mark { font-size: 1.65rem; white-space: nowrap; }
-  .brand .by { font-size: .74rem; white-space: nowrap; }
-  .global-nav { gap: 1.7rem; }
-  .global-nav a { font-size: 1.04rem; }
-  .site-header .global-nav .nav-cta { padding: .75em 1.7em; }
-  .site-header .global-nav .nav-tool { padding: .65em 1.3em; }
-}
-/* 1920px より狭い幅は、左右の余白を詰めて文字の大きさを保つ */
-@media (min-width: 1261px) and (max-width: 1800px) {
-  .site-header .inner { gap: 1.3rem; padding-left: clamp(1.5rem, 2.6vw, 3rem); padding-right: clamp(1.5rem, 2.6vw, 3rem); }
-  .global-nav { gap: 1.15rem; }
-  .global-nav a { font-size: .96rem; }
-  .site-header .global-nav .nav-cta { padding: .7em 1.35em; }
-  .site-header .global-nav .nav-tool { padding: .6em 1.05em; }
-}
-/* 1500px 以下は幅に比例して詰める（1440px で 15px 前後の文字を保ち、1261px でも1行に収める） */
-@media (min-width: 1261px) and (max-width: 1500px) {
-  .site-header .inner { gap: 1rem; padding-left: 1.6vw; padding-right: 1.6vw; }
-  .brand-logo { height: 44px; }
-  .brand .mark { font-size: 1.48rem; }
-  .brand .by { font-size: .68rem; }
-  .global-nav { gap: 1.12vw; }
-  .global-nav a { font-size: 1.06vw; }
-  .site-header .global-nav .nav-cta { padding: .65em 1.1em; }
-  .site-header .global-nav .nav-tool { padding: .55em .9em; }
-}
-@media (min-width: 1261px) and (max-width: 1360px) {
-  .brand-logo { height: 40px; }
-  .brand .mark { font-size: 1.34rem; }
-}
-
-/* モバイルメニュー */
-.nav-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #fff; cursor: pointer; position: relative; }
-.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
-  content: ""; position: absolute; left: 50%; width: 20px; height: 2px; border-radius: 2px;
-  background: var(--navy); transform: translateX(-50%); transition: transform .3s var(--ease-out), opacity .2s;
-}
-.nav-toggle span { top: 21px; }
+.nav-toggle { display: none; position: relative; margin-left: auto; width: 48px; height: 48px; padding: 0; border: 1.5px solid var(--ink); border-radius: 4px; background: #fff; cursor: pointer; }
+.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { content: ""; position: absolute; left: 50%; width: 20px; height: 2px; background: var(--ink); transform: translateX(-50%); }
+.nav-toggle span { top: 22px; }
 .nav-toggle span::before { top: -6px; }
 .nav-toggle span::after { top: 6px; }
 .nav-open .nav-toggle span { background: transparent; }
 .nav-open .nav-toggle span::before { transform: translateX(-50%) translateY(6px) rotate(45deg); }
 .nav-open .nav-toggle span::after { transform: translateX(-50%) translateY(-6px) rotate(-45deg); }
-@media (max-width: 1260px) {
-  /* 固定のヘッダーは画面の1割未満に（2026-10-08）。上下の余白 .8rem で 72px、ツールの帯と合わせて 111px を
-     スマホの画面の13%で常に覆っていた。上下 .5rem・ボタン 42px で約 59px にする */
-  .site-header .inner { padding-top: .5rem; padding-bottom: .5rem; }
+.hdr-tools { display: none; }
+@media (max-width: 1240px) {
+  .site-header { top: 0; }
+  .utility { display: none; order: 3; }
+  /* スマホの題字の帯は約59px（上下 .5rem ＋ ボタン 42px）。画面を固定のヘッダーで取りすぎない */
+  .site-header .inner { height: auto; padding-top: .5rem; padding-bottom: .5rem; flex-wrap: wrap; column-gap: 12px; }
+  .brand { gap: 10px; }
+  .brand-logo { width: 74px; }
+  .brand .mark { padding-left: 10px; font-size: 1.125rem; }
   .nav-toggle { display: block; width: 42px; height: 42px; }
-  .nav-toggle span { top: 20px; }
-  .global-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: #fff; border-bottom: 1px solid var(--line); box-shadow: var(--shadow-md); padding: .6rem 1.25rem 1.1rem; }
-  .nav-open .global-nav { display: flex; }
-  .global-nav a:not(.nav-cta) { display: block; padding: .8em .2em; border-bottom: 1px solid var(--line); font-size: .95rem; }
-  .global-nav a:not(.nav-cta)::after { display: none; }
-  .global-nav .nav-cta { margin-top: .9rem; text-align: center; padding: .9em; }
+  .nav-toggle span { top: 18.5px; }
+  .global-nav { display: none; }
+  /* 開いたメニューは画面の高さまで。横向きのスマホでも下の項目まで動かして届く */
+  .site-header.nav-open { max-height: 100vh; max-height: 100dvh; overflow-y: auto; }
+  .site-header.nav-open .inner { padding-bottom: var(--s2); }
+  .site-header.nav-open .global-nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; width: 100%; margin: 0; }
+  .site-header.nav-open .global-nav a { padding: 14px 2px; border-bottom: 1px solid var(--rule); font-size: 1rem; }
+  .site-header.nav-open .global-nav .nav-tool, .site-header.nav-open .global-nav .nav-cta { margin: var(--s2) 0 0; text-align: center; border-bottom-width: 1.5px; }
+  .site-header.nav-open .utility { display: block; border: 0; border-top: 1px solid var(--rule); }
+  .site-header.nav-open .utility-in { justify-content: flex-start; height: auto; padding-top: 14px; padding-bottom: 16px; }
+  /* 無料ツールの帯（site.js がトップと /tools/ に足す）。高さを先に取り、ずれを出さない（CLS） */
+  body.home .site-header:has(.nav-tool), body:has(.tools-main) .site-header:has(.nav-tool) { padding-bottom: 44px; }
+  .hdr-tools { display: flex; position: absolute; left: 0; right: 0; bottom: 0; height: 44px; align-items: center; gap: 4px; padding: 0 var(--gutter); background: var(--paper-2); border-top: 1px solid var(--rule); overflow-x: auto; scrollbar-width: none; }
+  .hdr-tools::-webkit-scrollbar { display: none; }
+  .hdr-tools a { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; font-size: .875rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; white-space: nowrap; }
+  .hdr-tools a:first-child { padding-left: 0; padding-right: 14px; border-right: 1px solid var(--rule); color: var(--ink-2); text-decoration: none; }
+}
+@media (max-width: 380px) {
+  .brand-logo { width: 60px; }
+  .brand .mark { font-size: 1rem; }
 }
 
-.progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--blue), #60a5fa); z-index: 60; }
+.progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--ink); z-index: 60; }
 
 /* ---------- パンくず ---------- */
-.breadcrumb { max-width: var(--max-wide); margin: 0 auto; padding: .9rem var(--gutter) 0; font-size: .83rem; color: var(--muted); }
+.breadcrumb { max-width: var(--max-wide); margin: 0 auto; padding: var(--s3) var(--gutter) 0; font-size: .8125rem; color: var(--mute); }
 /* 揃えは中央。指で押す端末ではリンクにだけ上下の余白が付き、「ホーム」だけが約10px下にずれていた */
-.breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: .4em; margin: 0; padding: 0; }
-.breadcrumb li + li::before { content: "/"; margin-right: .4em; color: var(--line); }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--blue); }
+.breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; margin: 0; padding: 0; }
+.breadcrumb li + li::before { content: "/"; margin: 0 10px; color: var(--rule); }
+.breadcrumb a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rule); }
+.breadcrumb a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 
 /* ---------- フルスクリーンヒーロー（青） ---------- */
 .hero-dark {
@@ -238,8 +258,8 @@ html.js .reveal-d3 { transition-delay: .3s; }
 }
 .hero-dark .inner { position: relative; z-index: 2; width: 100%; max-width: var(--max-wide); margin: auto; padding: 5rem var(--gutter) 5.5rem; }
 .hero-wave { position: relative; z-index: 2; display: block; width: 100%; height: 70px; margin-top: auto; }
-.kicker { display: inline-flex; align-items: center; gap: .6em; font-size: .74rem; letter-spacing: .16em; font-weight: 600; color: #eaf3ff; text-transform: uppercase; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.1); backdrop-filter: blur(6px); padding: .5em 1.2em; border-radius: 999px; }
-.kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #9be8c8; box-shadow: 0 0 10px #9be8c8; }
+/* 見出しの上の札は、丸い札ではなく上に墨の罫を引いた小さな文字（雑誌の欄外の見出し） */
+.kicker { display: inline-block; padding-top: 10px; border-top: 2px solid var(--ink); font-size: var(--fs-note); font-weight: 700; letter-spacing: .04em; line-height: 1.6; color: var(--ink); }
 .trust-row { display: flex; gap: 1.6em; flex-wrap: wrap; margin-top: 1.8rem; font-size: .8rem; color: rgba(255,255,255,.85); }
 .trust-row span { display: inline-flex; align-items: center; gap: .45em; }
 .trust-row span::before { content: "✓"; display: inline-grid; place-items: center; width: 1.45em; height: 1.45em; border-radius: 50%; background: rgba(255,255,255,.18); font-size: .78em; font-weight: 800; }
@@ -269,32 +289,35 @@ html.js .rise-5 { animation-delay: .6s; }
 @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 
 /* ---------- ライトヒーロー（下層） ---------- */
-.hero { max-width: var(--max-wide); margin: 0 auto; padding: 4.5rem var(--gutter) 2.5rem; }
+.hero { max-width: var(--max-wide); margin: 0 auto; padding: var(--s6) var(--gutter) var(--s5); }
 /* スマホではパンくずと見出しの間が約100px空いていた（カテゴリの一覧はパンくずの直後の .section が見出し） */
 @media (max-width: 720px) { .hero, .breadcrumb + .section { padding-top: 1.75rem; } }
-.hero .kicker { color: var(--blue); }
-.hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; margin: .45em 0; }
-.hero .lead { max-width: 42em; color: var(--muted); }
+.hero h1 { font-family: var(--serif); font-size: clamp(2rem, 1.1rem + 2.6vw, 3.25rem); font-weight: 600; line-height: 1.4; margin: var(--s2) 0 var(--s3); max-width: 22em; }
+.hero .lead { max-width: 40em; color: var(--ink-2); }
 
 /* ---------- ボタン ---------- */
+/* 主（.btn-primary）は強調の青、従（.btn-ghost）は墨の枠。角は 4px、影と浮き上がりは付けない */
 .btn {
   /* <button class="btn"> にもリンクのボタンと同じ見た目を。ブラウザ既定の 2px の黒枠と 13.33px の文字が出ていた */
-  border: 0; font: inherit;
-  display: inline-flex; align-items: center; justify-content: center; gap: .6em;
-  text-decoration: none; font-weight: 700; padding: 1em 2.3em; border-radius: 12px;
-  transition: transform .25s var(--ease-out), box-shadow .25s var(--ease-out), background .2s;
+  font: inherit;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: 52px; padding: .7em 1.6em; border: 1.5px solid var(--ink); border-radius: 4px;
+  background: transparent; color: var(--ink);
+  font-weight: 700; line-height: 1.4; letter-spacing: .04em; text-decoration: none;
+  transition: background-color .15s, color .15s, border-color .15s;
 }
 /* 入力欄と横に並ぶボタンは、入力欄と同じ高さにそろえる */
-button.btn { line-height: 1.5; cursor: pointer; }
-.btn .arw { transition: transform .25s var(--ease-out); }
-.btn:hover .arw { transform: translateX(5px); }
-.btn-primary { background: var(--blue); color: #fff; box-shadow: 0 10px 28px -10px rgba(37,99,235,.65); }
-.btn-primary:hover { background: var(--blue-deep); transform: translateY(-2px); }
-.btn-ghost { border: 1.5px solid var(--navy); color: var(--navy); background: transparent; }
-.btn-ghost:hover { background: var(--navy); color: #fff; }
-.btn-ghost-light { border: 1.5px solid rgba(255,255,255,.6); color: #fff; }
-.btn-ghost-light:hover { background: rgba(255,255,255,.14); }
-.btn-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2.2rem; }
+button.btn { line-height: 1.4; cursor: pointer; }
+.btn .arw { font-weight: 400; }
+.btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-press); border-color: var(--accent-press); color: #fff; }
+.btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+.btn-ghost:hover { background: var(--ink); color: #fff; }
+/* 墨の地の上の従のボタン */
+.btn-ghost-light { border-color: rgba(255,255,255,.75); color: #fff; background: transparent; }
+.btn-ghost-light:hover { background: #fff; border-color: #fff; color: var(--ink); }
+.btn-row { display: flex; gap: var(--s2); flex-wrap: wrap; margin-top: var(--s4); }
 
 /* ---------- 実績タイル（ヒーロー下・浮き） ---------- */
 .stat-band {
@@ -315,12 +338,12 @@ button.btn { line-height: 1.5; cursor: pointer; }
 @media (max-width: 720px) { .stat-band { transform: none; margin-top: 1rem; } .after-stats { padding-top: 3rem !important; } }
 
 /* ---------- セクション ---------- */
-.section { max-width: var(--max-wide); margin: 0 auto; padding: clamp(3rem, 6.5vw, 6rem) var(--gutter); }
-.section-full { padding: clamp(3rem, 6.5vw, 6rem) 0; }
-.section-head { margin-bottom: 2.8rem; }
-.section-head .en { display: flex; width: fit-content; font-family: var(--en); font-size: .8rem; letter-spacing: .34em; color: var(--blue); font-weight: 600; text-transform: uppercase; }
-.section-head h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); font-weight: 900; margin: .3em 0 0; }
-.section-head .sub { color: var(--muted); margin-top: .9em; max-width: 46em; }
+.section { max-width: var(--max-wide); margin: 0 auto; padding: clamp(3.5rem, 7vw, 6rem) var(--gutter); }
+.section-full { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.section-head { margin-bottom: var(--s5); }
+.section-head .en { display: block; width: fit-content; padding-top: 10px; border-top: 2px solid var(--ink); font-family: var(--sans); font-size: var(--fs-note); letter-spacing: .06em; color: var(--ink); font-weight: 700; text-transform: none; }
+.section-head h2 { font-family: var(--serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.45; margin: var(--s2) 0 0; max-width: 24em; }
+.section-head .sub { color: var(--ink-2); margin-top: var(--s3); max-width: 40em; }
 .bg-deep { background: var(--bg-alt); }
 .bg-white { background: var(--bg); }
 
@@ -352,25 +375,21 @@ button.btn { line-height: 1.5; cursor: pointer; }
 .term-tile p { font-size: .87rem; color: var(--text); margin: 0; line-height: 1.9; }
 
 /* ---------- 記事タイル（post-list = タイル表示） ---------- */
-.post-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1.2rem; }
-.post-list li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out); }
-.post-list li:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
-.post-list a { display: flex; flex-direction: column; text-decoration: none; height: 100%; }
-.post-list a::before { /* サムネイル帯（アイキャッチ未設定時のプレースホルダー） */
-  content: ""; display: block; aspect-ratio: 16 / 7;
-  background:
-    radial-gradient(60% 90% at 80% 10%, color-mix(in srgb, var(--cat-color, var(--blue)) 55%, transparent), transparent 70%),
-    linear-gradient(150deg, var(--navy) 0%, color-mix(in srgb, var(--cat-color, var(--blue)) 60%, var(--navy)) 100%);
+/* 記事の並び: 箱に入れず、写真・日付・明朝の題を縦に置き、下に細い罫を引く（雑誌の目次） */
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: var(--s5) var(--s4); }
+.post-list li { min-width: 0; border-bottom: 1px solid var(--rule); }
+.post-list a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding-bottom: var(--s3); color: var(--ink); text-decoration: none; }
+.post-list a::before { /* 写真の無い記事の場所取り（段階色はやめ、面の色だけ） */
+  content: ""; display: block; aspect-ratio: 16 / 7; margin-bottom: 8px; background: var(--paper-2);
 }
 .post-list a:has(.thumb)::before { display: none; }
-.post-list .thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; }
-.post-list .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s var(--ease-out); }
-.post-list li:hover .thumb img { transform: scale(1.04); }
-.post-list time { font-family: var(--en); font-size: .8125rem; color: var(--muted); padding: 1rem 1.3rem 0; }
-.post-list h3 { font-size: .98rem; font-weight: 700; margin: .3em 0 0; padding: 0 1.3rem 1.2rem; line-height: 1.7; transition: color .2s; }
-.post-list a:hover h3 { color: var(--blue); }
-.post-list .tag { display: inline-block; font-size: .75rem; font-weight: 700; margin-left: .7em; padding: .2em .8em; border-radius: 999px; color: color-mix(in srgb, var(--cat-color, var(--blue)) 70%, #000); background: color-mix(in srgb, var(--cat-color, var(--blue)) 10%, #fff); border: 1px solid color-mix(in srgb, var(--cat-color, var(--blue)) 30%, #fff); vertical-align: middle; }
-.empty-note { color: var(--muted); font-size: .88rem; border: 1.5px dashed var(--line); border-radius: var(--radius); padding: 1.4rem; background: var(--bg-alt); }
+.post-list .thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; margin-bottom: 8px; background: var(--paper-2); }
+.post-list .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.post-list time { font-size: .8125rem; letter-spacing: .06em; color: var(--mute); }
+.post-list h3 { font-family: var(--serif); font-size: 1.125rem; font-weight: 600; line-height: 1.6; margin: 0; }
+.post-list a:hover h3 { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.post-list .tag { display: block; margin-top: 8px; font-family: var(--sans); font-size: .8125rem; font-weight: 700; color: color-mix(in srgb, var(--cat-color, var(--blue)) 70%, #000); }
+.empty-note { color: var(--ink-2); font-size: .9375rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: var(--s3) 0; }
 
 /* ============================================================
    記事ページ（ワイド2カラム: 本文 + 追従サイドバー）
@@ -465,14 +484,24 @@ main.article .article-body > p:first-child { font-size: 1.13em; line-height: 2; 
 .freshness { font-size: .84rem; color: var(--muted); }
 
 /* テーブル */
-.table-wrap { overflow-x: auto; margin: 1.8em 0; border-radius: var(--radius); box-shadow: var(--shadow-md); border: 1px solid var(--line); }
-table { border-collapse: collapse; width: 100%; background: #fff; font-size: .92rem; }
-th, td { border: 1px solid var(--line); padding: .75em 1.05em; text-align: left; vertical-align: top; }
-thead th { background: var(--navy); color: #fff; font-weight: 600; white-space: nowrap; border-color: rgba(255,255,255,.14); }
-tbody th { background: var(--bg-alt); font-weight: 700; white-space: nowrap; }
-tbody tr:nth-child(even) td { background: #fafcff; }
-.th-hl { background: var(--blue) !important; }
-td.td-hl { background: var(--sky) !important; font-weight: 500; }
+/* 表は横の罫だけ。見出しの行は墨の太い罫で分ける（塗らない） */
+.table-wrap { overflow-x: auto; margin: 1.8em 0; border-radius: 0; box-shadow: none; border: 0; border-top: 2px solid var(--ink); }
+table { border-collapse: collapse; width: 100%; background: #fff; font-size: .9375rem; line-height: 1.6; }
+th, td { border: 0; border-bottom: 1px solid var(--rule); padding: 12px 14px; text-align: left; vertical-align: top; }
+thead th { background: #fff; color: var(--ink); font-weight: 700; white-space: nowrap; border-bottom: 2px solid var(--ink); }
+.table-wrap > table > thead th { border-top: 0; }
+tbody th { background: var(--paper-2); font-weight: 700; white-space: nowrap; }
+tbody tr:nth-child(even) td { background: #fff; }
+.th-hl { background: var(--paper-2) !important; color: var(--ink) !important; }
+td.td-hl { background: var(--paper-2) !important; font-weight: 700; }
+/* 運営者情報の会社の表。見出しの「コーポレートサイト」が折れずに列が広がり、スマホで表が横に 41px はみ出して
+   右の列が切れていた。スマホでは見出しの上・中身の下に縦に積む */
+@media (max-width: 600px) {
+  .tbl-company, .tbl-company tbody, .tbl-company tr, .tbl-company th, .tbl-company td { display: block; width: auto; }
+  .tbl-company tr { border-bottom: 1px solid var(--rule); }
+  .tbl-company th { white-space: normal; border-bottom: 0; padding: 10px 14px 6px; }
+  .tbl-company td { border-bottom: 0; padding: 8px 14px 14px; overflow-wrap: anywhere; }
+}
 
 figure { margin: 1.8em 0; text-align: center; }
 figcaption { font-size: .78rem; color: var(--muted); margin-top: .6em; }
@@ -492,12 +521,10 @@ code { font-family: Consolas, "Courier New", monospace; }
 .faq .faq-a::before { content: "A"; position: absolute; left: 1.45em; display: inline-grid; place-items: center; width: 1.7em; height: 1.7em; border-radius: 8px; background: var(--navy); color: #fff; font-family: var(--en); font-size: .84em; }
 
 /* CTA */
-.cta { position: relative; overflow: hidden; text-align: center; background: linear-gradient(150deg, var(--navy-deep), var(--navy) 55%, #10387a); border-radius: 24px; padding: 3.2rem 1.8rem; margin: 3em 0; color: #fff; }
-.cta::before { content: ""; position: absolute; inset: -30%; background: radial-gradient(34% 44% at 82% 18%, rgba(37,99,235,.5), transparent 70%), radial-gradient(28% 38% at 12% 88%, rgba(2,132,199,.4), transparent 70%); filter: blur(34px); animation: aurora 16s ease-in-out infinite alternate; }
-.cta::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.12) 1px, transparent 1px); background-size: 30px 30px; }
-.cta > * { position: relative; z-index: 1; }
-.cta .cta-copy { font-family: var(--head); font-size: 1.3rem; font-weight: 900; margin-bottom: 1.3rem; }
-.cta .cta-sub { font-size: .8125rem; color: rgba(255,255,255,.72); margin-top: 1rem; }
+/* 墨の地の箱。段階色・光の飾りは付けない。中の主のボタンの青は墨の地で 3.33（縁の基準 3.0） */
+.cta { position: relative; text-align: left; background: var(--ink); border-radius: 0; padding: var(--s5) clamp(24px, 4vw, 56px); margin: 3em 0; color: #fff; }
+.cta .cta-copy { font-family: var(--serif); font-size: clamp(1.25rem, 1rem + .9vw, 1.625rem); font-weight: 600; line-height: 1.6; margin-bottom: var(--s3); max-width: 32em; }
+.cta .cta-sub { font-size: var(--fs-note); color: #c9d1de; margin: var(--s2) 0 0; }
 
 /* 著者情報 */
 .author-box { display: flex; gap: 1.3em; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 1.5em; margin-top: 3.5em; box-shadow: var(--shadow-sm); }
@@ -618,21 +645,25 @@ html.js .in .line-draw path.line, html.js .line-draw.in path.line { stroke-dasho
 .video-wrap iframe, .video-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* ---------- フッター ---------- */
-.site-footer { background: var(--navy-deep); color: rgba(255,255,255,.78); margin-top: 5rem; position: relative; overflow: hidden; }
-.site-footer::before { content: ""; position: absolute; inset: 0; background: radial-gradient(46% 60% at 88% 8%, rgba(37,99,235,.22), transparent 70%); }
-.site-footer .inner { position: relative; max-width: var(--max-wide); margin: 0 auto; padding: 3.4rem var(--gutter) 2rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; }
-.site-footer .brand-f { font-family: var(--head); font-weight: 900; font-size: 1.2rem; color: #fff; }
-.site-footer .addr { font-size: .78rem; margin-top: .8em; line-height: 1.9; }
-.site-footer nav { display: grid; grid-template-columns: repeat(2, auto); gap: .55em 2.4em; font-size: .85rem; align-content: start; }
-.site-footer a { color: rgba(255,255,255,.78); text-decoration: none; }
-.site-footer a:hover { color: #8fc0ff; }
-.site-footer .copyright { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.14); padding-top: 1.2rem; font-size: .8125rem; color: rgba(255,255,255,.6); }
+/* 墨の地。文字は #c9d1de（11.18）・注記は #9aa6ba（6.99）。リンクは畳まずに3列で全部見せる */
+.site-footer { background: var(--ink); color: #c9d1de; margin-top: var(--s7); position: relative; font-size: .9375rem; line-height: 1.8; }
+.site-footer .inner { position: relative; max-width: var(--max-wide); margin: 0 auto; padding: var(--s7) var(--gutter) var(--s4); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--s4) var(--s6); }
+.footer-logo { width: 120px; height: auto; margin-bottom: var(--s3); display: block; }
+.site-footer .brand-f { font-family: var(--serif); font-weight: 600; font-size: 1.75rem; letter-spacing: .04em; color: #fff; }
+.site-footer .addr { font-size: var(--fs-note); margin-top: var(--s2); line-height: 1.9; }
+.site-footer .addr a { color: #fff; }
+.site-footer nav { display: block; columns: 3; column-gap: var(--s4); font-size: var(--fs-note); align-self: start; }
+.site-footer nav a { display: block; break-inside: avoid; padding: 5px 0; color: #fff; }
+.site-footer a { color: #c9d1de; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.site-footer .copyright { grid-column: 1 / -1; border-top: 1px solid #2a3a57; padding-top: var(--s3); font-size: .8125rem; color: rgba(255,255,255,.64); }
 /* 制作・顧問の表記（sync_nav が全ページに揃える）。著作権表示の直下に小さく出す */
-.site-footer .footer-credit { grid-column: 1 / -1; margin-top: -1.4rem; font-size: .8125rem; line-height: 1.8; overflow-wrap: anywhere; }
+.site-footer .footer-credit { grid-column: 1 / -1; margin-top: calc(var(--s3) * -1 + 4px); font-size: .8125rem; line-height: 1.8; color: #9aa6ba; overflow-wrap: anywhere; }
 .site-footer .footer-credit p { margin: 0; }
-.site-footer .footer-credit a { color: rgba(255,255,255,.62); text-decoration: underline; text-underline-offset: 2px; }
-.site-footer .footer-credit a:hover { color: #8fc0ff; }
-@media (max-width: 640px) { .site-footer .inner { grid-template-columns: 1fr; } }
+.site-footer .footer-credit a { color: #c9d1de; text-decoration: underline; text-underline-offset: 2px; }
+.site-footer .footer-credit a:hover { color: #fff; }
+@media (max-width: 960px) { .site-footer .inner { grid-template-columns: 1fr; } .site-footer nav { columns: 2; } }
+@media (max-width: 560px) { .site-footer nav { columns: 1; } }
 
 /* ---------- 記事サイドバー: 補助金サポートバナー ---------- */
 .side-banner {
@@ -777,119 +808,12 @@ html.js .in .line-draw path.line, html.js .line-draw.in path.line { stroke-dasho
 }
 
 /* ============================================================
-   MOTION SYSTEM v2 — 清潔感×高揚感（Awwwardsグレードの動き）
-   すべて prefers-reduced-motion で完全停止する
+   動きと飾り（A案）: ページの切り替えの演出・1文字ずつの立ち上がり・見出しの下を走る段階色・
+   カードの縁を回る光・ボタンの光沢・マウスを追う青い光は使わない（2026-12-07 A案）。
+   site.js は .cursor-glow と .num-pop を足すので、見えないようにだけしておく
    ============================================================ */
-
-/* ---------- ページ遷移: View Transitions（対応ブラウザのみ・自動強化） ---------- */
-@view-transition { navigation: auto; }
-@keyframes vtOut { to { opacity: 0; transform: translateY(-14px); filter: blur(6px); } }
-@keyframes vtIn { from { opacity: 0; transform: translateY(18px); filter: blur(8px); } }
-::view-transition-old(root) { animation: vtOut .28s cubic-bezier(.4, 0, 1, 1) both; }
-::view-transition-new(root) { animation: vtIn .5s .12s cubic-bezier(.16, 1, .3, 1) both; }
-
-/* ---------- キネティックタイプ: 見出しが1文字ずつ立ち上がる ---------- */
-html.js .kinetic .k-ch {
-  display: inline-block;
-  opacity: 0;
-  transform: translateY(1.1em) rotate(4deg);
-  filter: blur(6px);
-  animation: kChIn .7s cubic-bezier(.16, 1, .3, 1) forwards;
-  animation-delay: calc(180ms + var(--i) * 26ms);
-}
-@keyframes kChIn { to { opacity: 1; transform: none; filter: none; } }
-
-/* ---------- 見出し下線: 到達時にグラデーションが走る ---------- */
-html.js .section-head.reveal h2 { position: relative; display: inline-block; }
-html.js .section-head.reveal h2::after {
-  content: "";
-  position: absolute;
-  left: 0; bottom: -.22em;
-  width: 100%; height: 3px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, var(--blue), #7cc4ff, var(--blue));
-  background-size: 200% 100%;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform .9s .25s cubic-bezier(.16, 1, .3, 1);
-}
-html.js .section-head.reveal.in h2::after {
-  transform: scaleX(1);
-  animation: gradSlide 3s 1.2s linear infinite;
-}
-@keyframes gradSlide { to { background-position: -200% 0; } }
-
-/* ---------- 回転コニック枠: ホバーで光が一周する ---------- */
-body:not(.lp-doc) .cat-card, .term-tile, body:not(.lp-doc) .pillar { position: relative; }
-body:not(.lp-doc) .cat-card::before,
-.term-tile::before,
-body:not(.lp-doc) .pillar::before {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  padding: 2px;
-  background: conic-gradient(from var(--ang, 0deg), transparent 8%, var(--blue) 18%, #8ec8ff 24%, transparent 34%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0;
-  transition: opacity .3s;
-  pointer-events: none;
-}
-@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
-body:not(.lp-doc) .cat-card:hover::before,
-.term-tile:hover::before,
-body:not(.lp-doc) .pillar:hover::before {
-  opacity: 1;
-  animation: angSpin 2.4s linear infinite;
-}
-@keyframes angSpin { to { --ang: 360deg; } }
-
-/* ---------- ボタン: 光沢スイープ+押下フィードバック（全サイト共通化） ---------- */
-.btn { will-change: transform; }
-.btn:active { transform: scale(.965) !important; transition-duration: .08s; }
-.btn-primary { position: relative; overflow: hidden; }
-.btn-primary::after {
-  content: "";
-  position: absolute; top: 0; left: -70%;
-  width: 45%; height: 100%;
-  background: linear-gradient(105deg, transparent, rgba(255,255,255,.4), transparent);
-  transform: skewX(-20deg);
-  transition: left .55s cubic-bezier(.16, 1, .3, 1);
-  pointer-events: none;
-}
-.btn-primary:hover::after { left: 125%; }
-
-/* ---------- カーソルグロー（pointer:fineのみ・控えめな青の残光） ---------- */
-.cursor-glow {
-  position: fixed;
-  left: 0; top: 0;
-  width: 340px; height: 340px;
-  margin: -170px 0 0 -170px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(59,130,246,.10), transparent 65%);
-  pointer-events: none;
-  z-index: 5;
-  opacity: 0;
-  transition: opacity .4s;
-}
-
-/* ---------- 数値のポップ（count-up完了時） ---------- */
-@keyframes numPop { 30% { transform: scale(1.12); } }
-.num-pop { animation: numPop .45s cubic-bezier(.16, 1, .3, 1); display: inline-block; }
-
-/* ---------- reduced-motion: v2モーション全停止 ---------- */
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
-  html.js .kinetic .k-ch { opacity: 1; transform: none; filter: none; animation: none; }
-  html.js .section-head.reveal h2::after { transition: none; animation: none; transform: scaleX(1); }
-  body:not(.lp-doc) .cat-card:hover::before, .term-tile:hover::before,
-  body:not(.lp-doc) .pillar:hover::before { animation: none; }
-  .btn-primary::after { display: none; }
-  .cursor-glow { display: none; }
-  .num-pop { animation: none; }
-}
+.cursor-glow { display: none; }
+.btn:active { transform: translateY(1px); }
 
 /* ============================================================
    全画面MV構成（トップ / LP）
@@ -1655,21 +1579,9 @@ main.article .article-body a.cta-button:hover { background: var(--blue-deep); tr
 .research-box .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
 .research-box .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
 
-/* ---------- 無料ツール（/tools/・ヘッダー） ---------- */
-.global-nav .nav-tool { color: var(--blue); border: 1.5px solid var(--blue); border-radius: 10px; padding: .55em 1.1em; font-weight: 700; }
-.global-nav .nav-tool::after { display: none; }
-.global-nav .nav-tool:hover { background: var(--sky); }
-.hdr-tools { display: none; }
-@media (max-width: 1260px) {
-  .global-nav .nav-tool { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: .8em .2em; }
-  /* 帯は JS が後から足す。場所を先に取っておき、ページが下へずれないようにする（CLS）。
-     帯を出すのはトップと /tools/ だけ（site.js と同じ条件）。全ページで固定のヘッダーが 111px になり、
-     記事では下の固定ボタンと合わせて画面の約1/4を常に覆っていた（2026-10-08） */
-  body.home .site-header:has(.nav-tool), body:has(.tools-main) .site-header:has(.nav-tool) { padding-bottom: 46px; }
-  .hdr-tools { display: flex; justify-content: center; align-items: center; gap: .6rem; position: absolute; left: 0; right: 0; bottom: 0; height: 46px; padding: 0 var(--gutter); background: var(--sky); border-top: 1px solid var(--line); }
-  .hdr-tools a { display: inline-flex; align-items: center; min-height: 36px; font-size: .8125rem; font-weight: 700; color: var(--blue); text-decoration: none; padding: 0 .9em; border-radius: 999px; background: #fff; border: 1px solid var(--sky-2); white-space: nowrap; }
-  .hdr-tools a:first-child { background: var(--blue); color: #fff; border-color: var(--blue); }
-}
+/* ---------- 無料ツール（/tools/）。ヘッダーの「無料ツール」と畳んだときの帯（.hdr-tools）はヘッダーの節にまとめた ----------
+   帯を出すのはトップと /tools/ だけ（site.js と同じ条件）。全ページで固定のヘッダーが 111px になり、
+   記事では下の固定ボタンと合わせて画面の約1/4を常に覆っていた（2026-10-08） */
 .tools-head { max-width: 980px; margin: 0 auto; padding: 2.2rem var(--gutter) 1rem; text-align: center; }
 .tools-head h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: .3em 0 .4em; color: var(--navy); }
 .tools-head .lead { color: var(--text); line-height: 1.9; margin: 0 auto; max-width: 42em; }
@@ -1942,8 +1854,11 @@ html.js .rsx-tools { display: flex; flex-wrap: wrap; align-items: center; justif
 .rsx-legend-n { color: var(--muted); font-size: .74rem; flex-basis: 100%; }
 .rsx-key { display: inline-block; font-size: .7rem; font-weight: 700; color: #fff; border-radius: 4px; padding: 0 .45em; margin-right: .45em; line-height: 1.65; }
 .rsx-key.loc, .rsx-m.loc .rsx-bar i { background: var(--chart-base); }
-/* 札は白い 11px の字が載る。棒と同じ色だと濃さの比が 3.74 で基準（4.5）に届かない */
-.rsx-key.loc { background: #0f766e; }
+/* 札は白い 11px の字が載る。A案の灰（--chart-2 #5b6983）は白文字で 5.54 あり基準（4.5）に届くので、
+   トップと同じ灰の札にそろえる（以前の緑 #0f766e は A案の配色に無い色だった）。
+   門（h158）が白文字との比を数字で検算するので、変数ではなく色の値で書く */
+.rsx-key.loc { background: #5b6983; }
+.rsx-key { border-radius: 0; }
 .rsx-key.oth, .rsx-m.oth .rsx-bar i { background: var(--chart-accent); }
 .rsx-m.split .rsx-bar i { background: #64748b; }
 .rsx-group { margin: 1.3rem 0 0; }
@@ -2032,7 +1947,7 @@ figure.vz { margin: 0; text-align: left; background: #fff; border: 1px solid var
 .vz-table .table-wrap { margin: .8rem 0 0; }
 .vz-table th, .vz-table td { white-space: normal; }
 .vz-table th small, .vz-table td small { display: block; font-size: .8125rem; font-weight: 500; color: var(--muted); }
-.vz-table thead th small { color: rgba(255,255,255,.78); }
+.vz-table thead th small { color: var(--mute); }
 .vz-table td { font-weight: 700; font-variant-numeric: tabular-nums; }
 /* トップ: 業種別のAI調査の要点（industry_ai_sources.home_section が集計から作る） */
 .rsh-wrap { max-width: 1120px; margin: 0 auto; }
@@ -2245,3 +2160,242 @@ figure.layers { margin: clamp(2.2rem, 4vw, 3.2rem) 0 0; text-align: left; }
 .hub-entry .hub-entry-btns { display: flex; flex-wrap: wrap; gap: .6rem; }
 .hub-entry .btn { padding: .7em 1.3em; font-size: .92rem; line-height: 1.6; }
 @media (max-width: 600px) { .hub-entry .btn { flex: 1 1 100%; } }
+
+/* ============================================================
+   A案の土台（2026-12-07）: 前の版の部品を A案の形に寄せる
+   - 箱・カード: 角を丸めず、影を付けず、罫で区切る
+   - 丸い札: 文字の札（太字の小さな文字・四角い印）にする
+   - 段階色・光の飾り: 墨か面の色の1色にする
+   トップ（home.css）と記事（article.css）の専用の見た目は、それぞれのファイルで上書きする
+   ============================================================ */
+
+/* ---- 箱・カード ---- */
+.cat-card, .term-tile, .pillar, .check-list li, .flow-list li, .chart-card, figure.vz, .rsh-hub,
+.qa-item, .faq-item, .tools-sub a, .tools-which dl > div, .prev-next .pn, .form-panel, .quiz-panel,
+.q-opt, .action-list li, .tool-card, .author-box, .article-summary-box, .target-reader, .definition-box,
+.caution-box, .qa-cta, .hub-entry, .inline-tool, main.article .article-body .cta-box, .diag-banner,
+.stage-steps li, .media-card, .svc-links .svc-card, .toc, .faq details, .blog-search, .hero-form,
+.video-wrap, .media-slot, .work-thumb, .article-eyecatch, .scan-box, .newsletter-box, .side-cta, .side-banner {
+  border-radius: 0; box-shadow: none;
+}
+.cat-card:hover, .pillar:hover, .tool-card:hover, .side-banner:hover, .prev-next a.pn:hover { transform: none; box-shadow: none; }
+.cat-card:hover, .tool-card:hover, .tools-sub a:hover, .prev-next a.pn:hover { border-color: var(--ink); }
+.cat-card .icon, .pillar .icon { border-radius: 0; background: var(--paper-2); color: var(--ink); }
+.cat-card .cat-label, .pillar .num, .term-tile .abbr, .q-num, .result-type .rt-label { font-family: var(--sans); letter-spacing: .06em; color: var(--ink-2); }
+.term-tile { border-top: 2px solid var(--ink); }
+.check-list li::before, .action-list li::before { border-radius: 0; background: var(--ink); color: #fff; }
+.flow-list li::before { font-family: var(--serif); color: var(--ink); }
+.flow-list li::after { border-radius: 0; background: var(--ink); height: 2px; }
+.q-progress, .q-progress span { border-radius: 0; }
+.q-progress span { background: var(--ink); }
+.q-opt:hover { transform: none; border-color: var(--ink); background: #fff; }
+.prev-next .pn span { color: var(--mute); letter-spacing: .04em; }
+.prev-next .pn strong { font-family: var(--serif); font-weight: 600; }
+
+/* 墨の地の箱（段階色をやめる） */
+.side-cta, .side-banner, .newsletter-box, .scan-box, .media-slot, .cta-final, .lab-hero, .cta-photo { background: var(--ink); }
+.media-slot::before, .media-slot::after, .lab-hero::before, .lab-hero::after { display: none; }
+.side-banner .sb-kicker { color: #c9d1de; letter-spacing: .06em; }
+.side-cta .t, .side-banner .sb-title, .newsletter-box .nl-text strong, .scan-box .sb-head, .cta-final h2 { font-family: var(--serif); font-weight: 600; }
+.scan-box .sb-kicker { color: #c9d1de; }
+.scan-box .sb-form input[type=url], .nl-form input[type="email"], .inline-tool .it-form input[type=url] { border-radius: 4px; }
+.media-slot .slot-type { font-family: var(--sans); color: #c9d1de; letter-spacing: .1em; }
+.media-slot .play { border-radius: 0; }
+
+/* 淡い面の箱（入口・定義・注意）: 面の色＋上に墨の罫。左の青い太線はやめる */
+.inline-tool, main.article .article-body .cta-box, .hub-entry, .qa-cta, .diag-banner, .article-summary-box, .rsh-hub {
+  border: 0; border-top: 2px solid var(--ink); background: var(--paper-2);
+}
+.definition-box { border: 0; background: var(--paper-2); }
+.definition-box::before, .caution-box::before { border-radius: 0; background: var(--ink); color: #fff; letter-spacing: .1em; }
+.definition-box .term { color: var(--ink); font-family: var(--serif); }
+.caution-box { border: 1.5px solid var(--ink); background: #fff; }
+.caution-box .box-title { color: var(--ink); }
+.target-reader { background: transparent; border-left: 2px solid var(--ink); }
+.season-in { background: var(--paper-2); border: 0; border-top: 2px solid var(--ink); border-radius: 0; }
+.season-kicker { color: var(--ink-2); }
+.season-kicker span { background: none; color: var(--ink); padding: 0 12px 0 0; border-radius: 0; border-right: 1px solid var(--rule); font-size: inherit; }
+
+/* ---- 丸い札 → 文字の札・四角いボタン ---- */
+.article-header .cat-badge { padding: 10px 0 0; border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none; color: var(--ink); font-size: .875rem; }
+.tool-spec li, .tools-sub em, .qa-chip, .svc-tag, .stage-loop, .voice .voice-term, .pair-label, .prod-tag, .layer-join span, .form-panel label .req {
+  border-radius: 0; background: none; color: var(--ink-2); padding: 0; font-weight: 700;
+}
+.tool-spec li::before { content: ""; display: inline-block; width: 5px; height: 5px; margin-right: 8px; background: var(--ink); vertical-align: middle; }
+.tool-spec { gap: 4px 18px; }
+.form-panel label .req { color: var(--ink); border: 1px solid var(--ink); padding: 0 .5em; font-size: .75rem; }
+/* 矢印の線が札の文字の上を通るので、置いてある節（.bg-deep）と同じ地の色で線を隠す */
+.layer-join span { background: var(--paper-2); padding: .2em .8em; }
+.qa-chip.qa-clinic, .qa-chip.qa-portal { background: none; color: var(--ink); }
+.share-btn, .cat-filter button, .rsx-filter button, .qa-toc a, .gl-toc a, .faq-groups a, .enrich-more a, .spec-table .spec-lnk a, .access-actions a {
+  border-radius: 4px; box-shadow: none;
+}
+.qa-toc a, .gl-toc a { background: #fff; border: 1px solid var(--rule); color: var(--ink); }
+.share-btn:hover, .cat-filter button:hover, .rsx-filter button:hover, .qa-toc a:hover, .gl-toc a:hover { border-color: var(--ink); color: var(--ink); transform: none; }
+.cat-filter button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tools-head .kicker { color: var(--ink); background: none; border-color: var(--ink); }
+.toc .toc-title::before { border-radius: 0; background: var(--ink); width: 6px; height: 6px; }
+.toc summary::after { color: var(--ink-2); }
+.toc a.toc-active { color: var(--ink); }
+.author-box .avatar { border-radius: 0; background: var(--ink); color: #fff; }
+.svc-steps li::before, .stage-steps li::before { border-radius: 0; background: none; color: var(--ink); font-family: var(--serif); font-weight: 600; font-size: 1.25rem; }
+.stage-phases span::before { border-radius: 0; }
+.stage-steps li { border-top-color: var(--ink); }
+.stage-steps li:not(:last-child)::after { border-left-color: var(--ink); }
+.social-links a { border-radius: 0; border-color: #56627a; color: #fff; }
+.rsx-bar, .rsx-bar i, .rb-bar, .rb-bar i, .vz-bar, .vz-bar i { border-radius: 0; }
+
+/* ---- FAQ: 箱をやめて罫の一覧に ---- */
+.faq details { margin: 0; border: 0; border-top: 1px solid var(--rule); background: transparent; }
+.faq details:last-child { border-bottom: 1px solid var(--rule); }
+.faq details[open] { box-shadow: none; }
+.faq summary { padding: 16px 2.5em 16px 0; line-height: 1.7; }
+.faq summary::before { border-radius: 0; background: none; color: var(--ink); font-family: var(--serif); font-weight: 600; font-size: 1.05em; width: 1.6em; height: auto; margin-right: .2em; }
+.faq summary::after { right: 0; color: var(--ink-2); font-family: var(--sans); }
+.faq .faq-a { padding: 0 0 16px 2em; color: var(--ink-2); }
+.faq .faq-a::before { border-radius: 0; background: none; color: var(--ink); font-family: var(--serif); font-weight: 600; left: 0; }
+.faq-item { border: 0; border-top: 1px solid var(--rule); background: transparent; margin: 0; }
+.faq-item summary { color: var(--ink); }
+
+/* ---- 目次 ---- */
+.toc { background: transparent; border: 0; border-top: 2px solid var(--ink); padding: 12px 0; }
+.toc a { color: var(--ink-2); }
+.toc a:hover { color: var(--ink); text-decoration: underline; }
+@media (max-width: 1099.98px) { .toc { padding: 12px 0; } }
+
+/* ---- 入力欄 ---- */
+.form-panel input, .form-panel select, .form-panel textarea, .hero-form input, .blog-search {
+  border: 1.5px solid var(--ink-2); border-radius: 4px; background: #fff; color: var(--ink);
+}
+.form-panel input:focus, .form-panel select:focus, .form-panel textarea:focus, .hero-form input:focus, .blog-search:focus,
+.inline-tool .it-form input[type=url]:focus { outline: 3px solid rgba(37,99,235,.35); outline-offset: 0; border-color: var(--accent); box-shadow: none; }
+.form-panel { border: 1px solid var(--rule); border-top: 2px solid var(--ink); }
+.hero-form .consent input { accent-color: var(--ink); }
+
+/* ---- ボタン: 押してほしい所だけ青（本文の箱のボタン・入口の送信） ---- */
+main.article .article-body a.cta-button { border-radius: 4px; background: var(--accent); box-shadow: none; transition: background-color .15s; min-height: 52px; }
+main.article .article-body a.cta-button:hover { background: var(--accent-press); transform: none; }
+.access-actions .to-map:hover { background: var(--accent-press); }
+
+/* ---- 先頭へ戻る・下の固定ボタン ---- */
+.to-top { border-radius: 0; border: 1.5px solid var(--ink); color: var(--ink); box-shadow: none; transform: none; }
+.to-top.show { transform: none; }
+.to-top:hover { background: var(--ink); color: #fff; }
+.scan-sticky { box-shadow: none; border-top: 1px solid var(--rule); background: rgba(255,255,255,.97); }
+.sticky-cta { background: var(--ink); backdrop-filter: none; }
+
+/* ---- 太字の下の帯（黄色をやめ、薄い紺灰に。塗るのは文字の下 3割まで） ---- */
+.section strong, .check-list strong, .pillar strong, .term-tile strong,
+.article-summary-box strong, .form-panel strong, main.article strong, main.article mark {
+  background: linear-gradient(transparent 70%, var(--mark) 70%);
+}
+.hero-dark strong, .cta strong, .side-cta strong, .site-footer strong,
+.media-slot strong, thead strong, .stat-band strong,
+.mv strong, .dark-sec strong, .cta-final strong, .scan-box strong, .newsletter-box strong { background: none; }
+
+/* ---- 写真の帯: 文字を重ねる覆いは墨の1色 ---- */
+.photo-band { background: var(--ink); }
+.photo-band p { font-family: var(--serif); font-weight: 600; }
+
+/* ---- 写真と、ページごとの部品の角（写真は角を丸めない） ---- */
+.scene-band img, .enrich-learn figure, .dl-grid > figure, .lab-band, .work-thumb, .media-card, .media-card video,
+.tool-card .tool-photo, .ind-card, .whynow-photo, .service-photo, .hub-list li, .pair-card, .prod-card, .map-facade,
+.enrich-steps li, .enrich-learn dl div, .rsx-stat, .rsx-sum, .gl-toc, .layer, .svc-phase, .svc-steps li, .svc-cycle li,
+.author-box p.scope-note, .perk-note, .vz-stack tr, main.article .cta-final, main.lab .cta-final, .cta.cta-mid, pre {
+  border-radius: 0; box-shadow: none;
+}
+.prod-card:hover, .hub-list li.hub-card:hover .hub-ph img { transform: none; box-shadow: none; }
+.tool-card .tool-tag { border-radius: 0; background: none; color: var(--ink); padding: 10px 0 0; border-top: 2px solid var(--ink); font-size: var(--fs-note); }
+.enrich-steps li::before { color: var(--ink-2); letter-spacing: .06em; }
+.rsx-sort select, .map-load, .map-label { border-radius: 4px; }
+.map-facade .map-grid { opacity: .5; }
+.map-pin { box-shadow: none; }
+.lab-hero { border-radius: 0; }
+.lab-kicker { color: #c9d1de; }
+
+/* パンくずの直後の見出しの区画は、上の余白を 48px に（96px あり、最初の画面が空いて見えた） */
+@media (min-width: 721px) { .breadcrumb + .section, .breadcrumb + .hero { padding-top: var(--s5); } }
+/* ---- Webサイト健康診断（site-health.css の部品）: 色と角だけをこのサイトの値に合わせる（動きは変えない）。
+   site-health.css は .sh の --sh-* を各サイトが上書きする作り。後から読まれるので body を付けて勝たせる ---- */
+body .sh { --sh-ink: var(--ink); --sh-text: var(--ink); --sh-muted: var(--mute); --sh-line: var(--rule); --sh-soft: var(--paper-2); --sh-accent: var(--accent); --sh-radius: 0px; }
+body .sh-start input { border: 1.5px solid var(--ink-2); border-radius: 4px; background: #fff; }
+body .sh-btn { border-radius: 4px; }
+body .sh-btn:hover { filter: none; background: var(--accent-press); }
+body .sh .sh-hint a, body .sh .sh-consent a, body .sh .sh-link { color: var(--ink); }
+body .sh .sh-apply { border-color: var(--ink); }
+body .sh .sh-bar-target, body .sh .sh-legend-target { background: var(--ink); }
+
+/* ============================================================
+   A案: ページの型（2026-12-07）
+   トップと記事以外のページ（無料ツール・固定ページ・調査・データ）の、ページの中に書いた <style> の部品を A案に寄せる。
+   中の <style> は同じ詳細度だと後から読まれて勝つので、body を付けて上書きする。動き（JS が付ける class）は変えない。
+   LP・業種別LP・調査の最初の画面は lp-v2.css の「A案: ページの型」
+   ============================================================ */
+
+/* ---- 無料ツールの入力の箱（AI診断 .ac・口コミ返信文 .kt・URL診断 .audit-panel）: 角の丸い影つきの箱 → 上に墨の罫の紙面 ---- */
+body .ac, body .kt, body .audit-panel { border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; background: #fff; }
+body .ac label, body .kt label { color: var(--ink); }
+body .ac select, body .ac input, body .kt select, body .kt input, body .kt textarea, body .audit-form input {
+  border: 1.5px solid var(--ink-2); border-radius: 4px; background: #fff; color: var(--ink);
+}
+body .ac select:focus, body .ac input:focus, body .kt select:focus, body .kt input:focus, body .kt textarea:focus, body .audit-form input:focus {
+  outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 0; border-color: var(--accent); background: #fff;
+}
+body .audit-form input { min-height: 56px; }
+body .audit-form button { min-height: 56px; border-radius: 4px; }
+body .ac-rules { border: 0; border-left: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .ac-wait, body .ac-err, body .kt-warn, body .kt-note { border-radius: 0; }
+body .ac-wait, body .kt-warn, body .kt-note { background: var(--paper-2); }
+body .ac-sum { background: var(--ink); border-radius: 0; }
+body .ac-sum p { color: #c9d1de; }
+body .ac-big { font-family: var(--serif); font-weight: 600; }
+body .ac-card, body .kt-card { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .ac-q { font-family: var(--serif); font-weight: 600; }
+body .ac-mk span, body .ac-src .tag { border-radius: 0; }
+body .kt .kt-text { border: 1px solid var(--rule); border-radius: 0; }
+body .kt-text mark { border-radius: 0; background: var(--mark); }
+body .kt-check { border-top-color: var(--rule); }
+body .check-row .st { border-radius: 0; }
+body .audit-score .num { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+
+/* ---- 業種別の調査の本文（industry_ai_sources の <style>）: 面の色の丸い箱・青い棒 → 上に墨の罫・墨の棒 ---- */
+body .rs-key { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .rs h2 { font-family: var(--serif); font-weight: 600; }
+body .rs-t { border-radius: 0; background: var(--paper-2); }
+body .rs-t span { border-radius: 0; background: var(--ink); }
+body .rs-v { font-family: var(--serif); font-weight: 600; }
+body .rs-cite { border-left: 2px solid var(--ink); }
+
+/* ---- 引用の箱（research_cite.box_html）: 青い枠・丸いボタン → 面の色に墨の罫・四角い枠のボタン ---- */
+body .cite-box { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); }
+body .cite-box h3 { font-family: var(--serif); font-weight: 600; }
+body .cite-text, body .cite-fig img, body .cite-fig textarea { border: 1px solid var(--rule); border-radius: 0; }
+body .cite-copy { border: 1.5px solid var(--ink); border-radius: 4px; background: #fff; color: var(--ink); min-height: 44px; }
+body .cite-copy:hover { background: var(--ink); color: #fff; }
+
+/* ---- 固定ページ（運営者情報・プライバシー・特商法・編集方針・監修者）の見出し: 面の色の帯と左の青い線 → 上の墨の罫と明朝 ---- */
+main.article:not(:has(.article-body)) h2 {
+  margin: var(--s6) 0 var(--s3); padding: var(--s2) 0 0; border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none;
+  font-family: var(--serif); font-weight: 600; font-size: clamp(1.375rem, 1.1rem + .9vw, 1.75rem); line-height: 1.55;
+}
+main.article:not(:has(.article-body)) h3 { padding: 0; border: 0; font-family: var(--serif); font-weight: 600; font-size: var(--fs-h3); }
+
+/* ---- Webサイト健康診断（ページと見本）: site-health.css に直接書いた角と強調の青を、このサイトの値に（お客様に送るレポートの PDF は site-health.css のまま） ---- */
+body .sh-tag, body .sh-rank b, body .sh-scale li, body .sh-count li, body .sh-key li, body .sh-j, body .sh-plain, body .sh-fix, body .sh-panel,
+body .sh-steps li, body .sh-card, body .sh-apply fieldset, body .sh-optlist label, body .sh-bar-track, body .sh-bar-fill, body .sh-legend-now { border-radius: 0; }
+body .sh-opts label, body .sh-apply input, body .sh-apply select, body .sh-apply textarea { border-radius: 4px; }
+body .sh .sh-no { color: var(--ink); font-family: var(--serif); }
+body .sh .sh-fix { background: var(--paper-2); border-left: 2px solid var(--ink); }
+body .sh .sh-tag { color: #c9d1de; }
+body .sh-opts label:has(input:checked), body .sh-optlist label:has(input:checked) { border-color: var(--ink); background: var(--paper-2); }
+
+/* ---- 実装ラボ（/lab/）の関連記事: 角の丸い枠の札 → 罫で区切る目次の行 ---- */
+.lab-links { gap: 0; border-top: 1px solid var(--ink); }
+.lab-links a { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 16px 0; font-family: var(--serif); font-weight: 600; }
+.lab-links a:hover { border-color: var(--rule); transform: none; text-decoration: underline; text-underline-offset: 5px; }
+
+/* ---- 左に青い太線で右の角が丸い札（向いている方・お客様の声・ラボの注記）→ 左に墨の2pxの線の角の札 ---- */
+body:not(.home) .enrich-who li, body:not(.home) .lab-callout { border-left: 2px solid var(--ink); border-radius: 0; box-shadow: none; }
+body:not(.home) .voice { border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; }
+body:not(.home) .voice-metric .m-arw, body:not(.home) .voice-metric .m-to { color: var(--ink); }
+body:not(.home) .voice .voice-term { border-radius: 0; background: var(--paper-2); color: var(--ink-2); }

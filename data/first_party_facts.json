@@ -9940,7 +9940,11 @@
       "source": "運用者の回答（件数の確認・2026-12-05）",
       "as_of": "2026-12",
       "period": "〜2026-12",
-      "verifiable": true
+      "verifiable": true,
+      "count_ok": {
+        "decided": "2026-12-07 運用者の決定（時点と出どころのある件数は、母数が10未満でも出す）",
+        "must": ["指名検索", "6社以上"]
+      }
     },
     {
       "id": "ailab-crawler-block",

@@ -297,3 +297,201 @@
 /* 待ち受けの静止画は動きを控える設定でも出す（動画だけ止める） */
 .lx-hero-still { transition: opacity .8s; }
 @media (prefers-reduced-motion: reduce) { .lx-hero-video.lx-hero-still { display: block; } }
+
+/* ============================================================
+   A案: ページの型（2026-12-07）
+   /lp/・業種別LP・業種別の調査・質問集・ランキング・AI診断の最初の画面と、LP の部品を A案（白い紙面・墨・明朝の見出し・
+   強調の青は押してほしいボタンだけ・丸い札と影と段階色を使わない）に寄せる。
+   トップ（body.home）は home.css が受け持つので、ここの指定はすべて body:not(.home) に限る。
+   業種LP・調査の中に書いた <style>（industry_lp.STYLE ほか）より強くするため、body を付けて詳細度を上げている
+   ============================================================ */
+
+/* ---- 最初の画面: 紺の地と走査線と覆いをやめ、白い紙面に墨の文字 ---- */
+body:not(.home) .lx-hero { background: var(--paper); color: var(--ink); padding: var(--s6) 0 var(--s6); border-bottom: 1px solid var(--rule); }
+body:not(.home) .lx-hero::before, body:not(.home) .lx-hero::after { content: none; }
+body:not(.home) .lx-kicker { display: flex; flex-wrap: wrap; gap: 0; margin: 0 0 var(--s3); font-size: var(--fs-note); font-weight: 700; color: var(--ink-2); }
+body:not(.home) .lx-kicker li { padding: 0; border: 0; border-radius: 0; background: none; font-size: inherit; letter-spacing: .04em; line-height: 1.6; }
+/* 区切りは右に付ける（折り返した行の頭に線が残らないように） */
+body:not(.home) .lx-kicker li:not(:last-child) { margin-right: 14px; padding-right: 14px; border-right: 1px solid var(--rule); }
+body:not(.home) .lx-h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 1.1rem + 2.6vw, 3.25rem); line-height: 1.38; letter-spacing: .02em; color: var(--ink); margin: 0 0 var(--s3); }
+body:not(.home) .lx-h1 em { font-style: normal; color: var(--ink); }
+body:not(.home) .lx-lead { color: var(--ink-2); font-size: var(--fs-body); line-height: 1.85; max-width: 38em; margin: 0 0 var(--s3); }
+body:not(.home) .lx-lead strong { color: var(--ink); background: linear-gradient(transparent 70%, var(--mark) 70%); }
+body:not(.home) .lx-alt, body:not(.home) .lx-ind { color: var(--ink-2); font-size: .9375rem; }
+body:not(.home) .lx-hero .lx-alt a, body:not(.home) .lx-hero .lx-ind a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+body:not(.home) .lx-ind { gap: 0 .9em; }
+body:not(.home) .lx-ind a { min-height: 44px; padding: 0; border: 0; border-radius: 0; background: none; }
+body:not(.home) .lx-ind a:hover, body:not(.home) .lx-ind a:focus-visible { background: none; text-decoration-thickness: 2px; }
+body:not(.home) .lx-hero > p { color: var(--ink-2); }
+body:not(.home) .lx-hero > p a { color: var(--ink); }
+/* lp.css の「紺の写真の上の文字リンクは白」（body.lp-doc .lx-hero a:not(.btn)）を、白い紙面に合わせて墨に戻す */
+body.lp-doc:not(.home) .lx-hero a:not(.btn) { color: var(--ink); }
+
+/* 入力: 箱と影をやめ、入力欄と押すボタンだけにする（A案のトップと同じ高さ 56px・角 4px） */
+body:not(.home) .lx-form { background: transparent; color: var(--ink); border-radius: 0; padding: 0; box-shadow: none; max-width: 640px; gap: 10px; }
+body:not(.home) .lx-form label { color: var(--ink); font-size: var(--fs-note); }
+body:not(.home) .lx-form input[type=url], body:not(.home) .lx-form input[type=text], body:not(.home) .lx-form select {
+  min-height: 56px; padding: 0 16px; border: 1.5px solid var(--ink-2); border-radius: 4px; background: #fff; color: var(--ink); font-size: 1.0625rem;
+}
+body:not(.home) .lx-form input:focus, body:not(.home) .lx-form select:focus { outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 0; border-color: var(--accent); box-shadow: none; }
+body:not(.home) .lx-go { min-height: 56px; border-radius: 4px; background: var(--accent); box-shadow: none; font-weight: 700; padding: 0 1.6em; transition: background-color .15s; }
+body:not(.home) .lx-go:hover { background: var(--accent-press); transform: none; box-shadow: none; }
+body:not(.home) .lx-go:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+body:not(.home) .lx-micro { color: var(--ink-2); font-size: var(--fs-note); }
+body:not(.home) .lx-micro span::before { color: var(--ink); }
+body:not(.home) .lx-again { border-radius: 0; background: var(--paper-2); border: 0; border-left: 2px solid var(--ink); color: var(--ink); }
+body:not(.home) .lx-again button { color: var(--ink); }
+
+/* 右の欄（測る14項目・調査の要点）: 面の色の仕様の一覧。行は罫で区切る */
+body:not(.home) .lx-console { background: var(--paper-2); border: 0; border-radius: 0; backdrop-filter: none; color: var(--ink); padding: var(--s4); }
+body:not(.home) .lx-console-head { padding-bottom: var(--s2); margin-bottom: var(--s3); border-bottom: 2px solid var(--ink); }
+body:not(.home) .lx-console-head b { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; letter-spacing: .02em; }
+body:not(.home) .lx-console-head small { color: var(--ink-2); font-size: var(--fs-note); font-weight: 700; }
+body:not(.home) .lx-group .lx-gh { color: var(--ink); font-size: .875rem; letter-spacing: .04em; padding-bottom: 6px; margin-bottom: 0; border-bottom: 1px solid var(--ink); }
+body:not(.home) .lx-group .lx-gh span { color: var(--ink-2); font-family: var(--serif); font-weight: 600; }
+body:not(.home) .lx-group ul { gap: 0; }
+body:not(.home) .lx-item { color: var(--ink); border-radius: 0; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: .875rem; }
+body:not(.home) .lx-item .mk { border-radius: 0; border-color: var(--ink-2); }
+/* 測る前の印は小さな墨の四角（A案の仕様の一覧の印）。空の四角だと押せる選択欄に見えた。測り始めたら今までの印に戻る */
+body:not(.home) .lx-item:not(.is-scan):not(.is-ok):not(.is-ng) .mk { width: 6px; height: 6px; border: 0; background: var(--ink); justify-self: center; }
+body:not(.home) .lx-item .pt { color: var(--ink-2); font-family: var(--serif); font-weight: 600; }
+body:not(.home) .lx-item.is-scan { background: #fff; }
+body:not(.home) .lx-item.is-scan .mk { border-color: var(--ink); border-top-color: transparent; }
+body:not(.home) .lx-item.is-ng { background: var(--lx-ng-bg); color: var(--ink); }
+body:not(.home) .lx-console-foot { color: var(--ink-2); }
+body:not(.home) .lx-console-foot a { color: var(--ink); font-weight: 700; }
+
+/* 写真のある最初の画面（/lp/・AI診断）: 写真を紺の覆いの下に敷くのをやめ、右の欄の上に枠で見せる（A案のトップの「左に文字・右に写真」）。
+   .lx-wrap を display: contents にして、文字・写真・右の欄を同じ格子に並べる。動画は写真と同じ枠に重ね、流れ始めたら写真が消える（仕組みはそのまま） */
+body:not(.home) .lx-hero:has(> .lx-hero-still) {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-rows: auto 1fr auto;
+  grid-template-areas: "text photo" "text side" "foot foot"; column-gap: clamp(1.6rem, 4vw, 3.6rem);
+  padding-inline: max(clamp(1rem, 3vw, 2rem), calc((100% - 1240px) / 2 + clamp(1rem, 3vw, 2rem)));
+}
+body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-wrap { display: contents; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-wrap > :first-child { grid-area: text; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-wrap > .lx-console { grid-area: side; align-self: start; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-hero-video {
+  grid-area: photo; position: relative; inset: auto; z-index: 0; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 60% 30%;
+}
+/* 動画は前の版で紺の地に薄く敷くため半分の濃さだった。枠の中では写真と同じ濃さで流す（流れるまでは中に書いた opacity:0 のまま） */
+body:not(.home) .lx-hero:has(> .lx-hero-still) > video.lx-hero-video { opacity: 1; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) .lx-item { padding: 5px 0; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-hero-still { opacity: 1; }
+body:not(.home) .lx-hero:has(> .lx-hero-still) > p { grid-area: foot; padding: 0; margin: var(--s4) 0 0; }
+/* AI診断（入力の箱は最初の画面の下）: 写真は文字の高さに合わせ、「分かること」の3つは写真の下に横1列で並べる。
+   右の欄に縦に積むと最初の画面が伸び、入力の箱が 1440×900 の画面から外れていた */
+body:not(.home) .ilp-hero:has(> .lx-hero-still) { grid-template-rows: auto auto; grid-template-areas: "text photo" "side side"; }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) > .lx-hero-video { contain: size; aspect-ratio: auto; height: auto; min-height: 260px; align-self: stretch; }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) { padding-top: var(--s5); padding-bottom: var(--s5); }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console {
+  margin-top: var(--s4); display: grid; grid-template-columns: 10em repeat(3, minmax(0, 1fr)); column-gap: var(--s4); align-items: start;
+  padding: var(--s3) var(--s4); border-top: 2px solid var(--ink);
+}
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console > .lx-console-head { grid-column: 1; grid-row: 1 / span 2; flex-direction: column; align-items: flex-start; gap: 4px; margin: 0; padding: 0; border: 0; }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console > .lx-console-foot { grid-column: 2 / -1; margin: var(--s2) 0 0; font-size: var(--fs-note); }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console .lx-stat { border-top: 0; padding: 0; }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console .lx-stat b { font-size: 1.25rem; margin-bottom: 2px; }
+body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console .lx-stat span { display: block; font-size: .875rem; line-height: 1.7; }
+@media (max-width: 920px) {
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) { grid-template-areas: "text" "photo" "side"; }
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) > .lx-hero-video { contain: none; aspect-ratio: 16 / 10; min-height: 0; }
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console { grid-template-columns: minmax(0, 1fr); border-top: 0; }
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console > .lx-console-head { grid-row: auto; flex-direction: row; align-items: baseline; justify-content: space-between; padding-bottom: var(--s2); border-bottom: 2px solid var(--ink); }
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console > .lx-console-foot { grid-column: 1; }
+  body:not(.home) .ilp-hero:has(> .lx-hero-still) .ilp-console .lx-stat { padding: var(--s2) 0; border-top: 1px solid var(--rule); }
+}
+@media (max-width: 920px) {
+  body:not(.home) .lx-hero { padding: var(--s5) 0; }
+  body:not(.home) .lx-hero-grid { gap: var(--s4); }
+  body:not(.home) .lx-hero:has(> .lx-hero-still) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: "text" "photo" "side" "foot"; }
+  body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-hero-video { margin: var(--s4) 0 0; aspect-ratio: 16 / 10; }
+  body:not(.home) .lx-hero:has(> .lx-hero-still) > .lx-wrap > .lx-console { margin-top: var(--s4); }
+}
+
+/* ---- /lp/ の本文の部品 ---- */
+/* 申込みの見出しは中央に置く区画なのに、見出しだけ 960px の箱の左に寄り、説明と中心がずれていた */
+body.lp-doc:not(.home) #form .section-head h2 { margin-inline: auto; }
+/* 申込みの横の「✓」: 面の色の丸 → 墨の文字だけ */
+body.lp-doc:not(.home) #form .trust-row span::before { border-radius: 0; background: none; color: var(--ink); }
+/* お客様の声: 右だけ丸い枠 → 角の枠（左の墨の線は残す） */
+body:not(.home) .voice { border-radius: 0; }
+
+/* ---- 実績の帯・診断の結果（/lp/） ---- */
+body:not(.home) .lx-proof { border-bottom: 1px solid var(--rule); }
+body:not(.home) .lx-proof li + li { padding-left: var(--s3); border-left: 1px solid var(--rule); }
+body:not(.home) .lx-proof .n { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+body:not(.home) .lx-proof .l { color: var(--ink); }
+body:not(.home) .lx-proof .s { color: var(--mute); }
+@media (max-width: 860px) { body:not(.home) .lx-proof li:nth-child(odd) { padding-left: 0; border-left: 0; } }
+body:not(.home) .lx-result { background: var(--paper-2); }
+body:not(.home) .lx-res-top { border-radius: 0; box-shadow: none; border-top: 2px solid var(--ink); }
+body:not(.home) .lx-ring .v b, body:not(.home) .lx-res-grade { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+body:not(.home) .lx-bar i, body:not(.home) .lx-bar i::after { border-radius: 0; }
+body:not(.home) .lx-bar i::after { background: var(--ink); }
+body:not(.home) .lx-alert, body:not(.home) .lx-calm, body:not(.home) .lx-examples { border-radius: 0; }
+body:not(.home) .lx-examples { background: #fff; border-left: 2px solid var(--ink); }
+body:not(.home) .lx-card { border-radius: 0; box-shadow: none; border-top: 2px solid var(--ink); }
+body:not(.home) .lx-card h3 { font-family: var(--serif); font-weight: 600; }
+body:not(.home) .lx-card .tag { border-radius: 0; }
+body:not(.home) .tag-lock { background: var(--paper-2); color: var(--ink); }
+body:not(.home) .lx-list li .mk { border-radius: 0; }
+body:not(.home) .lx-gate input[type=text], body:not(.home) .lx-gate input[type=email], body:not(.home) .lx-exit-box input { border: 1.5px solid var(--ink-2); border-radius: 4px; }
+body:not(.home) .lx-gate input:focus { outline: 3px solid rgba(37, 99, 235, .35); border-color: var(--accent); box-shadow: none; }
+body:not(.home) .lx-share button, body:not(.home) .lx-share a { border-radius: 4px; border: 1.5px solid var(--ink); color: var(--ink); }
+body:not(.home) .lx-share a.primary { background: var(--ink); color: #fff; }
+body:not(.home) .lx-exit-box { border-radius: 0; box-shadow: none; border-top: 4px solid var(--ink); }
+body:not(.home) .lx-exit-box h2 { font-family: var(--serif); font-weight: 600; }
+body:not(.home) .lx-exit-close { border-radius: 0; }
+body:not(.home) .lx-bench { color: var(--ink); }
+
+/* ---- 数えた数字の図（/lp/ のなぜ今か）: 箱をやめて上に墨の罫。棒は墨と2系列目の色で、角を丸めない ---- */
+body:not(.home) .lx-data { background: transparent; border: 0; border-top: 2px solid var(--ink); border-radius: 0; padding: var(--s3) 0 0; }
+body:not(.home) .lx-data h3 { font-family: var(--serif); font-weight: 600; font-size: var(--fs-h3); line-height: 1.55; }
+body:not(.home) .lx-data .sub, body:not(.home) .lx-data .src { color: var(--mute); }
+body:not(.home) .lx-hbar .track { background: var(--paper-2); border-radius: 0; }
+body:not(.home) .lx-hbar .fill { background: var(--chart-2); border-radius: 0; }
+body:not(.home) .lx-hbar.hl .fill { background: var(--ink); }
+body:not(.home) .lx-hbar .val { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+
+/* ---- 業種別LP・調査の本文（industry_lp.STYLE の部品） ---- */
+body:not(.home) .ilp { gap: var(--s7); }
+body:not(.home) .ilp-eb { display: inline-block; padding-top: 10px; margin-bottom: var(--s2); border-top: 2px solid var(--ink); color: var(--ink); font-size: var(--fs-note); letter-spacing: .06em; }
+body:not(.home) .ilp h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.125rem); line-height: 1.5; margin: 0 0 var(--s4); }
+body:not(.home) .ilp-cards { gap: var(--s4); }
+body:not(.home) .ilp-card { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: transparent; box-shadow: none; padding: var(--s2) 0 0; }
+body:not(.home) .ilp-card h3 { font-family: var(--serif); font-weight: 600; font-size: 1.1875rem; line-height: 1.6; margin: 0 0 var(--s1); }
+body:not(.home) .ilp-card p { color: var(--ink-2); }
+body:not(.home) .ilp-pain .ilp-card, body:not(.home) .ilp-fix .ilp-card { border-top: 2px solid var(--ink); background: transparent; }
+body:not(.home) .ilp-fix .ilp-photo-card { border-top: 0; padding-top: 0; }
+body:not(.home) .ilp-photo-card img { width: 100%; max-width: 100%; margin: 0 0 var(--s2); padding-bottom: var(--s2); border-bottom: 2px solid var(--ink); }
+body:not(.home) .ilp-proof { color: var(--ink-2); }
+/* 調査の数字: 紺の段階色の箱 → 面の色の上に明朝の大きな数字 */
+body:not(.home) .ilp-data { background: var(--paper-2); color: var(--ink); border-radius: 0; padding: var(--s5) clamp(1.25rem, 3.4vw, var(--s5)); }
+body:not(.home) .ilp-data .ilp-eb, body:not(.home) .ilp-data h2 { color: var(--ink); }
+body:not(.home) .ilp-data .ilp-proof { color: var(--ink-2); }
+body:not(.home) .ilp-data .ilp-card { background: transparent; border: 0; border-top: 2px solid var(--ink); }
+/* 数字4つを1行に（240px の下限では 3＋1 に割れていた） */
+body:not(.home) .ilp-data .ilp-cards { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); }
+body:not(.home) .ilp-stat .ilp-k { color: var(--ink-2); font-size: var(--fs-note); }
+body:not(.home) .ilp-stat .ilp-n { font-family: var(--serif); font-weight: 600; color: var(--ink); font-size: clamp(2.25rem, 1.5rem + 2vw, 3.25rem); letter-spacing: 0; margin: var(--s1) 0; }
+body:not(.home) .ilp-stat p { color: var(--ink-2); }
+body:not(.home) .ilp-stat .ilp-src a { color: var(--ink); }
+/* 相談の帯: A案の記事の最後の箱と同じ墨の1色。角を丸めない */
+body:not(.home) .ilp-band { background: var(--ink); border-radius: 0; padding: var(--s6) clamp(1.25rem, 3.6vw, var(--s5)); }
+body:not(.home) .ilp-band h2 { font-family: var(--serif); font-weight: 600; color: #fff; }
+body:not(.home) .ilp-band p { color: #c9d1de; }
+body:not(.home) .ilp-band .btn-ghost { border-color: #c9d1de; color: #fff; background: transparent; }
+body:not(.home) .ilp-band .btn-ghost:hover { background: #fff; color: var(--ink); }
+/* スマホで3つのボタンが文字の長さなりの幅になり、ふぞろいだった。縦に積むときは同じ幅にそろえる */
+@media (max-width: 600px) {
+  body:not(.home) .ilp-band .btns { justify-self: stretch; }
+  body:not(.home) .ilp-band .btns .btn { flex: 1 1 100%; padding-inline: .8em; }
+}
+body:not(.home) .ilp-faq-ph { border-radius: 0; box-shadow: none; }
+body:not(.home) .ilp-faq details { border-bottom-color: var(--rule); }
+body:not(.home) .ilp-faq details:first-of-type { border-top: 1px solid var(--rule); }
+/* 最初の画面の右の欄の数字 */
+body:not(.home) .ilp-console .lx-stat { border-top: 1px solid var(--rule); }
+body:not(.home) .ilp-console .lx-stat b { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+body:not(.home) .ilp-console .lx-stat span { color: var(--ink-2); }

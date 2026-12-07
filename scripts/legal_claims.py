@@ -80,6 +80,25 @@ DOC_SELF = (r"(?:申請書類|申請書|事業計画書)(?:の|を)(?:作成|準
             r"(?=[^。\n]{0,40}?(?:支援|サポート|お手伝い|伴走|代行|引き受け|請け負|一緒に進め|行って|行い|いたし|します))")
 
 
+_APPROVED = None
+
+
+def approved_counts():
+    """運用者が出すと決めた件数の主張（一次情報の台帳の count_ok）。各要素は文に全部そろうと通す語の組。
+    2026-12-07 運用者の決定: 時点と出どころのある件数は、母数が10未満でも出す（指名検索が増えた支援先6社以上）"""
+    global _APPROVED
+    if _APPROVED is None:
+        p = ROOT / "data" / "first_party_facts.json"
+        facts = json.loads(p.read_text(encoding="utf-8")).get("facts", []) if p.exists() else []
+        _APPROVED = [tuple(f["count_ok"]["must"]) for f in facts
+                     if isinstance(f.get("count_ok"), dict) and f["count_ok"].get("must")]
+    return _APPROVED
+
+
+def _approved(s):
+    return any(all(w in s for w in ws) for ws in approved_counts())
+
+
 def _sentences(text):
     text = re.sub(r"<(script|style)\b.*?</\1>", " ", text, flags=re.S | re.I)
     text = re.sub(r"<[^>]+>", "\n", text)
@@ -117,7 +136,8 @@ def find(text):
             continue
         # 支援社数は主語を省いた書き手の文でも出る（「創業から…のべ50社以上の導入を支援してきた経験からも」）
         if ((has_self or not other) and _hit(COUNT, bare)) or (has_self and _hit(COUNT_SELF, bare)):
-            out.append(("count", s))
+            if not _approved(bare):
+                out.append(("count", s))
             continue
         if re.search(NEG_ANY, bare):
             continue

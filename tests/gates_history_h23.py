@@ -177,10 +177,11 @@ def test_top_hero_video_does_not_become_late_lcp():
         check(f"{f}: 動きを減らす設定では読まない", "prefers-reduced-motion" in s, True)
         check(f"{f}: 計測タグの遅延読み込みはそのまま", "googletagmanager.com/gtag/js" in js, True)
     h = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
-    pre = re.search(r'<link rel="preload" as="image" href="/images/home/mv\.webp"[^>]*>', h)
-    check("トップ: 背景写真の先読みは広い画面だけ", bool(pre and 'media="(min-width: 921px)"' in pre.group(0)), True)
-    mob = re.search(r"@media \(max-width:920px\)\{\.home \.lx-hero\{background:([^}]*)\}\}", h)
-    check("トップ: 狭い画面の背景に大きな写真（--mv-photo）を敷かない", bool(mob) and "mv-photo" not in mob.group(1), True)
+    # A案（2026-12）で最初の画面は背景の写真をやめ、右の静止画だけにした。どの幅でも大きな背景写真を読まない
+    home_css = ROOT / "site" / "css" / "home.css"
+    css = home_css.read_text(encoding="utf-8") if home_css.exists() else ""
+    check("トップ: 背景写真（mv.webp）を先読みしない", "mv.webp" in h, False)
+    check("トップ: どの幅でも背景に大きな写真（--mv-photo）を敷かない", "mv-photo" in h or "mv-photo" in css, False)
     still = re.search(r'<img[^>]*lx-hero-still[^>]*>', h)
     check("トップ: 最初の描画は優先の静止画（fetchpriority=high・遅延読み込みしない）",
           bool(still and 'fetchpriority="high"' in still.group(0) and 'loading="lazy"' not in still.group(0)), True)
