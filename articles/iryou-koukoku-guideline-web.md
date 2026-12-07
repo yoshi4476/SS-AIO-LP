@@ -167,6 +167,12 @@ Webサイトを含む医療広告で禁止される表現は、医療法6条の5
 
 新しいページを公開する前に、次の5ステップで自己点検すると違反リスクを大きく減らせます。
 
+あわせて[クリニックの建築事例｜失敗しない5つの視点と坪単価](/ai-marketing/clinic-kenchiku-jirei/)もご覧ください。
+
+関連する内容として[クリニックM&A後の集患再建](/meo/clinic-ma-shukyaku-jirei/)も公開しています。
+
+関連する内容として[クリニックのサイバー攻撃事例と集患を守る5つの初動対応](/ai-marketing/clinic-cyber-jirei/)も公開しています。
+
 <figure><img src="/images/iryou-koukoku-guideline-web/checklist.png" alt="公開前セルフチェック5ステップ: 誘引性と特定性を確認、6類型のNG表現を洗い出す、限定解除4要件を確認、体験談・写真表現を見直す、第三者にレビューしてもらう" loading="lazy"><figcaption>公開前に使えるセルフチェックの5ステップ</figcaption></figure>
 
 ### ステップ1: 誘引性・特定性を確認する

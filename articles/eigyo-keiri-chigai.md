@@ -47,6 +47,14 @@ faq:
 
 **営業経理は取引先ごとの請求と回収を、経理は会社全体の記帳と決算を受け持ちます。**仕事の中身は重なりますが、見ている単位が違います。
 
+あわせて[エクセル経理の効率化のコツ7選](/blog/excel-keiri-koritsuka/)もご覧ください。
+
+関連する内容は、[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)で解説しています。
+
+関連する内容として[記帳のやり方に迷うゆうちょ口座｜送金と振込の見分け方](/blog/yucho-kicho-yarikata/)も公開しています。
+
+関連する内容として[月次決算の経理BPO契約前に確認すべき5つのこと](/blog/getsuji-kessan-bpo-keiyakumae/)も公開しています。
+
 <div class="definition-box"><span class="term">営業経理とは</span>、受注・売上の計上・請求書の発行・入金消込・売掛金の管理など、販売に伴うお金の処理を担う経理の仕事です。<span class="term">経理とは</span>、会社のすべての取引を記帳し、支払と月次・年次の決算までまとめる仕事です。</div>
 
 <a href="https://bakuraku.jp/knowledge/knowledge-ar-management/payment-management/" target="_blank" rel="noopener">バクラクの解説</a>は、入金管理を「提供したサービス等の対価に対する入金状況を確認し、売掛債権の回収状況や残高を管理する業務」としています。営業経理の中心は、この入金管理です。

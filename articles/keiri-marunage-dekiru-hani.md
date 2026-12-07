@@ -69,6 +69,8 @@ faq:
 
 **経理の外注は業務を切り出して渡すこと、丸投げは判断ごと渡すことです。** 同じ言葉として使われますが、任せる範囲が違います。
 
+関連する内容については、[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)にまとめています。
+
 関連する内容として[経理の求人が集まらない3つの原因｜外注との費用比較](/blog/keiri-kyujin-gaichuu/)も公開しています。
 
 | | 外注 | 丸投げ |
@@ -89,6 +91,8 @@ faq:
 ## 丸投げできる経理業務6つ
 
 丸投げできる業務は、記帳・請求書発行・支払処理・経費精算・給与計算・年末調整の6つです。
+
+関連する内容として[請求書テンプレート、個人事業主が直す欄は4つ？](/blog/seikyusho-template-kojinjigyonushi/)も公開しています。
 
 <figure><img src="/images/keiri-marunage-dekiru-hani/gyomu.png" alt="丸投げできる経理業務6つ: 記帳入力、請求書発行、支払処理、経費精算、給与計算、年末調整" loading="lazy"><figcaption>丸投げできる経理業務6つ</figcaption></figure>
 

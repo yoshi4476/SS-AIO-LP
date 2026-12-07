@@ -57,6 +57,8 @@ faq:
 
 **飲食店の経理は、日次処理と月次処理の2つの周期に分けて仕組み化すると、現金商売特有の煩雑さがあっても回りやすくなります。**
 
+関連する内容として[請求書の書き方｜個人が押さえる基本6項目と源泉徴収](/blog/seikyusho-kakikata-kojin/)も公開しています。
+
 <figure><img src="/images/inshokuten-keiri-yarikata/shuukan.png" alt="飲食店経理の日次・月次サイクル4ステップ: レジを締めて日計表をつける、現金とキャッシュレスを分けて記録する、月末に仕入れ原価を集計する、シフト実績から人件費を確定する" loading="lazy"><figcaption>飲食店経理の日次・月次サイクル4ステップ</figcaption></figure>
 
 <div class="definition-box"><span class="term">飲食店経理の2周期とは</span>、営業日ごとに行う日次処理と、月末にまとめて締める月次処理を指します。日次を怠ると月次の集計そのものができなくなります。</div>
@@ -192,6 +194,8 @@ POSレジ導入の初期費用や運用の手間を考えると、すべてを�
 ## 自分で回す限界と経理BPOに切り替える判断基準
 
 **自分で回す限界のサインは、月次の締めが慢性的に遅れ、仕込みや接客の時間を圧迫し始めた状態です。**
+
+近い論点を[会計事務所と経理担当どっちに任せる？](/blog/kaikei-jimusho-keiri-docchi/)で扱っています。
 
 <figure><img src="/images/inshokuten-keiri-yarikata/kijun.png" alt="自分で続ける目安と経理BPOを検討する目安の比較" loading="lazy"><figcaption>自分で続ける目安と経理BPOを検討する目安</figcaption></figure>
 

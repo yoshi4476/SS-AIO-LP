@@ -61,6 +61,10 @@ diagrams:
 
 **歯科医院のリフォーム費用とは、内装・設備工事費に設計費と機器費を加えた総額のことで、物件の状態によって坪単価が2〜3倍変わります。**
 
+近い論点を[クリニック開業の集客は開業後6か月が分かれ目](/aio/clinic-kaigyou-shukyaku/)で扱っています。
+
+あわせて[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)もご覧ください。
+
 <div class="definition-box"><span class="term">歯科医院のリフォーム費用とは</span>、既存の内装や設備を活かす「居抜き」か、内装を一度撤去する「スケルトン」かで坪単価が大きく変わる、内装・設備・設計を合わせた総額のことです。新規開業の内装費用とは異なり、休診期間の集客対策までを含めて計画する必要があります。</div>
 
 関連する内容として[LLMO対策の費用で損する3つの落とし穴](/aio/llmo-taisaku-hiyou/)、[歯科医院のAIO対策にかかる費用はいくら？内訳と相場](/aio/shika-aio-taisaku-hiyou/)、[歯科医院の集客方法とは？新患を増やす5つの基本施策](/ai-marketing/shika-iin-shukyaku/)、[クリニックの集客集患サポートとは？3つの型と選び方](/ai-marketing/clinic-shukyaku-shukan-support/)も公開しています。
@@ -72,6 +76,8 @@ diagrams:
 ## 居抜き・スケルトン別｜30坪でみる工事費の総額差
 
 **歯科医院のリフォーム費用は、居抜きなら坪単価30万〜50万円、スケルトンなら50万〜100万円が目安です。**
+
+関連する内容として[歯科のLLMOとは？ChatGPTに医院を正しく紹介させる4つの手順](/aio/shika-llmo-taisaku/)も公開しています。
 
 <a href="https://www.shop-reform.com/case_study/marketprice/clinic" target="_blank" rel="noopener">店舗設計施工.comのクリニック内装費用相場</a>では、30坪のクリニックを例に、地域別の総額目安が紹介されています。
 
@@ -163,6 +169,8 @@ diagrams:
 ## 休診中〜再開後に手を抜けないMEO更新
 
 **リフォーム中はGoogleビジネスプロフィールの一時営業時間を更新しないと、AI検索が誤った案内をするおそれがあります。**
+
+関連する内容として[口コミ返信テンプレート集｜星評価別の例文とAI活用術](/meo/googlemap-kuchikomi-henshin/)も公開しています。
 
 <a href="/meo/shika-kaigyou-hiyou/">歯科医院の開業費用は5000万円？内訳と抑え方</a>や<a href="/meo/shika-heiin-hiyou/">歯科医院の閉院費用とは？相場と見落としがちな3つの後始末</a>でも触れていますが、内装工事のように来院に影響する変化があるときは、着工の前にGoogleビジネスプロフィールと医院サイトの営業時間を直します。
 

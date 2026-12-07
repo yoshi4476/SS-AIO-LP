@@ -50,6 +50,8 @@ faq:
 
 **AIO対策でCTRが上がるのは、AIの回答を読んだあとも開いて確かめたくなる情報を置ける語だけです。**
 
+関連する内容として[税理士の集客ができない原因5つと処方箋【2026年】](/ai-marketing/zeirishi-shukyaku-dekinai/)も公開しています。
+
 支援先の実測でも、AI Overviewが出始めた語ではクリック率が下がりました。2026年8月から支援先の「費用・相場」の語5個でAI Overviewが出るようになり、順位は3位前後で変わらないまま、クリック率は3.0%から1.8%に変わりました（2026年6月〜10月の記録）。
 
 <div class="definition-box"><span class="term">CTR（クリック率）とは</span>、検索結果に表示された回数のうち、実際にクリックされた割合です。Search Consoleでは「クリック数÷表示回数」で出ます。</div>
@@ -84,6 +86,8 @@ Ahrefsは、2024年3月と2025年3月の1位のクリック率を比べていま
 
 **クリック率を大きく分けるのは順位と検索語の性質で、とくに同じ順位帯では語の性質の差が大きく出ます。**
 
+近い論点を[工務店・注文住宅のLLMO](/aio/koumuten-chumon-jutaku-llmo/)で扱っています。
+
 <figure><img src="/images/aio-taisaku-ctr/juni-ctr.png" alt="検索順位ごとの実測クリック率" width="1200" height="700" loading="lazy"><figcaption>検索順位ごとの実測クリック率（当メディア作成）</figcaption></figure>
 
 まず順位の影響です。当社3サイトの実測（2026年6月23日〜9月20日・表示7,015回）では、帯ごとのクリック率は次のとおりでした。
@@ -108,6 +112,8 @@ Ahrefsは、2024年3月と2025年3月の1位のクリック率を比べていま
 ## CTRが低い原因を切り分ける5つの手順
 
 **CTRが低いときは、順位帯・AI Overviewの有無・語の性質・題と説明文・指名検索の混入の順に確かめます。**
+
+あわせて[AIOサービス比較でllms.txt売りは避けるべき？](/aio/aio-service-hikaku/)もご覧ください。
 
 <figure><img src="/images/aio-taisaku-ctr/kiriwake.png" alt="CTRが低い原因を切り分ける順番" width="1200" height="700" loading="lazy"><figcaption>CTRが低い原因を切り分ける順番（当メディア作成）</figcaption></figure>
 

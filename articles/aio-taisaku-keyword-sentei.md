@@ -49,6 +49,8 @@ faq:
 
 AIOキーワード選定とは、検索ボリュームとキーワード難易度(KD)というSEOの基準に、AI Overviewの表示有無とサブクエリへの対応可否を加えて語を選ぶ作業を指します。
 
+近い論点を[AIO対策に被リンクは効く？](/aio/aio-taisaku-hilink/)で扱っています。
+
 実測の参考として、当サイト自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装して計測しています（出典: 自社サイトの実装）。
 
 あわせて[AIO対策のFAQ｜よくある質問12問に一次データで回答](/aio/aio-taisaku-faq/)もご覧ください。
@@ -120,6 +122,8 @@ AI Overviewが出ると、上位でもクリックが減ることがあります
 ## Query Fan-Outでサブクエリを洗い出す3ステップ
 
 サブクエリは、メインKWの分解、検索意図の整理、重複を除いた絞り込みという3ステップで洗い出します。
+
+あわせて[歯科医院の開業費用は5000万円？内訳と抑え方](/meo/shika-kaigyou-hiyou/)もご覧ください。
 
 <figure><img src="/images/aio-taisaku-keyword-sentei/steps.png" alt="サブクエリの洗い出し3ステップ: メインKWを分解する、検索意図を整理する、重複を除いて絞る" loading="lazy"><figcaption>サブクエリの洗い出し3ステップ</figcaption></figure>
 

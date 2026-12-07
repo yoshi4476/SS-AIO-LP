@@ -51,6 +51,10 @@ faq:
 
 **外注費は請求書がなくても、支払いの事実を示す証憑があれば経費計上できます。**法人税・所得税の計算上、請求書の保存は経費計上の絶対条件ではありません。
 
+あわせて[免税の外注先に一方的な値下げは違反？](/blog/invoice-gaichuuhi-menzei-taiou/)もご覧ください。
+
+あわせて[請求書の作り方｜テンプレート8要素と3ステップ](/blog/seikyusho-tsukurikata/)もご覧ください。
+
 外注先が個人の場合の請求書は、[個人事業主の外注費の請求書で見落とす3点](/blog/kojinjigyonushi-gaichuuhi-seikyusho/)・[請求書テンプレ無料の選び方](/blog/seikyusho-template-muryou/)・[請求書の書き方｜個人が押さえる基本6項目と源泉徴収](/blog/seikyusho-kakikata-kojin/)で扱っています。
 
 経理そのものを個人に頼む場合は、[フリーランスの経理費用相場](/blog/freelance-keiri-hiyou-souba/)と[経理外注は個人（フリーランス）でも可能？](/blog/keiri-gaichuu-kojin/)もご覧ください。
@@ -196,6 +200,10 @@ faq:
 ## 請求書なしで経費計上する際によくある失敗と税務調査リスク
 
 **請求書なしの経費計上でよくある失敗は、証憑を何も残さずに現金で支払ってしまうことです。**
+
+関連する内容として[バックオフィス外注で増える社内の手間3つ](/blog/backoffice-gaichu/)も公開しています。
+
+関連する内容として[クリニックの経理で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)も公開しています。
 
 <figure><img src="/images/gaichuuhi-seikyuusho-nashi/hikaku.png" alt="請求書なし対応のNGパターンとOKパターン: NGパターンは記録を残さず現金で払う・証憑なしで経費計上する・控除率を確認せず計算する、OKパターンは振込明細か出金伝票を残す・支払通知書を作成して送る・経過措置の控除率で計算する" loading="lazy"><figcaption>請求書なし対応のNGパターンとOKパターン</figcaption></figure>
 

@@ -54,6 +54,8 @@ quality_attempts: 1
 
 ホームページ集客代行で任せられる範囲は、制作・更新・SEO・AIOの4つで、会社ごとに受ける範囲が違います。
 
+近い論点を[不動産会社ホームページの手数料説明で外す3つのNGと書く4項目](/aio/fudousan-hp-tesuryo-setsumei/)で扱っています。
+
 <div class="definition-box"><span class="term">ホームページ集客代行とは</span>、自社サイトから問い合わせや予約を増やすための作業を、外部の会社に継続して任せる契約です。作って終わりの制作と違い、公開後の更新と効果の測定まで含みます。</div>
 
 <figure><img src="/images/homepage-shukyaku-daikou/hanni.png" alt="ホームページ集客代行の4つの範囲。制作、更新、SEO、AIO" loading="lazy"><figcaption>ホームページ集客代行の4つの範囲</figcaption></figure>
@@ -76,6 +78,8 @@ quality_attempts: 1
 ## ホームページ集客代行の費用相場と、見合うかの試算
 
 ホームページ集客代行の費用は、記事作成ツールの月4〜5万円前後から、一括の外部委託の月20万円以上まで幅があります。
+
+費用の目安については、[ホームページのSEO対策費用](/seo/homepage-seo-taisaku-hiyou/)にまとめています。
 
 2026年10月時点の相場の見立ては次のとおりです。
 
@@ -254,7 +258,6 @@ AIO代理店を選ぶときの見分け方は、[AIO代理店の選び方5つの
 <details><summary>ホームページ集客代行が向かないのはどんな会社ですか？</summary><p class="faq-a">サイトを更新する権限を渡せない会社と、事例や料金の材料を月1回出せない会社です。先に社内の準備を整えてください。</p></details>
 <details><summary>契約はどのくらいの期間で考えればよいですか？</summary><p class="faq-a">当社の最低契約期間は6か月です。記事が検索結果に出るまで1か月ほどかかるため、3か月では判断できません。</p></details>
 </div>
-
 
 AI検索への対応で抜けている箇所は、[AIO診断（無料・30秒）](/tools/aio-check/)で見られます。登録は要らず、結果はその場で出ます。
 

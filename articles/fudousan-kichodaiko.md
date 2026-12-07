@@ -108,6 +108,10 @@ faq:
 
 申告書まで1か所に任せたいなら税理士に一括、記帳の手間だけ手放したいなら記帳代行・経理BPO、取引が毎月同じ形なら自分で記帳、と分かれます。
 
+関連する内容として[丸投げ記帳代行の「丸投げOK」で確かめる5項目](/blog/marunage-kichodaiko/)も公開しています。
+
+関連する内容として[BPO事業とは？受託側の仕組みと断られる依頼3つ](/blog/bpo-jigyou-toha/)も公開しています。
+
 <figure><img src="/images/fudousan-kichodaiko/iraisaki.png" alt="依頼先ごとにできること: 日々の仕訳は自分・記帳代行・税理士のいずれも可能、通帳と明細の照合は自分と記帳代行が中心、申告書の作成は自分と税理士、税務相談は税理士のみ" loading="lazy"><figcaption>依頼先ごとにできること</figcaption></figure>
 
 | 業務 | 自分で記帳 | 記帳代行・経理BPO | 税理士 |

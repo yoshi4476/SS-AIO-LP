@@ -75,8 +75,6 @@ faq:
 
 関連する内容として[クリニックのIT導入補助金](/blog/it-hojokin-clinic/)も公開しています。
 
-対象になる範囲は[個人事業主の助成金の申請条件](/blog/kojinjigyonushi-joseikin-shinsei-jouken/)で整理しています。
-
 <figure><img src="/images/kojinjigyonushi-kyufukin-shinsei/seido3.png" alt="個人事業主が対象になる主な補助金: IT導入補助金、小規模事業者持続化補助金、ものづくり補助金、事業再構築補助金"><figcaption>個人事業主が対象になる主な補助金</figcaption></figure>
 
 | 制度名 | 対象になりやすい内容 | 特徴 |

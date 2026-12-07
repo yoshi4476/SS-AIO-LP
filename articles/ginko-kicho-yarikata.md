@@ -49,6 +49,12 @@ faq:
 
 銀行口座の記帳は、明細を入手し、入金か出金かを区分し、摘要欄の取引内容を確認する3つの手順から始まります。
 
+関連する内容として[エクセル経理の効率化のコツ7選](/blog/excel-keiri-koritsuka/)も公開しています。
+
+関連する内容として[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)も公開しています。
+
+あわせて[記帳の経理代行を断られる理由6つ｜再依頼前の対処法](/blog/kichodaiko-kotowarareru-riyu/)もご覧ください。
+
 <div class="definition-box"><span class="term">摘要欄とは</span>、通帳やネットバンキング明細に記載される取引相手や取引内容のメモ欄です。==「フリコミ」「フリコミテスウリヨウ」のような表示から、誰との取引で何が動いたかを読み取ります。==</div>
 
 <figure><img src="/images/ginko-kicho-yarikata/kakunin.png" alt="銀行口座の記帳で最初に確認する3つのこと: 明細の入手方法、入金か出金かの区分、摘要欄の取引内容" loading="lazy"><figcaption>銀行口座の記帳で最初に確認する3つのこと</figcaption></figure>
@@ -190,7 +196,6 @@ faq:
 <details><summary>銀行記帳のミスを防ぐにはどうすればいいですか？</summary><p class="faq-a">摘要欄を必ず確認し、月次で通帳残高と帳簿残高を突き合わせる習慣が有効です。</p></details>
 <details><summary>銀行記帳の負担を減らすにはどうすればいいですか？</summary><p class="faq-a">明細データ連携で自動仕訳を進め、例外だけ確認する体制や外注が有効です。</p></details>
 </div>
-
 
 自社の経理のどこに時間がかかっているかは、[経理の現状分析（無料）](https://corp.7senses.co.jp/contact?s=keiri-bpo)からご相談いただけます。ご契約を前提としたご案内ではありません。
 

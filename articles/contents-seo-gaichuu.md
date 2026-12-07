@@ -54,6 +54,8 @@ quality_attempts: 1
 
 **コンテンツSEOの外注は、狙う語の選定から公開までの5つの工程ごとに、外注先と社内の分担を決めて頼みます。**
 
+近い論点を[SEO対策の成果報酬型は費用が膨らむ？](/seo/seo-taisaku-hiyou-seika-houshu/)で扱っています。
+
 <div class="definition-box"><span class="term">コンテンツSEOとは</span>、読者の疑問に答える記事を積み上げ、検索から問い合わせを得る集客の方法です。広告と違い、公開した記事が残り続けます。</div>
 
 外注先に任せられる工程と、社内に残る工程は次のとおりです。
@@ -174,6 +176,8 @@ Googleは<a href="https://developers.google.com/search/docs/essentials/spam-poli
 ## コンテンツSEOを外注する会社・社内で書く会社・見送る会社
 
 **コンテンツSEOを外注するかどうかは、社内で材料を月に何件出せるかと、書く時間を取れるかの2点で判断できます。**
+
+近い論点を[不動産会社ホームページの手数料説明で外す3つのNGと書く4項目](/aio/fudousan-hp-tesuryo-setsumei/)で扱っています。
 
 | 社内の状況 | 選ぶ頼み方 | 社内に残すこと |
 |:--|:--|:--|

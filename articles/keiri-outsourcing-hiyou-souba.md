@@ -48,6 +48,10 @@ eyecatch: /images/keiri-outsourcing-hiyou-souba/eyecatch.png
 
 経理アウトソーシングの費用は、記帳のみの委託と、給与計算まで含む全般委託とで数倍から数十倍の差が出ます。
 
+近い論点を[経理業務の自動化事例5つ](/blog/keiri-gyomu-jidoka-jirei/)で扱っています。
+
+関連する内容として[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)も公開しています。
+
 <div class="definition-box"><span class="term">経理アウトソーシングとは</span>、記帳・請求書処理・給与計算といった経理業務の一部または全体を、外部の専門会社に委託する仕組みのことです。==範囲が狭いほど費用は抑えやすく、範囲が広いほど任せられる業務は増えます。==</div>
 
 詳しい定義や記帳代行との違いは、[経理BPOとは？メリット3つと費用相場をわかりやすく解説](https://corp.7senses.co.jp/blog/keiri-bpo-toha/)でも整理しています。
@@ -226,6 +230,8 @@ eyecatch: /images/keiri-outsourcing-hiyou-souba/eyecatch.png
 ## 追加費用が発生しやすい落とし穴
 
 経理アウトソーシングでは、月額費用に含まれない追加費用が後から発生し、想定より高くつくことがあります。
+
+近い論点を[SMBCグループの経理自動化事例](/blog/smbc-keiri-jidouka/)で扱っています。
 
 関連する内容として[経理と財務の違い｜兼任の社長が資金繰りで詰まる3つの落とし穴](/blog/keiri-zaimu-chigai)も公開しています。
 

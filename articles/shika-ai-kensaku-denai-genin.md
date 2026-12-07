@@ -51,6 +51,10 @@ faq:
 
 **歯科医院がAI検索に出ない状態は、AI Overview自体が出ない場合と、出ても自院が選ばれない場合の2種類に分かれます。**
 
+関連する内容として[AIO集客とは？向いている業種と始める3つの基準](/aio/aio-shukyaku/)も公開しています。
+
+関連する内容として[歯医者の集客はポータル任せで失敗？](/aio/haisha-shukyaku-iriguchi/)も公開しています。
+
 症状によって原因も対処法も異なるため、最初にどちらに当てはまるかを見極める必要があります。当社が2026年5月〜10月に歯科医院で扱った相談は37件でした。
 
 <div class="definition-box"><span class="term">AI Overview（AIによる概要）とは</span>、Google検索結果の上部にAIが生成する回答が表示される機能です。歯科医院に関するクエリは、症状や治療に関わるYMYL(健康・金銭など生活に影響する)領域に近く、表示のされ方が一般業種とは異なる傾向があります。</div>
@@ -85,6 +89,8 @@ AI自身も、この制約を答えに入れないことがあります。当社
 ## 原因2: 症状・治療系のクエリはYMYL領域として抑制されやすい
 
 **歯科医院に関するクエリの多くはYMYL領域に近く、AI Overview自体の表示が抑制される傾向があります。**
+
+あわせて[整骨院がAI検索に表示されない5つの理由](/aio/seikotsuin-hiyou-heikin/)もご覧ください。
 
 「歯 痛い 原因」「親知らず 抜歯 リスク」のような症状・処置系のクエリがあります。誤った情報が健康被害につながる可能性があるため、Googleはこうしたクエリでの表示を慎重に扱います。<a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google公式のAI検索機能に関する説明</a>でも、表示されるクエリと表示されないクエリがあることが述べられています。
 
@@ -155,6 +161,8 @@ AIもこの原因を挙げます。当社が2026年11月12日にChatGPTとGemini
 ## 診断結果別・歯科医院が優先すべき対処法
 
 **対処の優先順位は、口コミ整備→指名検索の強化→表現の見直し→構造改善の順です。**
+
+あわせて[オンライン診療チェックリスト](/ai-marketing/online-shinryo-checklist/)もご覧ください。
 
 <figure><img src="/images/shika-ai-kensaku-denai-genin/ngok.png" alt="歯科医院のAI検索向け表現のNGとOK比較" width="1200" height="600" loading="lazy"><figcaption>歯科医院のAI検索向け表現、NGとOK（当メディア作成）</figcaption></figure>
 

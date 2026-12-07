@@ -98,6 +98,10 @@ SNSの投稿はAIの答えの材料になりにくく、AIに使われるのは�
 
 限られた予算では、ホームページとMEOという土台を先に整えてから、SNS・広告を重ねる順番が失敗しにくくなります。
 
+関連する内容として[口コミ返信テンプレート集｜星評価別の例文とAI活用術](/meo/googlemap-kuchikomi-henshin/)も公開しています。
+
+あわせて[ホームページ集客代行で成果が出ない3つの原因と任せる前の準備](/aio/homepage-shukyaku-daikou/)もご覧ください。
+
 <figure><img src="/images/koumuten-web-shukyaku/junban.png" alt="Web集客を始める3ステップ: 現状把握で検索順位とMEO登録を確認する、土台を作るでHPとMEOを整備する、発信を増やすでSNSと事例更新を継続する" loading="lazy"><figcaption>Web集客を始める3ステップ</figcaption></figure>
 
 **ステップ1: 現状把握。**自社名や地域名でどう表示されるか、<a href="https://support.google.com/business/" target="_blank" rel="noopener">Googleビジネスプロフィール</a>の登録有無を確認します。**ステップ2: 土台を作る。**ホームページの6ページ骨格とMEOの基本情報を整えます。**ステップ3: 発信を増やす。**SNSで施工事例を発信し、余力があれば広告で補完します。

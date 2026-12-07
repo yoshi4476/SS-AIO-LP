@@ -52,6 +52,8 @@ quality_attempts: 3
 
 **個人事業主の請求書テンプレートで直す欄は、登録番号と消費税・源泉徴収・住所・振込先の4つです。**品名や金額の欄は、会社向けの型のままで足ります。
 
+あわせて[sweeepの請求書は旧資料のまま決めるとNG](/blog/sweeep-seikyusho/)もご覧ください。
+
 <div class="definition-box"><span class="term">請求書テンプレート</span>とは、宛名・取引の内容・金額・振込先などの欄をあらかじめ並べた請求書の型のことです。Excel・Word・請求書ソフトの形で配られています。</div>
 
 <figure><img src="/images/seikyusho-template-kojinjigyonushi/ran.png" alt="個人事業主が請求書テンプレートで直す4つの欄: 登録番号と消費税、源泉徴収、住所、振込先" loading="lazy"><figcaption>個人事業主が型で直す4つの欄</figcaption></figure>

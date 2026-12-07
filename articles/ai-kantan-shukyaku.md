@@ -103,6 +103,8 @@ AI経由の集客で自社がどこまで準備できているかは、[AIO診�
 
 AIかんたん集客の始め方は、課題選定・ツール選定・一次情報の用意・公開・振り返りという5ステップです。
 
+関連する内容として[BtoB CVR改善とは？](/ai-marketing/btob-cvr-kaizen/)も公開しています。
+
 <figure><img src="/images/ai-kantan-shukyaku/steps.png" alt="AIでかんたんに集客を始める5つのステップ: 課題を1つ選ぶ、無料ツールを選定して1つ試す、一次情報として数字と事例を用意、公開して計測、振り返り改善して次に活かす" loading="lazy"><figcaption>AIでかんたんに集客を始める5つのステップ</figcaption></figure>
 
 ### ステップ1: 解決したい課題を1つ選ぶ
