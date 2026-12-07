@@ -199,7 +199,9 @@
 .home .work-card { display: flex; flex-direction: column; padding: 0; background: none; color: var(--ink); text-decoration: none; transition: none; }
 .home .work-card:hover { background: none; }
 .home .work-card .work-thumb { display: block; margin: 0 0 var(--s2); overflow: hidden; aspect-ratio: auto; border-radius: 0; background: var(--paper-2); }
-.home .work-card .work-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; transition: none; }
+/* 元の写真は 16:10 で、人が横いっぱいに並ぶ。縦長（4:5）に切ると幅の半分しか残らず端の人の顔が切れたので横長にする */
+.home .work-card .work-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: none; }
+.home .work-card:nth-child(2) .work-thumb img { object-position: 75% 50%; }
 .home .work-card:hover .work-thumb img { transform: none; }
 .home .work-card .no { font-family: var(--sans); font-size: .8125rem; font-weight: 700; letter-spacing: .08em; color: var(--mute); }
 .home .work-card h3 { margin: 4px 0 10px; font-family: var(--serif); font-weight: 600; font-size: 1.375rem; line-height: 1.5; color: var(--ink); }
