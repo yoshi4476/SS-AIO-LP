@@ -1,0 +1,101 @@
+{
+ "v": 2,
+ "slug": "keiri-daiko-service",
+ "ok": true,
+ "date": "2026-12-08",
+ "questions": [
+  "経理代行サービスについて教えてください",
+  "経理代行サービスについて、「経理代行サービスとは？任せられる業務の範囲」を教えてください",
+  "経理代行サービスについて、「経理代行サービスでできること6つ」を教えてください",
+  "経理代行サービスについて、「経理代行サービスの3タイプ｜対応範囲と料金の違い」を教えてください",
+  "経理代行サービスについて、「タイプ別の料金相場を左右する3つの要素」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "経理代行サービスとは？任せられる業務の範囲",
+   "words": [
+    "業務",
+    "範囲"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "経理代行サービスの3タイプ｜対応範囲と料金の違い",
+   "words": [
+    "対応範囲"
+   ],
+   "hits": 3,
+   "of": 8
+  },
+  {
+   "topic": "タイプ別の料金相場を左右する3つの要素",
+   "words": [
+    "タイプ別",
+    "料金相場",
+    "要素"
+   ],
+   "hits": 2,
+   "of": 8
+  },
+  {
+   "topic": "資格の要否と税理士連携の確認ポイント",
+   "words": [
+    "確認ポイント",
+    "税理士連携",
+    "資格",
+    "要否"
+   ],
+   "hits": 1,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "accounting.cast-er.com": "portal",
+  "anshin-keiri.eiwa-gr.jp": "peer",
+  "b-pos.jp": "peer",
+  "backofficeforce.jp": "peer",
+  "biz.moneyforward.com": "peer",
+  "catalog.monex.co.jp": "media",
+  "cone-c-slide.com": "peer",
+  "corp.7senses.co.jp": "self",
+  "engineer117.com": "peer",
+  "fasio.biz": "peer",
+  "freee.co.jp": "peer",
+  "grove-tf.co.jp": "peer",
+  "ht-tax.or.jp": "peer",
+  "i-ap.net": "peer",
+  "it-trend.jp": "portal",
+  "keiri-marugoto.com": "peer",
+  "media.invoice.ne.jp": "peer",
+  "meijidori.jp": "portal",
+  "noc-net.co.jp": "peer",
+  "nta.go.jp": "public",
+  "ntt-finance.co.jp": "peer",
+  "persol-bd.co.jp": "peer",
+  "pub-mediabox-storage.rxweb-prd.com": "peer",
+  "tasuke.inc": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "yayoi-kk.co.jp": "peer",
+  "yfpcrea.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 5,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 6,
+  "進め方の手順": 0,
+  "専門家への相談": 8
+ },
+ "chars": 13925,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『確認ポイント』に触れたものは1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは進め方の手順は0件、期間（◯か月・◯日など）は1件、費用の金額（◯円）は5件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは27件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが1件、ポータル・比較サイトが3件でした。"
+ ]
+}
