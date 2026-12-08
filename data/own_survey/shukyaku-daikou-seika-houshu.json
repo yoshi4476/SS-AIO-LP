@@ -1,0 +1,138 @@
+{
+ "v": 2,
+ "slug": "shukyaku-daikou-seika-houshu",
+ "ok": true,
+ "date": "2026-12-09",
+ "questions": [
+  "集客代行 成果報酬について教えてください",
+  "集客代行 成果報酬について、「集客代行の成果報酬とは？反響1件ごとに払う契約」を教えてください",
+  "集客代行 成果報酬について、「成果報酬で払う地点は問い合わせ・予約・成約の3つ」を教えてください",
+  "集客代行 成果報酬について、「成果報酬型の集客代行で反響の数え方がずれる4つの穴」を教えてください",
+  "集客代行 成果報酬について、「AI検索経由の反響が成果報酬の集計から漏れる理由」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "集客代行の成果報酬とは？反響1件ごとに払う契約",
+   "words": [
+    "契約"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "成果報酬で払う地点は問い合わせ・予約・成約の3つ",
+   "words": [
+    "地点",
+    "予約",
+    "成約"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "成果報酬型の集客代行で反響の数え方がずれる4つの穴",
+   "words": [
+    "反響"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "AI検索経由の反響が成果報酬の集計から漏れる理由",
+   "words": [
+    "AI検索経由",
+    "反響",
+    "集計"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "クリニックの保険診療は患者1人ごとの成果報酬を払えない",
+   "words": [
+    "クリニック",
+    "保険診療"
+   ],
+   "hits": 1,
+   "of": 10
+  },
+  {
+   "topic": "成果報酬型を選ぶ会社・月額型にする会社・見送る会社",
+   "words": [
+    "月額型"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "今日やることは過去3か月の反響を経路ごとに数え直すこと",
+   "words": [
+    "反響"
+   ],
+   "hits": 6,
+   "of": 10
+  }
+ ],
+ "official": [
+  {
+   "term": "療養担当規則",
+   "org": "厚生労働省",
+   "of": 10,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "all-adin.jp": "peer",
+  "aporaku.com": "peer",
+  "blog.cloudflare.com": "peer",
+  "boxil.jp": "portal",
+  "caa.go.jp": "public",
+  "ces-up.co.jp": "peer",
+  "comperu.jp": "portal",
+  "cone-c-slide.com": "peer",
+  "document.a8.net": "peer",
+  "dxport.jp": "peer",
+  "eigyoh.com": "peer",
+  "estate-tech.co.jp": "peer",
+  "faise-inc.com": "peer",
+  "forbesjapan.com": "media",
+  "houjinneigyou.co.jp": "peer",
+  "kokuchpro.com": "peer",
+  "liberty-earth-inc.com": "peer",
+  "liol.co.jp": "peer",
+  "medirection.jp": "peer",
+  "mihata.jp": "peer",
+  "oshikatsu.co.jp": "peer",
+  "otsumu.co.jp": "peer",
+  "professional.mynavi.jp": "peer",
+  "propagateinc.com": "peer",
+  "sales.en-sx.com": "video",
+  "seika-hoshu-navi.tyokikaku.co.jp": "peer",
+  "service.grandcentral.jp": "peer",
+  "shukyaku-agent.com": "peer",
+  "shukyaku-osaka.com": "peer",
+  "sixweb.jp": "peer",
+  "sora1.jp": "peer",
+  "support.google.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 5,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 8,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 17133,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、厚生労働省の資料にある「療養担当規則」に触れたものは0件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは期間（◯か月・◯日など）は0件、専門家への相談は0件、進め方の手順は2件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは34件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが1件、ポータル・比較サイトが2件、動画・SNS・ブログが2件でした。"
+ ]
+}

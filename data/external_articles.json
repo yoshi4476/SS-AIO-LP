@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-09",
   "sites": {
     "corporate": [
       {
@@ -43,6 +43,41 @@
         "title": "個人事業主・小規模事業者"
       },
       {
+        "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+        "slug": "app-kaihatsu-hiyou-souba",
+        "title": "アプリ開発の費用相場は？見積もりが膨らむ3つの落とし穴"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/getsuji-kessan-kabushiki-gaisha",
+        "slug": "getsuji-kessan-kabushiki-gaisha",
+        "title": "月次決算は株式会社の義務？会社法と税務で月次が要る4つの場面"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/keihi-seisan-suica",
+        "slug": "keihi-seisan-suica",
+        "title": "経費精算でSuicaの交通費を落とす時の落とし穴3つと履歴の残し方"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/keihi-seisan-app-muryo-smartphone",
+        "slug": "keihi-seisan-app-muryo-smartphone",
+        "title": "経費精算アプリは無料のスマホ版で足りる？落とし穴3つと有料の境目"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/kichodaiko-koritsuka",
+        "slug": "kichodaiko-koritsuka",
+        "title": "記帳代行の効率化はどこから？差し戻しを減らす3つの渡し方"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/shokokai-kichodaiko-ryokin",
+        "slug": "shokokai-kichodaiko-ryokin",
+        "title": "商工会の記帳代行の料金は？公開2会の例と見落とす条件3つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/seikyusho-template-kojinjigyonushi",
+        "slug": "seikyusho-template-kojinjigyonushi",
+        "title": "請求書テンプレート、個人事業主が直す欄は4つ？源泉と登録番号の落とし穴"
+      },
+      {
         "url": "https://corp.7senses.co.jp/blog/kaikei-jimusho-keiri-docchi",
         "slug": "kaikei-jimusho-keiri-docchi",
         "title": "会計事務所と経理担当どっちに任せる？採用前に見る落とし穴3つ"
@@ -70,7 +105,7 @@
       {
         "url": "https://corp.7senses.co.jp/blog/tekikaku-kohyo-site",
         "slug": "tekikaku-kohyo-site",
-        "title": "適格請求書発行事業者公表サイトでできない4つのこと｜名前検索と表示項目"
+        "title": "適格請求書発行事業者公表サイトでできない4つ？名前検索も住所もNG"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/clinic-keiri-gyomu",
@@ -368,6 +403,11 @@
         "title": "経理部と経理課の違いは階層｜中小企業が課を置く前に決める3つのこと"
       },
       {
+        "url": "https://corp.7senses.co.jp/blog/fandm-kichodaiko-hyoban",
+        "slug": "fandm-kichodaiko-hyoban",
+        "title": "エフアンドエムの記帳代行の評判は？カルクの実態と向く人・向かない人"
+      },
+      {
         "url": "https://corp.7senses.co.jp/blog/keiri-jimu-hojo-chigai",
         "slug": "keiri-jimu-hojo-chigai",
         "title": "経理補助とは？仕事内容と経理事務との違い、補助だけ採って締まらない失敗"
@@ -406,6 +446,16 @@
         "url": "https://corp.7senses.co.jp/blog/getsuji-shihanki-kessan-chigai",
         "slug": "getsuji-shihanki-kessan-chigai",
         "title": "月次決算と四半期決算の違いは？中小企業に要るのは月次だけ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/keiri-kanji-chigai",
+        "slug": "keiri-kanji-chigai",
+        "title": "計理と経理は何が違う？保険の計理人・旧計理士と取り違えない3つの場面"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/tsucho-kicho-dekinai-genin",
+        "slug": "tsucho-kicho-dekinai-genin",
+        "title": "通帳が記帳できない原因6つ｜ATMで戻されたときの確認順とNG"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
@@ -563,6 +613,11 @@
         "title": "記帳自動化アプリの選び方｜比較の基準3つと導入3手順"
       },
       {
+        "url": "https://corp.7senses.co.jp/blog/tsucho-kicho-yarikata",
+        "slug": "tsucho-kicho-yarikata",
+        "title": "半年放置はNG？通帳の記帳のやり方と摘要欄の読み方"
+      },
+      {
         "url": "https://corp.7senses.co.jp/blog/seikyusho-check-koritsuka",
         "slug": "seikyusho-check-koritsuka",
         "title": "請求書チェックの効率化｜確認項目6つと時短の3ステップ【2026年】"
@@ -573,6 +628,21 @@
         "title": "記帳代行費用の相場は法人でいくら？資本金1,000万円の壁"
       },
       {
+        "url": "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
+        "slug": "yucho-kicho-yarikata",
+        "title": "記帳のやり方に迷うゆうちょ口座｜送金と振込の見分け方"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/keiri-koritsuka-hon",
+        "slug": "keiri-koritsuka-hon",
+        "title": "経理効率化の本おすすめ6選｜選び方3ステップと失敗例"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/ginko-kicho-yarikata",
+        "slug": "ginko-kicho-yarikata",
+        "title": "銀行口座の記帳のやり方｜振込・引き落とし4パターンの仕訳"
+      },
+      {
         "url": "https://corp.7senses.co.jp/blog/notion-kicho-jidoka",
         "slug": "notion-kicho-jidoka",
         "title": "Notionで記帳を自動化する方法｜個人事業主向け4ステップ"
@@ -581,6 +651,11 @@
         "url": "https://corp.7senses.co.jp/blog/iphone-kicho-jidoka",
         "slug": "iphone-kicho-jidoka",
         "title": "iPhoneで記帳を自動化する3ステップ｜アプリ比較と法要件"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/atm-kicho-yarikata",
+        "slug": "atm-kicho-yarikata",
+        "title": "ATM入出金の記帳のやり方｜仕訳3パターンと手数料の勘定科目"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/seikyusho-hakko-tesuryo-souba",
@@ -601,6 +676,11 @@
         "url": "https://corp.7senses.co.jp/blog/keiri-gaichuu-kichodaiko-center",
         "slug": "keiri-gaichuu-kichodaiko-center",
         "title": "経理外注の依頼先｜記帳代行センターと税理士の違い5つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/smbc-keiri-jidouka",
+        "slug": "smbc-keiri-jidouka",
+        "title": "SMBCグループの経理自動化事例｜中小企業が学べる3つの視点"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/kojin-keiei-keiri-yarikata",
@@ -716,6 +796,16 @@
         "url": "https://corp.7senses.co.jp/blog/seikyusho-hakko-yarikata",
         "slug": "seikyusho-hakko-yarikata",
         "title": "請求書の発行のやり方｜必須6項目と基本4ステップ【2026年】"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/rakurakuseisan-keihi-seisan-yarikata",
+        "slug": "rakurakuseisan-keihi-seisan-yarikata",
+        "title": "楽楽精算の経費精算のやり方｜複数部門の承認設計まで解説"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/freee-keihi-seisan-yarikata",
+        "slug": "freee-keihi-seisan-yarikata",
+        "title": "freeeの経費精算のやり方｜申請から承認までの4ステップ"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/seikyusho-shori-koritsuka",
@@ -1135,6 +1225,11 @@
         "title": "見積書の宛名ミスで差し戻し？IT導入補助金2026個人事業主の注意点"
       },
       {
+        "url": "https://lp.7senses.co.jp/blog/nougyou-hojokin-sekai-hikaku/",
+        "slug": "nougyou-hojokin-sekai-hikaku",
+        "title": "農業の補助金を世界と比較｜日本の3つの違いと使い方"
+      },
+      {
         "url": "https://lp.7senses.co.jp/blog/kourigyou-ai-hojokin-keihi/",
         "slug": "kourigyou-ai-hojokin-keihi",
         "title": "小売業のAI導入補助金｜レジ・POSに使える経費は上限20万円"
@@ -1208,6 +1303,11 @@
         "url": "https://lp.7senses.co.jp/blog/biyoushitsu-joseikin/",
         "slug": "biyoushitsu-joseikin",
         "title": "美容室の助成金とは｜歩合給でも使える5制度と金額の目安"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/kensetsugyou-kyoka-denshishinsei/",
+        "slug": "kensetsugyou-kyoka-denshishinsei",
+        "title": "建設業許可の電子申請｜JCIPでできる3手続きと5ステップ"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/ai-hojokin-chakkin-itsu/",
@@ -1310,6 +1410,11 @@
         "title": "ものづくり補助金は自動車整備業も対象｜設備投資750万円目安"
       },
       {
+        "url": "https://lp.7senses.co.jp/blog/kensetsugyou-denshishinsei-gyoseishoshi/",
+        "slug": "kensetsugyou-denshishinsei-gyoseishoshi",
+        "title": "建設業の電子申請は行政書士に依頼すべき？費用相場3つの基準"
+      },
+      {
         "url": "https://lp.7senses.co.jp/blog/ai-hojokin-fusaitaku-riyu/",
         "slug": "ai-hojokin-fusaitaku-riyu",
         "title": "AI導入補助金の不採択理由｜審査で落ちる6つのパターン"
@@ -1320,9 +1425,24 @@
         "title": "自動車整備業のIT導入補助金2026｜スキャンツールは対象外になる理由"
       },
       {
+        "url": "https://lp.7senses.co.jp/blog/kensetsugyou-denshishinsei-etsuran/",
+        "slug": "kensetsugyou-denshishinsei-etsuran",
+        "title": "建設業の電子申請を閲覧するには？JCIP電子閲覧システムとCIIC"
+      },
+      {
         "url": "https://lp.7senses.co.jp/blog/kensetsugyou-denshishinsei-system/",
         "slug": "kensetsugyou-denshishinsei-system",
         "title": "建設業の電子申請システムはIT導入補助金の対象になる？3つの誤解"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/egov-denshishinsei-kojinjigyonushi/",
+        "slug": "egov-denshishinsei-kojinjigyonushi",
+        "title": "e-Gov電子申請とは｜個人事業主が使う場面と4ステップ"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/kojinjigyonushi-kaigyoutodoke-denshishinsei/",
+        "slug": "kojinjigyonushi-kaigyoutodoke-denshishinsei",
+        "title": "個人事業主の開業届を電子申請｜青色申告の出し忘れで初年度は白色に"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/roudouhoken-nendokoshin-denshishinsei/",
@@ -1338,6 +1458,16 @@
         "url": "https://lp.7senses.co.jp/blog/ai-hojokin-security-action-hoshi2/",
         "slug": "ai-hojokin-security-action-hoshi2",
         "title": "GビズID不一致はNG｜AI導入補助金のセキュリティアクション二つ星"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/kaigo-denshishinsei-todokede/",
+        "slug": "kaigo-denshishinsei-todokede",
+        "title": "介護事業所の電子申請・届出システムとは？義務化はいつからか"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/shakaihoken-denshishinsei-gimuka-chusho/",
+        "slug": "shakaihoken-denshishinsei-gimuka-chusho",
+        "title": "社会保険の電子申請義務化｜中小企業が対象になる3つの条件"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/hojokin-denshishinsei-gimuka-itsukara/",
@@ -1500,11 +1630,6 @@
         "title": "ものづくり補助金は飲食店で使える？採択事例3パターン"
       },
       {
-        "url": "https://lp.7senses.co.jp/blog/jigyou-saikouchiku-kojinjigyonushi-itsumade/",
-        "slug": "jigyou-saikouchiku-kojinjigyonushi-itsumade",
-        "title": "事業再構築補助金は個人事業主もいつまで？後継3制度の使い方"
-      },
-      {
         "url": "https://lp.7senses.co.jp/blog/monozukuri-hojokin-kyuyo-shikyu-sogaku/",
         "slug": "monozukuri-hojokin-kyuyo-shikyu-sogaku",
         "title": "ものづくり補助金の給与支給総額とは？個人事業主の計算3ステップ"
@@ -1543,6 +1668,11 @@
         "url": "https://lp.7senses.co.jp/blog/jizokuka-hojokin-kojinjigyonushi-saitakuritsu/",
         "slug": "jizokuka-hojokin-kojinjigyonushi-saitakuritsu",
         "title": "小規模事業者持続化補助金｜個人事業主の採択率47.2%と対策"
+      },
+      {
+        "url": "https://lp.7senses.co.jp/blog/kojinjigyonushi-kyufukin-shinsei/",
+        "slug": "kojinjigyonushi-kyufukin-shinsei",
+        "title": "個人事業主の給付金・補助金｜申請方法と使える4つの制度"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/it-hojokin-kojinjigyonushi-kaikeisoft/",

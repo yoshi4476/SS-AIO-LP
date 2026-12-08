@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-08T00:00:00+09:00</updated>
+  <updated>2026-12-09T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>集客代行の成果報酬は何を数える？AI経由の反響が漏れる4つの穴</title>
+    <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/"/>
+    <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/</id>
+    <updated>2026-12-09T00:00:00+09:00</updated>
+    <summary>集客代行の成果報酬は、問い合わせ・予約・成約のどこを1件と数えるかで払う額が変わります。売り込みやテストの送信、受付経路が不明な反響、AI検索経由の反響が穴になります。当社が扱った集客代行・成果報酬・代理店の53件では、受付経路が不明が13件でした。</summary>
+  </entry>
   <entry>
     <title>家事代行の集客方法は？ポータル任せで失敗する3つの理由</title>
     <link href="https://ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-log-bunseki-tool-hikaku/</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>robots.txtで許可していても、CDNやWAFが403・429で止めることがあります。AIOのログ分析ツール4種の料金の目安と環境別の選び方、ログで最初に見る3つの数字、GA4だけで判断する失敗を整理しました。</summary>
-  </entry>
-  <entry>
-    <title>AIOの文字数で失敗：全記事5,000字以上の下限がNGだった理由</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-mojisuu/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-mojisuu/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIOの文字数は、当社が全記事に一律の下限を課した結果、同じ長さの記事が並び、前置きの水増しも起きました。Googleは優先する文字数は無いと説明しています。検索意図別の長さの目安と、冒頭・1文結論の整え方、既存記事の見直し手順を解説します。</summary>
   </entry>
 </feed>
