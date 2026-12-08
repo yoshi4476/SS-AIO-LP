@@ -7,8 +7,6 @@ category: keiri-bpo
 date: 2026-08-22
 modified: 2026-12-05
 depth: standard
-score: 95
-score_breakdown: {design: 19, seo: 20, editorial: 18, expert: 19, persona: 19, aio: 19}
 eyecatch: /images/keiri-naisei-gaichuu-hikaku/eyecatch.png
 diagrams:
   - name: jiku
@@ -32,6 +30,9 @@ faq:
     a: 月の仕訳数、経理の担当の人数と手順書の有無、退職や採用の状況、繁忙期の波の4つで決めます。
   - q: 経理を外注すると社内の経理担当者はいなくなりますか？
     a: 必ずしもそうではなく、確認や意思決定の役割だけ社内に残すケースが一般的です。
+score: 89
+score_breakdown: {originality: 88, extractability: 88, decision: 92}
+quality_attempts: 3
 ---
 **経理は、月の仕訳が100件未満で社内に内容を見られる人がいれば内製を続け、担当が1人で手順書が無い会社や担当者の退職が決まった会社は外注（または一部の外注）を先に動かします。**判断の材料は、コスト・着手までの速さ・専門性・属人化リスク・繁忙期対応・セキュリティの6つの軸です。本記事では軸ごとの違いを数字とともに整理し、両方のいいとこ取りをするハイブリッド型の選択肢まで解説します。
 
