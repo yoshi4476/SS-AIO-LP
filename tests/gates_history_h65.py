@@ -71,7 +71,7 @@ def test_discovery_sources_require_territory_words():
     check("kw_discover: 業種名＋汎用語を担当領域とみなさない（クリニック 電話予約 やり方）", KD.fits("クリニック 電話予約 やり方", lab), False)
     check("kw_discover: 通帳の記帳を拾わない（GSC 実証で出ていた語）", KD.fits("ゆうちょ 記帳", corp), False)
     check("kw_discover: 補助金でない電子申請を拾わない", KD.fits("建設業 電子申請 閲覧", sub), False)
-    check("kw_discover: 主力の語は拾う", (KD.fits("クリニック aio対策 費用", lab), KD.fits("システム開発 費用 相場", corp),
+    check("kw_discover: 主力の語は拾う", (KD.fits("クリニック aio対策 費用", lab), KD.fits("システム開発 費用 妥当性", corp),
                                     KD.fits("it導入補助金 電子申請", sub)), (True, True, True))
     check("kw_discover: 受け入れの判定に汎用語（domain_terms）を使わない", 'S["domain_terms"]' in inspect.getsource(KD.main), False)
     # kw_fit の「別のサイトの担当」は同じ組（自社3サイト）だけを見る。お客様の社の「外注」で
@@ -118,14 +118,14 @@ def test_ledger_door_and_selection_use_kw_fit():
         check("add_kw: 全部が関係ない語なら台帳を呼ばない", (sent, (r or {}).get("added")), ([], 0))
 
         row = lambda k: {"site": "corporate", "status": "未着手", "keyword": k, "priority": "A"}
-        led = [row(k) for k in ("記帳 やり方 ゆうちょ", "通帳に記帳", "システム開発 費用 相場")]
+        led = [row(k) for k in ("記帳 やり方 ゆうちょ", "通帳に記帳", "システム開発 費用 妥当性")]
         HC._get = lambda p: {"ok": True, "keyword": "記帳 やり方 ゆうちょ", "category": "", "aim": ""}
         HC.all_kw = lambda strict=False: led
         HC._ai_targets = lambda site: set()
         R.held_queries = lambda site: []
         got = HC.next_kw("corporate")
         check("next_kw: 台帳の先頭が関係ない語なら、関係ない語を飛ばして主力の語を書く",
-              (got or {}).get("keyword"), "システム開発 費用 相場")
+              (got or {}).get("keyword"), "システム開発 費用 妥当性")
         led[:] = [row(k) for k in ("記帳 やり方 ゆうちょ", "通帳に記帳")]
         check("next_kw: 未着手が関係ない語だけなら書かない", HC.next_kw("corporate"), None)
     finally:
@@ -156,7 +156,7 @@ def test_ledger_cleanup_lists_before_writing():
     rows = [{"site": "corporate", "status": "未着手", "keyword": "記帳 やり方 ゆうちょ"},
             {"site": "corporate", "status": "執筆中", "keyword": "通帳に記帳"},
             {"site": "corporate", "status": "公開済み", "keyword": "記帳 やり方 銀行"},
-            {"site": "corporate", "status": "未着手", "keyword": "システム開発 費用 相場"},
+            {"site": "corporate", "status": "未着手", "keyword": "システム開発 費用 妥当性"},
             {"site": "ai-lab", "status": "未着手", "keyword": "保険代理店 選び方"}]
     got = [(r["site"], r["keyword"]) for r, _lv, _why in kw_fit.ledger_unfit(rows)]
     check("未着手・執筆中の関係ない語だけを挙げる（公開済み・主力の語は挙げない）", got,

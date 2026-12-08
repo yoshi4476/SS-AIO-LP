@@ -28,12 +28,12 @@ def _cfg():
 def test_new_corporate_keywords_are_system_development_only():
     import kw_fit
     print("\n■ コーポレートの新しい記事はシステム開発の発注の語だけ（BPO の既存の記事の判定は変えない）")
-    words = ("システム開発 費用 相場", "予約システム 開発 外注", "業務システム 開発会社 選び方", "アプリ開発 見積もり",
+    words = ("システム開発 費用 妥当性", "予約システム 開発 外注", "業務システム 開発会社 選び方", "アプリ開発 見積もり",
              "経理代行 費用", "記帳代行 おすすめ", "経理システム 開発 費用",
              "予約システム 作り方", "業務アプリ ノーコード 開発", "顧客管理システム 無料 で 作る")
     got = {k: kw_fit.judge_new(k, "corporate")[0] for k in words}
     check("システム開発の発注の語は書く・経理と自分で作る語は新しく書かない", got,
-          {"システム開発 費用 相場": 0, "予約システム 開発 外注": 0, "業務システム 開発会社 選び方": 0,
+          {"システム開発 費用 妥当性": 0, "予約システム 開発 外注": 0, "業務システム 開発会社 選び方": 0,
            "アプリ開発 見積もり": 0, "経理代行 費用": 2, "記帳代行 おすすめ": 2, "経理システム 開発 費用": 2,
            "予約システム 作り方": 2, "業務アプリ ノーコード 開発": 2, "顧客管理システム 無料 で 作る": 2})
     check("既存の BPO の記事（judge）は担当領域のまま",
@@ -76,7 +76,7 @@ def test_stock_counts_only_writable_buyer_words():
     print("\n■ 在庫は新しく書ける買い手の語だけで数える（経理の買い手の語が残っても積み足しを止めない）")
     rows = [{"site": "corporate", "status": "未着手", "keyword": "経理代行 費用"},
             {"site": "corporate", "status": "未着手", "keyword": "記帳代行 外注"},
-            {"site": "corporate", "status": "未着手", "keyword": "システム開発 費用 相場"}]
+            {"site": "corporate", "status": "未着手", "keyword": "システム開発 費用 妥当性"}]
     with mock.patch.object(kw_plan, "todo_count", return_value=3), \
             mock.patch.object(hub_client, "all_kw", lambda strict=False: rows):
         check("買い手の語3件のうち書けるのは1件", kw_plan.stock_for_plan("corporate"), (1, "買い手の語の未着手"))
