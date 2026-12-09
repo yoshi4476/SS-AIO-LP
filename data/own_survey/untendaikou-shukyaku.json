@@ -1,0 +1,98 @@
+{
+ "v": 2,
+ "slug": "untendaikou-shukyaku",
+ "ok": true,
+ "date": "2026-12-10",
+ "questions": [
+  "運転代行 集客について教えてください",
+  "運転代行 集客について、「運転代行の集客とは？利用者は今すぐ・近く・料金で探す」を教えてください",
+  "運転代行 集客について、「2024年4月から運転代行のサイトに載せる3つの掲示物」を教えてください",
+  "運転代行 集客について、「運転代行の集客で外されない4つの準備」を教えてください",
+  "運転代行 集客について、「運転代行の集客で起きやすい3つの失敗」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "運転代行の集客とは？利用者は今すぐ・近く・料金で探す",
+   "words": [
+    "利用者"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "2024年4月から運転代行のサイトに載せる3つの掲示物",
+   "words": [
+    "サイト",
+    "掲示物"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "自社で進める・任せる・見送る運転代行業者の条件",
+   "words": [
+    "条件"
+   ],
+   "hits": 6,
+   "of": 10
+  },
+  {
+   "topic": "運転代行の集客を任せる前に依頼先へ聞く3つの質問",
+   "words": [
+    "依頼先",
+    "質問"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "akinaidaiko.jp": "peer",
+  "daiko.navitime.co.jp": "peer",
+  "daikokyosai.or.jp": "peer",
+  "daikonavi.com": "peer",
+  "hitorikigyou-life.com": "peer",
+  "imasugu-daiko.jp": "peer",
+  "itown-jiten.com": "peer",
+  "jd-kyosai.com": "peer",
+  "megu-daiko.com": "peer",
+  "min-kei.jp": "peer",
+  "mlit.go.jp": "public",
+  "navitime.co.jp": "review",
+  "npa.go.jp": "public",
+  "police.pref.nara.jp": "peer",
+  "police.pref.osaka.lg.jp": "public",
+  "pref.chiba.lg.jp": "public",
+  "pref.fukui.lg.jp": "public",
+  "pref.gifu.lg.jp": "public",
+  "pref.nagano.lg.jp": "public",
+  "pref.shizuoka.jp": "public",
+  "quicksya.com": "peer",
+  "shopowner-support.net": "media",
+  "support.google.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "w-2-b.com": "peer",
+  "web.pref.hyogo.lg.jp": "public",
+  "zdk.sakura.ne.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 3,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 0,
+  "専門家への相談": 0
+ },
+ "chars": 15242,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『依頼先』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『条件』に触れたものは6件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は0件、費用の金額（◯円）は1件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは27件で、公的機関・学会・業界団体が9件、ニュース・メディア・まとめが1件でした。"
+ ]
+}

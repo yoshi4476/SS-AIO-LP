@@ -8,7 +8,6 @@ date: 2026-10-07
 modified: 2026-12-05
 depth: quick
 eyecatch: /images/clinic-hp-ryokin-nosekata/eyecatch.png
-score: 90
 diagrams:
   - name: kubun
     type: list
@@ -29,6 +28,9 @@ faq:
     a: 料金ページだけを直した前後の数字はありません。料金ページに限らない集計では、2026年5月開始のAIO運用10件は、3か月以内に全件で主要な語の平均順位が上がりました（わずかな上昇も含む数え方です）。
   - q: 外部に頼むのを待ったほうがよいのはどんな場合ですか？
     a: 自費の料金を改定する直前や、開業前で料金が決まっていない時期です。決まってから表を作ってください。
+score: 89
+score_breakdown: {originality: 88, extractability: 88, decision: 90}
+quality_attempts: 5
 ---
 **クリニックのホームページの料金は、保険診療・自由診療・健康診断・予防接種の区分ごとに、書ける範囲と書くべき項目が違います。**すべてを1つの価格表に並べると、自由診療の要件が抜けやすくなります。区分を分けて、**税込の総額を文字で書く**のが基本です。
 
