@@ -190,8 +190,7 @@ def main():
     # 0-2-2. カニバリ検査（配信の入口で止める）
     #        領域検査はあったがカニバリ検査が無く、業種名だけ差し替えた同型記事が
     #        繰り返し公開されていた。監査で見つけて後から直す運用では追いつかない。
-    _pairs = [x for x in cannibal_check.find_pairs(cannibal_check.load_articles())
-              if slug in (x["a"]["slug"], x["b"]["slug"])]
+    _pairs = cannibal_check.publish_pairs(site_id, slug)
     if _pairs:
         w = _pairs[0]
         other = w["b"] if w["a"]["slug"] == slug else w["a"]

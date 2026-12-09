@@ -241,6 +241,21 @@ def find_pairs(arts):
     return sorted(pairs, key=lambda p: -p["score"])
 
 
+def publish_pairs(site_id, slug, arts=None):
+    """配信の前の門で slug と重なる組。相手は同じ組（sites.group_of: 自社どうし／その社どうし）の記事だけ。
+    書く AI の作業場はその組の記事だけに絞られる。全社と比べると、書いている間の --check では見えない
+    お客様の記事に配信の段でだけ当たり、毎回止まっていた（2026-12-08・09）。組をまたぐ重なりは --cross が見る"""
+    import sites as S
+    group = set(S.group_of(site_id))
+    owner = {c: sid for sid, cfg in S.load_all().items() for c in (cfg.get("categories") or {})}
+    arts = load_articles() if arts is None else arts
+    me = next((a for a in arts if a["slug"] == slug), None)
+    if me is None:
+        return []
+    pairs = [p for b in arts if b["slug"] != slug and owner.get(b["cat"]) in group for p in find_pairs([me, b])]
+    return sorted(pairs, key=lambda p: -p["score"])
+
+
 def cross_site_check():
     """全サイト横断の重複検査。
 
