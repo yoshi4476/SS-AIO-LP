@@ -1,0 +1,125 @@
+{
+ "v": 2,
+ "slug": "rakurakuseisan-keihi-seisan-yarikata",
+ "ok": true,
+ "date": "2026-12-09",
+ "questions": [
+  "楽楽精算 経費精算 やり方について教えてください",
+  "楽楽精算 経費精算 やり方について、「楽楽精算とは？freeeとの違いとどんな会社に向くか」を教えてください",
+  "楽楽精算 経費精算 やり方について、「申請から承認までの一連の流れ」を教えてください",
+  "楽楽精算 経費精算 やり方について、「複数部門・複数拠点がある会社の承認ルート設計」を教えてください",
+  "楽楽精算 経費精算 やり方について、「申請ルールチェックと法人カード連携でどこまで防げるか」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "楽楽精算とは？freeeとの違いとどんな会社に向くか",
+   "words": [
+    "freee"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "申請から承認までの一連の流れ",
+   "words": [
+    "申請",
+    "一連"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "複数部門・複数拠点がある会社の承認ルート設計",
+   "words": [
+    "承認ルート設計",
+    "複数部門",
+    "複数拠点"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "申請ルールチェックと法人カード連携でどこまで防げるか",
+   "words": [
+    "申請ルールチェック",
+    "法人カード連携"
+   ],
+   "hits": 0,
+   "of": 8
+  },
+  {
+   "topic": "既存の会計ソフトへの仕訳連携で気をつけること",
+   "words": [
+    "会計ソフト",
+    "仕訳連携",
+    "既存"
+   ],
+   "hits": 2,
+   "of": 10
+  },
+  {
+   "topic": "楽楽精算の導入でよくある失敗と対処法",
+   "words": [
+    "対処法",
+    "導入"
+   ],
+   "hits": 2,
+   "of": 10
+  },
+  {
+   "topic": "紙の領収書をどう扱うか",
+   "words": [
+    "領収書"
+   ],
+   "hits": 9,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "a-x.inc": "peer",
+  "aspicjapan.org": "public",
+  "aurant-technologies.com": "media",
+  "bts.jtbbwt.com": "peer",
+  "detail.chiebukuro.yahoo.co.jp": "media",
+  "dx-hikaku.com": "peer",
+  "freee.co.jp": "peer",
+  "isaocpa.com": "peer",
+  "it-trend.jp": "portal",
+  "keiriplus.jp": "peer",
+  "ma.raxus.inc": "peer",
+  "mimosa.gr.jp": "peer",
+  "njc.co.jp": "peer",
+  "rakurakuseisan.jp": "peer",
+  "rakus.co.jp": "peer",
+  "renue.co.jp": "media",
+  "saas.imitsu.jp": "portal",
+  "sas-com.my.site.com": "peer",
+  "success-navi.rakurakucloud.jp": "peer",
+  "success-navi.rakurakuhanbai.jp": "peer",
+  "support.freee.co.jp": "peer",
+  "techtouch.jp": "media",
+  "vertexaisearch.cloud.google.com": "peer",
+  "xn--lck0cth848i8p5a.jp": "peer",
+  "zeroseisan.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 4,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 6,
+  "専門家への相談": 0
+ },
+ "chars": 20619,
+ "claims": [
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え8件のうち、『freee』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。ほかの論点を聞いた答え10件のうち、『会計ソフト』に触れたものは2件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えのうち、触れていたのは専門家への相談は0件、期間（◯か月・◯日など）は1件、注意点・失敗・リスクは3件でした。",
+  "当社調べでは2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を質問し、答え10件を得ました。10件の答えの出典に挙がったページは25件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが4件、ポータル・比較サイトが2件でした。"
+ ]
+}

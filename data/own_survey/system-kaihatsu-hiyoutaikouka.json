@@ -1,0 +1,124 @@
+{
+ "v": 2,
+ "slug": "system-kaihatsu-hiyoutaikouka",
+ "ok": true,
+ "date": "2026-12-09",
+ "questions": [
+  "システム開発 費用対効果について教えてください",
+  "システム開発 費用対効果について、「システム開発の費用対効果とは？計算に使う3つの数字」を教えてください",
+  "システム開発 費用対効果について、「減らせる作業時間は業務ごとにどれくらい違うか」を教えてください",
+  "システム開発 費用対効果について、「費用の側に入れる初期費用・保守・社内の手間」を教えてください",
+  "システム開発 費用対効果について、「月何時間減れば開発の元が取れるか（回収の試算）」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "システム開発の費用対効果とは？計算に使う3つの数字",
+   "words": [
+    "計算",
+    "数字"
+   ],
+   "hits": 7,
+   "of": 8
+  },
+  {
+   "topic": "減らせる作業時間は業務ごとにどれくらい違うか",
+   "words": [
+    "作業時間"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "費用の側に入れる初期費用・保守・社内の手間",
+   "words": [
+    "初期費用",
+    "保守",
+    "社内",
+    "手間"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "月何時間減れば開発の元が取れるか（回収の試算）",
+   "words": [
+    "開発",
+    "回収",
+    "試算"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "開発する・市販ツールで済ませる・見送るの分かれ道",
+   "words": [
+    "市販ツール"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "今日やること：対象業務の前月の作業時間を測る",
+   "words": [
+    "対象業務",
+    "作業時間",
+    "前月"
+   ],
+   "hits": 8,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "atled.jp": "peer",
+  "business.ntt-east.co.jp": "peer",
+  "city.tokyo-nakano.lg.jp": "public",
+  "digital.go.jp": "public",
+  "freee.co.jp": "peer",
+  "fsi.co.jp": "peer",
+  "genee.jp": "media",
+  "gihyo.jp": "peer",
+  "ipa.go.jp": "public",
+  "iryou-kinmukankyou.mhlw.go.jp": "public",
+  "itochuiis.co.jp": "peer",
+  "jipdec.or.jp": "peer",
+  "jp.sansan.com": "peer",
+  "jswa.go.jp": "public",
+  "juas.or.jp": "public",
+  "kaihiro.jp": "peer",
+  "kaonavi.jp": "peer",
+  "meti.go.jp": "public",
+  "minna-systems.co.jp": "media",
+  "netsuite.co.jp": "peer",
+  "note.com": "video",
+  "nttcom.co.jp": "peer",
+  "pref.aichi.jp": "public",
+  "probel.jp": "peer",
+  "salesforce.com": "peer",
+  "slopebase.pandora-climber.jp": "peer",
+  "sunflower-t-c.com": "peer",
+  "syusodo.co.jp": "media",
+  "usknet.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "wheat-biz.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 8,
+  "期間（◯か月・◯日など）": 9,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 18261,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え10件のうち、『市販ツール』に触れたものは0件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『作業時間』に触れたものは6件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは専門家への相談は0件、進め方の手順は2件、注意点・失敗・リスクは5件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは31件で、公的機関・学会・業界団体が8件、ニュース・メディア・まとめが3件、動画・SNS・ブログが1件でした。"
+ ]
+}
