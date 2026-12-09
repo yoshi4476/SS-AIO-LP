@@ -1,0 +1,148 @@
+{
+ "v": 2,
+ "slug": "invoice-keiri-futan-keigen",
+ "ok": true,
+ "date": "2026-12-09",
+ "questions": [
+  "インボイス 経理 負担 軽減について教えてください",
+  "インボイス 経理 負担 軽減について、「インボイス制度で経理の負担が増える3つの原因」を教えてください",
+  "インボイス 経理 負担 軽減について、「インボイス対応で経理の負担はどれくらい増えた？（調査データで見る実態）」を教えてください",
+  "インボイス 経理 負担 軽減について、「インボイス経理の負担を軽減する6つの方法」を教えてください",
+  "インボイス 経理 負担 軽減について、「2割特例・簡易課税で消費税の申告負担を軽減する」を教えてください"
+ ],
+ "engines": [
+  "Gemini"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "インボイス制度で経理の負担が増える3つの原因",
+   "words": [
+    "原因"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "インボイス対応で経理の負担はどれくらい増えた？（調査データで見る実態）",
+   "words": [
+    "調査データ"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "2割特例・簡易課税で消費税の申告負担を軽減する",
+   "words": [
+    "簡易課税",
+    "消費税"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "請求書システム・経理ソフトで確認作業を自動化する",
+   "words": [
+    "請求書システム",
+    "確認作業"
+   ],
+   "hits": 3,
+   "of": 5
+  },
+  {
+   "topic": "経理BPO（アウトソーシング）で確認作業そのものを外部に任せる",
+   "words": [
+    "アウトソーシング",
+    "外部"
+   ],
+   "hits": 0,
+   "of": 5
+  },
+  {
+   "topic": "インボイス経理の負担軽減でやってはいけないNG対応",
+   "words": [
+    "NG対応"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "簡易課税制度",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 3
+  },
+  {
+   "term": "適格請求書等保存方式",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 4
+  },
+  {
+   "term": "少額特例",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 3
+  }
+ ],
+ "sources": {
+  "biz.moneyforward.com": "peer",
+  "blog.freelance-jp.org": "peer",
+  "canon-its.co.jp": "peer",
+  "corp.tokium.jp": "peer",
+  "diamond.jp": "media",
+  "dkkt-cpa.net": "peer",
+  "fastaccounting.jp": "peer",
+  "freee.co.jp": "peer",
+  "go.invoy.jp": "peer",
+  "ht-tax.or.jp": "peer",
+  "idsnet.co.jp": "peer",
+  "iroae.jp": "peer",
+  "jcci.or.jp": "peer",
+  "jp.corp-sansan.com": "peer",
+  "keihi.com": "peer",
+  "kigyo-compass.com": "peer",
+  "kmp.or.jp": "peer",
+  "macpa.jp": "peer",
+  "manegy.com": "media",
+  "maxiv.blog": "peer",
+  "media.invoice.ne.jp": "peer",
+  "mof.go.jp": "public",
+  "nao-biz.jp": "peer",
+  "note.com": "video",
+  "nta.go.jp": "public",
+  "ntt-finance.co.jp": "peer",
+  "obc.co.jp": "peer",
+  "ocu-tax.com": "video",
+  "otsuka-shokai.co.jp": "peer",
+  "rakus.co.jp": "peer",
+  "rpa-technologies.com": "peer",
+  "seraku.co.jp": "peer",
+  "shikatazei.jp": "peer",
+  "sogyotecho.jp": "media",
+  "taxacc.jp": "peer",
+  "tnktax.com": "video",
+  "vertexaisearch.cloud.google.com": "peer",
+  "wheat-biz.com": "peer",
+  "y-itax.com": "video",
+  "yamada-partners.jp": "peer",
+  "yayoi-kk.co.jp": "peer",
+  "zenshoren.or.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 4,
+  "期間（◯か月・◯日など）": 4,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 9157,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、国税庁の資料にある「簡易課税制度」に触れたものは3件でした。",
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、国税庁の資料にある「少額特例」に触れたものは3件でした。",
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは注意点・失敗・リスクは0件、専門家への相談は0件、進め方の手順は1件でした。",
+  "当社調べでは2026年12月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは42件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが3件、動画・SNS・ブログが4件でした。"
+ ]
+}
