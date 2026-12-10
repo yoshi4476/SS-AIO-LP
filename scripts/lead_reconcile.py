@@ -21,6 +21,7 @@ import argparse
 import collections
 import re
 import sys
+import time
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -467,9 +468,14 @@ def main():
         if not prop or cfg.get("lead_hub") is False:
             continue
         try:
-            ga = ga4_by_day(str(prop), start, end)
+            try:
+                ga = ga4_by_day(str(prop), start, end)
+            except Exception:
+                # 12/09 まで毎回読めていた社が1回だけ読めず、照合が止まった（2026-12-10。手元で読み直すと読めた）
+                time.sleep(20)
+                ga = ga4_by_day(str(prop), start, end)
         except Exception as e:
-            print(f"  {sid}: GA4 を読めません（{str(e)[:60]}）")
+            print(f"  {sid}: GA4 を読めません（{type(e).__name__}: {str(e)[:60]}）")
             unread.append(sid)
             continue
         pr = probes.get(sid, {})

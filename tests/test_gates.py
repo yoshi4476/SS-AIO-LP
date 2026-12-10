@@ -2367,9 +2367,16 @@ def test_lessons_2026_10_03():
                     if name in kw.group(1) and date.group(1).strip('"') >= since]
     check("受付の終わった制度を新しく狙っていない", sorted(retired), [])
     # 8. 補助金の申請支援の実績（自社の採択率・支援社数）は載せない方針（2026-10-03 ユーザー指示）
-    own = re.compile(r"採択通過率|(当社|弊社|私たち)[^。\n]{0,40}採択率|支援した[^。\n]{0,20}社のうち[^。\n]{0,10}社が採択|採択された\d+社|申請支援\d+社")
+    # 「当社…採択率」は後ろに数字が続くときだけ実績とみなす。「当社の判断では採択率で枠を選ぶのは勧めません」
+    # （公的な採択率を読んだ上での助言）を実績と誤って拾い、門が落ちて自動修復が空振りした（2026-12-10）
+    own = re.compile(r"採択通過率|(当社|弊社|私たち)[^。\n]{0,40}採択率[^。\n]{0,12}[0-9０-９一二三四五六七八九十]"
+                     r"|支援した[^。\n]{0,20}社のうち[^。\n]{0,10}社が採択|採択された\d+社|申請支援\d+社")
     check("検出器: 自社の採択の実績を拾う", bool(own.search("2025年に支援した30社のうち25社が採択されました")), True)
+    check("検出器: 自社の採択率の数字を拾う", bool(own.search("当社の支援先の採択率は92%です")), True)
+    check("検出器: 自社の採択率を漢数字で書いても拾う", bool(own.search("弊社が支援した案件の採択率は約九割です")), True)
     check("検出器: 公的な採択の数は拾わない", bool(own.search("第19回は申請16,576件・採択7,819件でした")), False)
+    check("検出器: 採択率についての当社の助言は拾わない",
+          bool(own.search("当社の判断では採択率で枠を選ぶのは勧めません。")), False)
     claims = sorted(p.stem for p in (ROOT / "articles").glob("*.md") if own.search(p.read_text(encoding="utf-8")))
     check("記事に自社の補助金の採択の実績が無い", claims, [])
     facts = json.loads((ROOT / "data" / "first_party_facts.json").read_text(encoding="utf-8"))["facts"]

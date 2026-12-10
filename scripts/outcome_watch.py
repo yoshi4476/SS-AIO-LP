@@ -175,7 +175,10 @@ def check_leads(bad):
         return
     # 動かなかったのに「食い違いなし」と出さない（Codex の点検で指摘）。LEADS_OK の印が無ければ照合できていない
     if out.returncode != 0 or "LEADS_OK=" not in out.stdout:
-        bad.append(f"要対応: 問い合わせの突き合わせが途中で止まりました（{(out.stdout + out.stderr).strip()[-80:]}）")
+        # 末尾の80字では理由が切れて読めなかった（2026-12-10）。読めなかった理由の行を優先して出す
+        why = [l.strip() for l in out.stdout.splitlines() if "読めません" in l]
+        tail = " / ".join(why[:2]) if why else (out.stdout + out.stderr).strip()[-80:].replace("\n", " ")
+        bad.append(f"要対応: 問い合わせの突き合わせが途中で止まりました（{tail}）")
         return
     lines = [l.strip() for l in out.stdout.splitlines() if l.strip().startswith("要対応")]
     print(f"  問い合わせ: {'食い違いあり' if lines else '食い違いなし'}")
