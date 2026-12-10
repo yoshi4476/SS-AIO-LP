@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-10T00:00:00+09:00</updated>
+  <updated>2026-12-11T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>集客代行サービスとは？5種類の選び分けと任せてはいけない3つ</title>
+    <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-service/"/>
+    <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-service/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>集客代行サービスとは、広告・SNS・サイトなど集客の作業を外の会社に任せる契約です。種類は5つで、契約を止めた後に会社に残るものが違います。AIの答えの出典908件の71.4%は同業・競合などの会社のサイトでした。</summary>
+  </entry>
   <entry>
     <title>集客代行の成果報酬は何を数える？AI経由の反響が漏れる4つの穴</title>
     <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-kotoba/</id>
     <updated>2026-12-05T00:00:00+09:00</updated>
     <summary>AIOという言葉は、Web集客ではAI検索の回答に自社ページが引用されるための対策を指します。LLMO・GEO・AEOとの違い、Googleが公式に使う呼び方、提案書でこれらの言葉が出たときの確かめ方を表で整理します。</summary>
-  </entry>
-  <entry>
-    <title>GA4では見えないAIクローラー｜AIOログ分析ツール比較と落とし穴</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-log-bunseki-tool-hikaku/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-log-bunseki-tool-hikaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>robots.txtで許可していても、CDNやWAFが403・429で止めることがあります。AIOのログ分析ツール4種の料金の目安と環境別の選び方、ログで最初に見る3つの数字、GA4だけで判断する失敗を整理しました。</summary>
   </entry>
 </feed>

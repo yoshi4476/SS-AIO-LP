@@ -1,0 +1,114 @@
+{
+ "v": 2,
+ "slug": "clinic-shukyaku-consaru-erabikata",
+ "ok": true,
+ "date": "2026-12-11",
+ "questions": [
+  "クリニック 集客 コンサルについて教えてください",
+  "クリニック 集客 コンサルについて、「クリニック集客のコンサルティングとは？依頼できる業務範囲」を教えてください",
+  "クリニック 集客 コンサルについて、「クリニック集客コンサルの費用相場｜契約形態別の目安」を教えてください",
+  "クリニック 集客 コンサルについて、「契約前に確認すべき5つのチェック項目」を教えてください",
+  "クリニック 集客 コンサルについて、「コンサルに任せる範囲と自院で対応する範囲の分け方」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "クリニック集客のコンサルティングとは？依頼できる業務範囲",
+   "words": [
+    "業務範囲",
+    "依頼"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "クリニック集客コンサルの費用相場｜契約形態別の目安",
+   "words": [
+    "契約形態別",
+    "費用相場"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "契約前に確認すべき5つのチェック項目",
+   "words": [
+    "チェック項目",
+    "契約前"
+   ],
+   "hits": 2,
+   "of": 8
+  },
+  {
+   "topic": "コンサルに任せる範囲と自院で対応する範囲の分け方",
+   "words": [
+    "範囲",
+    "自院",
+    "範囲"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "開業医が集客コンサルと組むための3ステップ",
+   "words": [
+    "開業医"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [
+  {
+   "term": "医療広告ガイドライン",
+   "org": "厚生労働省",
+   "of": 10,
+   "hits": 7
+  }
+ ],
+ "sources": {
+  "9uarter.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "beauty.clinic-expert.com": "peer",
+  "caa.go.jp": "public",
+  "clinicpilot.jp": "peer",
+  "crowdworks.jp": "portal",
+  "doctor-kaigyo.co.jp": "peer",
+  "giginc.co.jp": "media",
+  "gov-online.go.jp": "public",
+  "l-c-style.co.jp": "peer",
+  "m-assets.com": "peer",
+  "m-p-h.jp": "peer",
+  "medica-web.jp": "peer",
+  "medicalskip.com": "peer",
+  "meditex.jp": "peer",
+  "mhlw.go.jp": "public",
+  "mirai-marketing.jp": "peer",
+  "mirai-works.co.jp": "peer",
+  "nake.co.jp": "peer",
+  "pro-medical.jp": "peer",
+  "professional.mynavi.jp": "peer",
+  "shopowner-support.net": "media",
+  "support.google.com": "peer",
+  "toc-solutions.net": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "yis-web.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 3,
+  "期間（◯か月・◯日など）": 3,
+  "注意点・失敗・リスク": 6,
+  "進め方の手順": 1,
+  "専門家への相談": 3
+ },
+ "chars": 21025,
+ "claims": [
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、厚生労働省の資料にある「医療広告ガイドライン」に触れたものは7件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは進め方の手順は1件、費用の金額（◯円）は3件、期間（◯か月・◯日など）は3件でした。",
+  "2026年12月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは26件で、公的機関・学会・業界団体が3件、ニュース・メディア・まとめが2件、ポータル・比較サイトが1件でした。"
+ ]
+}

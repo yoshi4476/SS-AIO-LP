@@ -336,7 +336,7 @@
 "modified": "2026-12-05"
 },
 "clinic-shukyaku-consaru-erabikata": {
-"hash": "77d262dd7bb76263c541659a38d4f5a0",
+"hash": "6cbd967d128b0c8950abb03bc9cfd733",
 "modified": "2026-12-05"
 },
 "clinic-shukyaku-houhou": {
@@ -872,8 +872,12 @@
 "modified": "2026-12-05"
 },
 "shukyaku-daikou-seika-houshu": {
-"hash": "2c4c9018c3d79eaaec1fff8740a53c78",
+"hash": "93180f8b35b285f0e480041ac21fee90",
 "modified": "2026-12-09"
+},
+"shukyaku-daikou-service": {
+"hash": "692164d055bab637c1957ce93cd7ba51",
+"modified": "2026-12-11"
 },
 "souba-kiji-tsukurikata": {
 "hash": "4bf19caa75076a3f799b09dbc272b762",
@@ -884,7 +888,7 @@
 "modified": "2026-12-05"
 },
 "untendaikou-shukyaku": {
-"hash": "7a939dd181571a631714988929960703",
+"hash": "00c9c7d8b5dc988735e6d31eaa90bbfe",
 "modified": "2026-12-10"
 },
 "webinar-shukyaku-hoho": {
