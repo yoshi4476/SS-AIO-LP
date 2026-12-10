@@ -172,7 +172,11 @@ e-Taxでは開業届の作成画面から青色申告承認申請書の作成画
 
 **申請したい補助金の公募締切から逆算し、郵送を選ぶ場合は特に早めに手続きを始めてください。**GビズIDの具体的な取得手順は[AI導入補助金のGビズID取得方法](/blog/ai-hojokin-gbizid-shutoku/)にまとめています。
 
-最後に、開業届の事業内容に沿ったITツール・AIツールのうち、補助金の対象になるものを情報収集しておくと、開業から日が浅くても準備を止めずに進められます。助成金の条件は[個人事業主の助成金の申請条件](/blog/kojinjigyonushi-joseikin-shinsei-jouken/)、パソコン購入は[個人事業主がパソコンを補助金で買う方法｜3制度を比較](/blog/kojinjigyonushi-pc-hojokin-hikaku/)で扱っています。会計ソフトの導入を考えている場合は[会計ソフトの補助金｜個人事業主が使える2つの枠と補助率](/blog/it-hojokin-kojinjigyonushi-kaikeisoft/)も参考にしてください。
+最後に、開業届の事業内容に沿ったITツール・AIツールのうち、補助金の対象になるものを情報収集しておくと、開業から日が浅くても準備を止めずに進められます。
+
+助成金の条件は[個人事業主の助成金の申請条件](/blog/kojinjigyonushi-joseikin-shinsei-jouken/)、パソコン購入は[個人事業主がパソコンを補助金で買う方法｜3制度を比較](/blog/kojinjigyonushi-pc-hojokin-hikaku/)で扱っています。
+
+会計ソフトの導入を考えている場合は[会計ソフトの補助金｜個人事業主が使える2つの枠と補助率](/blog/it-hojokin-kojinjigyonushi-kaikeisoft/)も参考にしてください。
 
 <div class="cta-box"><p>開業届の提出後、どの補助金がいつから使えるか一緒に確認しませんか。</p><a class="cta-button" href="https://lp.7senses.co.jp/#contact">AI導入補助金の無料相談はこちら</a></div>
 
