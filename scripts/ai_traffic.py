@@ -35,7 +35,9 @@ LAG = 3                        # 確定まで待つ日数
 SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
 API = "https://www.googleapis.com/webmasters/v3/sites/{}/searchAnalytics/query"
 PAGE_DAYS = 28                 # ページ別は4週で見る（1週では1ページあたりの数が小さすぎる）
-SHOWN_MIN, SEARCH_MIN = 20, 100
+# 生成AIの平均クリック率は約1.5%（5サイト・4週で64/4,231。2026-12-11）。20回で0クリックは普通に起きるので、
+# 平均どおりなら95%の確率で1回は開かれる200回を境にする（20回のときは14本を誤って直す対象に挙げていた）
+SHOWN_MIN, SEARCH_MIN = 200, 100
 # 記事でないページ（診断・著者・LP・業種の一覧）。記事の直し方を勧めない
 NOT_ARTICLE = re.compile(r"^/(tools|author|authors|lp|industry|data|tag|category|service|services|works|case|company|about|contact)/")
 
@@ -164,6 +166,17 @@ def _ga(prop, start, end, dims, metrics, event=""):
             for r in c.run_report(req).rows]
 
 
+def _ga_leads(prop, start, end, dims):
+    """問い合わせの送信。記録名はサイトで違い（lead_capture・generate_lead）、コーポレートは1回の送信で両方出す。
+    lead_reconcile と同じく、足さずに多い方を取る（lead_capture だけだと generate_lead の社が常に0になる）"""
+    from lead_reconcile import EVENTS
+    out = {}
+    for ev in EVENTS:
+        for key, (n,) in _ga(prop, start, end, dims, ["eventCount"], event=ev):
+            out[tuple(key)] = max(out.get(tuple(key), 0), n)
+    return out.items()
+
+
 def ga4_weeks(prop, ws):
     """週ごとの AI 経由の訪問 {"sessions", "engaged", "engines": {表示名: 訪問}, "leads"}"""
     from daily_kpi import ai_label
@@ -179,7 +192,7 @@ def ga4_weeks(prop, ws):
             out[i]["sessions"] += n
             out[i]["engaged"] += eng
             out[i]["engines"][name] = out[i]["engines"].get(name, 0) + n
-    for (day, src), (n,) in _ga(prop, s, e, ["date", "sessionSource"], ["eventCount"], event="lead_capture"):
+    for (day, src), n in _ga_leads(prop, s, e, ["date", "sessionSource"]):
         i = week(day)
         if ai_label(src) and i is not None:
             out[i]["leads"] += n
@@ -195,7 +208,7 @@ def ga4_pages(prop, start, end):
         if name and page not in ("", "(not set)"):
             out[path_of(page)]["ses"] += n
             out[path_of(page)]["engines"][name] += n
-    for (src, page), (n,) in _ga(prop, start, end, ["sessionSource", "landingPage"], ["eventCount"], event="lead_capture"):
+    for (src, page), n in _ga_leads(prop, start, end, ["sessionSource", "landingPage"]):
         if ai_label(src) and page not in ("", "(not set)"):
             out[path_of(page)]["leads"] += n
     return dict(out)

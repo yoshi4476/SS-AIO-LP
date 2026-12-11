@@ -282,6 +282,8 @@ def test_workflows_run_the_new_steps():
     weekly = (wf / "weekly-optimize.yml").read_text(encoding="utf-8")
     check("daily-kpi が ai_crawl_log.py を動かし、鍵は Analytics の読み取り（無ければ API の鍵）",
           ("scripts/ai_crawl_log.py" in daily, "CLOUDFLARE_ANALYTICS_TOKEN" in daily), (True, True))
+    line = next(x.strip() for x in daily.splitlines() if x.strip().startswith("python scripts/ai_crawl_log.py") and "--bind" not in x)
+    check("集計の失敗が隠れない（パイプや || で終了コードを捨てない）", ("|" in line, ";" in line), (False, False))
     import deploy_marker
     check("一覧が変われば AI集客ラボを配り直す（middleware が束ねるため。配信の起動と指紋の両方）",
           ('"data/ai_bots.json"' in (wf / "deploy.yml").read_text(encoding="utf-8"),

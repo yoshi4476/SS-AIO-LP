@@ -189,7 +189,8 @@ jobs:
           CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          python scripts/ai_crawl_log.py | tee /tmp/ai_crawls.txt
+          # パイプ（| tee）を通すと終了コードが tee のものになり、鍵の誤りで0件のままでも成功と出ていた（2026-12-05〜11）
+          python scripts/ai_crawl_log.py
           git config user.name "AIO Pipeline Bot"
           git config user.email "noreply@7senses.co.jp"
           git add -- data/ai_crawls.jsonl 2>/dev/null || true

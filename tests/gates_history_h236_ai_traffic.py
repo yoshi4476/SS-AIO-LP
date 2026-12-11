@@ -82,16 +82,32 @@ def test_google_numbers():
 def test_join_and_actions():
     import ai_traffic as A
     print("\n■ ページごとに、生成AIの表示・AIからの訪問・問い合わせ・引用・巡回を1行につなぐ")
-    gen = {"/aio/shown/": {"imp": 40, "clk": 0}, "/aio/read/": {"imp": 9, "clk": 4}, "/tools/x/": {"imp": 40, "clk": 0}}
+    gen = {"/aio/shown/": {"imp": 200, "clk": 0}, "/aio/normal/": {"imp": 104, "clk": 0}, "/aio/read/": {"imp": 9, "clk": 4}, "/tools/x/": {"imp": 400, "clk": 0}}
     ga = {"/aio/read/": {"ses": 6, "leads": 0}, "/aio/lead/": {"ses": 2, "leads": 1}}
     rows = {r["page"]: r for r in A.join(gen, {"/aio/none/": {"imp": 500}, "/aio/few/": {"imp": 3}}, ga, Counter({"/aio/read/": 2}), {"/aio/read/": 7})}
     check("1行につながる", tuple(rows["/aio/read/"][k] for k in ("imp", "ses", "cite", "crawl")), (9, 6, 2, 7))
     check("出ていて開かれない／読まれて問い合わせが無い／検索だけに出る／問い合わせが来た、を分ける",
           [rows[p]["action"][:7] for p in ("/aio/shown/", "/aio/read/", "/aio/none/", "/aio/lead/")],
           ["冒頭に、答えだ", "前半に、その語", "見出しの直後に", "同じ型を近い語"])
+    check("平均のクリック率（約1.5%）で0回が普通に起きる表示数では、直す対象にしない", rows["/aio/normal/"]["action"], "")
     check("表示の少ないページは並べない", "/aio/few/" in rows, False)
     check("記事でないページ（診断・著者・LP）には記事の直し方を出さない", rows["/tools/x/"]["action"], "")
     check("巡回の記録が無い社は0ではなく空", A.join(gen, {}, {}, {}, None)[0]["crawl"], None)
+
+
+def test_leads_count_both_events():
+    import ai_traffic as A
+    print("\n■ AI経由の問い合わせ: generate_lead だけの社を0にせず、両方出る社を2回数えない")
+    ev = {"lead_capture": [(("20261124", "chatgpt.com"), 1)],
+          "generate_lead": [(("20261124", "chatgpt.com"), 1), (("20261117", "chatgpt.com"), 2), (("20261117", "google"), 9)]}
+    pg = {"generate_lead": [(("chatgpt.com", "/a/"), 1)]}
+
+    def ga(prop, s, e, dims, metrics, event=""):
+        src = pg if "landingPage" in dims else ev
+        return [(list(k), [n]) for k, n in src.get(event, [])]
+    with mock.patch.object(A, "_ga", ga):
+        check("週ごとの送信（Google 検索からの分は入れない）", [w["leads"] for w in A.ga4_weeks("1", WS)], [2, 1])
+        check("ページごとの送信", A.ga4_pages("1", *WS[0])["/a/"]["leads"], 1)
 
 
 def test_monthly_record():
