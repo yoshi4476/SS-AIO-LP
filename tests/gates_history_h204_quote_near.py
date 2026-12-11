@@ -42,3 +42,27 @@ def test_dropped_chars_pass_and_made_up_quotes_fail():
     check("採点の応答の形でも、写し違いの引用で採点が通る", (bool(got), why), (True, ""))
     got, why = QL.parse(_answer(S1.replace("52枚", "62枚")), ART)
     check("数字を変えた引用は採点ごと無効", (got, why.endswith("（言い換え・作った引用は無効）")), (None, True))
+
+
+def test_rejected_quotes_are_kept_on_the_error_row():
+    """2026-12-11 写し違いを許した後も「抽出性の引用が本文にありません」で採点できず、何を引用したかが残っていなかった"""
+    import tempfile
+    from pathlib import Path
+    import quality_loop as QL
+    print("\n■ 採点できなかった行に、無効にした引用を残す（金額は伏せる）")
+    bad = "月額12万円で頼める会社は、決算の作業もすべて任せられます。"
+    sc, why = QL.score("zz-quote", ask=lambda prompt, cwd: _answer(bad), text=ART)
+    check("2回とも無効なら採点できない", (sc, why.endswith("（言い換え・作った引用は無効）")), (None, True))
+    keep = QL.LOG
+    with tempfile.TemporaryDirectory() as d:
+        QL.LOG = Path(d) / "quality_loop.jsonl"
+        try:
+            QL.record({"site": "ai-lab", "slug": "zz-quote", "action": "score", "state": "error", "why": why})
+            row = json.loads(QL.LOG.read_text(encoding="utf-8").splitlines()[-1])
+        finally:
+            QL.LOG = keep
+    check("無効にした引用が2回分残る", len(row.get("bad_quotes", [])), 2)
+    check("引用の軸の名前が付く", all(q.startswith("一次性: ") for q in row.get("bad_quotes", [])), True)
+    check("引用の金額は伏せる", any("12万円" in q for q in row.get("bad_quotes", [])), False)
+    sc, _ = QL.score("zz-quote", ask=lambda prompt, cwd: _answer(S1), text=ART)
+    check("次に採点できた回は、前の回の無効な引用を持ち越さない", (bool(sc), QL.BAD_QUOTES), (True, []))

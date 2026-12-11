@@ -320,6 +320,11 @@ def _json_of(text):
         return None
 
 
+# 本文に無いとして捨てた引用。写し違いを許した後も無効が続いた（2026-12-11）が、何を引用したかが残らず原因を
+# 調べられなかった。採点できなかった行に添える（ログと通知には出さない。お客様の行は record が非公開の置き場へ書く）
+BAD_QUOTES = []
+
+
 def parse(text, article):
     """採点の応答 → ({axes, quotes, weak}, 理由)。形が違う・点が範囲外・引用が本文に無いものは (None, 理由)"""
     d = _json_of(text)
@@ -337,6 +342,7 @@ def parse(text, article):
         if not q:
             return None, f"{AXIS_NAME[k]}に本文からの引用がありません（引用の無い点数は無効）"
         if not quote_ok(q, article):
+            BAD_QUOTES.append(f"{AXIS_NAME[k]}: {q[:200]}")
             return None, f"{AXIS_NAME[k]}の引用が本文にありません（言い換え・作った引用は無効）"
         w = o.get("weaknesses") or []
         w = [w] if isinstance(w, str) else [str(x) for x in w if str(x).strip()]
@@ -385,6 +391,7 @@ def _score_once(slug, ask, text=None):
 def score(slug, ask=None, text=None):
     """別工程の採点。基準の近くなら2回採点して軸ごとに平均する。採点できなければ (None, 理由)。text は _score_once と同じ"""
     ask = ask or ASK
+    BAD_QUOTES.clear()
     first, calls, why = _score_once(slug, ask, text)
     if not first:
         return None, why
@@ -719,9 +726,11 @@ def record(row):
     """1行を積む。お客様の社の行は非公開の置き場へ（client_private.append_jsonl）"""
     import client_private as CP
     # 採点の指摘は記事の金額を引用することがある。公開側の記録には料金の数字を置かない（門: 公開側に料金の数字が無い）
+    yen = r"[0-9０-９][0-9０-９,，.]*\s*(?:万|千|億)?\s*円"
     if isinstance(row.get("weak"), dict):
-        row = dict(row, weak={k: [re.sub(r"[0-9０-９][0-9０-９,，.]*\s*(?:万|千|億)?\s*円", "◯円", str(w)) for w in v]
-                              for k, v in row["weak"].items()})
+        row = dict(row, weak={k: [re.sub(yen, "◯円", str(w)) for w in v] for k, v in row["weak"].items()})
+    if row.get("state") == "error" and BAD_QUOTES:
+        row = dict(row, bad_quotes=[re.sub(yen, "◯円", q) for q in BAD_QUOTES[-2:]])
     row = {"at": datetime.now().strftime("%Y-%m-%d %H:%M"), "run": os.environ.get("GITHUB_RUN_ID", ""), **row}
     CP.append_jsonl(LOG, row, sid=row.get("site") or None)
 
