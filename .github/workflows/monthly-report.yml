@@ -307,6 +307,23 @@ jobs:
             echo "AI引用の実測: $(echo "$out" | grep 'AI_CITED=' | sed 's/AI_CITED=//')語で引用（data/ai_citations 参照）" >> automation/logs/findings.txt
           fi
 
+      # 有料で測った結果はすぐに残す。最後にまとめて残していたため、2026-12-01 は後の工程が時間切れになり、
+      # 95語の結果が保存されずに消えた
+      - name: AI引用の実測をすぐに残す
+        if: steps.gate.outputs.ready == 'true' && steps.day.outputs.mid == 'false' && !inputs.resend_sites
+        run: |
+          git config user.name "AIO Pipeline Bot"
+          git config user.email "noreply@7senses.co.jp"
+          for p in data/ai_citations/*.json data/ai_cache; do git add -- "$p" 2>/dev/null || true; done
+          git diff --cached --quiet && { echo "変更なし"; exit 0; }
+          git commit -q -m "cite: AI引用の実測を残す $(date '+%Y-%m-%d')"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::warning::AI引用の実測をすぐに残せませんでした（最後の保存でもう一度試します）"
+
       # レポートに書いた改善点を、その場で機械が当てる。当てたら見直し（最大3回）、
       # 検算（build + ゲート）に通らなければその回の変更を捨てる。
       # 人にしかできない項目（計測の権限・LPの文言）だけをメールで知らせる
@@ -466,8 +483,13 @@ jobs:
           # 記事の直し・目標値・在庫計画がランナーごと消えていた。push の要否は未 push のコミットで決める
           ahead=$(git log "origin/${GITHUB_REF_NAME}..HEAD" --oneline 2>/dev/null || echo "不明")
           if [ -n "$ahead" ]; then
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
-            git push
+            # 取り込みに1回失敗しただけで push せずに終わり、測った結果が消えた（2026-12-01）。取り込み直してから送る
+            for i in 1 2 3; do
+              if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            echo "::error::目標値とAI引用の実測を push できませんでした"; exit 1
           else
             echo "保存すべき変更なし"
           fi

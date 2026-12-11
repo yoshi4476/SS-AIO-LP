@@ -529,6 +529,18 @@ def measure_site(qs, site_engines, dom, quiet=False):
     return rec
 
 
+def merge_month(prev, rec):
+    """同じ月に測った分を語ごとに合わせる。週次の5語が月初の20語を丸ごと置き換え、有料で測った結果が消えていた
+    （2026-12-07）。同じ語は新しい方。新しい方で答えが取れなかった語は前の答えを残す"""
+    rows = {r["kw"]: r for r in (prev or {}).get("items") or []}
+    for r in rec["items"]:
+        if r.get("answered") or r["kw"] not in rows:
+            rows[r["kw"]] = r
+    items = list(rows.values())
+    return {"queries": sum(bool(r.get("answered")) for r in items), "asked": len(items),
+            "cited": sum(bool(r.get("cited")) for r in items), "items": items}
+
+
 def main():
     import sites as S
     ap = argparse.ArgumentParser()
@@ -570,7 +582,8 @@ def main():
                 measured["sites"][sid] = rec
             print(f"   {shown}: 引用は不明（{rec['asked']}語ともAIの答えが取れません。上限・障害）")
             continue
-        measured["sites"][sid] = rec
+        measured["sites"][sid] = merge_month(measured["sites"].get(sid), rec)
+        measured["date"] = date.today().isoformat()
         total_q += rec["queries"]; total_cited += rec["cited"]
         print(f"   {shown}: 引用 {rec['cited']}/{rec['queries']}語"
               + (f"（ほか{rec['asked'] - rec['queries']}語は答えが取れず数えていません）" if rec["asked"] > rec["queries"] else ""))

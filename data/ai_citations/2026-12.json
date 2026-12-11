@@ -637,9 +637,9 @@
     ],
     "sites": {
       "ai-lab": {
-        "queries": 5,
-        "asked": 5,
-        "cited": 2,
+        "queries": 21,
+        "asked": 21,
+        "cited": 11,
         "items": [
           {
             "kw": "クリニック 集客",
@@ -687,7 +687,7 @@
             "answered": true
           },
           {
-            "kw": "自由診療 集客",
+            "kw": "aio 診断",
             "engines": {
               "ChatGPT": {
                 "cited": false,
@@ -702,34 +702,17 @@
               "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": [
-                  "adrim.co.jp",
-                  "clinic.s-suteki.co.jp",
-                  "gentosha-go.com",
-                  "grill.co.jp",
-                  "leadplus.co.jp",
-                  "leosophia.co.jp",
-                  "m-p-h.jp",
-                  "paraworks.jp"
-                ]
+                "sources": []
               },
               "Claude": {
-                "cited": false,
+                "cited": true,
                 "ours": [],
-                "sources": [
-                  "adrim.co.jp",
-                  "cl-mirai-lab.doctorsfile.jp",
-                  "clinic.s-suteki.co.jp",
-                  "coomil.co.jp",
-                  "digikar.m3.com",
-                  "grill.co.jp",
-                  "gvalaw.jp",
-                  "m-p-h.jp"
-                ]
+                "sources": []
               }
             },
-            "cited": false,
-            "answered": true
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
           },
           {
             "kw": "aio チェック",
@@ -845,6 +828,471 @@
             "answered": true
           },
           {
+            "kw": "自由診療 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "clinic.s-suteki.co.jp",
+                  "gentosha-go.com",
+                  "grill.co.jp",
+                  "leadplus.co.jp",
+                  "leosophia.co.jp",
+                  "m-p-h.jp",
+                  "paraworks.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "cl-mirai-lab.doctorsfile.jp",
+                  "clinic.s-suteki.co.jp",
+                  "coomil.co.jp",
+                  "digikar.m3.com",
+                  "grill.co.jp",
+                  "gvalaw.jp",
+                  "m-p-h.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "ハウスメーカーにおすすめのllmo会社を教えて",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio 無料診断",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "無料aioチェック",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "不動産 llmo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio 安く",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio ツール 評判 口コミ",
+            "engines": {
+              "ChatGPT": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "meo 対策 ai",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "自社サイトがai検索でどう評価されているか診断してほしいです",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "無料aio",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio コンテキスト 理解 促進",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "歯科 llmo対策",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "歯科 ai 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "歯科 内装費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio 効果測定 レポート 雛形",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "aio チェック 方法",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
             "kw": "aio診断",
             "engines": {
               "ChatGPT": {
@@ -900,9 +1348,9 @@
         ]
       },
       "corporate": {
-        "queries": 5,
-        "asked": 5,
-        "cited": 1,
+        "queries": 20,
+        "asked": 20,
+        "cited": 4,
         "items": [
           {
             "kw": "経理課",
@@ -1040,6 +1488,189 @@
             "answered": true
           },
           {
+            "kw": "経理補助とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "note.com",
+                  "ntvpc.co.jp",
+                  "rogcareer.co.jp",
+                  "sanotaku-ad.com",
+                  "staff.jusnet.co.jp",
+                  "tax-sano.com",
+                  "tax.yoshidakazuhito.net"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "chigai2.fromation.co.jp",
+                  "haken-kachigumi.com",
+                  "jmsc.co.jp",
+                  "staff.jusnet.co.jp",
+                  "word-sharing.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "請求書 三つ折り",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "経理 外注 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "コーポレートとは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求書 代行",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求代行",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
             "kw": "業務委託 交通費",
             "engines": {
               "ChatGPT": {
@@ -1091,7 +1722,7 @@
             "answered": true
           },
           {
-            "kw": "経理補助とは",
+            "kw": "請求書 チェック 効率化",
             "engines": {
               "ChatGPT": {
                 "cited": false,
@@ -1106,39 +1737,276 @@
               "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": [
-                  "career-reboot-lab.com",
-                  "note.com",
-                  "ntvpc.co.jp",
-                  "rogcareer.co.jp",
-                  "sanotaku-ad.com",
-                  "staff.jusnet.co.jp",
-                  "tax-sano.com",
-                  "tax.yoshidakazuhito.net"
-                ]
+                "sources": []
               },
               "Claude": {
                 "cited": false,
                 "ours": [],
-                "sources": [
-                  "career-reboot-lab.com",
-                  "chigai2.fromation.co.jp",
-                  "haken-kachigumi.com",
-                  "jmsc.co.jp",
-                  "staff.jusnet.co.jp",
-                  "word-sharing.com"
-                ]
+                "sources": []
               }
             },
             "cited": false,
-            "answered": true
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "コーポレート部門",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "月次決算 初心者",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "経理代行 料金表",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求書 折り方 三つ折り",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求書 銀行振込 やり方",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "株式会社",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "記帳代行 儲かる",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求書 発行 代行",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "請求書 外注",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
           }
         ]
       },
       "subsidy": {
-        "queries": 5,
-        "asked": 5,
-        "cited": 3,
+        "queries": 20,
+        "asked": 20,
+        "cited": 11,
         "items": [
           {
             "kw": "農業補助金 返済不要",
@@ -1364,6 +2232,286 @@
             "answered": true
           },
           {
+            "kw": "ものづくり 商業 サービス生産性向上促進補助金 運送業",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "電子カルテ 補助金 2024",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "個人事業主 車購入補助金 2026",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "個人事業主 車代 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "ベンダー登録",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "農業補助金 おかしい",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "ai 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "外国人雇用助成金 個人事業主",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "meoコンサルティング",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "ai 導入 支援 選定基準",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
             "kw": "エクセル 開発 補助金",
             "engines": {
               "ChatGPT": {
@@ -1418,6 +2566,146 @@
             },
             "cited": false,
             "answered": true
+          },
+          {
+            "kw": "ネイルサロン開業 助成金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "大阪市中央区 meo対策 代理店 サービス",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "小規模事業者持続化補助金 車両購入",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "大阪市中央区 meo対策 代理店",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": false,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "個人事業主 車両購入 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              }
+            },
+            "cited": true,
+            "answered": true,
+            "from": "2026-12-01 の実行ログ"
           }
         ]
       }

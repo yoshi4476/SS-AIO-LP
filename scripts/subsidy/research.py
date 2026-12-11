@@ -162,7 +162,7 @@ def data(site, domain):
 
 def csv_text(d):
     buf = io.StringIO()
-    w = csv.writer(buf)
+    w = csv.writer(buf, lineterminator="\n")     # 既定の CRLF だと、組み立てのたびに中身が同じ変更が作業場所に残る
     w.writerow(["調べた日", "問い", "AI", "結論", "根拠の一文", "記事"])
     for r in d["rows"]:
         for e in d["engines"]:
