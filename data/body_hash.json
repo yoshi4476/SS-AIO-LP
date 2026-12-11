@@ -808,7 +808,7 @@
 "modified": "2026-10-22"
 },
 "shika-ai-kensaku-denai-genin": {
-"hash": "34bef13ae02d0089d532dea26fcc8970",
+"hash": "0a3c92a511e12252bc370d76a5c49d0b",
 "modified": "2026-12-05"
 },
 "shika-aio-taisaku-hiyou": {
@@ -871,12 +871,16 @@
 "hash": "e8080275fb4a9ac6f315f8a85e98b2b9",
 "modified": "2026-12-05"
 },
+"shukyaku-daikou-kojin": {
+"hash": "bf2798a22195db437f83b6c9c4e7c483",
+"modified": "2026-12-12"
+},
 "shukyaku-daikou-seika-houshu": {
-"hash": "93180f8b35b285f0e480041ac21fee90",
+"hash": "86910ddc174721f07cfedfdc80b2ccfa",
 "modified": "2026-12-09"
 },
 "shukyaku-daikou-service": {
-"hash": "692164d055bab637c1957ce93cd7ba51",
+"hash": "6a957d4f3ec960b2de6dd9dd97a45d5b",
 "modified": "2026-12-11"
 },
 "souba-kiji-tsukurikata": {
@@ -888,7 +892,7 @@
 "modified": "2026-12-05"
 },
 "untendaikou-shukyaku": {
-"hash": "00c9c7d8b5dc988735e6d31eaa90bbfe",
+"hash": "4b067f92ff9839ad6a38591eaffabfc5",
 "modified": "2026-12-10"
 },
 "webinar-shukyaku-hoho": {

@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-11T00:00:00+09:00</updated>
+  <updated>2026-12-12T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>集客代行を個人に頼むと何が残る？名義と作業時間の4つの確認</title>
+    <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-kojin/"/>
+    <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-kojin/</id>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <summary>集客代行を個人（フリーランス）に頼むと、費用と話の早さで有利な一方、止まったときにサイトの権限や記録が残らないことがあります。当社のSEO・AIO運用で伸びずに終わった7件のうち3件は更新の権限が理由でした。頼む前に確かめる4点と分かれ道を解説します。</summary>
+  </entry>
   <entry>
     <title>AIOチェッカーとは？表示と引用を見分ける使い方</title>
     <link href="https://ai.7senses.co.jp/aio/aio-checker/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/</id>
     <updated>2026-12-06T00:00:00+09:00</updated>
     <summary>OB客紹介の仕組みとは、引き渡し後のフォロー接点・依頼タイミング・謝礼制度を設計し、紹介が継続的に生まれる状態を作ることです。注文住宅・リフォーム・不動産仲介会社向けに、紹介が増えない原因、5つの施策、景品表示法・宅建業法の注意点を実務目線で解説します。</summary>
-  </entry>
-  <entry>
-    <title>歯科医院の閉院費用は？請求書が届かず抜ける3つの後始末と1,000万円超の例</title>
-    <link href="https://ai.7senses.co.jp/meo/shika-heiin-hiyou/"/>
-    <id>https://ai.7senses.co.jp/meo/shika-heiin-hiyou/</id>
-    <updated>2026-12-06T00:00:00+09:00</updated>
-    <summary>歯科医院の閉院費用を、当社が支援した閉院1件（合計300万〜999万円の帯・決めてから3か月未満で閉院）と公開の例で整理します。請求書が来ないGoogleマップ・ホームページ・SNSの後始末、廃止届の期限、カルテ保存も解説します。</summary>
   </entry>
 </feed>
