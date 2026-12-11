@@ -1,0 +1,1 @@
+{"at": "2026-12-11T10:23:56+00:00", "job": "記事の枠", "site": "ai-lab", "turns": 50, "sessions": 20, "input_tokens": 100, "output_tokens": 50416, "cache_creation_input_tokens": 586031, "cache_read_input_tokens": 1481361, "models": {"claude-sonnet-5-5": {"input_tokens": 100, "output_tokens": 50416, "cache_creation_input_tokens": 586031, "cache_read_input_tokens": 1481361}}}
