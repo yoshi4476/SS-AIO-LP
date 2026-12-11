@@ -245,7 +245,11 @@ REPO_ENV = ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_COM
 
 
 def _own_env():
-    return {k: v for k, v in os.environ.items() if k not in REPO_ENV}
+    env = {k: v for k, v in os.environ.items() if k not in REPO_ENV}
+    # private/.git が壊れている（中身が空）と、git は上へさかのぼって公開側の置き場を見つけ、push() の add -A と push が
+    # 公開側で動く（2026-12-11 一時ファイルの消失で private/ が空のフォルダだけになっていた）。上へさかのぼらせない
+    env["GIT_CEILING_DIRECTORIES"] = base().resolve().parent.as_posix()
+    return env
 
 
 def _git(*args, check=False, quiet=True):
@@ -275,6 +279,10 @@ def _set_output(ok):
 def fetch():
     """private/ へ取得する（あれば最新にする）。PRIVATE_DATA=ok/none/denied を出す"""
     b = base()
+    if (b / ".git").is_dir() and not (b / ".git" / "HEAD").is_file():
+        print("PRIVATE_DATA=denied（private/.git が壊れています。中に要るファイルが無いか確かめて private/ を外し、取り直してください）",
+              flush=True)
+        return _set_output(False)
     if (b / ".git").is_dir():
         # この回で書いた変更が残っていれば取り込まない（後の push が重ね直す）
         dirty = bool(_git("status", "--porcelain").stdout.strip())
