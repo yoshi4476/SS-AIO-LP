@@ -11,7 +11,7 @@
 | YouTube Data API v3 | 一次情報収集（動画） | APIキー必須 |
 | Google Sheets API | データ管理・KPIレポート | MCP経由推奨 |
 | Google Indexing API | 即時インデックス登録 | サービスアカウント+GSCオーナー権限 |
-| Google Search Console | 検索計測+生成AIパフォーマンスレポート（2026年6月導入） | AIO計測の中核 |
+| Google Search Console | 検索計測+生成AIの表示・クリック（API は 2026-12-09 から。`scripts/ai_traffic.py`） | AIO計測の中核 |
 | IndexNow（オプション） | Bing/Copilot系への即時URL通知 | キーをサイトルートに設置 |
 | 画像生成（Pillow） | アイキャッチ+図解 | `scripts/make_images.py` がローカルで描画。外部APIは呼ばないため、キーの設定は不要 |
 | yt-dlp | YouTube自動字幕取得 | `pip install yt-dlp` |

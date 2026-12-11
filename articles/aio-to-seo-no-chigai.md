@@ -5,7 +5,7 @@ slug: aio-to-seo-no-chigai
 keyword: aioとseoの違い
 category: aio
 date: 2026-09-14
-modified: 2026-09-14
+modified: 2026-12-11
 eyecatch: /images/aio-to-seo-no-chigai/eyecatch.png
 depth: standard
 score: 95
@@ -137,7 +137,7 @@ SEOのKPIは順位とクリック数、AIOのKPIはAI回答内の引用回数と
 
 SEOのKPIは検索順位とクリック数、そこから生まれるセッション数です。AIOのKPIはAI回答内での引用回数と、ChatGPTやPerplexityなどのAI経由セッション数になります。
 
-<span class="txt-blue">SEOのKPIは実数がそのまま追える</span>一方、<span class="txt-red">AIOのKPIは現時点でインプレッション中心のデータしか取れません</span>。生成AIパフォーマンスレポートは、クリック数やクエリの内訳までは見えない仕様です。
+<span class="txt-blue">SEOのKPIは実数がそのまま追える</span>一方、<span class="txt-red">AIOのKPIは検索語と順位の実数が取れません</span>。生成AIパフォーマンスレポートで見られるのは、2026年12月時点で表示回数・クリック数・クリック率です。
 
 毎月確認する指標を並べると、次の3つに整理できます。
 

@@ -5,7 +5,7 @@ slug: aio-shindan-yarikata
 keyword: aio診断
 category: aio
 date: 2026-08-11
-modified: 2026-12-05
+modified: 2026-12-11
 eyecatch: /images/aio-shindan-yarikata/eyecatch.png
 depth: standard
 updated: 2026-09-05
@@ -134,7 +134,7 @@ AIO診断（無料・30秒）は、8つの質問に答えるだけで100点満�
 
 ### ステップ2: 実測データを足す
 
-診断ツールは自己申告ベースのため、実際の数値も合わせて確認します。<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、Search Consoleの生成AIパフォーマンスレポートで分かるのはインプレッション・ページ・国・デバイスのみです。クリック数やAI検索での掲載順位は、2026年9月時点でまだ取得できません。
+診断ツールは自己申告ベースのため、実際の数値も合わせて確認します。<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、Search Consoleの生成AIパフォーマンスレポートで分かるのは、表示回数・クリック数とクリック率です。ページ・国・デバイス別に見られますが、検索語とAI検索での掲載順位は2026年12月時点で出ません。
 
 Search Consoleで取れない数値を補うため、GA4のAI参照元セッションと、ChatGPTへの直接質問を組み合わせます。両方を月1回チェックするだけでも、診断ツールの点数だけでは見えない実態が分かります。無料ツールの使い方は[AIO対策の無料ツール6選](/aio/aio-taisaku-muryou-tool/)で詳しく解説しています。
 

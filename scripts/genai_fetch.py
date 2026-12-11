@@ -4,6 +4,8 @@
 API が無い（Search Console API の type にも GA4 の指標にも AI 分の内訳が無い。2026-10 確認）ため、
 人が毎月3サイトぶん画面から落としていた。その操作を、このPCの専用ブラウザに代わりにやらせる。
 
+    **ふだんは使わない**（2026-12-09 から API で取れる。scripts/ai_traffic.py）。API が使えないときの予備
+
     python scripts/genai_fetch.py --login     # 最初の1回だけ。開いたブラウザで Google にログインする
     python scripts/genai_fetch.py             # 先月ぶんを3サイト落として取り込む（月初のタスクが呼ぶ）
     python scripts/genai_fetch.py --explore   # 画面の構成が変わったときの調べ用（左メニューのリンクを出す）

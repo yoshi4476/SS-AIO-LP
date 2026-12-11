@@ -2033,22 +2033,80 @@ def _ai_mentions():
         return 0, 0
 
 
+_GENAI = {}
+
+
 def _ai_genai(ym):
-    """GSCの生成AI表示回数。APIから取れないため、人がCSVを取り込んだ分だけ出る"""
+    """その社・その月の Google 生成AI（AIによる概要・AIモード）の表示とクリック。Search Console の API（ai_traffic）で取り、
+    取れなければ記録から。どちらも無ければ None（未取得。0ではない）。当月の分だけ（別の月で埋めない）"""
+    key = (SITE_ID, ym)
+    if key not in _GENAI:
+        rec = None
+        if not DEMO:
+            try:
+                import ai_traffic
+                rec = ai_traffic.month_or_stored(SITE_ID, site_cfg()["domain"], ym)
+            except Exception:
+                rec = None
+        _GENAI[key] = rec
+    return _GENAI[key]
+
+
+def _md(iso):
+    return f"{int(iso[5:7])}/{int(iso[8:10])}"
+
+
+def genai_sheet_html(ym):
+    """Google の生成AIでの見え方の1頁（表示・クリック・割合・ページ別）。GA4 の AI 経由の訪問と同じ行に並べる"""
+    import ai_traffic as AT
+    g = _ai_genai(ym)
+    if not g:
+        return ""
+    prev_ym = AT.last_months(1, date(int(ym[:4]), int(ym[5:7]), 1))[0]
+    p = _ai_genai(prev_ym)
+
+    def cmp(k):
+        if not p or p.get(k) is None or g.get(k) is None:
+            return "前月の数字なし"
+        # 途中の月・途中から始まった月は日数が違うので、増減を割合で出さない
+        if not (g.get("full") and p.get("full")):
+            return f"前月 {p[k]:,}（日数が違うため比べていません）"
+        return f"前月 {p[k]:,}" + (f" → {(g[k] - p[k]) / p[k] * 100:+.0f}%" if p[k] >= 10 else "")
+    clk = g.get("clk")
+    share = f'{g["imp"] / g["all_imp"] * 100:.1f}%' if g.get("all_imp") else "―"
+    ga = {}
     try:
-        import json
-        p = ROOT / "data" / "genai_impressions.json"
-        if not p.is_file():
-            return None
-        d = json.loads(p.read_text(encoding="utf-8"))
-        # 当月の分だけ。最新の月で埋めると、取り込み忘れの月に前の月の数字が当月として載る
-        # 月の下はサイトごと。合計すると他サイト（他社）の表示回数まで載る
-        mine = (d.get(ym) or {}).get(SITE_ID)
-        if not mine:
-            return None
-        return mine.get("total", 0)
+        prop = ga4_property()
+        if prop:
+            ga = AT.ga4_pages(prop, date(int(ym[:4]), int(ym[5:7]), 1), date.fromisoformat(g["through"]))
     except Exception:
-        return None
+        ga = {}
+    rows = AT.join(g["pages"], {}, ga, {}, None)
+    body = "".join(
+        f'<tr><td>{html.escape(r["page"][:60])}</td><td class="num">{r["imp"]:,}</td>'
+        f'<td class="num">{r["clk"]:,}</td><td class="num">{r["ses"]:,}</td></tr>' for r in rows[:12])
+    table = (f'<h3>AIの答えに出たページ（{len(g["pages"]):,}ページのうち上位）</h3>'
+             '<table><tr><th>ページ</th><th style="width:14%">AIでの表示</th><th style="width:14%">クリック</th>'
+             f'<th style="width:20%">ChatGPTなどからの訪問</th></tr>{body}</table>') if body else ""
+    n0 = sum(1 for r in rows if r["imp"] >= AT.SHOWN_MIN and r["clk"] == 0 and r["ses"] == 0)
+    todo = (f'<div class="callout"><b>次の一手:</b> AIの答えに{AT.SHOWN_MIN}回以上出ているのに、一度も開かれていないページが'
+            f'{n0}ページあります。答えだけでは済まない中身（自社の数字・判断の表）を冒頭に置きます。</div>') if n0 else ""
+    return f"""
+<div class="sheet">
+<div class="sec"><span class="no">07</span><h2>Googleの生成AIでの見え方</h2><div class="gold"></div></div>
+<p style="font-size:9.5pt">Google検索の「AIによる概要」「AIモード」に、このサイトのページが出た回数と開かれた回数です
+（{_md(ym + "-01")}〜{_md(g["through"])}・Search Console の実測）。</p>
+<div class="hl-cards" style="margin:10px 0 14px">
+  <div class="hl"><div class="k">AIの答えでの表示</div><div class="v">{g["imp"]:,}</div><div class="s">{cmp("imp")}</div></div>
+  <div class="hl"><div class="k">そこからのクリック</div><div class="v">{f"{clk:,}" if clk is not None else "未取得"}</div><div class="s">{cmp("clk")}</div></div>
+  <div class="hl"><div class="k">検索の表示に占める割合</div><div class="v">{share}</div><div class="s">検索全体の内数</div></div>
+</div>
+{table}
+{todo}
+<p style="font-size:8.5pt;color:#5b6b84">この数字は検索全体の表示・クリックの内数です。ここからの訪問はアクセス解析では普通のGoogle検索に入るため、
+ChatGPTなどからの訪問とは別に数えています。検索語と順位はGoogleが出していません。</p>
+</div>
+"""
 
 
 def ai_measured_html(ym):
@@ -2090,8 +2148,8 @@ def ai_measured_html(ym):
     cards.append(("外部での言及", f"{n_m}件", f"うちリンクあり {n_l}件") if got is not None
                  else ("外部での言及", "未登録", "この社の言及の台帳はまだありません"))
     g = _ai_genai(ym)
-    cards.append(("生成AIでの表示回数", f"{g:,}" if g is not None else "未取込",
-                  "Search Console（月1回CSVを取り込み）"))
+    cards.append(("Googleの生成AIでの表示", f'{g["imp"]:,}' if g else "未取得",
+                  f'うちクリック {g["clk"]:,}' if g and g.get("clk") is not None else "Search Console の実測"))
 
     out.append('<div class="hl-cards" style="margin:10px 0 14px">')
     for k, v, s in cards:
@@ -2153,7 +2211,7 @@ def _imp_facts():
             f["backlinks"] = len(d.get(SITE_ID) or [])
         except Exception:
             f["backlinks"] = 0
-        f["bl_todo"], f["mentions"], f["mention_linked"], f["genai"] = 0, 0, 0, False
+        f["bl_todo"], f["mentions"], f["mention_linked"] = 0, 0, 0
         return f
     try:
         d = _j.loads((ROOT / "data" / "mentions.json").read_text(encoding="utf-8"))
@@ -2167,9 +2225,6 @@ def _imp_facts():
         f["bl_todo"] = len(d.get("_candidates") or [])
     except Exception:
         f["backlinks"], f["bl_todo"] = 0, 0
-
-    # 生成AIの取り込み
-    f["genai"] = (ROOT / "data" / "genai_impressions.json").is_file()
     return f
 
 
@@ -2205,10 +2260,6 @@ def improvements_html(part=1):
          f'登録済み {f["mentions"]}件（うちリンクあり {f["mention_linked"]}件）',
          "リンクの無い掲載も登録する。AI検索はリンクより言及に反応する",
          "高"),
-        ("生成AIの表示回数が取り込まれていない",
-         "未取込" if not f["genai"] else "取込済み",
-         "Search Console からCSVを落として取り込む（APIから取れない）",
-         "中"),
         ("一次データをさらに増やす",
          f'公開中 {f["datasets"]}本',
          "G-ranの生データから業種別の中央値を出す。記録の抽出だけ",
@@ -3056,6 +3107,7 @@ ol.head3 li::before {{ content: counter(h); position: absolute; left: 0; top: 10
 
 {ai_measured_html(ym)}
 </div>
+{genai_sheet_html(ym)}
 
 <!-- AI検索（続き） -->
 <div class="sheet">

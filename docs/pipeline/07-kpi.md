@@ -8,7 +8,7 @@
 | GA4 Data API | PV、エンゲージメント時間、直帰率、ページ/セッション |
 | GA4（AI参照元） | ChatGPT/Perplexity/Gemini/Copilot/Claude経由セッション数 |
 | GSC Data API | 表示回数、クリック数、CTR、平均順位 |
-| GSC 生成AIパフォーマンスレポート | AI Overview/AIモードインプレッション、引用ページ一覧 |
+| GSC 生成AI（API・`scripts/ai_traffic.py`） | AI Overview/AIモードの表示・クリック・検索に占める割合、ページ別 |
 | Ahrefs API | DR、被リンク数、オーガニックKW数、推定トラフィック |
 | サイトマップ | 登録URL数、最終更新日 |
 | Workers Analytics Engine（Pages の入口の記録） | AI のクローラーの訪問（ボット・サイト・パス・状態・回数）。自社3サイトだけ |
@@ -67,8 +67,9 @@ UA は名乗りなので、なりすましも数に入る（Cloudflare が確か
 | ドメインレーティング | N | +N | |
 | オーガニックKW数 | N | +N | |
 | 推定オーガニックトラフィック | N | +N | |
-| AI Overview インプレッション | N | +N | GSC生成AIレポート |
-| AI引用ページ数 | N本 | +N | GSC生成AIレポート |
+| Google生成AIの表示 | N | +N | GSC生成AI（API） |
+| Google生成AIのクリック | N | +N | GSC生成AI（API） |
+| AIの答えに出たページ数 | N本 | +N | GSC生成AI（API） |
 | AI参照セッション | N | +N | GA4 |
 
 ## 今日の主な動き

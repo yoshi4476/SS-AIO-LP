@@ -5,7 +5,7 @@ slug: aio-ijou-kenchi-alert-settei
 keyword: aio 異常検知 アラート 設定
 category: aio
 date: 2026-10-10
-modified: 2026-10-10
+modified: 2026-12-11
 eyecatch: /images/aio-ijou-kenchi-alert-settei/eyecatch.png
 depth: quick
 score: 90
@@ -109,7 +109,7 @@ AI検索の異常は、3つの種類に分かれます。1つ目はクローラ�
 
 **Search Consoleには、表示が何割落ちたら知らせる設定が無いため、28日間を前の28日間と比べる仕組みを自分で作ります。**
 
-Search Consoleが送るメールは、インデックス登録の問題などGoogleが検出した問題の通知です。表示やクリックのしきい値は設定できません。生成AIパフォーマンスのレポートも、2026年9月時点で当社が確かめた範囲では、APIから取り出せませんでした。
+Search Consoleが送るメールは、インデックス登録の問題などGoogleが検出した問題の通知です。表示やクリックのしきい値は設定できません。生成AIパフォーマンスの表示回数とクリック数は、2026年12月から<a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query" target="_blank" rel="noopener">公式API</a>で取り出せるようになりましたが、急落を知らせる機能は付いていません。
 
 そこで当社は、週に1回、直近28日間と前の28日間の表示・クリックをサイトごとに並べています。**表示が2割以上落ちたら、原因を調べる目安**にしています。
 

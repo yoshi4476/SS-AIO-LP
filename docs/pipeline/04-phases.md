@@ -459,7 +459,7 @@ Ahrefs の IndexNow の指摘は、Ahrefs が巡回の間に中身の変化を�
    curl "https://api.indexnow.org/indexnow?url=https://YOUR_DOMAIN.com/post-url/&key=${INDEXNOW_KEY}"
    ```
 3. **AIO計測データの取得**
-   - GSC生成AIパフォーマンスレポート: **APIから取れない**（2026-09時点）。`searchanalytics.query` の `type` は web/image/video/news/discover/googleNews のみで `aiOverview`・`aiMode` は無い。画面とCSVだけ、指標は**表示回数のみ**（クリック数は提供されない）。月1回、人がCSVを落として `python scripts/genai_import.py <csv> --site <id>` で取り込む
+   - GSC生成AIの表示・クリック: **API で取る**（2026-12-09 から。`searchanalytics.query` に `scope=generativeAi`。鍵と権限は今のまま・無料）。週次の検査が `python scripts/ai_traffic.py --check` で月の記録を書き、週次・月次・全社のレポートと日次の「AIO計測」に入る。**検索全体の内数なので足さない**。順位と検索語は出ない。CSV の取り込み（`genai_import.py`）は API が使えないときの予備
    - GA4 AI参照元セッション: chatgpt.com / chat.openai.com / perplexity.ai / gemini.google.com / copilot.microsoft.com / claude.ai
    - 「AIO計測」タブに新行追加
 4. **スプレッドシート全タブ更新**: ダッシュボード / 記事作成ログ / KW戦略 / トピッククラスター / KPIレポート / AIO計測

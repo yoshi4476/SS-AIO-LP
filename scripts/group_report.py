@@ -107,7 +107,7 @@ def fetch_site(cfg, labels):
     out = {"id": cfg["id"], "name": cfg["name"], "domain": cfg["domain"], "theme": cfg["theme"],
            "audience": cfg.get("audience", ""), "months": [{"label": m} for m in labels],
            "ga_error": None, "sc_error": None, "ai": 0, "breakdown": {}, "queries": [], "pages": [],
-           "quality": {}, "landing": [], "rank_buckets": [], "rewrite": []}
+           "quality": {}, "landing": [], "rank_buckets": [], "rewrite": [], "genai": None}
 
     prop = cfg.get("ga4_property_id", "")
     if not prop:
@@ -213,6 +213,9 @@ def fetch_site(cfg, labels):
                              "clicks": int(r["clicks"]), "ctr": round(r["ctr"] * 100, 1),
                              "pos": round(r["position"], 1)} for r in res.get("rows", [])]
             # 順位帯の分布とリライト候補（伸びしろの在り処）
+            # Google の生成AI（AIによる概要・AIモード）の表示・クリック。取れなければ None（0ではない）
+            import ai_traffic
+            out["genai"] = ai_traffic.month_or_stored(cfg["id"], cfg["domain"], cur)
             res = sc.searchanalytics().query(siteUrl=site_url, body={
                 "startDate": f"{cur}-01", "endDate": month_end(cur),
                 "dimensions": ["query"], "rowLimit": 1000}).execute()
@@ -645,6 +648,10 @@ def render(sites, labels, arts, cross, links, pipeline, a):
         if v:
             ai_pairs.append((jp, v))
     site_ai = [(s["name"][:16], s["ai"]) for s in sites]
+    gen = [s["genai"] for s in sites if s.get("genai")]
+    gen_sub = "AIによる概要・AIモード" if len(gen) == len(sites) else f"{len(sites)}サイトのうち{len(gen)}サイト分"
+    gen_imp = f'{sum(g["imp"] for g in gen):,}' if gen else "未取得"
+    gen_clk = f'{sum(g["clk"] or 0 for g in gen):,}' if gen else "未取得"
 
     # サイト別の詳細ページ
     details = ""
@@ -1008,8 +1015,8 @@ ol.head3 li::before {{ content:counter(h);position:absolute;left:0;top:9px;width
 <div class="tiles">
 {tile("AI経由セッション", str(a["ai"]), "3サイト合計")}
 {tile("全体に占める比率", f'{a["ai_ratio"]}%', "対セッション")}
-{tile("実装済みAIO施策", "12項目", "全記事に標準適用")}
-{tile("AIクローラー許可", "6種", "GPTBot・ClaudeBot等")}
+{tile("Googleの生成AIでの表示", gen_imp, gen_sub)}
+{tile("そこからのクリック", gen_clk, "検索クリックの内数")}
 </div>
 <h3>プラットフォーム別の内訳（3サイト合計）</h3>
 {bars(ai_pairs, TEAL)}

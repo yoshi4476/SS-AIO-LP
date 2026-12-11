@@ -5,7 +5,7 @@ slug: aio-checker
 keyword: aio チェッカー
 category: aio
 date: 2026-09-23
-modified: 2026-12-04
+modified: 2026-12-11
 eyecatch: /images/aio-checker/eyecatch.png
 depth: quick
 score: 90
@@ -72,11 +72,11 @@ faq:
 | 種類 | 分かること | 分からないこと | 費用 |
 |:--|:--|:--|:--|
 | 手動の検索 | 今この画面で表示・引用があるか | 地域や端末による違い | 無料 |
-| Search Consoleの生成AIレポート | AI Overview・AIモードの表示回数 | クリック数・検索語の内訳 | 無料 |
+| Search Consoleの生成AIレポート | AI Overview・AIモードでの表示回数とクリック数 | 検索語の内訳・順位 | 無料 |
 | SEOツールの表示判定 | 多数の語でAI Overviewが出るか | 自社が本当に引用されたか | 有料が中心 |
 | サイト構造の診断ツール | robots.txt・構造化データなどの設定 | 表示・引用の実績 | 無料〜有料 |
 
-Search Consoleの生成AIレポートは、2026年9月時点で**APIから取得できず、画面とCSVのみ**です。指標は表示回数だけで、クリック数は出ません。当社も月1回CSVを落として記録しています。
+Search Consoleの生成AIレポートは、2026年12月から**クリック数も見られ、<a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query" target="_blank" rel="noopener">公式API</a>でも取り出せる**ようになりました。検索語ごとの数字と順位は出ません。当社は月1回のCSVの記録をやめ、APIで週ごとに記録しています。
 
 個別の無料ツールの一覧は[AIO対策の無料ツール6選](/aio/aio-taisaku-muryou-tool/)にまとめています。
 

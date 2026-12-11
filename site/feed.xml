@@ -7,6 +7,76 @@
   <updated>2026-12-11T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
   <entry>
+    <title>AIOチェッカーとは？表示と引用を見分ける使い方</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-checker/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-checker/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOチェッカーは、AI Overviewの表示と自社の引用を確かめる道具です。測るもの別の4種類、点数を信じすぎない理由、結果別に次にやることを自社の実測つきで解説します。確かめられるものは「表示」と「引用」の2つだけで、点数でサイトを採点する診断ツールとは役割が違います。</summary>
+  </entry>
+  <entry>
+    <title>AIOの異常検知アラート設定｜引用と流入の急減を3つの道具で知る</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOの異常検知アラートは、GA4のカスタムインサイト・Search Consoleの週次比較・クローラーの到達確認の3つを組み合わせて設定します。急減に気づける仕組みの作り方と、小さなサイトで誤報を出さないしきい値の決め方を、当社の運用から解説します。</summary>
+  </entry>
+  <entry>
+    <title>AIO・SEO・MEOの違いと使い分け｜店舗が今やるべき順番</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-seo-meo-chigai/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-seo-meo-chigai/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOとSEOとMEOの違いは、狙う検索結果の場所にあります。AIの回答・自然検索の順位・地図検索の順位という3つの違いと関係、店舗が優先すべき順番を実務から整理します。AIOはAIの回答文の中、SEOは自然検索の一覧、MEOはGoogleマップとローカル検索の一覧です。</summary>
+  </entry>
+  <entry>
+    <title>AIO SEO対策とは？両方に効く6つの施策と進める順番</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-seo-taisaku/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-seo-taisaku/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIO SEO対策とは、AI検索への引用と自然検索の上位表示を同時に狙う施策です。両方に効く6つの具体策と、実行する4ステップの順番、やってはいけないNG例まで実務から解説します。別々の技術対応ではなく、SEOの土台の上に抽出しやすい構造を足す「足し算」で進めます。</summary>
+  </entry>
+  <entry>
+    <title>AIO診断で90点でも引用されない理由｜無料チェック8項目</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-shindan-yarikata/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-shindan-yarikata/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIO診断とは、AI検索に引用されやすいかを複数の視点で確認する作業です。無料診断ツールでの採点から、実測データの追加、点数帯ごとの優先対策まで、自分でできる3ステップの手順を解説します。技術設定は一度直せば効果が続きます。</summary>
+  </entry>
+  <entry>
+    <title>AIO対策の計測方法｜5つの指標とレポート雛形・週次運用</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIO対策の計測方法は、GSCの生成AIパフォーマンスレポートとGA4のAI参照元セッションを組み合わせ、表示・引用・流入を追う仕組みです。見るべき5つの指標、そのまま使えるレポートの雛形、週次と月次の運用手順を解説します。</summary>
+  </entry>
+  <entry>
+    <title>AIO対策の無料ツール6選｜計測の手順と安い有料ツールの選び方</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOツールは無料のSearch Console・GA4・リッチリザルトテストなど6つで足ります。6つの使い分けとAI引用状況・構造化データを毎月測る手順、足りなくなったときの安い有料ツールの価格帯まで解説します。</summary>
+  </entry>
+  <entry>
+    <title>AIOとSEOの違いとは？記事の書き方と評価指標を5つの視点で比較</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-to-seo-no-chigai/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-to-seo-no-chigai/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOとSEOの違いは、記事の書き方・評価される仕組み・KPIの3点に表れます。定義の比較ではなく、執筆と計測で実務上どう変わるかを5つの視点とチェックリストで整理します。SEO記事は検索意図の網羅性を、AIO記事は見出し直下の一文結論と定義ブロックを優先します。</summary>
+  </entry>
+  <entry>
+    <title>AIOとは？AI Overviewの仕組みとGoogleが否定した5つの通説</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-towa/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-towa/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AI Overview 対策に特別な技術は要りません。AIOとは何かから、Googleが公式に否定した5つの通説、効くと明記された3条件、表示をSearch Console・訪問をGA4で分けて測る方法まで整理します。</summary>
+  </entry>
+  <entry>
+    <title>前置きで書き始めると失敗する？AIOのやり方の落とし穴</title>
+    <link href="https://ai.7senses.co.jp/aio/aio-yarikata/"/>
+    <id>https://ai.7senses.co.jp/aio/aio-yarikata/</id>
+    <updated>2026-12-11T00:00:00+09:00</updated>
+    <summary>AIOのやり方は、クローラー許可・断言型への書き換え・数値ファクト・FAQ整備・計測の5ステップです。自社サイトの実測(2026年8〜9月の29日で表示2,156回・クリック7回)と、FAQの食い違いなど4つの失敗例を基に手順を解説します。</summary>
+  </entry>
+  <entry>
     <title>集客代行サービスとは？5種類の選び分けと任せてはいけない3つ</title>
     <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-service/"/>
     <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-service/</id>
@@ -75,75 +145,5 @@
     <id>https://ai.7senses.co.jp/meo/shika-heiin-hiyou/</id>
     <updated>2026-12-06T00:00:00+09:00</updated>
     <summary>歯科医院の閉院費用を、当社が支援した閉院1件（合計300万〜999万円の帯・決めてから3か月未満で閉院）と公開の例で整理します。請求書が来ないGoogleマップ・ホームページ・SNSの後始末、廃止届の期限、カルテ保存も解説します。</summary>
-  </entry>
-  <entry>
-    <title>AI時代のSEO対策とは？中小企業がやるべき5つの基本</title>
-    <link href="https://ai.7senses.co.jp/seo/ai-jidai-seo-taisaku/"/>
-    <id>https://ai.7senses.co.jp/seo/ai-jidai-seo-taisaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AI時代のSEO対策とは、検索上位表示に加えて「AIの回答に引用される」ことまで見据えた最適化です。中小企業が限られたリソースでやるべき5つの基本を優先順位つきで解説します。やるべきことの土台は変わりませんが、優先順位と書き方が変わりました。</summary>
-  </entry>
-  <entry>
-    <title>AIかんたん集客とは？無料で始める5ステップと落とし穴3つ</title>
-    <link href="https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/"/>
-    <id>https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIかんたん集客とは、専門知識がなくても使えるAIツールで問い合わせや来店につなげる手法です。無料で始められるものと費用がかかるものを分け、業種別の実例、陥りやすい3つの落とし穴、始め方5ステップまで示します。</summary>
-  </entry>
-  <entry>
-    <title>AI検索対応とは？公開前に済ませる7つの設定項目</title>
-    <link href="https://ai.7senses.co.jp/aio/ai-kensaku-taiou-settei/"/>
-    <id>https://ai.7senses.co.jp/aio/ai-kensaku-taiou-settei/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AI検索対応とは、robots.txtでAIクローラーを許可し、llms.txtと構造化データでサイトをAIが読み取れる状態に整えることです。公開前に済ませる7つの設定項目を解説します。robots.txtは、AIクローラーを1つずつ確認し、Googlebotを誤って止めないことが最優先です。</summary>
-  </entry>
-  <entry>
-    <title>AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方</title>
-    <link href="https://ai.7senses.co.jp/aio/ai-overview-tenpo-shukyaku/"/>
-    <id>https://ai.7senses.co.jp/aio/ai-overview-tenpo-shukyaku/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AI Overviewで店舗集客はできますが、効くのは来店前の質問形の検索です。「近くの店」を探す検索では効きにくい理由、AIが店の情報を拾う2つの入口、表示されてもクリックされない語の扱い方、自店でやるか任せるかの判断基準を自社の実測とあわせて解説します。</summary>
-  </entry>
-  <entry>
-    <title>AI集客の完全ガイド｜AIO・LLMO・SEO・MEOの全体像</title>
-    <link href="https://ai.7senses.co.jp/ai-marketing/ai-shukyaku-guide/"/>
-    <id>https://ai.7senses.co.jp/ai-marketing/ai-shukyaku-guide/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AI集客とは、AI検索・AIチャット・検索・マップのすべてから見込み客を集める考え方です。AIO・LLMO・SEO・MEOの関係と着手の順番を、1枚の地図としてまとめた完全ガイドです。AI集客は、SEO・MEOという土台の上に、AIO・LLMOという「AIに引用される層」を重ねた二階建ての構造です。</summary>
-  </entry>
-  <entry>
-    <title>AIOでコンテキスト理解を促進するには？文脈が切れない5つの書き方</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-context-rikai-sokushin/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-context-rikai-sokushin/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIOでコンテキスト理解を促進するとは、AIが記事の一部だけを使っても主語・条件・時点が落ちない文にすることです。Googleは公式にAI向けの特別な書き方は不要としています。文脈が切れる4つの原因と5つの書き方、自社で直すか任せるかの判断を解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIO導入事例｜自社サイトで実践した4施策と数値</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-donyu-jirei/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-donyu-jirei/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIO導入事例は、当メディアが自社サイトで実践した構造化データ・llms.txt・クローラー許可・日次計測という4つの施策と、その効果です。業種による進め方の違いとよくある失敗例もあわせて解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIに選ばれる記事の書き方｜5つのコツとNG例</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-erabareru-kiji-kakikata/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-erabareru-kiji-kakikata/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIに選ばれる記事の書き方は、冒頭の断言、H2直下の1文結論、FAQの答え方に型があります。すぐ使える5つのコツと、やりがちなNG例をテンプレート付きで解説します。AIに選ばれる記事とは、1文・1段落だけを抜き出しても意味が通る、断言型の書き方で書かれた記事です。</summary>
-  </entry>
-  <entry>
-    <title>AIOはいつから？様子見はNG。日本は2024年8月・AIモードは2025年9月</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-itsukara/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-itsukara/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIOはいつから対策すべきか。自社3サイトの372本の計測では、公開0〜13日で検索結果に出た記事は58.9%、28〜41日で96.2%でした。先送りの失敗2例と、順位4〜20位の記事から直す3つの手順を載せています。</summary>
-  </entry>
-  <entry>
-    <title>AIOという言葉の意味は？LLMO・GEOとの違いとGoogle公式の呼び方</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-kotoba/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-kotoba/</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <summary>AIOという言葉は、Web集客ではAI検索の回答に自社ページが引用されるための対策を指します。LLMO・GEO・AEOとの違い、Googleが公式に使う呼び方、提案書でこれらの言葉が出たときの確かめ方を表で整理します。</summary>
   </entry>
 </feed>

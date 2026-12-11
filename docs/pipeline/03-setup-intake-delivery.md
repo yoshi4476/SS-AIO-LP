@@ -297,7 +297,8 @@ chatgpt.com | chat.openai.com | perplexity.ai | gemini.google.com | copilot.micr
 
 **5. GSC: 生成AIパフォーマンスレポートの確認**
 
-AI Overview・AIモードのインプレッションとページ別引用状況が確認できることを確認。現時点ではインプレッション中心のデータのため、GA4のAI参照元計測と必ず併用する。
+`python scripts/ai_traffic.py` を動かし、その社の行が「取得しました」になることを確認（AI による概要・AIモードの表示とクリックを API で取る。新しい権限は要らない。
+Search Console の閲覧の権限をもらう前の社は「取れませんでした」になる）。ChatGPT などからの訪問は入らないため、GA4のAI参照元計測と必ず併用する。
 
 ---
 

@@ -9,6 +9,7 @@
   2. 表示・クリックの週次推移
   3. 今週どのキーワードで新しく順位が付いたか
   4. リード導線の通過率
+  5. AI検索（Google生成AIの表示・クリック、ChatGPTなどからの訪問、引用。ai_traffic.py がつなぐ）
 
   python scripts/weekly_report.py            # 直近8週
   python scripts/weekly_report.py --weeks 12
@@ -282,7 +283,7 @@ def effect_rows(days=30):
     return done[:7], waiting
 
 
-def cover(ws):
+def cover(ws, conf=None):
     """表紙。月次レポートと同じ体裁に揃える"""
     return f"""<div class="sheet cover-page">
 <div class="cv-kicker">WEEKLY REPORT</div>
@@ -293,13 +294,13 @@ def cover(ws):
 <span class="cv-badge">表示・クリック</span>
 <span class="cv-badge">次に狙う検索語</span>
 <span class="cv-badge">リード導線</span></div>
-<div class="cv-meta">対象: <b>AI集客ラボ / セブンセンシズ コーポレート / AI導入補助金サポート</b><br>
+<div class="cv-meta">対象: <b>{esc(" / ".join(c.get("name", s) for s, c in sorted((conf or {}).items())))}</b><br>
 集計期間: <b>{ws[0][0]} 〜 {ws[-1][1]}</b>　｜　作成: {date.today()}<br>
-出典: Search Console・GA4の実測値（推計値は使用していません）<br>
+出典: Search Console・GA4・AIの答えの実測値（推計値は使用していません）<br>
 発行: セブンセンシズ株式会社</div></div>"""
 
 
-def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html="", crawl_html=""):
+def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html="", crawl_html="", ai_sheets=()):
     labels = [f"{s.month}/{s.day}" for s, _ in ws]
     tot = [sum(site_rows[s][i]["imp"] for s in site_rows if site_rows[s][i]) for i in range(len(ws))]
     clk = [sum(site_rows[s][i]["clk"] for s in site_rows if site_rows[s][i]) for i in range(len(ws))]
@@ -315,7 +316,7 @@ def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html="", crawl_htm
 
     h = ['<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">',
          f"<title>週次レポート {ws[-1][1]}</title><style>{CSS}</style></head><body>",
-         cover(ws),
+         cover(ws, conf),
          f"""<div class="sheet">
 <div class="sec"><span class="no">01</span><h2>今週の要点</h2><div class="gold"></div></div>
 <div class="hl-cards">
@@ -324,13 +325,13 @@ def html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html="", crawl_htm
 <div class="hl"><div class="k">今週のクリック</div><div class="v">{clk[-1]:,}</div>
 <div class="s">前週比 {d_c:+,}</div></div>
 <div class="hl"><div class="k">クリック率</div><div class="v">{ctr:.2f}%</div>
-<div class="s">3サイト合計</div></div></div>
+<div class="s">{len(conf)}サイト合計</div></div></div>
 {miss_note}
 <p class="note">月の合計では月中の動きが見えません。週単位なら、直した翌週に効いたかが分かります。</p>
 <div class="sec" style="margin-top:14px"><span class="no">02</span>
 <h2>表示とクリックの推移</h2><div class="gold"></div></div>
-{svg_bars(labels, tot, "週ごとの表示回数（3サイト合計）")}
-{svg_bars(labels, clk, "週ごとのクリック数（3サイト合計）", GOOD)}
+{svg_bars(labels, tot, f"週ごとの表示回数（{len(conf)}サイト合計）")}
+{svg_bars(labels, clk, f"週ごとのクリック数（{len(conf)}サイト合計）", GOOD)}
 </div>"""]
 
     n = 3
@@ -447,6 +448,15 @@ padding:10px 14px;border-radius:8px;white-space:pre-wrap">{esc(funnel_txt)}</pre
 </div>""")
         n += 1
 
+    # AI検索の数字を1か所に（Search Console の生成AI・GA4・引用の実測・クローラー。scripts/ai_traffic.py）
+    for title, body in ai_sheets:
+        h.append(f"""<div class="sheet">
+<div class="sec"><span class="no">{n:02d}</span>
+<h2>{esc(title)}</h2><div class="gold"></div></div>
+{body}
+</div>""")
+        n += 1
+
     # AI のクローラーが実際に来たか（scripts/ai_crawl_log.py。Pages の入口の記録）。robots.txt の許可だけでは来たか分からない
     if crawl_html:
         h.append(f"""<div class="sheet">
@@ -456,6 +466,7 @@ padding:10px 14px;border-radius:8px;white-space:pre-wrap">{esc(funnel_txt)}</pre
 <b>検索用のクローラーが来ていない記事は、AI 検索の答えの出典になりようがありません。</b></p>
 {crawl_html}
 </div>""")
+        n += 1
 
     # 数字の推移だけでは「いまどこが弱く、次に何をするか」が読み手に委ねられる。
     # 同じ材料（順位帯・台帳・指名検索・導線・検査の要対応）から機械的に組み立てる
@@ -511,8 +522,14 @@ def main():
         crawl_html = ai_crawl_log.weekly_html()
     except Exception as e:
         crawl_html = f'<p class="note">AI のクローラーの訪問を集計できませんでした: {esc(str(e)[:80])}</p>'
+    try:
+        import ai_traffic
+        names = {s: c.get("name", s) for s, c in conf.items()}
+        ai_sheets = ai_traffic.weekly_sheets(ws, ai_traffic.collect(ws, conf), names)
+    except Exception as e:
+        ai_sheets = [("AI検索の週次表", f'<p class="note">AI検索の数字を集計できませんでした: {esc(str(e)[:80])}</p>')]
     f = OUT / f"{ws[-1][1].isoformat()}.html"
-    f.write_text(html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html, crawl_html),
+    f.write_text(html(ws, site_rows, kw_pos, picks, conf, funnel_txt, diag_html, crawl_html, ai_sheets),
                  encoding="utf-8", newline="")
     print(f"週次レポート: {f.relative_to(ROOT).as_posix()}")
 

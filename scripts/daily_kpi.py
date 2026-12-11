@@ -171,6 +171,21 @@ def aio_estimate(site_id):
         return {}
 
 
+def genai_row(domain, day, note=""):
+    """その日の Google 生成AI（AIによる概要・AIモード）の表示とクリックの実測。API で取れるようになった 2026-12-09 から
+    推定（CTR の歪み）の代わりに使う。取れない日は {} を返し、推定のまま送る"""
+    try:
+        import ai_traffic
+        g = ai_traffic.day(domain, date.fromisoformat(day))
+    except Exception:
+        g = None
+    if not g:
+        return {}
+    cite = note[note.index("／実測: "):] if "／実測: " in note else ""
+    return {"aio_est": g["imp"],
+            "aio_note": f"Google生成AIの実測（{day}の1日・Search Console）: 表示{g['imp']}・クリック{g['clk']}" + cite}
+
+
 def _state():
     try:
         d = json.loads(SENT.read_text(encoding="utf-8"))
@@ -277,6 +292,8 @@ def collect(ga_day, only=None):
             else:
                 print(f"  {sid}: GSC取得スキップ（{e}）")
         row.update(aio_estimate(sid))
+        if "impressions" in row:             # 検索の数字がまだ出ていない日は、生成AIも0ではなく未取得
+            row.update(genai_row(cfg["domain"], sc_day, row.get("aio_note", "")))
         # CV は台帳の相談の数（売り込み・社内の試し送信を除く）。GA4 の lead_capture は照合用に cv_ga4 に残す。
         # 台帳に無い社・台帳の始まる前の日は GA4 のまま（lead_reconcile.leads。2026-10-10 運用者の指示）
         try:

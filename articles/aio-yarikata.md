@@ -5,7 +5,7 @@ slug: aio-yarikata
 keyword: aio やり方
 category: aio
 date: 2026-09-17
-modified: 2026-12-05
+modified: 2026-12-11
 depth: standard
 eyecatch: /images/aio-yarikata/eyecatch.png
 score: 95
@@ -149,9 +149,9 @@ FAQは読者が実際に検索しそうな疑問を5問以上そろえ、回答�
 
 **最後のステップは、公開して終わりにせず、計測して直すサイクルに乗せることです。**AIOのやり方は一度の設定で完了せず、継続的な確認が前提になります。
 
-<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、Search Consoleの生成AIパフォーマンスレポートで分かるのはインプレッション・ページ・国・デバイスです。クリック数やAI検索内の掲載順位は、2026年9月時点でまだ取得できません。
+<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、Search Consoleの生成AIパフォーマンスレポートでは、表示回数・クリック数をページ・国・デバイス別に見られます。検索語とAI検索内の掲載順位は、2026年12月時点で出ません。
 
-クリック数の欠けを補うため、GA4のAI参照元セッション(chatgpt.com・perplexity.ai・gemini.google.com等)を毎月確認します。
+このレポートに入らないChatGPTなどの訪問は、GA4のAI参照元セッション(chatgpt.com・perplexity.ai・gemini.google.com等)を毎月確認します。
 
 当社の自社3サイトでは、2026年8月12日〜11月9日の90日に生成AIから来た訪問は185セッションでした。内訳はChatGPT158・Claude17・Gemini8・Perplexity1・その他1です。
 

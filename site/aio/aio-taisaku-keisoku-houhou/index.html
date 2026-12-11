@@ -38,7 +38,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mainEntityOfPage": "https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/",
    "image": "https://ai.7senses.co.jp/images/shelf/aisearch-3.jpg",
    "datePublished": "2026-09-02",
-   "dateModified": "2026-12-05",
+   "dateModified": "2026-12-11",
    "author": {
     "@type": "Person",
     "name": "原口 優",
@@ -237,7 +237,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "GSCの生成AIパフォーマンスレポートで何が分かりますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AI Overviewの表示回数と、引用されたページの一覧が確認できます。"
+      "text": "AI OverviewとAIモードでの表示回数・クリック数と、引用されたページの一覧が確認できます。"
      }
     },
     {
@@ -355,7 +355,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     <h1>AIO対策の計測方法｜5つの指標とレポート雛形・週次運用</h1>
     <div class="article-meta">
       <span>公開: <time datetime="2026-09-02">2026年9月2日</time></span>
-      <span>更新: <time datetime="2026-12-05">2026年12月5日</time></span>
+      <span>更新: <time datetime="2026-12-11">2026年12月11日</time></span>
       <span>執筆: 原口 優</span>
       <span class="share-row">
         <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=AIO%E5%AF%BE%E7%AD%96%E3%81%AE%E8%A8%88%E6%B8%AC%E6%96%B9%E6%B3%95%EF%BD%9C5%E3%81%A4%E3%81%AE%E6%8C%87%E6%A8%99%E3%81%A8%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E9%9B%9B%E5%BD%A2%E3%83%BB%E9%80%B1%E6%AC%A1%E9%81%8B%E7%94%A8&url=https%3A%2F%2Fai.7senses.co.jp%2Faio%2Faio-taisaku-keisoku-houhou%2F" target="_blank" rel="noopener" aria-label="Xでシェア">𝕏 ポスト</a>
@@ -389,7 +389,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>自社でAIの回答を記録するときは、日付・質問文・AIの名前、自社が出たか・出たURL、その語の検索の順位を残しています。質問は記事の検索語をそのまま使います（2026年12月時点）。<strong>引用の中身は、レポートに専用の列を作らず、AIの回答の記録表に回答本文と出典URLとして残し、週次レポートの備考欄には結果を一言書き足します。</strong></p>
 <div class="target-reader">この記事は、AIO対策を始めたが効果測定の仕組みがまだない、店舗・中小企業の集客担当者向けです。順位は上がっているのに、AI検索での手応えが分からない方を想定しています。</div>
 
-<p class="freshness">※ 2026年9月時点の情報です。Search Consoleの生成AIパフォーマンスレポートは2026年6月に追加された新しい機能のため、指標の見方は今後変わる可能性があります。</p>
+<p class="freshness">※ 2026年12月時点の情報です。Search Consoleの生成AIパフォーマンスレポートは2026年6月に追加された新しい機能のため、指標の見方は今後変わる可能性があります。</p>
 
 <h2 id="aio">AIO対策の計測方法とは？順位計測と何が違うのか</h2>
 <p><strong>AIO対策の計測とは、AI検索での表示・引用・流入を、複数のツールを組み合わせて捉える仕組みです。</strong></p>
@@ -452,11 +452,12 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </table></div>
 <p>表は、5つの指標ごとに、何が分かるかと、どの画面で確かめるかを並べたものです。まず月初に、この5指標だけを埋める運用から始めてください。</p>
 <h2 id="gscai">GSC生成AIパフォーマンスレポートの見方と使い方</h2>
-<p><strong>生成AIパフォーマンスレポートは、AI Overviewの表示回数と引用ページを検索タイプ別に確認できます。</strong></p>
-<p>Search Consoleの左メニューから開くと、通常の検索パフォーマンスと同じ画面構成で、AI Overview・AIモードに絞ったデータが見られます。<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、このレポートは2026年6月に追加された新しい機能です。</p>
-<p>現時点ではインプレッション中心のデータで、どのクエリでクリックされたかの内訳までは見えません。この制約を理解せずに使うと、クリックがゼロだから失敗と早合点してしまいます。</p>
+<p><strong>生成AIパフォーマンスレポートでは、AI OverviewとAIモードでの表示回数・クリック数を、ページ別に確認できます。</strong></p>
+<p>Search Consoleで開くと、通常の検索パフォーマンスと同じ画面構成で、AI Overview・AIモードに絞ったデータが見られます。<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>によると、このレポートは2026年6月に追加された新しい機能です。</p>
+<p><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">Googleの2026年12月1日の発表</a>で、表示回数に加えてクリック数とクリック率も見られるようになりました。どの検索語でクリックされたかは見えません。検索全体の数字の内数なので、通常の検索パフォーマンスの数字と足さないでください。</p>
+<p>2026年12月からは<a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query" target="_blank" rel="noopener">公式API</a>でも取り出せます。当社が自社3サイトの8月・9月・10月で、画面から落としたCSVとAPIの表示回数を比べたところ、8月と10月は合計もページ別もすべて一致しました。9月はCSVのほうが3サイトとも少なく、<strong>集計が確定する前の月初に落としたため</strong>とみられます。手で落とす場合は、月が変わって3日ほど待ってください。なお2026年10月のAPIの値は、3サイト合計で表示2,254回・クリック34回です。</p>
 <p>見るべき順番は3つです。まず表示回数の推移を週単位で確認します。次に、引用ページの一覧から自社のどの記事が使われているかを見ます。最後に、引用が多いページと少ないページの構造の違いを比較します。</p>
-<p>検索タイプは「ウェブ」「画像」などと並んで「AI Overview」「AIモード」が個別に選べます。<strong>2つを合算せず別々に見ることで、どちらの機能で自社が拾われているかが分かります。</strong>数値は日によって上下するため、1日単位ではなく7日移動平均で眺めると、実際の傾向がつかみやすくなります。</p>
+<p>検索タイプは、文字での検索と、カメラなどの画像を使った検索に分けられます。<strong>AI OverviewとAIモードは合わせた数字で出るため、どちらで拾われたかは分けられません。</strong>数値は日によって上下するため、1日単位ではなく7日移動平均で眺めると、実際の傾向がつかみやすくなります。</p>
 <h2 id="ga4ai">GA4でAI参照元セッションを計測する設定手順</h2>
 <p><strong>GA4では、chatgpt.comなど主要AI検索サービスのリファラーを参照元として個別に確認します。</strong></p>
 <p>手順は次の3ステップです。</p>
@@ -467,7 +468,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </ol>
 <p>chatgpt.comからclaude.aiまでの6つは、AI検索からの流入で特に発生しやすいリファラーです。まとめて「AI検索」というセグメントを作っておくと、毎回の絞り込みが不要になります。</p>
 <p>当社が自社3サイトのGA4の参照元を生成AIのドメインで分けて数えたところ、2026年8月12日〜11月9日の90日に生成AIから来た訪問は185セッションでした。内訳はChatGPT158・Claude17・Gemini8・Perplexity1・その他1です。同じ方法で数えた2026年6月23日〜9月20日の90日は42セッション（ChatGPT36・Claude3・Gemini3）でした。</p>
-<p>GSCの生成AIパフォーマンスレポートは表示回数中心、GA4のAI参照元は実際の行動が中心です。<strong>この2つは片方だけでは判断を誤るため、必ず併用してください。</strong></p>
+<p>GSCの生成AIパフォーマンスレポートに入るのはGoogleのAIだけ、GA4のAI参照元に入るのはChatGPTなどGoogle検索以外のAIです。GoogleのAIからの訪問は、GA4では普通のGoogle検索に入ります。<strong>この2つは片方だけでは判断を誤るため、必ず併用してください。</strong></p>
 <h2 id="aio_1">AIO計測データをスプレッドシートで一元管理する</h2>
 <p><strong>計測データはツールごとに見るのではなく、1枚のスプレッドシートに集約して初めて比較できます。</strong></p>
 <p>GSCとGA4を毎回別々に開いて見比べるのは非効率です。月1回、両方の数値を同じ行に転記するだけで、指標同士の関係が見えるようになります。</p>
@@ -488,7 +489,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 <tr>
 <td style="text-align: left;">AI Overview表示回数</td>
-<td style="text-align: left;">AIの回答に使われた可能性のある回数</td>
+<td style="text-align: left;">AIの回答に使われた可能性のある回数（クリック数をかっこで添える）</td>
 <td style="text-align: left;">GSC生成AIパフォーマンス</td>
 </tr>
 <tr>
@@ -508,7 +509,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>5列の表の列だけをスプレッドシートにコピーして、来週から記録を始めてください。転記は難しくありません。GSCの生成AIパフォーマンス画面に出ている合計インプレッション数を、そのまま該当セルに貼るだけです。</p>
+<p>5列の表の列だけをスプレッドシートにコピーして、来週から記録を始めてください。転記は難しくありません。GSCの生成AIパフォーマンス画面に出ている合計インプレッション数とクリック数を、そのまま該当セルに貼るだけです。当社は2026年12月から、この2つの手入力をやめてAPIで毎週入れています。</p>
 <div class="definition-box"><span class="term">レポートの雛形とは</span>、記録する列と更新の頻度をあらかじめ固定した表のことです。中身の数字は毎週変わっても、型は変えません。</div>
 
 <p><strong>列を増やしすぎると、更新そのものが止まります。私たちが最初に作った試作版は12列あり、3週間で更新が止まりました。</strong>5列に絞ってから、記録が続くようになりました。月1回のスポットチェックの結果は専用の列を作らず、前週比コメントの欄に書き足せば足ります。</p>
@@ -666,7 +667,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p><strong>NG：週次で一喜一憂する</strong>
 表示回数は日によって振れ幅が大きく、1週間の増減で判断すると方向性を見失います。判断は最低でも月単位で行ってください。</p>
 <p><strong>NG：GSCだけを見て、GA4を見ない</strong>
-生成AIパフォーマンスレポートは表示回数中心のデータです。実際に人が来ているかは、GA4を見なければ分かりません。</p>
+生成AIパフォーマンスレポートで分かるのは、Googleの検索結果の中での表示とクリックまでです。来た人がその後どう動いたかと、ChatGPTなどからの訪問は、GA4を見なければ分かりません。</p>
 <p><strong>NG：スポットチェックを1回で終わらせる</strong>
 AIの回答は同じ質問でも日によって変わります。1回の結果だけで引用されない記事と判断するのは早計です。</p>
 <p><strong>NG：レポートの列を増やしすぎる</strong>
@@ -685,7 +686,7 @@ AIの回答は同じ質問でも日によって変わります。1回の結果�
 <h2 id="_6">よくある質問</h2>
 <div class="faq">
 <details><summary>AIO対策の計測は何から始めればいいですか？</summary><p class="faq-a">検索順位の確認だけで終わらせず、GSCの生成AIパフォーマンスレポートを開くことから始めます。</p></details>
-<details><summary>GSCの生成AIパフォーマンスレポートで何が分かりますか？</summary><p class="faq-a">AI Overviewの表示回数と、引用されたページの一覧が確認できます。</p></details>
+<details><summary>GSCの生成AIパフォーマンスレポートで何が分かりますか？</summary><p class="faq-a">AI OverviewとAIモードでの表示回数・クリック数と、引用されたページの一覧が確認できます。</p></details>
 <details><summary>GA4でAI検索からの流入はどう見分けますか？</summary><p class="faq-a">chatgpt.comやperplexity.aiなど、AI検索サービスのリファラーを個別に確認します。</p></details>
 <details><summary>AI引用のスポットチェックはどのくらいの頻度で行いますか？</summary><p class="faq-a">月1回、主要キーワードの検索結果でAI回答の出典を目視確認するのが目安です。</p></details>
 <details><summary>表示回数はあるのにクリックがない場合はどうすればいいですか？</summary><p class="faq-a">ゼロクリックの引用は珍しくありません。指名検索や問い合わせの増加もあわせて見ます。</p></details>

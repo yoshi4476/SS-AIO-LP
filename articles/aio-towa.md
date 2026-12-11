@@ -5,7 +5,7 @@ slug: aio-towa
 keyword: aioとは
 category: aio
 date: 2026-09-24
-modified: 2026-12-04
+modified: 2026-12-11
 eyecatch: /images/aio-towa/eyecatch-main.jpg
 depth: quick
 score: 90
@@ -26,7 +26,7 @@ faq:
   - q: llms.txtを置けばAIOの対策になりますか？
     a: なりません。GoogleはAI最適化ガイドでllms.txtを無視すると明記しています。
   - q: AIOの成果はどこで確認できますか？
-    a: Search Consoleの生成AIパフォーマンスレポートで確認できます。指標は表示回数のみで、クリック数は出ません。
+    a: Search Consoleの生成AIパフォーマンスレポートで、表示回数とクリック数を確認できます。
   - q: AIOはどんな会社から取り組むべきですか？
     a: 検索で10位以内の記事が既にあり、自社にしか無い数字や事例を出せる会社から取り組むべきです。
 ---
@@ -162,9 +162,9 @@ Googleの<a href="https://developers.google.com/search/docs/fundamentals/ai-opti
 
 ## AIOの成果は表示回数とクリックを分けて測る
 
-**AIOの成果はSearch Consoleの生成AIレポートで表示回数を、GA4でAI経由の訪問を別々に見ます。**
+**AIOの成果はSearch Consoleの生成AIレポートで表示回数とクリックを、GA4でChatGPTなどからの訪問を別々に見ます。**
 
-生成AIパフォーマンスレポートは、2026年9月時点でAPIから取得できません。指標は表示回数だけで、クリック数は出ない仕様です。そのため、**表示が増えてもクリックが増えない**状態が普通に起きます。
+生成AIパフォーマンスレポートには、<a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">Googleの2026年12月1日の発表</a>でクリック数とクリック率が加わりました。AIの答えを読んで用が済む人が多いため、**表示が増えてもクリックが増えない**状態が普通に起きます。
 
 当サイトの実測でも差ははっきり出ています。直近28日で325個の検索語からのべ2,313回表示され、クリックは3回でした（自社サイトのSearch Console実測、2026年9月時点）。
 
@@ -185,7 +185,7 @@ AIに引用されても、読者がクリックするとは限りません。**�
 
 **AI Overviewの計測は、表示をSearch Console、訪問をGA4と、見る場所を分けて行います。**
 
-Search Consoleの生成AIパフォーマンスレポートでは、AI OverviewやAIモードでの表示回数を確認できます。APIから取れないため、画面で確認するか、CSVを書き出して記録してください。
+Search Consoleの生成AIパフォーマンスレポートでは、AI OverviewやAIモードでの表示回数を確認できます。2026年12月からはクリック数も見られ、<a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query" target="_blank" rel="noopener">公式API</a>で自動に記録することもできます。
 
 GA4では、ChatGPTやPerplexityなど他のAIから来た訪問を参照元で分けて見られます。AI Overviewからのクリックは、通常のGoogle検索の流入に含まれる点に注意してください。
 
@@ -221,7 +221,7 @@ AIOについて、経営者の方からよく聞かれる質問に答えます�
 <details><summary>AIOとは何の略ですか？</summary><p class="faq-a">AI Overview Optimizationの略です。GoogleのAI回答に自社ページが引用される状態をつくる施策を指します。</p></details>
 <details><summary>AIOとSEOは別々に対策する必要がありますか？</summary><p class="faq-a">別々には要りません。AI OverviewはGoogleの通常の検索評価を土台に引用元を選ぶためです。</p></details>
 <details><summary>llms.txtを置けばAIOの対策になりますか？</summary><p class="faq-a">なりません。GoogleはAI最適化ガイドでllms.txtを無視すると明記しています。</p></details>
-<details><summary>AIOの成果はどこで確認できますか？</summary><p class="faq-a">Search Consoleの生成AIパフォーマンスレポートで確認できます。指標は表示回数のみで、クリック数は出ません。</p></details>
+<details><summary>AIOの成果はどこで確認できますか？</summary><p class="faq-a">Search Consoleの生成AIパフォーマンスレポートで、表示回数とクリック数を確認できます。</p></details>
 <details><summary>AIOはどんな会社から取り組むべきですか？</summary><p class="faq-a">検索で10位以内の記事が既にあり、自社にしか無い数字や事例を出せる会社から取り組むべきです。</p></details>
 </div>
 

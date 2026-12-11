@@ -1,13 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Search Console の「生成AIパフォーマンス」CSVを取り込む。
+"""Search Console の「生成AIパフォーマンス」CSVを取り込む（予備）。
 
-**なぜ手作業が要るか**: このレポートは Search Console API から取れない（2026-09時点）。
-`searchanalytics.query` の `type` は web / image / video / news / discover / googleNews のみで、
-`aiOverview` も `aiMode` も無い。画面とCSVエクスポートだけ。指標は表示回数のみで、
-クリック数・CTRは含まれない。
-
-CLAUDE.md の Phase 7 と 8.5 は「GSC生成AIレポートを取得する」と書いているが、
-自動では取れない。**月1回、人がCSVを落として置く**運用にする。
+**ふだんは使わない。** 2026-12-09 から Search Console API で表示とクリックが取れるようになり
+（`searchanalytics.query` の `scope=generativeAi`）、`ai_traffic.py` が毎週自動で記録する。
+ここは API が使えないときの予備と、月の記録（data/genai_impressions.json）の読み書きの置き場。
+API で取った月（source が "api"）は CSV で上書きしない（CSV は確定前に落とすと少なく出る。2026-09 分で実際に起きた）。
 
   1. Search Console を開く → 検索パフォーマンス → 生成AI（Search）
   2. 期間を先月に合わせる → エクスポート → CSV
@@ -36,7 +33,7 @@ COL_PAGE = ("ページ", "page", "上位のページ", "top pages", "url")
 COL_IMP = ("表示回数", "impressions", "インプレッション")
 COL_DATE = ("日付", "date")
 
-HOW = """  取り込み方（月1回・3サイトぶん。所要5分）
+HOW = """  ふだんは自動（python scripts/ai_traffic.py --check）。API が使えないときだけ、次の手順で取り込む
 
     1. Search Console を開き、対象のプロパティを選ぶ
     2. 左メニューの「生成AIのパフォーマンス」を開く（期間はそのままでよい）
@@ -46,9 +43,7 @@ HOW = """  取り込み方（月1回・3サイトぶん。所要5分）
     どのサイトか・どの月かは中身から決まり、月ごとに分けて記録して git へ反映する。
     手で取り込むなら: python scripts/genai_import.py --scan --push
 
-  **APIからは取れません。** Search Console API の type は web/image/video/news/
-  discover/googleNews だけで、aiOverview も aiMode もありません（2026-09時点）。
-  指標も表示回数のみで、クリック数はGoogleが出していません。"""
+  API（scope=generativeAi・2026-12-09 から）は表示とクリックの両方を返します。CSV は表示回数だけを記録します。"""
 
 
 def site_ids(month=""):
@@ -95,7 +90,8 @@ def _save(store):
     if priv:
         import private_store as P
         for sid, rows in priv.items():
-            P.write_json(sid, CLIENT_FILE, rows)
+            if P.read_json(sid, CLIENT_FILE, {}) != rows:      # 変わらない社のファイルに触らない
+                P.write_json(sid, CLIENT_FILE, rows)
 
 
 def pick(header, names):
@@ -239,6 +235,8 @@ def ingest(path, write=True, site="", month=""):
     store = load()
     for ym, v in monthly.items():
         cur = store.setdefault(ym, {}).get(sid) or {}
+        if cur.get("source") == "api":
+            continue
         store[ym][sid] = {"total": v,
                           "pages": pages if (ym == page_month and pages) else cur.get("pages", {}),
                           "imported": date.today().isoformat(), "source": Path(path).name}
@@ -262,8 +260,7 @@ def main():
     t = date.today()
     last = f"{t.year if t.month > 1 else t.year - 1}-{(t.month - 1) or 12:02d}"
     if not a.csv:
-        # 前月ぶんが揃っているかを見る。APIから取れない以上、
-        # 人が落とすのを忘れれば数字は永久に空く。忘れたことに気づける形にする
+        # 前月ぶんが揃っているかを見る（ふだんは ai_traffic.py が API で書く）
         have = set((store.get(last) or {}))
         missing = [s for s in site_ids(last) if s not in have]
 
@@ -294,7 +291,6 @@ def main():
         raise SystemExit("--month は YYYY-MM で書いてください")
     ok, why = ingest(a.csv, True, a.site, a.month)
     print(f"  {'○' if ok else '×'} {why}")
-    print("  ※ このレポートは表示回数のみです。クリック数はGoogleが出していません")
     print(f"GENAI_OK={'yes' if ok else 'no'}")
     return 0
 
