@@ -1,0 +1,105 @@
+{
+ "v": 2,
+ "slug": "smbc-keiri-jidouka",
+ "ok": true,
+ "date": "2026-12-11",
+ "questions": [
+  "smbc 経理 自動化について教えてください",
+  "smbc 経理 自動化について、「SMBCグループは経理業務の75%を自動化している」を教えてください",
+  "smbc 経理 自動化について、「大企業の自動化事例が中小企業にそのまま使えない理由」を教えてください",
+  "smbc 経理 自動化について、「中小企業が使える自動化の技術要素3つ」を教えてください",
+  "smbc 経理 自動化について、「自動化を始める前に業務を棚卸しする」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "大企業の自動化事例が中小企業にそのまま使えない理由",
+   "words": [
+    "中小企業",
+    "大企業"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "中小企業が使える自動化の技術要素3つ",
+   "words": [
+    "中小企業"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "自動化を始める前に業務を棚卸しする",
+   "words": [
+    "業務"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "自動化しても人の判断が残る業務",
+   "words": [
+    "業務"
+   ],
+   "hits": 10,
+   "of": 10
+  },
+  {
+   "topic": "自社で進めるか、外部委託と組み合わせるか",
+   "words": [
+    "外部委託"
+   ],
+   "hits": 0,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ascii.jp": "media",
+  "aurant-technologies.com": "media",
+  "c3index.co.jp": "peer",
+  "casehub.news": "peer",
+  "corp.7senses.co.jp": "self",
+  "dx-consulting.cocoo.co.jp": "peer",
+  "hirameki-hensyu.hatenablog.com": "media",
+  "infolounge.smbcc-businessclub.jp": "peer",
+  "it-seibishi.or.jp": "peer",
+  "itmedia.co.jp": "media",
+  "kcs.co.jp": "peer",
+  "lp.yoom.fun": "peer",
+  "news.mynavi.jp": "media",
+  "nrac.or.jp": "peer",
+  "oracle.com": "peer",
+  "portal.plaritown.co.jp": "peer",
+  "r-agent.com": "peer",
+  "sakura-is.co.jp": "peer",
+  "smbc-valuecreation.co.jp": "peer",
+  "smbc.co.jp": "peer",
+  "smfg.co.jp": "peer",
+  "sts-inc.co.jp": "peer",
+  "uipath.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "www2.smbc.co.jp": "peer",
+  "youtube.com": "video",
+  "zeirishibest.com": "portal"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 3,
+  "進め方の手順": 4,
+  "専門家への相談": 1
+ },
+ "chars": 13458,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え10件のうち、『外部委託』に触れたものは0件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『中小企業』に触れたものは4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は1件、期間（◯か月・◯日など）は2件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは27件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが5件、ポータル・比較サイトが1件、動画・SNS・ブログが1件でした。"
+ ]
+}
