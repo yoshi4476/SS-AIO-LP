@@ -631,6 +631,10 @@
 "hash": "dbb930a1f8f82e1d0811158b0c8b9405",
 "modified": "2026-12-05"
 },
+"netshop-shukyaku-daikou": {
+"hash": "563b61d8a86585ddd2891df7b2b17c19",
+"modified": "2026-12-13"
+},
 "obkyaku-shoukai-shikumi": {
 "hash": "737861fde7da81884bd43547771c7963",
 "modified": "2026-12-06"
@@ -880,7 +884,7 @@
 "modified": "2026-12-09"
 },
 "shukyaku-daikou-service": {
-"hash": "6a957d4f3ec960b2de6dd9dd97a45d5b",
+"hash": "5c3ad6a9f59e41e3cb411525ae65396c",
 "modified": "2026-12-11"
 },
 "souba-kiji-tsukurikata": {
@@ -892,7 +896,7 @@
 "modified": "2026-12-05"
 },
 "untendaikou-shukyaku": {
-"hash": "4b067f92ff9839ad6a38591eaffabfc5",
+"hash": "3c44e8f820876ff1b1511cd06649f810",
 "modified": "2026-12-10"
 },
 "webinar-shukyaku-hoho": {

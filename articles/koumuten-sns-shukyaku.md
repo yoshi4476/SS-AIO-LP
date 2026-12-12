@@ -8,8 +8,6 @@ date: 2026-09-14
 modified: 2026-12-05
 eyecatch: /images/koumuten-sns-shukyaku/eyecatch.png
 depth: standard
-score: 94
-score_breakdown: {design: 18, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 19}
 diagrams:
   - name: media
     type: list
@@ -36,6 +34,9 @@ faq:
     a: 問い合わせ後の見込み客フォローです。資料送付や見学会案内の再アプローチに向いています。
   - q: SNS集客の効果測定は何を見ればよいですか？
     a: フォロワー数より、保存数・問い合わせ経由・指名検索の増減を優先して確認してください。
+score: 88
+score_breakdown: {originality: 86, extractability: 88, decision: 91}
+quality_attempts: 3
 ---
 **工務店のSNS集客とは、Instagram・LINE公式・YouTubeなど複数のSNS媒体を目的別に使い分け、施工事例の発信から問い合わせにつなげる一連の取り組みです。**「工務店 sns 集客」で情報を探す人の多くは、どの媒体を選べばよいか、複数運用が必要なのか判断がつかず止まっています。本記事では主要5媒体の役割の違い、自社に合う媒体の選び方、無理なく続ける運用フローまでを実務目線で解説します。
 
