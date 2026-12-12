@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "slug": "web-system-kaihatsu-hiyou",
+ "ok": true,
+ "date": "2026-12-12",
+ "questions": [
+  "webシステム 開発 費用 相場について教えてください",
+  "webシステム 開発 費用 相場について、「Webシステム開発の費用相場はいくら？作り方ごとの目安」を教えてください",
+  "webシステム 開発 費用 相場について、「Webシステムとは？費用が使う人の範囲で分かれる理由」を教えてください",
+  "webシステム 開発 費用 相場について、「社外の人が使うWebシステムで増える3つの費用」を教えてください",
+  "webシステム 開発 費用 相場について、「請負と準委任で見積もりの総額の読み方が変わる」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "Webシステムとは？費用が使う人の範囲で分かれる理由",
+   "words": [
+    "範囲"
+   ],
+   "hits": 5,
+   "of": 8
+  },
+  {
+   "topic": "社外の人が使うWebシステムで増える3つの費用",
+   "words": [
+    "社外"
+   ],
+   "hits": 1,
+   "of": 8
+  },
+  {
+   "topic": "請負と準委任で見積もりの総額の読み方が変わる",
+   "words": [
+    "準委任",
+    "請負",
+    "見積",
+    "総額"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "Webシステムの公開後に毎年かかる保守とサーバーの費用",
+   "words": [
+    "サーバー",
+    "公開後",
+    "毎年"
+   ],
+   "hits": 9,
+   "of": 10
+  },
+  {
+   "topic": "Webシステムの開発費が膨らんだ失敗例と避け方",
+   "words": [
+    "失敗例"
+   ],
+   "hits": 0,
+   "of": 10
+  },
+  {
+   "topic": "Webシステムを開発するか市販のツールで済ませるかの分かれ道",
+   "words": [
+    "ツール",
+    "市販"
+   ],
+   "hits": 5,
+   "of": 10
+  },
+  {
+   "topic": "今日やること：使う人と扱う情報を1枚に書き出す",
+   "words": [
+    "情報"
+   ],
+   "hits": 5,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "argent-technology.co.jp": "media",
+  "atsoho.com": "peer",
+  "c3reve.co.jp": "media",
+  "fixit.co.jp": "media",
+  "grip-space.co.jp": "peer",
+  "gxo.co.jp": "peer",
+  "hnavi.co.jp": "media",
+  "hostinger.com": "peer",
+  "imitsu.jp": "portal",
+  "ipa.go.jp": "public",
+  "optisource.co.jp": "media",
+  "overx.co.jp": "media",
+  "pentagon.tokyo": "portal",
+  "probel.jp": "peer",
+  "siainc.jp": "media",
+  "sophiate.co.jp": "media",
+  "syusodo.co.jp": "media",
+  "techtus-eg.mynavi.jp": "media",
+  "uicommons.co.jp": "peer",
+  "vertexaisearch.cloud.google.com": "peer",
+  "wesoft.co.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 10,
+  "期間（◯か月・◯日など）": 4,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 1,
+  "専門家への相談": 1
+ },
+ "chars": 19240,
+ "claims": [
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え10件のうち、『失敗例』に触れたものは0件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え8件のうち、『社外』に触れたものは1件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは進め方の手順は1件、専門家への相談は1件、期間（◯か月・◯日など）は4件でした。",
+  "当社は2026年12月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは21件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが10件、ポータル・比較サイトが2件でした。"
+ ]
+}

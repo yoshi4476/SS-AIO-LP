@@ -55,6 +55,10 @@ quality_attempts: 3
 
 **システム開発の費用対効果は、効果額・初期費用と保守・社内の手間の3つの数字で計算します**。3つのうち1つでも欠けると、開発の判断を誤ります。
 
+費用の目安は、[Webシステム開発の費用相場は？](/blog/web-system-kaihatsu-hiyou/)で解説しています。
+
+費用の目安は[Webシステム開発の費用相場は？](/blog/web-system-kaihatsu-hiyou)でも扱っています。
+
 <figure><img src="/images/system-kaihatsu-hiyoutaikouka/keisan.png" alt="システム開発の費用対効果を、効果・費用・社内の手間の3つに分けた図" loading="lazy"></figure>
 
 <div class="definition-box"><span class="term">システム開発の費用対効果とは</span>、システムで減る作業の時間や誤りを金額にした効果が、開発と保守にかかる費用をどれだけ上回るかの比べ方です。</div>

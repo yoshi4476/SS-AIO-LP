@@ -54,6 +54,8 @@ quality_attempts: 3
 
 **基幹システムの開発費用は、市販のクラウドなら初期0〜10万円、スクラッチなら300万円からと、作り方で桁が変わります**。予算を決める前に、どの作り方で考えているかをそろえてください。
 
+関連する内容として[Webシステム開発の費用相場は？](/blog/web-system-kaihatsu-hiyou/)も公開しています。
+
 <figure><img src="/images/kikan-system-kaihatsu-hiyou/tsukurikata.png" alt="市販のクラウド・パッケージと手直し・スクラッチの3つの作り方について、初期費用の目安と向く業務を並べた表" loading="lazy"></figure>
 
 開発会社のNODEは、2026年版のコラムで作り方ごとの相場を次のように示しています（<a href="https://nodelabs.co.jp/column-system-kaihatsu-hiyo.html" target="_blank" rel="noopener">NODE「業務システム開発・外注の費用相場【2026年版】」</a>、2026年12月確認）。
