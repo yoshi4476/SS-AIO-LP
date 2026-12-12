@@ -949,8 +949,8 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
         f"{AXIS_NAME[k]}{sc['axes'][k]}" for k in AXIS_KEYS) + f"）{'・2回採点' if sc['double'] else ''}")
     # 点が下がった直しは捨て、最高点の版を残す（2026-10-21 の試しで 80→87→80 と下がった版が残った）
     best_text, best = read(slug), sc
-    first_total = sc["total"]
-    selected = prior > 0        # 採点できた版を2つ以上比べたか（前の回に直した記事も、届くまで採点を重ねている）
+    first_total, first_ok = sc["total"], sc["ok"]
+    selected = prior > 0       # 採点できた版を2つ以上比べたか（前の回に直した記事も、届くまで採点を重ねている）
     # 公開できる点（85）に届いても、目標（90）未満なら回数の残りで直し続ける。点が下がった版は捨てる（PDCA。2026-10-21）
     while (not sc["ok"] or sc["total"] < R.TARGET) and done < rounds and tries < rounds + RETRY_EXTRA \
             and budget.ok(IMPROVE_MIN):
@@ -1063,6 +1063,11 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
         print(f"  公開済みの {name}: {first_total}→{sc['total']}点に上がりました（{sc['why']}）。公開のまま、次の回に続けて直します")
     elif published and tries == 0:
         print(f"  公開済みの {name}: 総合{sc['total']}点。直す時間が残っていなかったため、次の回に直します")
+    elif published and first_ok:
+        # この回の最初の採点で基準に届いていた記事は、90点を目指した直しの後の確かめの採点が揺れて基準を割っただけ。
+        # 人の手は要らない（2026-12-12 最初85点・確かめ84点の記事が「直しても上がりません」で届いた）
+        print(f"  公開済みの {name}: 最初の採点は{first_total}点で基準に届いていました。確かめの採点が{sc['total']}点に揺れたため、"
+              "公開のまま次の回に直します")
     elif published:
         print(f"要対応: 公開済みの {name} が直しても上がりません（総合{sc['total']}・{sc['why']}）。公開は続け、次の回も直します")
     else:

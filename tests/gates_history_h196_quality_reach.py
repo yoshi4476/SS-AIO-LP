@@ -137,6 +137,10 @@ def test_published_article_that_rose_is_reported_as_progress():
     check("70→82 は経過（要対応にしない・点の流れを出す）", ("要対応" in out, "70→82" in out), (False, True))
     res, out, got, rows = _run([_sc(80, 80, 80)], OK)
     check("80→80（上がらない）は要対応", "要対応: 公開済みの" in out, True)
+    # 2026-12-12: 最初85点（合格）→ 90点を目指して直す → 84点で戻す → 85点 → 確かめの採点84点
+    res, out, got, rows = _run([_sc(80, 87, 88), _sc(80, 85, 88), _sc(80, 87, 89), _sc(80, 85, 88)], OK)
+    check("最初の採点で届いていて、確かめの採点の揺れで割っただけなら要対応にしない（公開のまま次の回に直す）",
+          (res, "要対応" in out, "確かめの採点が84点に揺れた" in out), ({"improving": 1}, False, True))
     class Once:
         """採点の前の確かめだけ時間がある（採点が長引き、採点の後には直し1回の時間が残らない回）"""
         n = 0
