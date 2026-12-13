@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-13T00:00:00+09:00</updated>
+  <updated>2026-12-14T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>ネットショップの集客代行は何を任せる？3種類の違いと見送る条件</title>
+    <link href="https://ai.7senses.co.jp/aio/netshop-shukyaku-daikou/"/>
+    <id>https://ai.7senses.co.jp/aio/netshop-shukyaku-daikou/</id>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>ネットショップの集客代行は、モール運用・広告運用・自社EC運用の3種類から、売上の入口に合うものを選びます。当社が扱った集客代行の相談27件の内訳と、AIの答えの出典908件の調べをもとに、費用の相場と見送る条件を整理します。</summary>
+  </entry>
   <entry>
     <title>集客代行を個人に頼むと何が残る？名義と作業時間の4つの確認</title>
     <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-kojin/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/kaitoriten-shukyaku/</id>
     <updated>2026-12-06T00:00:00+09:00</updated>
     <summary>買取店の集客は、売りたい人が「品目と地域」で検索やAIに聞いたとき、自店のページが答えに入るかで決まります。品目ページの不足・許可番号の非表示・出張買取の勧誘の3つの失敗と、店頭・出張・宅配ごとの打ち手を解説します。</summary>
-  </entry>
-  <entry>
-    <title>OB客紹介の仕組み化とは？増やす5つの施策と法律の注意点</title>
-    <link href="https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/"/>
-    <id>https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/</id>
-    <updated>2026-12-06T00:00:00+09:00</updated>
-    <summary>OB客紹介の仕組みとは、引き渡し後のフォロー接点・依頼タイミング・謝礼制度を設計し、紹介が継続的に生まれる状態を作ることです。注文住宅・リフォーム・不動産仲介会社向けに、紹介が増えない原因、5つの施策、景品表示法・宅建業法の注意点を実務目線で解説します。</summary>
   </entry>
 </feed>

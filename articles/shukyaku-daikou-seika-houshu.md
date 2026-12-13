@@ -100,6 +100,8 @@ SEO対策の成果報酬は、検索順位に払う契約です。集客代行�
 
 成果報酬型の集客代行で揉めるのは、数え過ぎ・持ち主不明・数え漏れ・払えない反響の4つの穴です。
 
+関連する内容は、[ネットショップの集客代行は何を任せる？](/aio/netshop-shukyaku-daikou/)で解説しています。
+
 <figure><img src="/images/shukyaku-daikou-seika-houshu/ana-tree.png" alt="反響の数え方の4つの穴。数え過ぎ、持ち主不明、数え漏れ、払えない反響" loading="lazy"></figure>
 
 ### 穴1: 売り込み・テスト・重複の送信まで1件に数える
