@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "kengakukai-shukyaku-hoho",
  "ok": true,
- "date": "2026-11-19",
+ "date": "2026-12-15",
  "questions": [
   "見学会 集客について教えてください",
   "見学会 集客について、「見学会集客とは？」を教えてください",
@@ -11,7 +11,7 @@
   "見学会 集客について、「集客チャネル別の使い分け方」を教えてください"
  ],
  "engines": [
-  "Gemini"
+  "ChatGPT"
  ],
  "answers": 5,
  "topics": [
@@ -28,7 +28,7 @@
    "words": [
     "施策"
    ],
-   "hits": 2,
+   "hits": 0,
    "of": 4
   },
   {
@@ -46,7 +46,7 @@
     "アフターフォロー",
     "当日運営"
    ],
-   "hits": 1,
+   "hits": 0,
    "of": 5
   },
   {
@@ -60,34 +60,32 @@
  ],
  "official": [],
  "sources": {
-  "biz.refo-sumu.jp": "peer",
-  "delight-solutions.co.jp": "peer",
-  "designlab.asapri.co.jp": "peer",
+  "across360.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "air-marketing.co.jp": "peer",
+  "colet-lab.jp": "peer",
+  "doc-lead.jp": "peer",
   "genji-group.com": "peer",
-  "housing-labo.com": "peer",
-  "i-pro-spuj.co.jp": "peer",
-  "iezukuri-business.homes.jp": "portal",
-  "kensetsu.gemba-tech.jp": "peer",
-  "laikamarketing.com": "peer",
-  "miraie-c.jp": "peer",
-  "note.com": "video",
-  "shopowner-support.net": "media",
-  "sumapo.net": "peer",
-  "vertexaisearch.cloud.google.com": "peer",
-  "wakudori.co.jp": "peer"
+  "hermanus.co.jp": "peer",
+  "leadre.co.jp": "peer",
+  "local-mp.co.jp": "peer",
+  "nipc.or.jp": "peer",
+  "no-lang.com": "peer",
+  "sinmido.com": "peer",
+  "web-koumuten.com": "peer",
+  "webtankyokai.net": "peer"
  },
  "dims": {
-  "費用の金額（◯円）": 1,
+  "費用の金額（◯円）": 0,
   "期間（◯か月・◯日など）": 2,
-  "注意点・失敗・リスク": 0,
-  "進め方の手順": 3,
-  "専門家への相談": 1
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 1,
+  "専門家への相談": 0
  },
- "chars": 10282,
+ "chars": 6115,
  "claims": [
-  "2026年11月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『原因』に触れたものは0件でした。",
-  "2026年11月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え5件のうち、『アフターフォロー』に触れたものは1件でした。",
-  "2026年11月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは注意点・失敗・リスクは0件、費用の金額（◯円）は1件、専門家への相談は1件でした。",
-  "2026年11月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは15件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、ポータル・比較サイトが1件、動画・SNS・ブログが1件でした。"
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『原因』に触れたものは0件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、注意点・失敗・リスクは1件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは14件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
  ]
 }

@@ -8,8 +8,6 @@ date: 2026-09-21
 modified: 2026-12-05
 depth: standard
 eyecatch: /images/keiri-bpo-keiyakusho-kakunin/eyecatch.png
-score: 94
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 18, persona: 19, aio: 19}
 diagrams:
   - name: koumoku6
     type: list
@@ -36,6 +34,9 @@ faq:
     a: 再委託先の情報管理体制が、自社の想定と異なる場合があるためです。再委託が禁止か事前の承諾が条件なら進めてよく、承諾なしで再委託できる契約は修正を頼みます。
   - q: 契約書を確認せず契約するとどんな失敗が起きますか？
     a: 業務範囲外の追加請求や、解約時の想定外の違約金につながります。
+score: 87
+score_breakdown: {originality: 80, extractability: 88, decision: 93}
+quality_attempts: 3
 ---
 **経理BPOの契約書では、業務範囲・秘密保持・損害賠償・解約条件・料金改定・再委託の可否という6つの項目を確認すると、契約後のトラブルの多くを防げます。**最初に見るのは業務範囲です。頼みたい業務が条文に1つずつ載っているかで、契約を進めるか、修正を頼むかが決まります。修正を頼んでも条文に入れてもらえない項目が残るなら、その委託先は見送りを考えます。本記事では、6項目の判断基準と見送りの目安、契約書を確認する3つのステップ、確認を怠って起きた相談の実例まで解説します。
 

@@ -41,9 +41,9 @@ diagrams:
     type: matrix
     title: 開業後の状況ごとの打ち手
     items: ["状況|先にやること|見送ること", "公開4週間未満|待って記録する|書き直し", "4〜10位にある|冒頭と1文結論を直す|ページの追加", "11〜20位にある|内容と内部リンクを足す|広告の文言の変更", "21位より下|調べる質問のページを足す|順位の判断"]
+score: 90
+score_breakdown: {originality: 88, extractability: 90, decision: 92}
 quality_attempts: 1
-score: 91
-score_breakdown: {originality: 90, extractability: 92, decision: 91}
 ---
 **クリニック開業の集客は、開業後6か月の間に、予約ポータルと地図の情報をそろえ、患者が調べる質問に答えるページを毎月足していく作業です。**開業前に公開したページも、開業後に足すページで答えの幅を広げます。
 

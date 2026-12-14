@@ -7,8 +7,6 @@ category: keiri-jitsumu
 date: 2026-08-13
 modified: 2026-12-05
 depth: standard
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 19}
 eyecatch: /images/denshichoboho-chusho-kigyo-taio/eyecatch.png
 diagrams:
   - name: step
@@ -36,6 +34,9 @@ faq:
     a: 要件どおり保存していないデータは国税関係書類として扱われず、青色申告の承認の取消対象になり得ます。
   - q: 電子帳簿保存法の対応は経理BPOに任せられますか？
     a: 対象データの洗い出しや保存方法の整理は委託できます。売上高の判定に迷う点や相当の理由の妥当性は税理士に確かめます。
+score: 86
+score_breakdown: {originality: 80, extractability: 88, decision: 91}
+quality_attempts: 5
 ---
 **電子帳簿保存法の中小企業対応は、電子取引データの洗い出し、検索要件の要否を確かめたうえでの保存方法の選定、猶予措置を使う場合の条件整理の3ステップで進められます。**猶予措置には売上高の条件がなく、整備が間に合わない「相当の理由」があれば、規模を問わず使えます。本記事では、中小企業の対応が遅れている実態、検索要件が不要になる条件、猶予措置を使う際の注意点までを解説します。
 

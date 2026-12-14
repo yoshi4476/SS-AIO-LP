@@ -7,8 +7,6 @@ category: ai-marketing
 date: 2026-08-05
 modified: 2026-12-05
 eyecatch: /images/btob-cvr-kaizen/eyecatch.png
-score: 96
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 20, persona: 19, aio: 20}
 diagrams:
   - name: mistakes
     type: list
@@ -31,6 +29,9 @@ faq:
     a: すでに流入があるページはCVR改善を先に、流入がほぼ無いページは集客を先に進めてください。
   - q: 改善の効果はどのくらいの期間で確認できますか？
     a: 2〜4週間の前後比較で傾向を見ます。フォーム到達が月100件ほどまでなら、AB比較は見送ってください。
+score: 85
+score_breakdown: {originality: 81, extractability: 86, decision: 89}
+quality_attempts: 5
 ---
 **BtoB CVR改善とは、LPやフォームを訪れた見込み客のうち資料請求や問い合わせに至る割合（CVR）を高めるために、入力項目・構成・証拠情報を見直す一連の施策です。**広告費をかけて訪問数を増やしても、LPやフォームに離脱要因が残っていれば商談数は増えません。「アクセスは伸びているのにリードが増えない」という悩みの多くは、集客ではなく受け皿側の設計に原因があります。本記事では業界平均CVRのデータから、フォーム最適化・LP構成など5つの施策、効果測定の方法までを実務目線で解説します。
 

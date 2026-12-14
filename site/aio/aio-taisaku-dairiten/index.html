@@ -243,7 +243,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "頼んでからどのくらいで変化が見えますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "当社のAIO運用10件では3か月以内に全件の平均順位が上がりました。最低3か月は見て判断してください。"
+      "text": "当社のAIO運用10件では、3か月以内に全件で平均順位が上がりました（わずかな上昇を含む）。"
      }
     },
     {
@@ -354,9 +354,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="3">提案してくる代理店の3つの形</h2>
 <p>AIOを提案してくる代理店は、広告代理店・制作会社・取り次ぎ専門の3つの形に分かれます。</p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/aio-taisaku-dairiten/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>関連する内容として<a href="/aio/aio-taisaku-gutairei/">AIO対策の具体例｜構造別6パターンとNG集</a>も公開しています。</p>
-<p>実測の参考として、当サイト自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装して計測しています（出典: 自社サイトの実装）。</p>
-<p>近い論点を<a href="/aio/llmo-dairiten-boshu/">LLMO代理店募集の見分け方｜確認すべき5つの条件</a>で扱っています。</p>
 <div class="definition-box"><span class="term">AIO対策の代理店とは</span>、AI OverviewやChatGPTなどのAIの回答に自社が出るための対策を、契約の窓口として引き受ける会社です。</div>
 
 <figure><img src="/images/aio-taisaku-dairiten/katachi.png" alt="広告代理店・制作会社・取り次ぎ専門の3つに分けた図" loading="lazy"><figcaption>AIO対策を提案してくる代理店の3つの形</figcaption></figure>
@@ -365,22 +362,23 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>2つ目はホームページの制作会社です。サイトの保守契約に、AIO対策を足す形が多く見られます。</p>
 <p>3つ目は取り次ぎ専門の会社です。契約だけを受け、実際の作業は別の運用会社へ回します。</p>
 <p>どの形でも、名前より「実際に記事を直すのは誰か」で見分けてください。今の代理店がどの形かは、次の4つの質問で分かります。</p>
+<p>関連する内容として<a href="/aio/aio-taisaku-gutairei/">AIO対策の具体例｜構造別6パターンとNG集</a>と、<a href="/aio/llmo-dairiten-boshu/">LLMO代理店募集の見分け方｜確認すべき5つの条件</a>も公開しています。</p>
 <h2 id="4">今の代理店に聞く4つの質問</h2>
 <p>今の代理店には、提案の中身・書く人・報告の数字・サイトの設定の4つを質問してください。</p>
 <h3 id="1-aio">質問1: AIO対策で、具体的に何を変えますか</h3>
 <p><strong>最初に確かめるのは、提案の柱が何かです。</strong>Googleは「AI最適化ガイド」で、llms.txtを検索に使わないと明言しています。構造化データもAI検索に必須ではないとしています（<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google 検索セントラル「AI最適化ガイド」</a>）。</p>
-<p>同じガイドが長い目で最も効くとしているのは、他所に無い独自の内容です。提案の中心がllms.txtの設置や「AI向けのタグ」なら、効き目の薄い作業に費用を払うことになります。</p>
-<p>当サイトもllms.txtを置いています。ただし置いているのは計測のためで、引用の決め手とは考えていません。</p>
+<p>Googleのガイドが長い目で最も効くとしているのは、他所に無い独自の内容です。提案の中心がllms.txtの設置や「AI向けのタグ」なら、効き目の薄い作業に費用を払うことになります。</p>
+<p>当社は自社サイトをAIO対策の実験場にしており、構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています（出典: 自社サイトの実装・2026-08時点）。llms.txtを置いているのは計測のためで、引用の決め手とは考えていません。</p>
 <h3 id="2">質問2: 記事を書くのは誰で、私たちに何を聞きますか</h3>
 <p><strong>書く人の名前と、聞き取りの手順を答えられるかを見てください。</strong>AIが回答の根拠に選ぶのは、他のサイトに無い数字と経験です。</p>
 <p>広告代理店の担当者は、広告文には慣れていても、長い記事の書き直しは別の部署か外注のことがあります。外注なら、自社の話がどこまで届くかを確かめます。</p>
 <p>聞き取りで拾いたいのは、客や患者からよく聞かれる質問・断った依頼とその理由・料金で迷われやすい点です。どれも社外の人には書けません。</p>
 <h3 id="3_1">質問3: 毎月、何の数字で報告しますか</h3>
 <p><strong>順位や表示回数だけの報告なら、問い合わせに近づいているかが分かりません。</strong>広告の報告書は表示とクリックが中心なので、同じ形をAIO対策に流用しがちです。</p>
-<p>当社が2026年6月23日〜9月20日に自社3サイトで集計した表示7,015回では、4〜10位のクリック率は<strong>1.02%</strong>、1〜3位は<strong>6.28%</strong>でした（自社Search Consoleの実測）。同じ10位以内でも、クリックは6倍ほど違います。</p>
-<p>当サイトの実測では、「aio対策 費用」は平均5.7位で52回表示され、クリックは0回でした（直近28日・2026年10月時点）。順位が良くても、開かれない語があります。報告に表示・クリック・問い合わせの3つが入るかを聞いてください。</p>
+<p>当社が2026年6月23日〜9月20日に自社3サイトで集計した表示7,015回では、4〜10位のクリック率は<strong>1.02%</strong>、1〜3位は<strong>6.28%</strong>でした（自社Search Consoleの実測）。10位以内でも、順位の帯でクリックは6倍ほど違います。</p>
+<p>1語だけの例ですが、「aio対策 費用」は平均5.7位で52回表示され、クリックは0回でした（当サイトの実測・直近28日・2026年10月時点）。順位が良くても、開かれない語があります。報告に表示・クリック・問い合わせの3つが入るかを聞いてください。</p>
 <h3 id="4_1">質問4: サーバーや配信の設定まで見られますか</h3>
-<p><strong>ページがAIのクローラーに読まれなければ、中身を直しても引用されません。</strong>Googleのガイドも、クロールできてインデックスされることを前提に挙げています。</p>
+<p><strong>ページがAIのクローラーに読まれなければ、中身を直しても引用されません。</strong>Googleのガイドも、クロールできてインデックスされることを前提に挙げています。お客様のサイトで、サーバーや配信の設定がAIの巡回を止めていた例は、当社でこれまでに5〜9件ありました（2026年12月時点）。</p>
 <p>CDNやファイアウォールの設定で、AIのクローラーを止めているサイトがあります。サーバーを管理するのが制作会社なら、その会社が設定を確かめられるかを聞きます。</p>
 <p>当サイトでは、主要なAIクローラー20種を許可して読まれ方を計測しています。代理店が「設定は別の会社なので分かりません」と答えるなら、確認を誰が担うかを先に決めてください。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
@@ -418,14 +416,18 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 <tr>
 <td style="text-align: left;">施策の根拠</td>
-<td style="text-align: left;">確かめが要る</td>
-<td style="text-align: left;">確かめが要る</td>
-<td style="text-align: left;">自分で調べる</td>
+<td style="text-align: left;">Googleのガイドと照らす</td>
+<td style="text-align: left;">Googleのガイドと照らす</td>
+<td style="text-align: left;">自分でガイドを読む</td>
 </tr>
 </tbody>
 </table></div>
 <p>今の代理店の強みは、サイトの作りや過去の経緯を知っていることです。説明の手間が省ける分、始めるまでが早くなります。</p>
-<p>専門の運用会社も、施策の根拠は確かめが要ります。どの会社でも、質問1の答えで見極めてください。</p>
+<p>専門の運用会社も、施策の根拠は確かめが要ります。どの会社でも、質問1の答えをGoogleのガイドと照らして見極めてください。</p>
+<p>費用の目安は次のとおりです。内製＋有料ツールは月数万〜数十万円、外部委託の部分支援は月数十万円〜、キーワード設計から運用まで一括は月20万円以上です（2026年10月時点の相場の見立て）。記事作成ツールは月4〜5万円前後ですが、全体のキーワード設計が無いことがあり、記事の質は低〜中です（同じく相場の見立て）。</p>
+<p>内製を選ぶのは、聞き取りと記録に月数時間を割ける人が社内にいる場合です。当社は手作業の記録に、最初の3か月は月1〜3時間かけていました（2026年12月時点）。</p>
+<p>AIの答えだけで足りるかも確かめました。当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは専門家への相談は0件、注意点・失敗・リスクは1件、進め方の手順は1件でした。</p>
+<p>同じ調べでは、ほかの論点を聞いた答え4件のうち、『運用会社』に触れたものは1件でした。AIの答えは入口になりますが、任せ先の判断は自社の事情で決めてください。</p>
 <h2 id="ngok">代理店の答えで見るNGとOK</h2>
 <p>効かない施策を約束する答えはNG、自社の話と問い合わせの数字に触れる答えはOKです。</p>
 <figure><img src="/images/aio-taisaku-dairiten/kotae.png" alt="代理店の答えのNG例とOK例を左右に並べた図" loading="lazy"><figcaption>代理店の答えで見るNGとOK</figcaption></figure>
@@ -438,11 +440,13 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="_2">今の代理店に任せて起きやすい失敗と避け方</h2>
 <p>起きやすい失敗は、広告の延長で記事を量産する・権限が代理店に残る・成果を1か月で判断する、の3つです。</p>
 <p><strong>失敗1: 広告の延長で記事を量産する。</strong>起きることは、記事の本数は増えるのに、どれも似た内容になることです。原因は、広告と同じく「量を出せば表示が増える」と考える進め方にあります。</p>
-<p>Googleは、順位のために大量に作られた低品質なページをスパムとして扱います（<a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">Google 検索セントラル「スパムに関するポリシー」</a>）。避けるには、1本ごとに何の一次情報が入るかを契約前に聞いてください。</p>
+<p>Googleは、順位のために大量に作られた低品質なページをスパムとして扱います（<a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">Google 検索セントラル「スパムに関するポリシー」</a>）。</p>
+<p>当社でも2026年2月に、AIはQ&amp;A形式を拾いやすいという表面的な情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました。2026年1月に月120回だった検索の表示は、載せた後の2026年3月も月120回で横ばいでした。不動産会社の集客の支援でも、品質の基準に届かない更新と、どこにでもある内容の記事は効きませんでした。</p>
+<p>避けるには、1本ごとに何の一次情報が入るかを契約前に聞いてください。</p>
 <p><strong>失敗2: 計測の権限が代理店に残る。</strong>起きることは、契約をやめたときに過去の数字を見られなくなることです。原因は、Search Consoleなどを代理店のアカウントで作ってもらったことにあります。</p>
 <p>避けるには、権限は自社のアカウントで持ち、代理店には権限を付け足す形にしてください。広告のアカウントで同じ形になっていないかも、あわせて確かめます。</p>
 <p><strong>失敗3: 成果を1か月で判断する。</strong>起きることは、効き始める前に契約をやめることです。原因は、広告のように翌月の数字で判断する習慣にあります。</p>
-<p>当社でAIO運用を2026年5月に始めた10件では、<strong>6件が1か月以内、8件が2か月以内、10件が3か月以内</strong>に主要な語の平均順位が上がりました（2026年5月〜8月の集計。わずかな上昇も含みます）。1か月目で判断すると、10件中4件はまだ動いていない段階です。</p>
+<p>当社でAIO運用を2026年5月に始めた10件では、<strong>6件が1か月以内、8件が2か月以内、10件が3か月以内</strong>に主要な語の平均順位が上がりました（2026年5月〜8月の集計。開始時に検索結果に出ていなかった語は101位として扱い、わずかな上昇も含みます）。1か月目で判断すると、10件中4件はまだ動いていない段階です。</p>
 <p>避けるには、「何か月目に何の数字で判断するか」を契約前に決めてください。</p>
 <div class="cta-box"><p>今の代理店の提案書の見方も、無料相談でお手伝いします。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
@@ -450,10 +454,15 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>4つの質問に具体的に答えられるなら今の代理店に任せ、答えがあいまいなら専門の会社と比べてください。</p>
 <p>分かれ目は次のとおりです。</p>
 <ul>
-<li><strong>4つとも具体的に答えた</strong>: 今の代理店に任せてよい状態です</li>
-<li><strong>質問1か2があいまい</strong>: 専門の運用会社の提案と並べて比べてください</li>
-<li><strong>社長や院長が聞き取りに月1時間も割けない</strong>: どこに頼んでも独自の情報が入りません。頼むのを待ってください</li>
+<li><strong>4つとも具体的に答えた</strong>場合は、今の代理店に任せてよい状態です。</li>
+<li><strong>質問1か2があいまい</strong>な場合は、専門の運用会社の提案と並べて比べてください。</li>
+<li><strong>質問3があいまい</strong>な場合は、報告に問い合わせの数を入れるよう頼み、次の月次報告まで待ちます。入らなければ切り替えを考えます。</li>
+<li><strong>質問4があいまい</strong>な場合は、AIの巡回を止める設定が無いか、サーバーの管理者に確認を頼んでください。</li>
+<li><strong>社長や院長が聞き取りに月1時間も割けない</strong>場合は、どこに頼んでも独自の情報が入りません。頼むのを待ってください。</li>
 </ul>
+<p>2つ以上があいまいなら、質問1と2を先に直してもらうのが当社の判断です。提案の中身と書く人が決まらないと、報告や設定の改善も効かないためです。</p>
+<p>仮に聞き取りの時間が月に取れないなら、待つ間に、客から聞かれる質問と断った依頼を毎週メモしてください。内製で始めるなら、この記録から着手できます。</p>
+<p>契約面は、最低契約期間と解約の条件を先に聞いてください。当社の契約は最低契約期間が6か月で、その後は解約したい月の1か月前までの連絡で解約できます。</p>
 <p>継続の実績も比べる材料になります。2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。今の代理店にも、継続率とその母数・期間を聞いてください。</p>
 <p>任せると決めた後に自社で用意することは、<a href="/aio/ai-kensaku-taisaku-dairiten-junbi/">AI検索対策を代理店に頼んだ後の準備と最初の90日</a>にまとめました。</p>
 <p>失敗しやすい進め方の全体は<a href="/aio/aio-taisaku-yattewaikenai/">AIO対策でやってはいけない5つのNG行動</a>で、AIOそのものの意味は<a href="/aio/aio-towa/">AIOとは</a>で確かめられます。</p>
@@ -463,7 +472,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <details><summary>今の広告代理店にAIO対策を追加で頼んでもよいですか？</summary><p class="faq-a">書く人と聞き取りの手順、報告する数字を答えられるなら候補になります。答えがあいまいなら専門の会社と比べてください。</p></details>
 <details><summary>AIO対策のうち自社でできるのはどこまでですか？</summary><p class="faq-a">自社にしか無い話を集めることは自社でできます。記事への組み込みと計測は、時間が無ければ任せる部分です。</p></details>
 <details><summary>代理店に頼むと何をしてもらえますか？</summary><p class="faq-a">多くは記事の書き直しと計測の報告です。サーバーの設定まで見るかは会社で違うので、契約前に範囲を確かめてください。</p></details>
-<details><summary>頼んでからどのくらいで変化が見えますか？</summary><p class="faq-a">当社のAIO運用10件では3か月以内に全件の平均順位が上がりました。最低3か月は見て判断してください。</p></details>
+<details><summary>頼んでからどのくらいで変化が見えますか？</summary><p class="faq-a">当社のAIO運用10件では、3か月以内に全件で平均順位が上がりました（わずかな上昇を含む）。</p></details>
 <details><summary>代理店に任せないほうがよいのはどんな場合ですか？</summary><p class="faq-a">社長や院長が聞き取りに時間を割けない場合です。どの会社に頼んでも、独自の情報が記事に入りません。</p></details>
 <details><summary>今の代理店から別の会社へ切り替えるときに困ることは？</summary><p class="faq-a">計測の権限が代理店にあると、過去の数字が手元に残りません。切り替えの前に権限を自社へ移してください。</p></details>
 </div>

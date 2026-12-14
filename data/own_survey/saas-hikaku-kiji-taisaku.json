@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "saas-hikaku-kiji-taisaku",
  "ok": true,
- "date": "2026-11-17",
+ "date": "2026-12-15",
  "questions": [
   "SaaS 比較記事 対策について教えてください",
   "SaaS 比較記事 対策について、「SaaS比較記事対策とは？」を教えてください",
@@ -11,7 +11,7 @@
   "SaaS 比較記事 対策について、「SaaS比較記事で不利になりやすい3つの原因」を教えてください"
  ],
  "engines": [
-  "Gemini"
+  "ChatGPT"
  ],
  "answers": 5,
  "topics": [
@@ -30,7 +30,7 @@
     "不利",
     "原因"
    ],
-   "hits": 1,
+   "hits": 0,
    "of": 4
   },
   {
@@ -49,36 +49,36 @@
     "AI",
     "施策"
    ],
-   "hits": 3,
+   "hits": 4,
    "of": 5
   }
  ],
  "official": [],
  "sources": {
-  "akarumi.jp": "peer",
+  "ai.7senses.co.jp": "self",
   "aspicjapan.org": "public",
-  "asu.aspicjapan.org": "peer",
+  "caa.go.jp": "public",
+  "company.g2.com": "peer",
   "cone-c-slide.com": "peer",
-  "itmedia.co.jp": "media",
-  "journal.webmarks.co.jp": "peer",
-  "leosophia.co.jp": "peer",
-  "markenote.jp": "peer",
-  "prtimes.jp": "media",
-  "sairu.co.jp": "peer",
-  "shopowner-support.net": "media",
-  "vertexaisearch.cloud.google.com": "peer"
+  "developers.google.cn": "peer",
+  "koujitsu.co.jp": "peer",
+  "manamina.valuesccg.com": "peer",
+  "media.time-value.jp": "peer",
+  "onamae.com": "peer",
+  "shopowner-support.net": "media"
  },
  "dims": {
-  "費用の金額（◯円）": 1,
+  "費用の金額（◯円）": 0,
   "期間（◯か月・◯日など）": 1,
-  "注意点・失敗・リスク": 4,
-  "進め方の手順": 2,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 1,
   "専門家への相談": 0
  },
- "chars": 11050,
+ "chars": 7328,
  "claims": [
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『不利』に触れたものは1件でした。",
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは専門家への相談は0件、費用の金額（◯円）は1件、期間（◯か月・◯日など）は1件でした。",
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは12件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが3件でした。"
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『不利』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え5件のうち、『自社比較コンテンツ』に触れたものは4件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、注意点・失敗・リスクは0件、専門家への相談は0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは11件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが1件でした。"
  ]
 }

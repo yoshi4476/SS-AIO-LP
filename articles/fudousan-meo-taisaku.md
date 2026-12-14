@@ -7,8 +7,6 @@ category: meo
 date: 2026-08-07
 modified: 2026-12-05
 eyecatch: /images/fudousan-meo-taisaku/eyecatch.png
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 19, persona: 19, aio: 20}
 faq:
   - q: 不動産の物件情報はGoogleマップに直接登録できますか？
     a: できません。登録できるのは販売・賃貸業務を行う実店舗のオフィスだけです。
@@ -29,6 +27,9 @@ diagrams:
     type: vs
     title: 物件ポータルサイトとMEOの役割の違い
     items: ["物件ポータル|物件そのものを探す入口|SUUMO・athome等に依存|条件検索からの流入", "MEO（Googleマップ）|会社・店舗の信頼性を確認する入口|自社で無料でコントロール可能|来店直前の最終確認に使われる"]
+score: 89
+score_breakdown: {originality: 85, extractability: 90, decision: 92}
+quality_attempts: 3
 ---
 **不動産のMEO対策とは、Googleマップの「地名×不動産」「駅名×賃貸」といった検索で自社の店舗を上位表示させ、来店・問い合わせにつなげる施策です。**物件情報そのものはGoogleビジネスプロフィールの登録対象外という不動産特有の制約があり、一般的なMEO対策の手順をそのまま当てはめると失敗します。本記事では、不動産業ならではの注意点を5つの手順で解説します。
 
