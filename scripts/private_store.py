@@ -518,7 +518,7 @@ def overlay_in(mark=True):
     b = base()
     if not b.is_dir():
         return 0
-    rels = []
+    rels, differ = [], []
     for top in OVERLAY_ROOTS:
         d = b / top
         for p in (d.rglob("*") if d.is_dir() else ()):
@@ -528,7 +528,14 @@ def overlay_in(mark=True):
                 if not dst.exists():
                     dst.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(p, dst)
+                elif rel.startswith("articles/") and dst.read_bytes() != p.read_bytes():
+                    differ.append((p, dst))
                 rels.append(rel)
+    # 手元の写しが置き場の過去の版（git にある）なら、書きかけではなく古い写し。今の版に置き換える。残すと、手元の
+    # 配り直し（publish_changed）が古い写しを配って本番を戻し、統合した記事を原稿に戻していた（2026-12-14 のお客様の社で
+    # 93本が古い写しのまま。配り直した5本が前の版に戻り、12/07 に統合した記事が原稿に戻っていた）
+    for p, dst in _stale_copies(b, differ):
+        shutil.copy2(p, dst)
     _write_exclude(rels + [r for r in _exclude_entries() if (ROOT / r).exists()])
     _write_record(rels)
     # 回の始まりの中身の指紋。戻すときはこの回で変えたファイルだけを戻す（2026-12-03、17:10 に始まった回が
@@ -541,6 +548,23 @@ def overlay_in(mark=True):
         if sha:
             (b / ".git" / "ss_base").write_text(sha, encoding="utf-8")
     return len(rels)
+
+
+def _blob_id(data):
+    import hashlib
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def _stale_copies(b, pairs):
+    """[(置き場のファイル, 手元の写し)] のうち、手元の写しが置き場の git の過去の版と同じもの（1回の git で調べる）"""
+    if not pairs or not (b / ".git").exists():
+        return []
+    ids = [_blob_id(dst.read_bytes()) for _, dst in pairs]
+    r = subprocess.run(["git", "-C", str(b), "cat-file", "--batch-check"], input="\n".join(ids) + "\n",
+                       capture_output=True, text=True, encoding="utf-8")
+    # 出力は「<id> blob <大きさ>」か「<id> missing」
+    known = {ln.split()[0] for ln in r.stdout.splitlines() if ln.split()[1:2] == ["blob"]}
+    return [pair for pair, i in zip(pairs, ids) if i in known]
 
 
 def rehome_rewrite_before(slugs):
