@@ -2,58 +2,56 @@
  "ai-lab": {
   "quota": 2,
   "signals": [],
-  "date": "2026-11-30",
+  "date": "2026-12-14",
   "how": "URL検査",
-  "new": 46,
-  "judged": 40,
-  "not_indexed_rate": 0.0,
+  "new": 35,
+  "judged": 35,
+  "not_indexed_rate": 0.03,
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   7958,
-   8664
+   8399,
+   9306
   ],
   "states": {
-   "Submitted and indexed": 40
+   "Submitted and indexed": 34,
+   "Crawled - currently not indexed": 1
   }
  },
  "corporate": {
   "quota": 2,
   "signals": [],
-  "date": "2026-11-30",
+  "date": "2026-12-14",
   "how": "URL検査",
-  "new": 43,
-  "judged": 40,
-  "not_indexed_rate": 0.1,
+  "new": 34,
+  "judged": 34,
+  "not_indexed_rate": 0.12,
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   10734,
-   14749
+   11707,
+   20208
   ],
   "states": {
-   "Submitted and indexed": 36,
-   "Discovered - currently not indexed": 3,
-   "Crawled - currently not indexed": 1
+   "Submitted and indexed": 30,
+   "Crawled - currently not indexed": 1,
+   "Discovered - currently not indexed": 3
   }
  },
  "subsidy": {
   "quota": 2,
   "signals": [],
-  "date": "2026-11-30",
-  "how": "URL検査",
-  "new": 6,
-  "judged": 6,
+  "date": "2026-12-14",
+  "how": "判定なし（新しい記事が少ない）",
+  "new": 0,
+  "judged": 0,
   "not_indexed_rate": 0.0,
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   3412,
-   4971
+   4574,
+   5316
   ],
-  "states": {
-   "Submitted and indexed": 5,
-   "URL is unknown to Google": 1
-  }
+  "states": {}
  }
 }
