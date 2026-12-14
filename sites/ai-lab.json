@@ -7,6 +7,7 @@
   "branch": "master",
   "type": "self-static",
   "ai_crawl_log": true,
+  "ai_writing_weekly": 10,
   "pages_project": "ss-aio-lp",
   "articles_dir": "articles",
   "ga4_property_id": "547346579",

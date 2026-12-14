@@ -7,6 +7,7 @@
   "branch": "master",
   "type": "external-html",
   "ai_crawl_log": true,
+  "ai_writing_weekly": 10,
   "pages_project": "seven-hpunyou",
   "content_dir": "blog-system/content/posted",
   "images_dir": "images",
