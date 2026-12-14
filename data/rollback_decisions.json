@@ -910,5 +910,421 @@
       1.84
     ],
     "unknown": true
+  },
+  "vendor-touroku-toha@2026-11-08": {
+    "ratio": 4.58,
+    "control": 0.44,
+    "pos_gain": 1.681849159472967,
+    "rolled_back": false,
+    "control_n": 31,
+    "kind": "stock"
+  },
+  "kensetsugyou-gaichuuhi-shiwake@2026-11-09": {
+    "ratio": 1.12,
+    "control": 2.057,
+    "pos_gain": -1.1221362229102168,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      4,
+      2
+    ],
+    "exp_clk": 4.25,
+    "ctr": [
+      1.32,
+      0.59
+    ],
+    "ctrl_ctr": [
+      0.81,
+      0.75
+    ],
+    "unknown": true
+  },
+  "keihi-seisan-ryoshusho-funshitsu@2026-11-09": {
+    "ratio": 0.76,
+    "control": 1.215,
+    "pos_gain": 4.465057817998995,
+    "rolled_back": false,
+    "control_n": 12,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "効いた",
+    "clk": [
+      2,
+      7
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      1.31,
+      5.98
+    ],
+    "ctrl_ctr": [
+      7.4,
+      5.11
+    ]
+  },
+  "eigyo-keiri-chigai@2026-11-09": {
+    "ratio": 0.43,
+    "control": 1.215,
+    "pos_gain": 0.9470899470899474,
+    "rolled_back": false,
+    "control_n": 12,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      2,
+      2
+    ],
+    "exp_clk": 0.24,
+    "ctr": [
+      3.17,
+      7.41
+    ],
+    "ctrl_ctr": [
+      7.4,
+      5.11
+    ],
+    "unknown": true
+  },
+  "keiri-haken-jikyu-souba@2026-11-09": {
+    "ratio": 0.87,
+    "control": 2.057,
+    "pos_gain": 1.078205128205128,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      1
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      2.22
+    ],
+    "ctrl_ctr": [
+      0.81,
+      0.75
+    ],
+    "unknown": true
+  },
+  "gaichuuhi-seikyuusho-shiwake@2026-11-09": {
+    "ratio": 0.55,
+    "control": 2.057,
+    "pos_gain": 0.6431818181818185,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.81,
+      0.75
+    ],
+    "unknown": true
+  },
+  "ai-hojokin-security-action-hoshi2@2026-11-09": {
+    "ratio": 0.87,
+    "control": 2.057,
+    "pos_gain": -3.6974358974358967,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.81,
+      0.75
+    ],
+    "unknown": true
+  },
+  "kojin-jigyonushi-kuruma-kounyu-hojokin@2026-11-09": {
+    "ratio": 0.89,
+    "control": 0.62,
+    "pos_gain": -0.37227347493384855,
+    "rolled_back": false,
+    "control_n": 24,
+    "kind": "early"
+  },
+  "gemini-inyou-noru-houhou@2026-11-09": {
+    "ratio": 0.42,
+    "control": 0.55,
+    "pos_gain": 2.687022900763359,
+    "rolled_back": false,
+    "control_n": 28,
+    "kind": "early"
+  },
+  "invoice-gaichuuhi-menzei-taiou@2026-11-12": {
+    "ratio": 1.56,
+    "control": 2.068,
+    "pos_gain": -2.88923076923077,
+    "rolled_back": false,
+    "control_n": 23,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      2
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      2.56
+    ],
+    "ctrl_ctr": [
+      0.77,
+      0.66
+    ],
+    "unknown": true
+  },
+  "it-hojokin-gakushujuku@2026-11-12": {
+    "ratio": 1.42,
+    "control": 2.068,
+    "pos_gain": -1.2203742203742207,
+    "rolled_back": false,
+    "control_n": 23,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.77,
+      0.66
+    ],
+    "unknown": true
+  },
+  "aio-dairiten-erabikata@2026-11-12": {
+    "ratio": 0.91,
+    "control": 2.068,
+    "pos_gain": -2.377272727272728,
+    "rolled_back": false,
+    "control_n": 23,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.77,
+      0.66
+    ],
+    "unknown": true
+  },
+  "btob-aio-taisaku-kaisha@2026-11-12": {
+    "ratio": 1.18,
+    "control": 2.068,
+    "pos_gain": -0.6029411764705888,
+    "rolled_back": false,
+    "control_n": 23,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.0,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.77,
+      0.66
+    ],
+    "unknown": true
+  },
+  "gyomu-itaku-keihi-seisan@2026-11-12": {
+    "ratio": 10.79,
+    "control": 1.325,
+    "pos_gain": 3.3249936644149853,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "効かない",
+    "clk": [
+      0,
+      12
+    ],
+    "exp_clk": 9.98,
+    "ctr": [
+      0.0,
+      1.08
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.9
+    ]
+  },
+  "fudousan-kichodaiko@2026-11-12": {
+    "ratio": 0.88,
+    "control": 1.325,
+    "pos_gain": 2.044401544401545,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      2
+    ],
+    "exp_clk": 0.33,
+    "ctr": [
+      0.0,
+      5.41
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.9
+    ],
+    "unknown": true
+  },
+  "aio-gaichuu@2026-11-12": {
+    "ratio": 0.22,
+    "control": 1.325,
+    "pos_gain": -0.7037037037037042,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.05,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.9
+    ],
+    "unknown": true
+  },
+  "meo-kaisha-llmo-taiou@2026-11-12": {
+    "ratio": 0.71,
+    "control": 1.325,
+    "pos_gain": 2.942857142857143,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.13,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.9
+    ],
+    "unknown": true
+  },
+  "clinic-shukyaku-consaru-erabikata@2026-11-12": {
+    "ratio": 0.14,
+    "control": null,
+    "pos_gain": -14.761904761904763,
+    "rolled_back": false,
+    "control_n": 0,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "表示が消えた",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": null,
+    "ctr": null,
+    "ctrl_ctr": null,
+    "unknown": true
+  },
+  "aio-service-hikaku@2026-11-12": {
+    "ratio": 1.08,
+    "control": 1.325,
+    "pos_gain": -5.771978021978022,
+    "rolled_back": false,
+    "control_n": 15,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      0
+    ],
+    "exp_clk": 0.25,
+    "ctr": [
+      0.0,
+      0.0
+    ],
+    "ctrl_ctr": [
+      0.0,
+      0.9
+    ],
+    "unknown": true
+  },
+  "aio-itsukara@2026-11-12": {
+    "ratio": 1.01,
+    "control": 0.75,
+    "pos_gain": -4.0192521288411704,
+    "rolled_back": false,
+    "control_n": 27,
+    "kind": "early"
+  },
+  "jizokuka-hojokin-biyoushitsu-kakikata@2026-11-13": {
+    "ratio": 1.36,
+    "control": 1.0,
+    "pos_gain": 2.8082706766917287,
+    "rolled_back": false,
+    "control_n": 17,
+    "kind": "stuck"
   }
 }

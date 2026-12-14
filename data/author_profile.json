@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "same_as": [
   "https://www.linkedin.com/in/yu-haraguchi",
   "https://note.com/yu_haraguchi",
@@ -8,12 +8,6 @@
  ],
  "mentions": [],
  "works": [
-  {
-   "kind": "動画",
-   "title": "research-dental",
-   "url": "https://www.youtube.com/watch?v=xG1QVgQrf-E",
-   "date": "2026-10-19"
-  },
   {
    "kind": "動画",
    "title": "飲食店の集客コンサルの落とし穴｜依頼前に数える3つの数字",
@@ -127,6 +121,12 @@
    "title": "research-hoken",
    "url": "https://www.youtube.com/watch?v=ILIw_xE-yas",
    "date": "2026-12-07"
+  },
+  {
+   "kind": "動画",
+   "title": "research-hotel",
+   "url": "https://www.youtube.com/watch?v=cGnMRztkUpU",
+   "date": "2026-12-14"
   }
  ],
  "credentials": [],
@@ -257,9 +257,9 @@
   }
  ],
  "counts": {
-  "articles": 394,
+  "articles": 359,
   "datasets": 14,
-  "videos": 29,
+  "videos": 30,
   "research": 31
  }
 }

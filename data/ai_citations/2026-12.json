@@ -628,7 +628,7 @@
     }
   },
   "measured": {
-    "date": "2026-12-01",
+    "date": "2026-12-14",
     "engines": [
       "ChatGPT",
       "Gemini",
@@ -645,11 +645,6 @@
             "kw": "クリニック 集客",
             "engines": {
               "ChatGPT": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
-              "Gemini": {
                 "cited": false,
                 "ours": [],
                 "sources": []
@@ -721,17 +716,6 @@
                 "cited": false,
                 "ours": [],
                 "sources": []
-              },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "bring-flower.com",
-                  "btobmarketing.tmedia.co.jp",
-                  "note.com",
-                  "sitescouter.net",
-                  "ui.userlocal.jp"
-                ]
               },
               "Perplexity": {
                 "cited": true,
@@ -835,11 +819,6 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
@@ -906,27 +885,45 @@
               "ChatGPT": {
                 "cited": false,
                 "ours": [],
-                "sources": []
-              },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": []
+                "sources": [
+                  "aisearchdock.pro",
+                  "loot.co.jp",
+                  "mayui.co.jp",
+                  "solasto.co.jp",
+                  "trends.codecamp.jp"
+                ]
               },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
+                "sources": [
+                  "aio.archcorp.jp",
+                  "aio.solgeo.co.jp",
+                  "analyzer.aiosoken.com",
+                  "digimarl.com",
+                  "dolphinx.jp",
+                  "global-gravity.com",
+                  "gmg.cloudcircus.jp",
+                  "gon-dola.com"
+                ]
               },
               "Claude": {
                 "cited": false,
                 "ours": [],
-                "sources": []
+                "sources": [
+                  "ai-tool.userlocal.jp",
+                  "aio-check.ai",
+                  "aio.solgeo.co.jp",
+                  "aioagent.jp",
+                  "aisearchdock.pro",
+                  "akarumi.jp",
+                  "analyzer.aiosoken.com",
+                  "analyzer.pref.co.jp"
+                ]
               }
             },
             "cited": false,
-            "answered": true,
-            "from": "2026-12-01 の実行ログ"
+            "answered": true
           },
           {
             "kw": "無料aioチェック",
@@ -1300,19 +1297,6 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "aio-check.ai",
-                  "aioscore.jp",
-                  "atoz-design.jp",
-                  "dreamteller.biz",
-                  "hakuhodody-one.co.jp",
-                  "prtimes.jp",
-                  "ui.userlocal.jp"
-                ]
-              },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
@@ -1348,19 +1332,14 @@
         ]
       },
       "corporate": {
-        "queries": 20,
-        "asked": 20,
+        "queries": 21,
+        "asked": 21,
         "cited": 4,
         "items": [
           {
             "kw": "経理課",
             "engines": {
               "ChatGPT": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
-              "Gemini": {
                 "cited": false,
                 "ours": [],
                 "sources": []
@@ -1399,11 +1378,6 @@
             "kw": "経費精算 業務委託",
             "engines": {
               "ChatGPT": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
-              "Gemini": {
                 "cited": false,
                 "ours": [],
                 "sources": []
@@ -1594,25 +1568,37 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
+                "sources": [
+                  "biz.trans-suite.jp",
+                  "boutex.jp",
+                  "chewy.jp",
+                  "ejje.weblio.jp",
+                  "imimatome.com",
+                  "jlogos.com",
+                  "jobrouting.jp",
+                  "kotobank.jp"
+                ]
               },
               "Claude": {
                 "cited": false,
                 "ours": [],
-                "sources": []
+                "sources": [
+                  "biz.trans-suite.jp",
+                  "boutex.jp",
+                  "branding-works.jp",
+                  "gimon-sukkiri.jp",
+                  "jp.indeed.com",
+                  "meaning.jp",
+                  "note.com",
+                  "topicks.jp"
+                ]
               }
             },
             "cited": false,
-            "answered": true,
-            "from": "2026-12-01 の実行ログ"
+            "answered": true
           },
           {
             "kw": "請求書 代行",
@@ -1677,18 +1663,6 @@
                 "cited": false,
                 "ours": [],
                 "sources": []
-              },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "biz.moneyforward.com",
-                  "go.invoy.jp",
-                  "kannaikaikei.jp",
-                  "magazine.sokudan.work",
-                  "mikagecpa.com",
-                  "zeiri4.com"
-                ]
               },
               "Perplexity": {
                 "cited": false,
@@ -2000,13 +1974,53 @@
             "cited": false,
             "answered": true,
             "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "バックオフィス 事務 違い",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "cammacs.jp",
+                  "help-you.me",
+                  "ma-la.co.jp",
+                  "persol-bd.co.jp",
+                  "towing-women.com",
+                  "workvision.net",
+                  "zcareer.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "bpo.mirai-labo.biz",
+                  "cammacs.jp",
+                  "chigai2.fromation.co.jp",
+                  "kras.co.jp",
+                  "ma-la.co.jp",
+                  "shiiiro.co.jp",
+                  "workvision.net"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
           }
         ]
       },
       "subsidy": {
-        "queries": 20,
-        "asked": 20,
-        "cited": 11,
+        "queries": 21,
+        "asked": 21,
+        "cited": 8,
         "items": [
           {
             "kw": "農業補助金 返済不要",
@@ -2015,23 +2029,6 @@
                 "cited": false,
                 "ours": [],
                 "sources": []
-              },
-              "Gemini": {
-                "cited": true,
-                "ours": [
-                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
-                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
-                ],
-                "sources": [
-                  "be-farmer.jp",
-                  "grantos.jp",
-                  "hojyokin-portal.jp",
-                  "jfc.go.jp",
-                  "lp.7senses.co.jp",
-                  "maff.go.jp",
-                  "note.com",
-                  "sanchi.jp"
-                ]
               },
               "Perplexity": {
                 "cited": false,
@@ -2062,7 +2059,7 @@
                 ]
               }
             },
-            "cited": true,
+            "cited": false,
             "answered": true
           },
           {
@@ -2072,17 +2069,6 @@
                 "cited": false,
                 "ours": [],
                 "sources": []
-              },
-              "Gemini": {
-                "cited": true,
-                "ours": [
-                  "https://lp.7senses.co.jp/blog/vendor-touroku-toha/"
-                ],
-                "sources": [
-                  "hojokin-office.essencimo.co.jp",
-                  "ironbird.jp",
-                  "lp.7senses.co.jp"
-                ]
               },
               "Perplexity": {
                 "cited": false,
@@ -2113,7 +2099,7 @@
                 ]
               }
             },
-            "cited": true,
+            "cited": false,
             "answered": true
           },
           {
@@ -2126,21 +2112,6 @@
                   "city.fukuoka.lg.jp",
                   "city.nagoya.jp",
                   "jcb.co.jp"
-                ]
-              },
-              "Gemini": {
-                "cited": true,
-                "ours": [
-                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
-                ],
-                "sources": [
-                  "hj-biz.web-fan.info",
-                  "hojokin-agent.hatenablog.com",
-                  "hojokin-agent.jp",
-                  "hojokin-kaigyo.com",
-                  "lp.7senses.co.jp",
-                  "vertexaisearch.cloud.google.com",
-                  "youtube.com"
                 ]
               },
               "Perplexity": {
@@ -2171,7 +2142,7 @@
                 ]
               }
             },
-            "cited": true,
+            "cited": false,
             "answered": true
           },
           {
@@ -2523,20 +2494,6 @@
                   "sei-info.co.jp"
                 ]
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": [
-                  "ans-net.co.jp",
-                  "corp.tanso-man.com",
-                  "handk-inc.co.jp",
-                  "hnavi.co.jp",
-                  "msystem.m-newsletter.com",
-                  "note.com",
-                  "softcampus.co.jp",
-                  "upgrade.co.jp"
-                ]
-              },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
@@ -2706,6 +2663,43 @@
             "cited": true,
             "answered": true,
             "from": "2026-12-01 の実行ログ"
+          },
+          {
+            "kw": "ai導入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "chusho.meti.go.jp",
+                  "hkd.meti.go.jp",
+                  "jfc.go.jp",
+                  "mirasapo-plus.go.jp",
+                  "seisansei.smrj.go.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "article.ejinzai.jp",
+                  "biz.moneyforward.com",
+                  "digital-ai-hojokin.jp",
+                  "hojokin-dx.com",
+                  "hojyokin-portal.jp",
+                  "issoh.co.jp",
+                  "itmedia.co.jp",
+                  "l3.j-carnet.co.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
           }
         ]
       }

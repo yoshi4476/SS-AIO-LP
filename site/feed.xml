@@ -81,7 +81,7 @@
     <link href="https://ai.7senses.co.jp/aio/aio-towa/"/>
     <id>https://ai.7senses.co.jp/aio/aio-towa/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AI Overview 対策に特別な技術は要りません。AIOとは何かから、Googleが公式に否定した5つの通説、効くと明記された3条件、表示をSearch Console・訪問をGA4で分けて測る方法まで整理します。</summary>
+    <summary>AI Overview 計測は、表示をSearch Consoleの生成AIパフォーマンスレポート、訪問をGA4と分けて行います。AIOの意味、Googleが公式に否定した5つの通説、効くと明記された3条件も初めての方向けに整理します。</summary>
   </entry>
   <entry>
     <title>前置きで書き始めると失敗する？AIOのやり方の落とし穴</title>

@@ -33,6 +33,18 @@
   },
   {
    "kind": "url",
+   "id": "https://lp.7senses.co.jp/youkou/",
+   "form": "PHONE",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
+   "id": "https://lp.7senses.co.jp/youkou/",
+   "form": "DESKTOP",
+   "status": "nodata"
+  },
+  {
+   "kind": "url",
    "id": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
    "form": "PHONE",
    "status": "nodata"
@@ -64,26 +76,19 @@
   {
    "kind": "url",
    "id": "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
-   "form": "DESKTOP",
-   "status": "nodata"
-  },
-  {
-   "kind": "url",
-   "id": "https://lp.7senses.co.jp/youkou/",
-   "form": "PHONE",
-   "status": "nodata"
-  },
-  {
-   "kind": "url",
-   "id": "https://lp.7senses.co.jp/youkou/",
    "form": "DESKTOP",
    "status": "nodata"
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-14",
  "log": [
   {
    "date": "2026-11-30",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  },
+  {
+   "date": "2026-12-14",
    "PHONE": "nodata",
    "DESKTOP": "nodata"
   }

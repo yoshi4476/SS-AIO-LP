@@ -69,21 +69,26 @@
   },
   {
    "kind": "url",
-   "id": "https://ai.7senses.co.jp/industry/btob/",
+   "id": "https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/",
    "form": "PHONE",
    "status": "nodata"
   },
   {
    "kind": "url",
-   "id": "https://ai.7senses.co.jp/industry/btob/",
+   "id": "https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/",
    "form": "DESKTOP",
    "status": "nodata"
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-14",
  "log": [
   {
    "date": "2026-11-30",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  },
+  {
+   "date": "2026-12-14",
    "PHONE": "nodata",
    "DESKTOP": "nodata"
   }

@@ -57,6 +57,8 @@ quality_attempts: 3
 
 **リフォーム・外壁塗装のLLMOは、AIが施主の相談に答える際に自社の事実を使わせる取り組みです。**
 
+実測の参考として、当社が2026年11月2日にGeminiへ「リフォーム・外壁塗装 LLMO」と同じ聞き方で聞いた別の答え5件では、5件すべてが「AIの業者確認で外される4つの落とし穴」に触れていました（出典: 自社実績（質問シート 2026-11-30）／補い（質問シート 2026-11-30））。
+
 <div class="definition-box"><span class="term">LLMO（Large Language Model Optimization）とは</span>、ChatGPT・Gemini・Claude・Perplexityなどの生成AIが答えを作るとき、自社の情報が正しく出典や候補に使われるよう整えることです。</div>
 
 GoogleのAI Overviewを狙う取り組みはAIOと呼ばれます。LLMOが対象にするのは、施主がAIのアプリで直接相談する場面です。

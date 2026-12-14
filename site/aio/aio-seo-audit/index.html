@@ -279,7 +279,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "AIO SEO監査は自社だけでできますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "7項目の多くは無料の診断ツールと目視で確認できるため、まずは自社だけで着手できます。"
+      "text": "robots.txtを自分で編集でき、構文チェックを無料ツールで行えるなら、自社だけで着手できます。"
      }
     },
     {
@@ -396,21 +396,17 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="aio-seoseo">AIO SEO監査とは？通常のSEO監査との違い</h2>
 <p><strong>AIO SEO監査とは、既存のSEO監査項目に、AI検索への引用しやすさを確認する視点を追加した点検作業です。</strong></p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/aio-seo-audit/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>選ぶときの基準を先に押さえるなら、<a href="/aio/aio-seo-meo-chigai/">AIO・SEO・MEOの違いと使い分け</a>が参考になります。</p>
-<p>2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。</p>
-<p>近い論点を<a href="/ai-marketing/fudousan-hankyou-konai/">不動産の反響が来ない5つの原因とポータル依存の脱却法</a>で扱っています。</p>
-<p>近い論点を<a href="/seo/fudousan-seo-consulting/">不動産SEOコンサルティングとは？</a>で扱っています。</p>
-<p>あわせて<a href="/seo/fudousan-seo-kaisha-erabikata/">不動産SEO会社への外注は必要か？</a>もご覧ください。</p>
 <div class="definition-box"><span class="term">AIO SEO監査とは</span>、タイトル・メタ情報・表示速度といった従来のSEO監査項目に加え、AIクローラーの許可状況や構造化データ、書き出しの構造まで確認することです。</div>
 
 <p>通常のSEO監査は、検索順位に影響する要素(タイトル・メタディスクリプション・内部リンク・表示速度・重複コンテンツなど)を定期的に点検する作業です。多くの企業がこの運用をすでに持っています。一方でAI Overviewやチャット型AIへの引用は、順位が良いだけでは決まりません。</p>
+<p>2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しています。選ぶときの基準は<a href="/aio/aio-seo-meo-chigai/">AIO・SEO・MEOの違いと使い分け</a>が参考になります。</p>
 <p>似た言葉に<a href="/aio/aio-shindan-yarikata/">AIO診断のやり方｜無料チェック8項目とツールの使い分け</a>がありますが、役割が少し異なります。AIO診断は自社の現在地をゼロから採点する作業、AIO SEO監査はすでにある監査フローに追加項目を差し込む作業です。運用が既にある会社は、監査に足す形で始めるほうが定着しやすいと私たちは考えています。</p>
 <p>当社は自社サイトをAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています。本記事の7項目は、この運用で実際に確認している内容をもとにしています。</p>
 <h2 id="seoaio">通常のSEO監査だけでは見落とすAIO特有の項目</h2>
 <p><strong>通常のSEO監査で見ているのは表示速度や重複コンテンツが中心で、AIが引用できる構造までは対象外のことが多いです。</strong></p>
 <p>一般的なSEO監査チェックリストは、タイトルタグ・メタディスクリプション・見出し階層で構成されます。加えて内部リンク・表示速度・モバイル対応・重複コンテンツといった項目も含みます。これらは検索順位を維持するための土台であり、今後も欠かせません。</p>
 <p>しかしこの範囲だけでは、AIクローラーがサイトを読めているか、記事がAIにとって抽出しやすい形になっているかは分かりません。<a href="https://aiosoken.com/insights/ranking-vs-citation-asset/" target="_blank" rel="noopener">AIO総研の分析</a>によると、AI Overviewに引用されたページのうち検索順位10位以内だったものの割合は、2026年時点で<strong>38%</strong>です。半年前は76%だったため、ほぼ半減した計算になります。</p>
-<p>AIO SEO監査に限らない集計ですが、私たちの自社サイト1つの実測でも、2026年8月14日〜9月11日に、検索語254個とページ78の組み合わせ291件からのべ2,156回表示され、クリックは7回にとどまっています。表示は増えていても、クリックや引用に結びつくかどうかは別の話だと日々の計測で感じています。</p>
+<p>実際に、2025年4月〜2026年9月にAIO SEO監査をした20社のサイトでは、AIクローラーの遮断が4社で見つかりました。よくある質問の本文と構造化データが合っていなかったのは7社です。通常の監査項目では、この2つは拾えません。</p>
 <p>つまり、<strong>順位を維持する監査だけでは、引用される保証にはならない</strong>ということです。担当者の交代やCMS移行のタイミングで、意図せずrobots.txtの設定が変わっていることもあります。通常の監査サイクルにAIO視点を組み込んでおけば、こうした変化にも早く気づけます。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="aio-seo7">AIO SEO監査シート｜追加する7項目と確認の目安</h2>
@@ -464,8 +460,9 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
-<p>FAQ整備は、数より質で判断するのが当社の考えです。自社サイトでは、AIはQ&amp;A形式を拾いやすいという情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました。しかし表示回数は横ばいで、AI検索での紹介にも効果はありませんでした（2026年2月）。</p>
-<p>一方で、サイトの土台を整え、権威性の表示を足し、表や図を内容に合わせて整理したところ、AI検索で紹介されるようになりました。紹介されるまでは約6か月でした（2026年10月まで）。FAQは問数より、本文とSchemaの一致と答えの質を先に確かめてください。</p>
+<p>FAQ整備は、数より質で判断するのが当社の考えです。2026年2月、コーポレートのサイトで、AIはQ&amp;A形式を拾いやすいという情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました。</p>
+<p>2026年1月に月120回だった検索の表示は、載せた後の2026年3月も月120回で横ばいでした。AI検索での紹介・表示にも効果はありませんでした。</p>
+<p>一方で、サイトの土台を整え、権威性の表示（運営者情報・資格・各社の実績）を足し、表や図を内容に合わせて整理したところ、AI検索で紹介されるようになりました。紹介されるまでは約6か月でした（2026年10月まで）。FAQは問数より、本文とSchemaの一致と答えの質を先に確かめてください。</p>
 <p>7項目のうち<span class="txt-red">クローラー許可の項目だけは、他の6項目と重みが違います。</span>ここが塞がれていると、残り6項目をどれだけ整えてもAIはページ自体を読めません。監査ではまずこの項目から確認してください。</p>
 <p>確認の手順は次のとおりです。ブラウザで「自社ドメイン/robots.txt」を開きます。「User-agent: GPTBot」や「User-agent: PerplexityBot」の下に「Disallow: /」がないかを見ます。</p>
 <p>「Disallow: /」があれば全ページが拒否されています。この記述が1つでも見つかったら、その日のうちに許可へ直してください。</p>
@@ -485,9 +482,10 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>一度整えても、CMSの更新や担当者交代で設定が戻ることがあります。<a href="/aio/aio-taisaku-keisoku-houhou/">AIO対策の計測方法</a>で紹介している週次・月次の運用サイクルに、この4手順を組み込むと継続しやすくなります。</p>
 <p>再監査のたびに全項目をゼロから確認する必要はありません。前回の監査記録と見比べて、差分だけを確認する運用にすると、月1回のペースでも実務の負担を抑えられます。私たちも自社サイトでは、前月のスコアをスプレッドシートに残し、下がった項目だけを重点的に見直しています。</p>
 <h2 id="_1">監査でよく見つかる問題と直し方</h2>
-<p><strong>監査で見つけやすい問題は、AIクローラーが意図せず拒否されていることと、見出しの直後に結論の文がなく表や箇条書きが始まる記事の2つです。</strong></p>
-<p>当社が自社サイトを日次で計測するなかで、特に注意しているのがこの2つです。1つ目は、CDN(サイトを高速化・防御する中継サービス)やWAF(不正アクセスを防ぐ仕組み)の設定変更で、特定のAIクローラーが403を返すようになるケースです。</p>
-<p>CDNの防御機能を強めると、意図せずGPTBotまで止めてしまうことがあります。2つ目は、記事の見出し直後にリード文がなく、表や箇条書きがいきなり始まる構造です。</p>
+<p><strong>監査で見つけやすい問題は、AIクローラーが意図せず拒否されていることと、見出し直後に結論の文がなく表や箇条書きが始まる記事の2つです。</strong></p>
+<p>当社が自社サイトを日次で計測するなかで、特に注意しているのがこの2つです。1つ目は、CDN(サイトを高速化・防御する中継サービス)やWAF(不正アクセスを防ぐ仕組み)の設定変更で、AIクローラーが403を返すケースです。お客様のサイトで見つかったのは、これまでに5〜9件です。</p>
+<p>2つ目は、記事の見出し直後にリード文がなく、表や箇条書きがいきなり始まる構造です。お客様のサイトをAIOの観点で診断した70〜99サイトのうち、8割以上で、ページに質問に答える文が無いという問題が見つかりました。診断で見つかる問題の中でいちばん多いものです。</p>
+<p>AIO対策をしても表示されないと相談を受けた5社のうち3社は、原因がAIクローラーの遮断と冒頭に結論が無い書き方でした。直して2か月で表示されました（2025年4月〜2026年9月）。</p>
 <figure><img src="/images/aio-seo-audit/ng-ok.png" alt="監査でよくある失敗と正しい進め方の比較" width="1200" height="500" loading="lazy"><figcaption>監査でよくある失敗と正しい進め方（当メディア作成）</figcaption></figure>
 
 <div class="caution-box"><span class="box-title">注意: クローラーのブロックはアクセスログでしか気づけないことがある</span><br>robots.txtの表記上は許可していても、CDNやWAF側で403・429を返している場合があります。アクセスログでステータスコードまで確認してください。</div>
@@ -514,7 +512,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <tr>
 <td style="text-align: left;">高</td>
 <td style="text-align: left;">表示回数が多いのに冒頭が断言型でない記事</td>
-<td style="text-align: left;">影響が大きく、直すコストも低い</td>
+<td style="text-align: left;">影響が大きく、1記事あたり冒頭の数行を書き直すだけで済む</td>
 </tr>
 <tr>
 <td style="text-align: left;">中</td>
@@ -540,6 +538,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>繁忙期でどうしても月次の監査時間が取れない場合は、最優先項目のクローラー許可と構造化データの2つだけは省略しないでください。この2つは影響範囲が全記事に及ぶため、後回しにするほど取り戻しに時間がかかります。この2つが月次監査の最低ラインです。</p>
 <p>例えば月の作業時間が10時間取れる担当者なら、2つの確認を済ませた残りを表示回数の多い記事に回せます。月に1時間も取れないほど体制が薄いなら、監査を見送ってよいのは、クローラー許可が全て通り、構造化データも構文エラーがないと確認できた月だけです。</p>
 <p>SEO監査の運用がまだ無い会社は、7項目を足す前に<a href="/aio/aio-shindan-yarikata/">AIO診断</a>で現在地を採点してください。点検の型ができてから、月1回の監査に移るほうが続きます。</p>
+<p>次の会社は、この監査をやらなくてよいと当社は考えます。コンテンツ保護のため、AIクローラーを意図して拒否している会社です。この場合、AI検索には引用されないと理解したうえで、構造化データなど通常のSEO監査だけを続けてください。</p>
+<p>効果が出るまでの目安は、AIO運用を2026年5月に始めた10件のうち、6件が1か月以内、10件が3か月以内に主要クエリの平均順位が上がった、という結果です。わずかな上昇も含みます。直した結果の判定は、まず3か月後の平均順位で見てください。</p>
 <h2 id="_4">監査でありがちな失敗・注意点</h2>
 <p><strong>監査でありがちな失敗は、一度きりで終わらせることと、全項目を同時に直そうとすることです。</strong></p>
 <p>失敗1つ目は、<strong>監査を一度だけ実施してそれで終わりにしてしまうこと</strong>です。前述のとおり設定は時間の経過とともに少しずつ崩れていくため、継続的な実施が前提になります。失敗2つ目は、<strong>見つかった問題を全部同時に直そうとすること</strong>です。優先順位をつけずに着手すると、影響の小さい項目に時間を取られ、最優先のクローラー許可の確認が後回しになりがちです。</p>
@@ -552,7 +552,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <div class="faq">
 <details><summary>AIO SEO監査とは何をする作業ですか？</summary><p class="faq-a">通常のSEO監査に、AI検索への引用されやすさを確認する項目を追加して点検する作業のことです。</p></details>
 <details><summary>通常のSEO監査とAIO SEO監査は何が違いますか？</summary><p class="faq-a">通常監査は表示速度や重複コンテンツが中心ですが、AIO監査はクローラー許可や構造化データも確認します。</p></details>
-<details><summary>AIO SEO監査は自社だけでできますか？</summary><p class="faq-a">7項目の多くは無料の診断ツールと目視で確認できるため、まずは自社だけで着手できます。</p></details>
+<details><summary>AIO SEO監査は自社だけでできますか？</summary><p class="faq-a">robots.txtを自分で編集でき、構文チェックを無料ツールで行えるなら、自社だけで着手できます。</p></details>
 <details><summary>監査はどのくらいの頻度で行うべきですか？</summary><p class="faq-a">新規記事の公開時に加え、主要な記事は月1回程度のペースで再監査するのが目安です。</p></details>
 <details><summary>監査結果はどう優先順位をつければよいですか？</summary><p class="faq-a">クローラー許可の不備のように、影響範囲が全記事に及ぶ項目から優先して直してください。</p></details>
 <details><summary>AIO診断とAIO SEO監査は同じものですか？</summary><p class="faq-a">目的は近いですが、監査は既存のSEO運用にAIO視点を追加する形で行う点が違います。</p></details>
@@ -561,6 +561,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="aio-seo">まとめ: AIO SEO監査は既存の運用に足す形で始める</h2>
 <p>AIO SEO監査は、ゼロから新しい仕組みを作る必要はありません。今すでにあるSEO監査に、クローラー許可・構造化データ・書き出し構造など7項目を足すだけで始められます。まずはクローラー許可の確認から着手してください。今日は「自社ドメイン/robots.txt」を開き、GPTBotとPerplexityBotの下に「Disallow: /」がないかを見るところから始められます。</p>
 <p>社内で進めるか外部に頼むかは、次の目安で分けてください。robots.txtを自分で編集できて、CDN設定の担当者もいるなら社内で足ります。CDNやWAFの設定に触れる人がいない、または直しても403が消えないなら相談する段階です。</p>
+<p>費用の目安として、内製＋有料ツールの相場は月数万〜数十万円です（2026年10月時点の相場の見立て）。外部委託（部分支援）は月数十万円〜が相場の見立てです。まずは無料の確認で足りるかを見てから比べてください。</p>
 <p>自社での監査が難しい場合は、<a href="/lp/">AI検索対策の無料相談</a>で現状分析からご相談いただけます。AIOの基礎から知りたい方は<a href="/aio/aio-to-seo-no-chigai/">AIOとSEOの違いとは？</a>もあわせてご覧ください。</p>
 <aside class="scan-box research-box" aria-label="チェックリストの受け取り"><p class="sb-kicker">無料の資料・PDF</p><p class="sb-head">AI検索に自社が出る状態かを、チェックリストで確かめる</p><p class="sb-sub">歯科医院・クリニック・不動産会社・工務店・リフォーム会社・士業事務所の5つの版から、近い業種を選んで受け取れます。</p><p><a class="btn btn-primary" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>
 

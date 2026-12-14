@@ -3108,16 +3108,186 @@
     }
    },
    "cited": true
+  },
+  "clinic-erabareru-homepage": {
+   "checked": "2026-12-14",
+   "site": "ai-lab",
+   "kw": "クリニック 選ばれる ホームページ",
+   "published": "2026-11-04",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://ai.7senses.co.jp/aio/clinic-erabareru-homepage/"
+     ],
+     "sources": [
+      "ai.7senses.co.jp",
+      "faro-co.jp",
+      "gmo-rakurakuhp.jp",
+      "medical.acsport.net",
+      "onca.co.jp",
+      "paddle-ship.jp",
+      "visca-hp.jp",
+      "web.design.io"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "adfactoryhearts.com",
+      "clinic-promotion.com",
+      "clinichp.nobu-n.co.jp",
+      "dms.head-spring.co.jp",
+      "gohp.jp",
+      "itreat.co.jp",
+      "lichtos.co.jp",
+      "osie.site"
+     ]
+    }
+   },
+   "cited": true
+  },
+  "invoice-keiri-system": {
+   "checked": "2026-12-14",
+   "site": "corporate",
+   "kw": "インボイス制度 経理システム",
+   "published": "2026-11-04",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "biz.moneyforward.com",
+      "fitgap.com",
+      "freee.co.jp",
+      "itmedia.co.jp",
+      "nta.go.jp",
+      "ntt-finance.co.jp",
+      "pdf.wondershare.jp",
+      "robotpayment.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "bi.nttdata-with.com",
+      "bizee.jp",
+      "fastaccounting.jp",
+      "infomart.co.jp",
+      "keihi.com",
+      "keiri-walker.com",
+      "keiridriven.mjs.co.jp",
+      "media.invoice.ne.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "kichodaiko-plan-erabikata": {
+   "checked": "2026-12-14",
+   "site": "corporate",
+   "kw": "記帳代行プラン",
+   "published": "2026-11-04",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "adv.freee.co.jp",
+      "ardor-tax.jp",
+      "biz.moneyforward.com",
+      "ce-partner.jp",
+      "crosst-tax.jp",
+      "e-kityou.jp",
+      "minerva-tax.jp",
+      "shinjuku-partners.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "catalog.monex.co.jp",
+      "keiri-walker.com",
+      "squarestudio.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "clinic-chiikimei-kensaku-joui": {
+   "checked": "2026-12-14",
+   "site": "ai-lab",
+   "kw": "クリニック 地域名 検索 上位",
+   "published": "2026-11-05",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "hasuikerintaro.com",
+      "stellarium.jp",
+      "sts-d.com"
+     ]
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://ai.7senses.co.jp/aio/clinic-chiikimei-kensaku-joui/",
+      "https://ai.7senses.co.jp/seo/shika-chiikimei-kensaku-joui/"
+     ],
+     "sources": [
+      "ai.7senses.co.jp",
+      "daiken.jp",
+      "digitalidentity.co.jp",
+      "funaisoken.co.jp",
+      "med.sawai.co.jp",
+      "nicoms.nicho.co.jp",
+      "rank-quest.jp",
+      "saisia.co.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "cdhub.co.jp",
+      "cl-mirai-lab.doctorsfile.jp",
+      "coomil.co.jp",
+      "cross-emo.jp",
+      "kbcompany.jp",
+      "mychoice.co.jp",
+      "toc-solutions.net"
+     ]
+    }
+   },
+   "cited": true
   }
  },
  "last_run": {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "state": "ok",
   "checked": 8,
   "failed": 0,
   "engines": [
    "ChatGPT",
-   "Gemini",
    "Perplexity",
    "Claude"
   ],
