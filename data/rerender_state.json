@@ -1,18 +1,18 @@
 {
  "c5fb0e662": {
-  "at": "2026-11-30",
-  "fp": "de18e2d60782",
+  "at": "2026-12-14",
+  "fp": "2a70dee49206",
   "parts": {
    "clients/company.json": "ceb9bf308101",
-   "dest/template": "0767bfb7e995",
-   "sites": "d2ec95e114d7"
+   "dest/template": "1601faa95819",
+   "sites": "e8e1624b8f2d"
   }
  },
  "corporate": {
-  "at": "2026-11-16",
-  "fp": "4cacffe9bc95",
+  "at": "2026-12-14",
+  "fp": "7eada2fe96bd",
   "parts": {
-   "sites": "4e04a0756aa7",
+   "sites": "144a01565c55",
    "templates/nextjs_aggregate_index.tsx": "73375c85a45b",
    "templates/nextjs_aggregate_page.tsx": "95b21201bd8f",
    "templates/nextjs_aggregate_slug.tsx": "d7501c381de0",
@@ -20,11 +20,11 @@
   }
  },
  "subsidy": {
-  "at": "2026-11-16",
-  "fp": "bc5ac90e642a",
+  "at": "2026-12-14",
+  "fp": "976a49aecd1f",
   "parts": {
    "dest/template": "9fe725666cc5",
-   "sites": "694112cf8462"
+   "sites": "c94e2fc9542d"
   }
  }
 }
