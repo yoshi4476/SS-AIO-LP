@@ -8,8 +8,6 @@ date: 2026-09-17
 modified: 2026-12-05
 depth: standard
 eyecatch: /images/meo-kaisha-llmo-taiou/eyecatch.png
-score: 96
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 20}
 diagrams:
   - name: kijun3
     type: list
@@ -34,6 +32,9 @@ faq:
     a: 実装経験が浅い会社もあるため、対応事例を先に確認してから依頼してください。
   - q: LLMO対応を依頼すればすぐに効果は出ますか？
     a: すぐには出ません。当社がAIO運用を2026年5月に始めた10件では、主要な語の平均順位が全件上がるまで3か月かかり（わずかな上昇も含みます）、AIの回答に社名かページが出たのは2026年12月時点で6件でした。
+score: 90
+score_breakdown: {originality: 90, extractability: 88, decision: 92}
+quality_attempts: 1
 ---
 **MEO会社のLLMO対応とは、Googleマップでの順位対策に加えて、AIチャットの回答で自社が引用されるように情報を設計できることです。**見極める基準は、構造化データの実装実績・一次情報を記事に組み込む設計力・AI検索の計測レポートの中身の3つです。マップ経由の来店だけで足りる店舗は、MEO専業の会社で十分です。
 

@@ -7,8 +7,6 @@ category: keiri-bpo
 date: 2026-09-12
 modified: 2026-12-05
 depth: standard
-score: 94
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 19, persona: 19, aio: 19}
 eyecatch: /images/zeirishi-houshu-kichodaiko-souba/eyecatch.png
 diagrams:
   - name: youin4
@@ -36,6 +34,9 @@ faq:
     a: 業界調査では、月額1万円超3万円以下の低価格帯の割合が増える傾向が指摘されています。
   - q: 記帳代行の依頼先を比較する際に確認すべき点は何ですか？
     a: 月額に顧問料が入るか、決算料の決め方、仕訳が上限を超えた月の追加額などを、同じ文面で複数の依頼先に聞きます。
+score: 85
+score_breakdown: {originality: 80, extractability: 87, decision: 88}
+quality_attempts: 3
 ---
 **税理士に記帳代行を依頼する場合の報酬相場は、仕訳件数に応じて月6,000円〜40,000円が目安です。**多くの事務所では記帳代行だけの単発依頼は受けておらず、顧問契約とセットになるため、決算料まで含めると年間の総額が変わってきます。本記事では、仕訳件数別の報酬相場、税理士事務所と経理BPO専門会社の料金比較、報酬額を左右する4つの要因、依頼先を比較する3ステップを2026年9月時点の情報で整理します。
 

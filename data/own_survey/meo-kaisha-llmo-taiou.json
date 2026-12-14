@@ -1,0 +1,87 @@
+{
+ "v": 2,
+ "slug": "meo-kaisha-llmo-taiou",
+ "ok": true,
+ "date": "2026-12-15",
+ "questions": [
+  "meo会社 llmoについて教えてください",
+  "meo会社 llmoについて、「MEO会社にとっての「AI引用対応」とは」を教えてください",
+  "meo会社 llmoについて、「MEO会社に「AI引用対応」が求められ始めた理由」を教えてください",
+  "meo会社 llmoについて、「AI引用に対応しているMEO会社を見極める3つの基準」を教えてください",
+  "meo会社 llmoについて、「MEO専業会社とAI引用対応まで行う会社の違い」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "MEO会社にとっての「AI引用対応」とは",
+   "words": [
+    "AI引用対応"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "MEO会社に「AI引用対応」が求められ始めた理由",
+   "words": [
+    "AI引用対応"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "AI引用に対応しているMEO会社を見極める3つの基準",
+   "words": [
+    "AI引用"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "MEO専業会社とAI引用対応まで行う会社の違い",
+   "words": [
+    "MEO専業会社"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "MEO会社にAI引用対応を確認する3ステップ",
+   "words": [
+    "AI引用対応"
+   ],
+   "hits": 3,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "aidia.pengi-n.co.jp": "peer",
+  "developers.google.com": "peer",
+  "fyve.co.jp": "peer",
+  "grow-x.co.jp": "peer",
+  "growing-scale.com": "peer",
+  "help.openai.com": "peer",
+  "hermandot.co.jp": "peer",
+  "neo-vision.co.jp": "peer",
+  "satoru-jiro.com": "peer",
+  "support.google.com": "peer",
+  "vicme.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 8818,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『MEO専業会社』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『AI引用対応』に触れたものは2件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は0件、専門家への相談は0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは11件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}
