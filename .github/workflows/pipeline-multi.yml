@@ -744,8 +744,14 @@ jobs:
           echo "記事生成のモデル: $MODEL_ARG（claude $V）"
           # CLAUDE.md は毎手文脈に入るので、書く仕事に要る章だけに絞る（約7.8万字 → 約2.1万字）。後で戻す
           python scripts/agent_memory.py --slim writer || true
+          # 1回の枠は1本まで（2026-12-14 運用者の決定）。前の回で上限を超えて取っておいた下書きがあれば、それをこの回の1本にする
+          restored=$(python scripts/article_cap.py --restore --site "$SITE_ID" 2>&1 | sed -n 's/^CAP_RESTORED=//p')
           before=$(ls articles/*.md 2>/dev/null | wc -l)
           for try in 1 2 3; do
+            if [ "$restored" = "yes" ]; then
+              echo "前の回で上限を超えて取っておいた下書きを、この回の1本にしました（新しくは書きません）"
+              break
+            fi
             # 使える道具は許可の一覧（automation/agent_settings_article.json）だけ。外へ送るコマンド・コードの書き換えは拒否される
             # お客様の社の回は AI の出力をログに出さない（書き終えたまとめに新しい記事の題・URL が入り、その回で書いた記事は
             # 伏せる語の一覧に無いので伏せられない。2026-10-11 の回で出た）。出力はランナーの一時置き場にだけ残す
@@ -787,6 +793,8 @@ jobs:
                 "${{ steps.site.outputs.id }}: 3回試しても記事を書けませんでした" || true
             fi
           done
+          # 指示は「1本」だが、AI が1回で2本書いて2本とも公開された（2026-12-13 のお客様の社の回）。超えた分は消さずに下書きへ移す
+          python scripts/article_cap.py --cap --site "$SITE_ID" || true
           python scripts/agent_memory.py --restore || true
 
       # 当社調べ（own_survey）: 記事の狙う語を複数の AI に聞き、答えに出た語・出なかった語と出典の種類を数えて、
