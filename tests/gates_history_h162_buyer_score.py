@@ -69,7 +69,7 @@ def test_rewrites_keep_only_higher_scores_and_buyer_articles_go_first():
           (True, True, False, False, False))
     src = (ROOT / "scripts" / "auto_rewrite.py").read_text(encoding="utf-8")
     check("採用の直前に採点の判定を通し、外れたら戻す（ng に入れる）",
-          "good, why, gated = score_gate(slug, raw.decode(\"utf-8-sig\", errors=\"replace\"), after_text)" in src and "            ng = why\n" in src, True)
+          "good, why, gated = score_gate(slug, raw.decode(\"utf-8-sig\", errors=\"replace\"), after_text," in src and "            ng = why\n" in src, True)
     check("採用したら、採点し直した点を機械が原稿に書く（基準を満たした点だけ。届かない点を書くと公開から外れる）",
           "        if gated[\"ok\"]:\n            write_score(slug, gated)\n" in src, True)
     # 買い手の記事を先に

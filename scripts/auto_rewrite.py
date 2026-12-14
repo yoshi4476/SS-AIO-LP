@@ -803,6 +803,9 @@ def stock_items(limit=3):
 SCORE_GATED = ("stuck", "serp", "compete", "early", "question", "stock", "aiwriting", "aisplit", "fresh", "aio", "quality",
                "retarget")
 SCORE_ASK = None   # 採点を呼ぶ関数（門では偽の採点に差し替える）。None なら quality_loop の既定（別の claude・読むだけ）
+# 言い回しの直し（aiwriting）だけ、平均の下がりをこの点まで採点の揺れとして採る（2026-12-15 運用者）。3観点に言い回しの
+# 項目は無く、同じ原稿でも±3点ほど揺れるため、「上がったときだけ」では同点や1〜2点の揺れで19本中13本が戻っていた
+WORDING_SLACK = 2
 
 
 def score_gated(kind):
@@ -870,14 +873,16 @@ def prescore(item, before, after):
         print(f"  先の採点を飛ばしました（{type(e).__name__}。検算で採点します）", file=sys.stderr)
 
 
-def score_gate(slug, before_text, after_text, ask=None):
+def score_gate(slug, before_text, after_text, ask=None, slack=0):
     """(採用してよいか, 理由, 直した後の採点)。直す前と直した後を、同じ回に同じ採点で比べる
     （原稿に残る点は前の回の採点で、採点の揺れと採点の指示の変更を含む。2026-11-12 の週次で、原稿の古い点と
     その場の採点を比べ、直した後が基準に届かないとして5本を戻した）。
     採用するのは: 平均が上がり、どの軸も下限（rubric）を新しく割らないとき。さらに
     - 直す前が公開の基準を満たしていたなら、直した後も満たすこと（基準を割る直しは採らない）
     - 直す前から基準に届いていなかったなら、どの軸も下がらないこと（上がった分だけ採る。点は原稿に書かない＝ ok が False）
-    採点できなかったときは採用しない（点が上がったと確かめられないため）"""
+    採点できなかったときは採用しない（点が上がったと確かめられないため）。
+    slack（言い回しの直しだけ）: 平均の下がりを slack 点まで揺れとして採り、基準に届かない記事の軸の下がりも問わない
+    （下限を新しく割る・基準を満たさなくなる直しは採らない）"""
     import quality_loop as QL
     import rubric as R
     ask = ask or SCORE_ASK
@@ -890,13 +895,17 @@ def score_gate(slug, before_text, after_text, ask=None):
     newly = [k for k in QL.AXIS_KEYS if after["axes"][k] < R.floor(k) <= before["axes"][k]]
     if newly:
         return False, f"直した後に下限を割った軸があります（{'・'.join(newly)}）", after
-    if after["total"] <= before["total"]:
+    if slack and after["total"] < before["total"] - slack:
+        return False, f"点が揺れの幅（{slack}点）より下がりました（{before['total']}→{after['total']}点）", after
+    if not slack and after["total"] <= before["total"]:
         return False, f"点が上がりません（{before['total']}→{after['total']}点）", after
     if not after["ok"] and before["ok"]:
         return False, f"直した後の採点が公開の基準に届きません（{after['why'][:40]}）", after
+    if slack and after["total"] <= before["total"]:
+        return True, f"点は揺れの幅の中です（{before['total']}→{after['total']}点）", after
     if not after["ok"]:
         down = [k for k in QL.AXIS_KEYS if after["axes"][k] < before["axes"][k]]
-        if down:
+        if down and not slack:
             return False, f"下がった軸があります（{'・'.join(down)}。{before['total']}→{after['total']}点）", after
         return True, f"点が上がりました（{before['total']}→{after['total']}点・公開の基準にはまだ届きません）", after
     return True, f"点が上がりました（{before['total']}→{after['total']}点）", after
@@ -2532,7 +2541,8 @@ def _apply_one(item, edited, orig):
     after_text = p.read_text(encoding="utf-8-sig")
     gated = None
     if not ng and score_gated(kind) and after_text != raw.decode("utf-8-sig", errors="replace"):
-        good, why, gated = score_gate(slug, raw.decode("utf-8-sig", errors="replace"), after_text)
+        good, why, gated = score_gate(slug, raw.decode("utf-8-sig", errors="replace"), after_text,
+                                      slack=WORDING_SLACK if kind == "aiwriting" else 0)
         if not good:
             ng = why
     LAST[slug] = {"before_title": before[0], "before_description": _desc_of(before[2]),
