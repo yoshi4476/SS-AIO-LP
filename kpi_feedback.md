@@ -9,8 +9,8 @@
 | 累計公開記事数 | 585本 | カテゴリ内訳: AIO・LLMO123本、SEO42本、MEO20本、AI集客50本 |
 | 直近7日の公開 | 11本 | 目標: 週14本（毎日2本） |
 | 品質スコア平均 | 91.5点 | 公開基準85点・目標90点 |
-| 平均文字数 | 7,117字 | 基準5,000字以上 |
-| 非公開（審査未達） | 2本 | app-kaihatsu-mitsumori、fudousan-toushi-shukyaku-daikou |
+| 平均文字数 | 7,120字 | 基準5,000字以上 |
+| 非公開（審査未達） | 2本 | app-kaihatsu-kaisha-osusume、fudousan-toushi-shukyaku-daikou |
 | DR / KW数 / AI計測 | — | GA4・GSC・Ahrefs稼働後に自動反映 |
 
 ## 今日の主な動き
