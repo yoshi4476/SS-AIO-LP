@@ -1,65 +1,33 @@
 {
-  "date": "2026-12-07",
-  "asked": 4,
+  "date": "2026-12-14",
+  "asked": 0,
   "items": [
     {
       "kw": "it導入補助金 選び方",
-      "imp": 29,
-      "pos": 28.6,
+      "imp": 24,
+      "pos": 28.8,
       "src": "gsc",
       "written": false,
-      "ai": {
-        "answered": true,
-        "ours": false,
-        "sources": [
-          "don-consultant.com",
-          "hojokin-agent.jp",
-          "hojokin-support.info",
-          "ichidokiri.co.jp",
-          "igunal.com",
-          "itreview.jp",
-          "obc.co.jp",
-          "systems.nakashima.co.jp",
-          "vertexaisearch.cloud.google.com"
-        ],
-        "engines": {
-          "Gemini": {
-            "answered": true,
-            "ours": false,
-            "sources": [
-              "don-consultant.com",
-              "hojokin-agent.jp",
-              "hojokin-support.info",
-              "ichidokiri.co.jp",
-              "igunal.com",
-              "itreview.jp",
-              "obc.co.jp",
-              "systems.nakashima.co.jp"
-            ]
-          }
-        }
-      },
-      "score": 9.5
+      "ai": null,
+      "score": 6.4
     },
     {
       "kw": "it導入支援事業者 選び方",
-      "imp": 12,
-      "pos": 9.4,
+      "imp": 9,
+      "pos": 7.9,
       "src": "gsc",
       "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 6.1
+      "ai": null,
+      "score": 6.0
+    },
+    {
+      "kw": "ベンダー登録とは",
+      "imp": 208,
+      "pos": 2.7,
+      "src": "gsc",
+      "written": true,
+      "ai": null,
+      "score": 2.3
     },
     {
       "kw": "個人事業主 補助金 とは",
@@ -67,59 +35,8 @@
       "pos": null,
       "src": "suggest",
       "written": true,
-      "ai": {
-        "answered": true,
-        "ours": false,
-        "sources": [
-          "corporate.ai-con.lawyer",
-          "freelance-concierge.jp",
-          "freesup.crowdworks.jp",
-          "hojokin-agent.jp",
-          "hojyokin-portal.jp",
-          "mirasapo-plus.go.jp",
-          "portal.secure.freee.co.jp",
-          "sogyotecho.jp",
-          "store.canon.jp",
-          "vertexaisearch.cloud.google.com"
-        ],
-        "engines": {
-          "Gemini": {
-            "answered": true,
-            "ours": false,
-            "sources": [
-              "corporate.ai-con.lawyer",
-              "freelance-concierge.jp",
-              "freesup.crowdworks.jp",
-              "hojokin-agent.jp",
-              "hojyokin-portal.jp",
-              "mirasapo-plus.go.jp",
-              "portal.secure.freee.co.jp",
-              "sogyotecho.jp"
-            ]
-          }
-        }
-      },
-      "score": 4.3
-    },
-    {
-      "kw": "ベンダー登録とは",
-      "imp": 187,
-      "pos": 2.8,
-      "src": "gsc",
-      "written": true,
-      "ai": {
-        "answered": false,
-        "ours": false,
-        "sources": [],
-        "engines": {
-          "Gemini": {
-            "answered": false,
-            "ours": false,
-            "sources": []
-          }
-        }
-      },
-      "score": 2.3
+      "ai": null,
+      "score": 1.3
     }
   ]
 }
