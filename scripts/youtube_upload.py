@@ -359,15 +359,28 @@ def _add_to_playlist(yt, vid, title):
     return name
 
 
-def existing(yt, title, n=50, skip=()):
-    """直近 n 本のうち、題が同じで非公開でない動画の id（skip は差し替え中の古い版。上げてから下げるため）"""
+def channel_videos(yt):
+    """チャンネルに上げた全部の動画の snippet と status（50本ずつ。1ページ1単位で、上げる1回の1,600単位より十分少ない）"""
     up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids = [i["contentDetails"]["videoId"] for i in
-           yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=n).execute().get("items", [])]
-    if not ids:
-        return None
-    for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute().get("items", []):
-        if v["snippet"]["title"] == title and v["status"]["privacyStatus"] != "private" and v["id"] not in skip:
+    ids, tok = [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        out += yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute().get("items", [])
+    return out
+
+
+def existing(yt, title, skip=()):
+    """チャンネルの全部の動画のうち、題が同じで非公開でない動画の id（skip は差し替え中の古い版。上げてから下げるため）。
+    直近50本だけを見ていたので、10/10 に上げた動画と同じ題を 12/05 にもう1本上げた（間に50本以上あった。2026-12-14）"""
+    for v in channel_videos(yt):
+        if v["snippet"]["title"].strip() == title.strip() and v["status"]["privacyStatus"] != "private" \
+                and v["id"] not in skip:
             return v["id"]
     return None
 
@@ -501,22 +514,11 @@ def audit():
         print("YT_AUDIT_OK=unknown（鍵がありません）")
         return 1
     yt = build("youtube", "v3", credentials=c)
-    up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids, tok = [], None
-    while True:
-        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
-        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
-        tok = r.get("nextPageToken")
-        if not tok:
-            break
     import client_private as CP
     led = CP.load_videos()
     known = {x for v in led.values() if isinstance(v, dict) for x in (v.get("youtube"), (v.get("short") or {}).get("youtube"))}
-    pub, bad = [], []
-    for i in range(0, len(ids), 50):
-        for v in yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute().get("items", []):
-            if v["status"]["privacyStatus"] == "public":
-                pub.append((v["id"], v["snippet"]["title"]))
+    pub = [(v["id"], v["snippet"]["title"]) for v in channel_videos(yt) if v["status"]["privacyStatus"] == "public"]
+    bad = []
     seen = {}
     for vid, title in pub:
         seen.setdefault(title, []).append(vid)

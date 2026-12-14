@@ -92,7 +92,7 @@ def test_reindex_records_only_indexing_api_success():
     with tempfile.TemporaryDirectory() as td:
         try:
             RX._sent = lambda: {}
-            RX.resend_plan = lambda ng, sent, today, left: ([(ok_u, "x"), (ng_u, "x")], [], [])
+            RX.resend_plan = lambda ng, sent, today, left, stale=frozenset(): ([(ok_u, "x"), (ng_u, "x")], [], [])
             RX._indexnow = lambda urls: set(urls)
             RX.SENT = Path(td) / "sent.json"
             RX.svc = no_svc
