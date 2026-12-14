@@ -8,8 +8,6 @@ date: 2026-09-11
 modified: 2026-12-05
 updated: 2026-09-14
 depth: standard
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 20}
 eyecatch: /images/seikotsuin-hiyou-heikin/eyecatch.png
 diagrams:
   - name: heikin-youin
@@ -37,6 +35,9 @@ faq:
     a: 2025年4月〜2026年9月に相談を受けた5社のうち、AIの巡回の遮断と冒頭の書き方が原因の3社は、直して2か月で表示されました。
   - q: 費用ページ以外にも直す場所はありますか？
     a: あります。Googleビジネスプロフィールの営業時間・住所・電話番号・料金と、柔道整復師の資格の表記を、サイトの記述と突き合わせます。
+score: 85
+score_breakdown: {originality: 80, extractability: 87, decision: 88}
+quality_attempts: 3
 ---
 **整骨院がAI検索に表示されない最大の理由は、料金ページに数字が書かれていないことです。**ChatGPTやAI Overviewは「答えを持っている記述」を引用します。「症状により変動します」「詳しくはお問い合わせください」と書かれたページは、引用したくても引用できる中身がありません。本記事では、表示されない5つの理由と、費用ページを直す順番を解説します。
 

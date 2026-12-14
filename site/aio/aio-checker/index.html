@@ -183,6 +183,16 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
     },
     {
      "@type": "Thing",
+     "name": "Perplexity",
+     "sameAs": "https://www.perplexity.ai/"
+    },
+    {
+     "@type": "Thing",
+     "name": "Gemini",
+     "sameAs": "https://gemini.google.com/"
+    },
+    {
+     "@type": "Thing",
      "name": "検索エンジン最適化（SEO）",
      "sameAs": "https://ja.wikipedia.org/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%9C%80%E9%81%A9%E5%8C%96"
     }
@@ -227,7 +237,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "無料のAIOチェッカーだけで足りますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "狙う語が10個程度なら、手動の検索とSearch Consoleの組み合わせで足ります。"
+      "text": "狙う語が10個程度なら、手動の検索とSearch Consoleで足ります。30語を超えるなら有料ツールを検討します。"
      }
     },
     {
@@ -251,7 +261,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "AI Overviewが出ない語はどうすればよいですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "通常の検索結果のクリック率が保たれる語なので、AIO対策より順位の改善を優先してください。"
+      "text": "順位の改善が先です。AI Overviewが出ない語は、まず通常の検索で上位に入ることを目標にします。"
      }
     }
    ]
@@ -320,7 +330,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
   <div class="article-layout">
     <aside class="article-side">
       <div class="side-sticky">
-        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">8項目</span></summary><ol><li><a href="#aio2">AIOチェッカーとは？確かめられるのは表示と引用の2つ</a></li><li><a href="#aio4">AIOチェッカーは測るものが4種類に分かれる</a></li><li><a href="#_1">チェッカーの点数をそのまま信じてはいけない理由</a></li><li><a href="#_2">チェッカーの結果を記録して前月と比べる方法</a></li><li><a href="#_3">チェック結果別に次にやること</a></li><li><a href="#aio">AIOチェッカーを使うときの失敗と注意点</a></li><li><a href="#_4">よくある質問</a></li><li><a href="#aio1">まとめ: AIOチェッカーは表示と引用を分けて月1回記録する</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
+        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">8項目</span></summary><ol><li><a href="#aio2">AIOチェッカーとは？確かめられるのは表示と引用の2つ</a></li><li><a href="#aio4">AIOチェッカーは測るものが4種類に分かれる</a></li><li><a href="#_1">チェッカーの点数をそのまま信じてはいけない理由</a></li><li><a href="#_2">チェッカーの結果を記録して前月と比べる方法</a></li><li><a href="#_3">チェック結果別に次にやること</a></li><li><a href="#aio">AIOチェッカーを使うときの失敗と注意点</a></li><li><a href="#_6">よくある質問</a></li><li><a href="#aio1">まとめ: AIOチェッカーは表示と引用を分けて月1回記録する</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
         <div class="side-cta">
           <div class="t">AI検索時代の集客、<br>無料で現状分析します</div>
           <a class="btn btn-primary" href="/lp/" data-cta="article_side_lp">無料相談を見てみる</a>
@@ -375,9 +385,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p><a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">学術的な実測（arXiv 2605.14021）</a>では、55,393クエリのうちAI Overviewが出たのは<strong>13.7%</strong>でした。ただし質問形のクエリに限ると<strong>64.7%</strong>に上がります。<strong>語によって、そもそも表示の有無が大きく違う</strong>ということです。</p>
 <h2 id="aio4">AIOチェッカーは測るものが4種類に分かれる</h2>
 <p><strong>「AIOチェッカー」と呼ばれる道具は、測る対象で4種類に分かれ、1つで全部は分かりません。</strong></p>
-<p>近い論点を<a href="/aio/aio-donyu-jirei/">AIO導入事例｜自社サイトで実践した4施策と数値</a>で扱っています。</p>
-<p>近い論点を<a href="/aio/aio-dairiten-erabikata/">AIO代理店の選び方</a>で扱っています。</p>
-<p>あわせて<a href="/aio/aio-service-hikaku/">AIOサービス比較で外す5つの落とし穴</a>もご覧ください。</p>
 <p>名前が同じでも、見ているものは違います。どれを使うかは、知りたいことから選んでください。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -416,15 +423,19 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tbody>
 </table></div>
 <p>Search Consoleの生成AIレポートは、2026年12月から<strong>クリック数も見られ、<a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query" target="_blank" rel="noopener">公式API</a>でも取り出せる</strong>ようになりました。検索語ごとの数字と順位は出ません。当社は月1回のCSVの記録をやめ、APIで週ごとに記録しています。</p>
-<p>個別の無料ツールの一覧は<a href="/aio/aio-taisaku-muryou-tool/">AIO対策の無料ツール6選</a>にまとめています。</p>
+<p>自社3メディアでは、Search Console・GA4のAI参照元・AIへの直接の質問・構造化データとrobots.txtの確認の無料ツールを毎月使っています（2026年12月時点）。使って次にやることがいちばん変わったのは、AIへの直接の質問でした。社員30名未満のお客様に最初にすすめるのは、GA4のAI参照元です。</p>
+<p>GA4では、集客の参照元（sessionSource）をChatGPTなど生成AIのドメインで分けて、セッションを数えます。</p>
+<p>当社が自社3サイトで数えたところ、2026年8月12日〜11月9日の90日に生成AIから来た訪問は185セッションで、内訳はChatGPT158・Claude17・Gemini8・Perplexity1・その他1でした。同じ方法で数えた2026年6月23日〜9月20日の90日は42セッションでした。</p>
+<p>個別の無料ツールの一覧は<a href="/aio/aio-taisaku-muryou-tool/">AIO対策の無料ツール6選</a>にまとめています。近い論点は<a href="/aio/aio-donyu-jirei/">AIO導入事例</a>、<a href="/aio/aio-dairiten-erabikata/">AIO代理店の選び方</a>、<a href="/aio/aio-service-hikaku/">AIOサービス比較</a>でも扱っています。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="_1">チェッカーの点数をそのまま信じてはいけない理由</h2>
 <p><strong>構造を採点するチェッカーは、Googleが「効かない」と公式に述べた項目まで点数に入れていることがあります。</strong></p>
 <p>Googleの<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">AI最適化ガイド</a>は、llms.txtを無視すると明記しています。AI検索向けの専用スキーマも無いとしています。効くと明記されているのは、独自の視点・ありふれていない内容・クロールできることの3つです。</p>
 <div class="caution-box"><span class="box-title">注意: 点数と引用は別物です</span><br>llms.txtの有無で加点するチェッカーで満点を取っても、Googleの引用が増える根拠にはなりません。<strong>点数は設定の確認、引用は実績の確認</strong>と分けて扱ってください。</div>
 
-<p>順位だけを見るチェッカーにも限界があります。先ほどの<a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">arXivの実測</a>では、AI Overviewに引用されたドメインの<strong>約30%は1ページ目に出ていません</strong>でした。順位とは別の選び方があるということです。</p>
-<p>冒頭の節で触れた自社サイトの計測でも、設定を全部そろえた記事がそのまま引用されるわけではありません。失敗例として、クローラーの許可を終えた記事でも、冒頭に他所と同じ説明しか無ければ引用の対象になりません。</p>
+<p>順位だけを見るチェッカーにも限界があります。<a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">arXivの実測</a>（55,393クエリ）では、AI Overviewに引用されたドメインの<strong>約30%は1ページ目に出ていません</strong>でした。順位とは別の選び方があるということです。</p>
+<p>自社サイトの計測でも、設定を全部そろえた記事がそのまま引用されるわけではありません。当社が2026年11月1日に自社3サイトから各5語（計15語）を4つのAIに検索つきで聞いたところ、答えが返った48回のうち、出典に自社サイトのURLが挙がったのは7回でした。</p>
+<p>内訳はClaude5回・Perplexity1回・Gemini1回です。ChatGPTは15回のうち10回、Geminiは15回のうち6回、出典の一覧が空でした。クローラーの許可を終えても、冒頭に他所と同じ説明しか無ければ引用の対象になりません。</p>
 <h2 id="_2">チェッカーの結果を記録して前月と比べる方法</h2>
 <p><strong>チェックは1回では意味が薄く、同じ語を同じ条件で月1回記録して前月と比べることで直す場所が見えます。</strong></p>
 <p>AI Overviewは日によって出たり消えたりします。1回の結果で判断すると、たまたま出なかった日の結果で記事を書き換えることになります。</p>
@@ -452,50 +463,67 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <tr>
 <td style="text-align: left;">AI Overviewが出ない</td>
 <td style="text-align: left;">通常の順位を上げる</td>
-<td style="text-align: left;">AIO向けの書き換え</td>
+<td style="text-align: left;">AIO向けの書き換え（順位が低いうちは効果を測れません）</td>
 </tr>
 <tr>
 <td style="text-align: left;">出るが自社は引用されない</td>
 <td style="text-align: left;">冒頭の答え・一次情報・FAQを足す</td>
-<td style="text-align: left;">llms.txtの作り込み</td>
+<td style="text-align: left;">llms.txtの作り込み（Googleは無視すると明記しています）</td>
 </tr>
 <tr>
 <td style="text-align: left;">出ていて引用もされる</td>
 <td style="text-align: left;">記事から相談への導線を整える</td>
-<td style="text-align: left;">構成の大きな変更</td>
+<td style="text-align: left;">構成の大きな変更（引用されている形を崩します）</td>
 </tr>
 </tbody>
 </table></div>
-<p>AI Overviewが出ない語は、通常の検索結果のクリック率が保たれます。<strong>当社3サイトの90日の実測（表示7,015回）では、クリック率は1〜3位で6.28%、4〜10位で1.02%でした</strong>（<a href="/data/kensaku-juni-ctr/">検索順位ごとの実測クリック率</a>）。表示がない語は、まず3位以内を狙うほうが成果に近いです。</p>
-<p>逆に、検索結果だけで答えが済む語もあります。当サイトの実測では、「aio 診断」は平均9.2位に表示されながら、54回の表示でクリックが発生しませんでした（自社サイトのSearch Console実測・直近28日・2026年9月時点）。こうした語では、引用されて社名を覚えてもらうことを目的にしてください。</p>
-<p>表示はあるのに引用されない語では、まずそのページの冒頭を確かめてください。当社がこれまでにAIOの観点で診断したお客様のサイトは70〜99サイトで、そのうち8割以上で、ページに質問に答える文（冒頭の結論や数字）が無いという問題が見つかりました。</p>
-<p>診断で見つかる問題の中でいちばん多いものです（2026年12月時点）。引用がない場合の直し方は<a href="/aio/aio-shindan-yarikata/">AIO診断のやり方</a>の8項目が使えます。</p>
+<p>AI Overviewが出ない語は、AIO対策より順位の改善が先です。<strong>自社3サイトのSearch Console実測（2026年6月23日〜9月20日、表示7,015回の合計）です。クリック率は1〜3位で6.28%、4〜10位で1.02%でした</strong>（<a href="/data/kensaku-juni-ctr/">検索順位ごとの実測クリック率</a>）。</p>
+<h3 id="10">順位は10位が分かれ目</h3>
+<p><strong>検索語の順位が10位以内かどうかで、AIの出典に入る割合が変わります。</strong></p>
+<p>当社が2026年11月1日に自社3サイトで測ったAIの回答121件のうち、出典に当社が入った割合は、検索10位以内の語で10.7%、11位以下で3.1%でした。11位以下や圏外の語は、まず10位以内を目標にします。10位以内に入ってから、3位以内を狙います。</p>
+<p>表示なしと引用なしの2つ以上に当てはまるなら、10位以内で引用がない語を先に直してください。当社の判断では、順位が足りない語より、中身の直しのほうが効果を確かめやすいからです。</p>
+<h3 id="ai">AIの答えだけでは次の一手を決められない</h3>
+<p><strong>AIに聞いた答えだけでは、チェック結果別の次の一手は決められません。</strong></p>
+<p>当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは7件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。</p>
+<p>同じ調べでは、ほかの論点を聞いた答え5件のうち、『チェック結果別』に触れたものは0件でした。5問・1つのAIだけの小さな調べなので、傾向の手がかりとして読んでください。結果別の次の一手は、公式の資料と自社の記録で確かめます。</p>
+<h3 id="_4">検索結果だけで答えが済む語は引用を目的にする</h3>
+<p><strong>検索結果だけで答えが済む語は、クリックではなく引用で社名を覚えてもらうことを目的にします。</strong></p>
+<p>当サイトの実測では、「aio 診断」は平均9.2位に表示されながら、54回の表示でクリックが発生しませんでした（自社サイトのSearch Console実測・直近28日・2026年9月時点）。</p>
+<h3 id="_5">表示はあるのに引用されない語はページの冒頭を直す</h3>
+<p><strong>表示はあるのに引用されない語は、まずそのページの冒頭に答えがあるかを確かめます。</strong></p>
+<p>お客様のサイトをAIOの観点で診断した70〜99サイトのうち8割以上で、質問に答える文（冒頭の結論や数字）が無いという問題が見つかりました（2026年12月時点の累計）。これは診断で見つかる問題の中でいちばん多いものです。</p>
+<p>直す手順は3つです。1つ目に、冒頭の1文で、検索語への答えを数字つきで言い切ります。2つ目に、自社で測った数字や体験を1つ足します。3つ目に、質問と答えを足すのは、中身のあるものだけにします。細かい8項目は<a href="/aio/aio-shindan-yarikata/">AIO診断のやり方</a>が使えます。</p>
 <h2 id="aio">AIOチェッカーを使うときの失敗と注意点</h2>
 <p><strong>よくある失敗は、点数だけで直す・1回で終える・自分の画面だけで判断する、の3つです。</strong></p>
 <figure><img src="/images/aio-checker/ng-ok.png" alt="チェッカーの使い方のNGとOK: 点数だけ見て直すのではなく表示と引用を分けて見る、1回で終えず月1回記録する、自分の画面だけでなくGSCの実測と突き合わせる" width="1200" height="500" loading="lazy"><figcaption>チェッカーの使い方 NGとOK（当メディア作成）</figcaption></figure>
 
 <p>自分のブラウザの検索結果は、ログイン状態や地域で変わります。担当者の画面で出ていても、客先の地域では出ていないことがあります。Search Consoleの表示回数と突き合わせて判断してください。</p>
 <p><span class="txt-red">チェッカーの点数を上げるためだけにサイト設定を何度も変えるのはNGです。</span>順位が動いた原因が分からなくなり、何が効いたのか判断できなくなります。</p>
-<p>AI経由の流入は、当社3サイトでもまだ小さい数字です。お客様の運用でも、AIO運用を2026年5月に始めた10件のうち、AIの回答（ChatGPT・GoogleのAIの答えなど）にその会社の名前かページが出るようになったのは6件です（2026年12月時点。1社あたり3〜5問の決めた質問を月に1回AIに聞き、名前かURLが出たかで確かめました）。チェッカーの結果に一喜一憂せず、<strong>月単位で見てください。</strong></p>
+<p>質より量に傾いた失敗も、当社にあります。2026年2月、コーポレートのサイトで「AIはQ&amp;A形式を拾いやすい」という情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました。2026年1月に月120回だった検索の表示は、2026年3月も月120回で横ばいでした。AI検索での紹介・表示にも効果は出ず、質の低いQ&amp;Aを量だけ増やしても評価されないと分かりました。</p>
+<p>AI経由の流入は、当社3サイトでもまだ小さい数字です。お客様の運用でも、AIO運用を2026年5月に始めた10件のうち、AIの回答（ChatGPT・GoogleのAIの答えなど）にその会社の名前かページが出るようになったのは6件です。</p>
+<p>数字は2026年12月時点で、1社あたり3〜5問の決めた質問を月に1回AIに聞き、名前かURLが出たかで確かめました。チェッカーの結果に一喜一憂せず、<strong>月単位で見てください。</strong></p>
 <div class="cta-box"><p>自社の狙う語でAI Overviewの表示と引用を、一緒に確かめませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <p>AI検索への対応で抜けている箇所は、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で確かめられます。登録は不要で、その場で点数が出ます。</p>
-<h2 id="_4">よくある質問</h2>
+<h2 id="_6">よくある質問</h2>
 <div class="faq">
 <details><summary>AIOチェッカーとは何を調べる道具ですか？</summary><p class="faq-a">AI Overviewの表示と自社の引用を確かめる道具です。当社は主要AIクローラー20種を許可し、引用を日次で計測しています。</p></details>
-<details><summary>無料のAIOチェッカーだけで足りますか？</summary><p class="faq-a">狙う語が10個程度なら、手動の検索とSearch Consoleの組み合わせで足ります。</p></details>
+<details><summary>無料のAIOチェッカーだけで足りますか？</summary><p class="faq-a">狙う語が10個程度なら、手動の検索とSearch Consoleで足ります。30語を超えるなら有料ツールを検討します。</p></details>
 <details><summary>チェッカーの点数が高ければ引用されますか？</summary><p class="faq-a">引用は保証されません。点数の多くはサイトの設定を見ており、引用の実績とは別物です。</p></details>
 <details><summary>どのくらいの頻度で確かめればよいですか？</summary><p class="faq-a">月1回、同じ語・同じ条件で記録し、前月と比べる運用が続けやすい頻度です。</p></details>
-<details><summary>AI Overviewが出ない語はどうすればよいですか？</summary><p class="faq-a">通常の検索結果のクリック率が保たれる語なので、AIO対策より順位の改善を優先してください。</p></details>
+<details><summary>AI Overviewが出ない語はどうすればよいですか？</summary><p class="faq-a">順位の改善が先です。AI Overviewが出ない語は、まず通常の検索で上位に入ることを目標にします。</p></details>
 </div>
 
 <h2 id="aio1">まとめ: AIOチェッカーは表示と引用を分けて月1回記録する</h2>
 <p><strong>AIOチェッカーは点数を取る道具ではなく、表示と引用の2つを分けて記録する道具です。</strong></p>
 <ul>
-<li>狙う語が数十個以上あるなら、有料SEOツールの表示判定を使う（候補は<a href="/aio/aio-taisaku-muryou-tool/">安いAIO対策ツールの比較</a>）</li>
+<li>狙う語が30語を超えるなら、有料SEOツールの表示判定を使う（候補は<a href="/aio/aio-taisaku-muryou-tool/">安いAIO対策ツールの比較</a>）</li>
 <li>10個程度なら、手動の検索とSearch Consoleで十分</li>
 <li>設定の点数は、引用の実績と混ぜない</li>
 </ul>
+<p>30語を境にする理由は、当社の経験です。最初の3か月は手作業で記録し、かかった時間は1か月あたり1〜3時間でした。有料ツールや自動の仕組みに移ったとき、調べていた検索語や質問は30〜99語で、きっかけは語数が増えたことでした。</p>
+<p>費用の目安は、内製＋有料ツールで月数万〜数十万円です（2026年10月時点の相場の見立て）。仮に語が10個のままなら、月1〜3時間の手作業で足りるため、有料に移らず見送ってください。</p>
+<p>語数のほかに、次の2つも分かれ目です。仮に記録だけで月10時間を超える状態が続くなら、担当者の時間が足りないので有料ツールを検討します。担当者が1人で、記録を月1回しか続けられないなら、まず無料の手作業を定着させてから移ります。</p>
 <p>今日できる一歩は、問い合わせにつながる語を10個書き出し、ログアウトした状態で検索して○×を付けることです。<strong>その表が、来月に直す場所を教えてくれます。</strong></p>
 <div class="cta-box"><p>記録した結果から、どの記事を先に直すべきか一緒に整理しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 <aside class="scan-box research-box" aria-label="チェックリストの受け取り"><p class="sb-kicker">無料の資料・PDF</p><p class="sb-head">AI検索に自社が出る状態かを、チェックリストで確かめる</p><p class="sb-sub">歯科医院・クリニック・不動産会社・工務店・リフォーム会社・士業事務所の5つの版から、近い業種を選んで受け取れます。</p><p><a class="btn btn-primary" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>

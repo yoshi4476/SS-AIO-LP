@@ -1,0 +1,121 @@
+{
+ "v": 2,
+ "slug": "clinic-kenchiku-jirei",
+ "ok": true,
+ "date": "2026-12-14",
+ "questions": [
+  "クリニック 建築 事例について教えてください",
+  "クリニック 建築 事例について、「クリニックの建築事例とは？内装より先に見るべき5つの視点」を教えてください",
+  "クリニック 建築 事例について、「クリニック建築の坪単価と総額の目安」を教えてください",
+  "クリニック 建築 事例について、「土地・物件の契約前に確かめる診療圏・用途地域・駐車場」を教えてください",
+  "クリニック 建築 事例について、「建築事例に学ぶ動線設計の基本」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "クリニックの建築事例とは？内装より先に見るべき5つの視点",
+   "words": [
+    "視点"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "クリニック建築の坪単価と総額の目安",
+   "words": [
+    "坪単価",
+    "総額"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "土地・物件の契約前に確かめる診療圏・用途地域・駐車場",
+   "words": [
+    "用途地域",
+    "契約前",
+    "診療圏",
+    "駐車場"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "建築事例に学ぶ動線設計の基本",
+   "words": [
+    "動線設計",
+    "基本"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "建築と届出はどちらが先か｜保健所への相談の入れどころ",
+   "words": [
+    "保健所",
+    "届出",
+    "相談"
+   ],
+   "hits": 2,
+   "of": 5
+  },
+  {
+   "topic": "着工から開院までの基本的な流れ",
+   "words": [
+    "着工"
+   ],
+   "hits": 1,
+   "of": 5
+  },
+  {
+   "topic": "建築段階から仕込むMEO・集患準備",
+   "words": [
+    "集患準備",
+    "MEO"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "archiplace.com": "peer",
+  "c-architect-pro.com": "peer",
+  "chunichi-sekkei.co.jp": "peer",
+  "city.otsu.lg.jp": "public",
+  "city.shizuoka.lg.jp": "public",
+  "cosmospc.co.jp": "peer",
+  "daiwahouse.co.jp": "peer",
+  "h-ab.com": "peer",
+  "heiseikensetu.co.jp": "peer",
+  "kentikusi.jp": "peer",
+  "laws.e-gov.go.jp": "public",
+  "mag.tecture.jp": "peer",
+  "mhlw.go.jp": "public",
+  "mlit.go.jp": "public",
+  "noreason24navi.kmccorp.jp": "peer",
+  "osaka-kaigyo.com": "peer",
+  "phchd.com": "peer",
+  "sanyohomes.co.jp": "peer",
+  "sekisuihouse.co.jp": "peer",
+  "solution.hvac.panasonic.com": "peer",
+  "yokomatsu.info": "media"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 0,
+  "専門家への相談": 1
+ },
+ "chars": 10575,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『視点』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え5件のうち、『着工』に触れたものは1件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは注意点・失敗・リスクは0件、進め方の手順は0件、費用の金額（◯円）は1件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは21件で、公的機関・学会・業界団体が5件、ニュース・メディア・まとめが1件でした。"
+ ]
+}

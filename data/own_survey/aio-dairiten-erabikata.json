@@ -1,0 +1,92 @@
+{
+ "v": 2,
+ "slug": "aio-dairiten-erabikata",
+ "ok": true,
+ "date": "2026-12-15",
+ "questions": [
+  "aio 代理店 選び方 ポイントについて教えてください",
+  "aio 代理店 選び方 ポイントについて、「AIO代理店とは？運用会社との違い」を教えてください",
+  "aio 代理店 選び方 ポイントについて、「AIO代理店を探す前に決めておく3つのこと」を教えてください",
+  "aio 代理店 選び方 ポイントについて、「AIO代理店の選び方5つのポイント」を教えてください",
+  "aio 代理店 選び方 ポイントについて、「代理店経由と運用会社への直接依頼を比較」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "AIO代理店とは？運用会社との違い",
+   "words": [
+    "運用会社"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "代理店経由と運用会社への直接依頼を比較",
+   "words": [
+    "運用会社",
+    "直接依頼"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "業種によって追加で確かめること",
+   "words": [
+    "業種",
+    "追加"
+   ],
+   "hits": 4,
+   "of": 5
+  },
+  {
+   "topic": "効果はいつ判断するか？契約期間の目安",
+   "words": [
+    "契約期間"
+   ],
+   "hits": 5,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "医療法",
+   "org": "厚生労働省",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "ad-market.jp": "peer",
+  "admano.co.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "aisearchdock.pro": "peer",
+  "bing.com": "peer",
+  "blogs.bing.com": "peer",
+  "camp.webmarks.co.jp": "peer",
+  "consult.nikkeibp.co.jp": "media",
+  "curve.co.jp": "peer",
+  "damemoto.co.jp": "peer",
+  "developers.google.com": "peer",
+  "earthdiver.co.jp": "peer",
+  "nito-0210.com": "peer",
+  "ohashi-llmo.jp": "peer",
+  "trendpackage.lillyholdings.co.jp": "peer",
+  "umoren.ai": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 5,
+  "進め方の手順": 1,
+  "専門家への相談": 0
+ },
+ "chars": 7873,
+ "claims": [
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、厚生労働省の資料にある「医療法」に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは専門家への相談は0件、費用の金額（◯円）は1件、進め方の手順は1件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは16件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件でした。"
+ ]
+}
