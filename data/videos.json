@@ -492,6 +492,12 @@
         "イラレ リフレクトツール"
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    },
+    "short": {
+      "date": "2026-12-14",
+      "sec": 49,
+      "title": "AIO対策で被リンクは効くの？",
+      "youtube": "39FIkf7K6bI"
     }
   },
   "fudousan-aio-taisaku-yarikata": {
@@ -1719,5 +1725,15 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/hoken-ai-sources/",
     "youtube": "ILIw_xE-yas"
+  },
+  "research-hotel": {
+    "site": "ai-lab",
+    "kind": "research",
+    "date": "2026-12-14",
+    "sec": 203,
+    "mp4": "automation/video/research-hotel.mp4",
+    "format": "duo",
+    "url": "https://ai.7senses.co.jp/research/hotel-ai-sources/",
+    "youtube": "cGnMRztkUpU"
   }
 }
