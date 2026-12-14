@@ -232,19 +232,43 @@ RESEND_MAX = 100     # 1回の上限。同じ日の notify_indexing（本日更�
 SENT = ROOT / "data" / "index_resend.json"
 
 
-def resend_plan(ng, sent, today, left=RESEND_MAX):
-    """[(url, 状態)] を「送る / 最近送った / 通知では直らない」に分ける。sent は {url: 'YYYY-MM-DD'}"""
+# noindex と 404 は、Google の記録が古いだけのことがある。2026-12-04 にどのサイトでも noindex を外したが、
+# 12/14 の検査でも sitemap の24件が「noindex」「404」のまま残っていた（最後のクロールが10〜11月）。
+# 本番が今 200 で noindex も無いURLだけは、通知でクロールし直してもらう（stale_now）
+STALE_STATES = ("noindex", "見つかりませんでした", "Not found (404)")
+
+
+def resend_plan(ng, sent, today, left=RESEND_MAX, stale=frozenset()):
+    """[(url, 状態)] を「送る / 最近送った / 通知では直らない」に分ける。sent は {url: 'YYYY-MM-DD'}。
+    stale は、記録は noindex・404 だが本番ではもう直っているURL"""
     from datetime import date, timedelta
     cut = (date.fromisoformat(today) - timedelta(days=RESEND_DAYS)).isoformat()
     go, recent, other = [], [], []
     for u, c in ng:
-        if not any(s in c for s in RESEND_STATES):
+        if not any(s in c for s in RESEND_STATES) and u not in stale:
             other.append((u, c))
         elif sent.get(u, "") > cut:
             recent.append((u, c))
         elif len(go) < left:
             go.append((u, c))
     return go, recent, other
+
+
+def stale_now(ng):
+    """記録は noindex・404 なのに、本番では 200 で noindex の無いURLの集合"""
+    out = set()
+    for u, c in ng:
+        if not any(s in c for s in STALE_STATES):
+            continue
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
+                head = r.read(300000).decode("utf-8", "ignore").split("</head>")[0]
+                if r.status == 200 and not re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', head, re.I) \
+                        and "noindex" not in (r.headers.get("X-Robots-Tag") or ""):
+                    out.add(u)
+        except Exception:
+            pass
+    return out
 
 
 def _sent():
@@ -295,7 +319,10 @@ def _publish(idx, d, ng, dry):
     from datetime import date
     site_url = f"https://{d}/"
     sent, today = _sent(), date.today().isoformat()
-    todo, recent, other = resend_plan(ng, sent, today, _left[0])
+    stale = stale_now(ng)
+    todo, recent, other = resend_plan(ng, sent, today, _left[0], stale)
+    if stale:
+        print(f"    noindex・404 の記録が古いだけのURL（本番は直っている）: {len(stale)}件も送ります")
     # 旧ドメインが正規ページに選ばれているものは、通知しても直らない。
     # 送り先の設定を変える必要があるため、分けて出す。
     dup = [(u, c) for u, c in other if "重複" in c or "Duplicate" in c]

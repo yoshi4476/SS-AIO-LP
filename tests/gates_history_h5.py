@@ -106,6 +106,11 @@ def test_unindexed_pages_are_resent_without_repeating():
     go, recent, _ = RX.resend_plan(ng, {"https://a.jp/r/": "2026-09-19"}, "2026-10-04")
     check("15日たてば送り直す", "https://a.jp/r/" in [u for u, _ in go], True)
     check("1回の上限で切る（1日200件の枠を使い切らない）", len(RX.resend_plan(ng, {}, "2026-10-04", 2)[0]), 2)
+    go, _, other = RX.resend_plan(ng, {}, "2026-10-04", stale={"https://a.jp/n/"})
+    check("noindex の記録が古いだけ（本番は直っている）なら送る（2026-12-14）",
+          ("https://a.jp/n/" in [u for u, _ in go], [u for u, _ in other]), (True, ["https://a.jp/d/"]))
+    check("古い記録かどうかは noindex と 404 の状態のときだけ本番を見る",
+          [s for s in RX.STALE_STATES if "重複" in s or "Duplicate" in s], [])
     check("上限は Indexing API の1日200件の半分以下", RX.RESEND_MAX <= 100, True)
     import inspect
     src = inspect.getsource(RX._publish)
