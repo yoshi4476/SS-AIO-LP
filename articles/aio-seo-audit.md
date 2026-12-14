@@ -13,10 +13,6 @@ diagrams:
     type: flow
     title: 監査の進め方4ステップ
     items: ["現行監査を棚卸し", "AIO7項目を追加確認", "影響度で優先順位付け", "月1回で再監査"]
-  - name: items
-    type: list
-    title: 追加する視点7つ
-    items: ["AIクローラー許可", "構造化データ", "llms.txt", "冒頭の断言回答", "H2直下の1文結論", "FAQ整備", "鮮度表記"]
   - name: ng-ok
     type: vs
     title: 監査でよくある失敗と正しい進め方
@@ -77,8 +73,6 @@ quality_attempts: 5
 **追加する7項目は、クローラー許可・構造化データ・llms.txt・冒頭の断言回答・H2直下の1文結論・FAQ整備・鮮度表記です。**
 
 ここでいう構造化データとは、ページの内容(記事なのかFAQなのか等)をAIや検索エンジンに機械的に伝えるためのタグ付けのことです。AIクローラーとは、ChatGPTやPerplexityなどがWebページを読み取るための巡回プログラムを指します。
-
-<figure><img src="/images/aio-seo-audit/items.png" alt="AIO SEO監査で追加する視点7つ: AIクローラー許可・構造化データ・llms.txt・冒頭の断言回答・H2直下の1文結論・FAQ整備・鮮度表記" width="1200" height="500" loading="lazy"><figcaption>AIO SEO監査で追加する視点7つ（当メディア作成）</figcaption></figure>
 
 | 項目 | 確認内容 | 確認方法 |
 |:--|:--|:--|
