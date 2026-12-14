@@ -179,7 +179,40 @@ def main():
                         _say(sid, r, f"管制塔の参照 {len(n)}か所を最終の記事へ付け替えました")
     finally:
         save(rows)
+    if a.push:
+        retire_ledger([r for r in todo if r.get("done_at")])
     return 0
+
+
+def ledger_words(kws, sid, slugs):
+    """台帳で「公開済み」のまま、URL が取り下げた記事を指している語"""
+    return [k["keyword"] for k in kws if k.get("site") == sid and k.get("keyword")
+            and str(k.get("status", "")).strip() == "公開済み"
+            and str(k.get("url") or "").rstrip("/").rsplit("/", 1)[-1] in slugs]
+
+
+def retire_ledger(done):
+    """取り下げ終えた記事の台帳の語を「対象外」にする。統合（auto_merge）も語を外すが、AI の作業場の通行証で動くため
+    外せないことがあり（応答を見ていない）、取り下げた2本が「公開済み」のまま残って公開本数の照合が合わなかった
+    （2026-12-14 の週次）。ここは鍵を持つ機械の手順なので、URL で引いて外し直す"""
+    if not done:
+        return
+    import hub_client as HC
+    if not HC.enabled():
+        return
+    try:
+        kws = HC.all_kw(strict=True)
+    except Exception as e:  # noqa: BLE001  台帳が読めない回は次の取り下げで外し直す（週次の照合が見張る）
+        print(f"  台帳を読めず、取り下げた記事の語を外せませんでした: {type(e).__name__}")
+        return
+    by_site = {}
+    for r in done:
+        by_site.setdefault(r["site"], set()).add(r["slug"])
+    for sid, slugs in by_site.items():
+        words = ledger_words(kws, sid, slugs)
+        if words:
+            r = HC.retire_kw(sid, words, "取り下げ（統合・301）", force=True) or {}
+            print(f"  [{_label(sid)}] 台帳の語 {len(words)}語を対象外に: {'できました' if r.get('ok') else '失敗（週次の公開本数の照合が知らせます）'}")
 
 
 def _label(sid):
