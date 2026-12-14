@@ -8,8 +8,6 @@ date: 2026-09-07
 modified: 2026-12-05
 eyecatch: /images/clinic-dx-jirei/eyecatch.png
 depth: standard
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 19, persona: 19, aio: 20}
 faq:
   - q: クリニックDXの事例にはどんなものがありますか？
     a: オンライン予約・AI問診・LINE公式・電子カルテ音声入力・キャッシュレス決済の5領域が代表例です。
@@ -34,6 +32,9 @@ diagrams:
     type: flow
     title: DX事例を自院に取り入れる3ステップ
     items: ["課題を1つ選ぶ", "小さく導入する", "定着後に拡張する"]
+score: 89
+score_breakdown: {originality: 85, extractability: 88, decision: 93}
+quality_attempts: 6
 ---
 **クリニックDXの事例は、オンライン予約・AI問診・LINE公式アカウント・電子カルテの音声入力・キャッシュレス決済という5つの業務領域に整理できます。**クリニックDXで最初に入れる1つは、診療中に取れない電話が1割を超える日が続くかどうかで決めます。超えるならオンライン予約、超えないなら受付・問診・会計のうち負担の最も大きい業務を選びます。当社がホームページを見直したクリニック10院では、6院以上がそのときにWeb予約を新しく入れました。
 

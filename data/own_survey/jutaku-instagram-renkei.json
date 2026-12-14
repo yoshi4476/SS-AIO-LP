@@ -1,6 +1,91 @@
 {
+ "v": 2,
  "slug": "jutaku-instagram-renkei",
- "ok": false,
- "why": "答えが0件（4件以上で数える）",
- "claims": []
+ "ok": true,
+ "date": "2026-12-14",
+ "questions": [
+  "住宅会社 Instagram 連携について教えてください",
+  "住宅会社 Instagram 連携について、「住宅会社のInstagram連携とは？」を教えてください",
+  "住宅会社 Instagram 連携について、「住宅会社にInstagram連携が必要な3つの理由」を教えてください",
+  "住宅会社 Instagram 連携について、「サイトにInstagramを埋め込むにはどうする？」を教えてください",
+  "住宅会社 Instagram 連携について、「GoogleビジネスプロフィールとInstagramはどう連携する？」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "サイトにInstagramを埋め込むにはどうする？",
+   "words": [
+    "サイト"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "GoogleビジネスプロフィールとInstagramはどう連携する？",
+   "words": [
+    "Googleビジネスプロフィール"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "プロフィールリンクと投稿で相互送客を設計する",
+   "words": [
+    "プロフィールリンク",
+    "相互送客",
+    "投稿"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "施工事例・お客様の声をInstagramと連携させる工夫",
+   "words": [
+    "施工事例",
+    "客様",
+    "工夫"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "AI検索時代のInstagram連携で気をつけること",
+   "words": [
+    "AI検索時代"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai.7senses.co.jp": "self",
+  "daiwahouse.co.jp": "peer",
+  "iezukuri-business.homes.jp": "portal",
+  "ja-jp.facebook.com": "video",
+  "prtimes.jp": "media",
+  "service.aainc.co.jp": "peer",
+  "sinmido.com": "peer",
+  "support.google.com": "peer",
+  "supportportal.dixa.help": "peer",
+  "sy-str.co.jp": "peer",
+  "wordpress.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 2,
+  "進め方の手順": 2,
+  "専門家への相談": 0
+ },
+ "chars": 6149,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『Googleビジネスプロフィール』に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え4件のうち、『サイト』に触れたものは3件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、専門家への相談は0件、期間（◯か月・◯日など）は1件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは11件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、ポータル・比較サイトが1件、動画・SNS・ブログが1件でした。"
+ ]
 }
