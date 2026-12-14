@@ -306,4 +306,6 @@ OB客紹介の仕組みは、引き渡し後の接点作りが起点です。そ
 
 すべての施策を一度に完璧にする必要はありません。接点作りから順に手を付け、3か月ごとに紹介件数を数えて変化を確かめてください。
 
-見学会にOB客を招く進め方は[見学会集客を伸ばす6つの施策｜申込を増やす導線設計](/ai-marketing/kengakukai-shukyaku-hoho/)で解説しています。AIへの備えは[AIO導入のメリット5つと費用相場](/aio/aio-taisaku-donyu-hoho/)、集客の全体像は[資料請求を増やす方法](/ai-marketing/shiryoseikyu-fuyasu-hoho/)や[AI集客の完全ガイド](/ai-marketing/ai-shukyaku-guide/)でも解説しています。
+見学会にOB客を招く進め方は[見学会集客を伸ばす6つの施策｜申込を増やす導線設計](/ai-marketing/kengakukai-shukyaku-hoho/)で解説しています。
+
+AIへの備えは[AIO導入のメリット5つと費用相場](/aio/aio-taisaku-donyu-hoho/)、集客の全体像は[資料請求を増やす方法](/ai-marketing/shiryoseikyu-fuyasu-hoho/)や[AI集客の完全ガイド](/ai-marketing/ai-shukyaku-guide/)でも解説しています。
