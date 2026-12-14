@@ -55,7 +55,7 @@ diagrams:
 
 選ぶときの基準は[AIOとSEOの違いとは？](/aio/aio-to-seo-no-chigai/)でも扱っています。
 
-関連する内容として[BtoB向けAIO対策会社の選び方](/aio/btob-aio-taisaku-kaisha/)も公開しています。
+近い論点を[BtoB向けAIO対策会社の選び方](/aio/btob-aio-taisaku-kaisha/)で扱っています。
 
 関連する内容として[飲食店のSEO対策｜自社予約を増やす5手順とAI検索対応](/seo/inshokuten-seo-taisaku/)も公開しています。
 

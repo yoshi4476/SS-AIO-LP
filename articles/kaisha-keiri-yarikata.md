@@ -81,7 +81,7 @@ faq:
 
 近い論点を[経理の残業を減らす7つの方法](/blog/keiri-zangyo-herasu/)で扱っています。
 
-あわせて[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)もご覧ください。
+近い論点を[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)で扱っています。
 
 | 周期 | 主な業務 | 期限・目安 | 遅れると起きること |
 |:--|:--|:--|:--|

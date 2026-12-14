@@ -160,7 +160,7 @@ quality_attempts: 3
 
 近い論点を[不動産会社の集客方法](/aio/fudousan-kaisha-shukyaku-houhou/)で扱っています。
 
-関連する内容として[クリニックの選ばれるホームページ](/aio/clinic-erabareru-homepage/)も公開しています。
+近い論点を[クリニックの選ばれるホームページ](/aio/clinic-erabareru-homepage/)で扱っています。
 
 グルメサイト経由の予約が多い店なら、公式サイトの記事を代行に任せてください。AIは公式サイトも出典に選ぶため、自社の入口を育てる意味があります。
 

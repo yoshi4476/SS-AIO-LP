@@ -45,7 +45,7 @@ faq:
 
 関連する内容として[記帳代行サービスを頼んでも残る5つの作業](/blog/kichodaiko-service-nokoru-sagyou)も公開しています。
 
-あわせて[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)もご覧ください。
+近い論点を[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)で扱っています。
 
 関連する内容として[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)も公開しています。
 

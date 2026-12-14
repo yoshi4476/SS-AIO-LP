@@ -62,7 +62,7 @@ faq:
 
 近い論点を[IT導入補助金2026｜個人事業主の変更点と申請枠](/blog/it-hojokin-2026-kojinjigyonushi/)で扱っています。
 
-あわせて[創業支援等事業者の補助金](/blog/sogyo-shien-hojokin-kojinjigyonushi/)もご覧ください。
+近い論点を[創業支援等事業者の補助金](/blog/sogyo-shien-hojokin-kojinjigyonushi/)で扱っています。
 
 個人事業主が対象になるかどうかの条件は、[個人事業主のAI導入補助金](/blog/kojin-jigyonushi-ai-hojokin/)で解説しています。
 

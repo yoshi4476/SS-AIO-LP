@@ -156,7 +156,7 @@ Suicaに限らない経費精算では、2026年4月〜2026年11月の77件の�
 
 **Suicaの照合は、月末に履歴を印字し、申請と金額・日付だけを突き合わせ、ずれた明細だけを戻します。**
 
-あわせて[経理アウトソーシング導入事例｜3パターンで見る選び方](/blog/keiri-outsourcing-donyu-jirei/)もご覧ください。
+近い論点を[経理アウトソーシング導入事例｜3パターンで見る選び方](/blog/keiri-outsourcing-donyu-jirei/)で扱っています。
 
 <figure><img src="/images/keihi-seisan-suica/tejun.png" alt="Suicaの履歴を毎月照合する手順。月末に履歴を印字する、業務の乗車に印を付ける、申請と金額・日付を照合する、差異の明細だけ戻す" loading="lazy"><figcaption>Suicaの履歴を毎月照合する手順</figcaption></figure>
 

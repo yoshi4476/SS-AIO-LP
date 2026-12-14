@@ -55,7 +55,7 @@ faq:
 
 あわせて[税理士に記帳代行を丸投げすると月次が遅れる？](/blog/zeirishi-kichodaiko-marunage/)もご覧ください。
 
-関連する内容として[記帳代行料金表は税理士事務所でどう読む？](/blog/kichodaiko-ryokinhyo-zeirishi/)も公開しています。
+近い論点を[記帳代行料金表は税理士事務所でどう読む？](/blog/kichodaiko-ryokinhyo-zeirishi/)で扱っています。
 
 <div class="definition-box"><span class="term">カルク（CalQ）とは</span>、株式会社エフアンドエムが提供する個人向けの会計サービスです。領収書・レシート・売上の書類を封筒で送ると、記帳から確定申告までを任せられます。</div>
 

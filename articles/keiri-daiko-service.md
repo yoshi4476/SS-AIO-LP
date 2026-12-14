@@ -52,7 +52,7 @@ quality_attempts: 3
 
 <div class="definition-box"><span class="term">経理代行サービスとは</span>、仕訳入力に加えて請求書発行・振込データ作成・入出金管理などの日常的な経理実務を代行するサービスのことです。==帳簿入力だけの「記帳代行」より対応範囲が広く、業務フローの見直しまで担う「経理BPO」より対象は限定的です。==</div>
 
-あわせて[業務委託の経費精算、交通費を本人に払うと源泉漏れ？](/blog/gyomu-itaku-keihi-seisan/)もご覧ください。
+近い論点を[業務委託の経費精算、交通費を本人に払うと源泉漏れ？](/blog/gyomu-itaku-keihi-seisan/)で扱っています。
 
 関連する内容として[年末調整の効率化ポイント5つ](/blog/nencho-koritsuka-houhou/)も公開しています。
 

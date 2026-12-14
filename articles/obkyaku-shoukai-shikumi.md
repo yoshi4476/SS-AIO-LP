@@ -78,7 +78,7 @@ OB客紹介の伸び悩みは、接点の途切れ・依頼タイミングの欠
 
 近い論点を[不動産の個人集客とは？会社に頼らず伸ばす5つの施策](/ai-marketing/fudousan-kojin-shukyaku/)で扱っています。
 
-あわせて[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)もご覧ください。
+近い論点を[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)で扱っています。
 
 <figure><img src="/images/obkyaku-shoukai-shikumi/genin.png" alt="OB客紹介が増えない3つの原因: 引き渡し後に接点が途切れる、紹介を頼むタイミングがない、紹介するメリットが伝わらない" loading="lazy"><figcaption>OB客紹介が増えない3つの原因</figcaption></figure>
 
@@ -96,7 +96,7 @@ OB客紹介の伸び悩みは、接点の途切れ・依頼タイミングの欠
 
 仕組み化の起点は、フォロー接点の設計から謝礼制度まで、5つの施策を順に整えることです。
 
-近い論点を[不動産会社の集客方法](/aio/fudousan-kaisha-shukyaku-houhou/)で扱っています。
+関連する内容として[不動産会社の集客方法](/aio/fudousan-kaisha-shukyaku-houhou/)も公開しています。
 
 <figure><img src="/images/obkyaku-shoukai-shikumi/shikumi-flow.png" alt="OB客紹介の仕組み化5ステップ: フォロー接点を作る、依頼時期を決める、謝礼制度を用意、OB訪問会に招待、紹介の言葉を渡す" loading="lazy"><figcaption>OB客紹介の仕組み化5ステップ</figcaption></figure>
 

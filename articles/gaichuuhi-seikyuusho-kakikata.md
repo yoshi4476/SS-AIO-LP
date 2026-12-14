@@ -52,6 +52,12 @@ quality_attempts: 3
 
 **外注費の請求書とは、外注先の業務内容と金額を証明する書類で、仕入税額控除を受けるには6項目の記載が必須です。**
 
+関連する内容として[経理業務の自動化事例5つ](/blog/keiri-gyomu-jidoka-jirei/)も公開しています。
+
+近い論点を[freeeの経費精算のやり方](/blog/freee-keihi-seisan-yarikata/)で扱っています。
+
+あわせて[SMBCグループの経理自動化事例](/blog/smbc-keiri-jidouka/)もご覧ください。
+
 <div class="definition-box"><span class="term">適格請求書(インボイス)とは</span>、発行事業者の登録番号など決められた項目を満たした請求書のことです。==この項目が欠けていると、仕入税額控除を受けられない場合があります。==</div>
 
 <figure><img src="/images/gaichuuhi-seikyuusho-kakikata/kisai.png" alt="適格請求書の必須記載項目6つ: 発行者の氏名・登録番号、取引年月日、取引内容、税率ごとの対価と適用税率、税率ごとの消費税額、受領者の氏名・名称" loading="lazy"><figcaption>適格請求書の必須記載項目6つ</figcaption></figure>
@@ -150,6 +156,8 @@ quality_attempts: 3
 ## 外注費の請求書テンプレート・記載例
 
 **外注費の請求書テンプレートは、6つの必須項目に加えて、支払期日と振込先を明記すると実務でそのまま使えます。**
+
+関連する内容は[請求書テンプレート、個人事業主が直す欄は4つ？](/blog/seikyusho-template-kojinjigyonushi/)で整理しています。
 
 個人のデザイナーにチラシのデザインを外注したときの、請求書の記載例です。
 

@@ -53,7 +53,7 @@ quality_attempts: 3
 
 **個人事業主の外注費の請求書は、源泉徴収の要否・消費税・家族への支払いの3点で、会社と扱いが変わります。**
 
-あわせて[sweeepの請求書は旧資料のまま決めるとNG](/blog/sweeep-seikyusho/)もご覧ください。
+近い論点を[sweeepの請求書は旧資料のまま決めるとNG](/blog/sweeep-seikyusho/)で扱っています。
 
 関連する内容として[AI OCRの請求書読み取りで防げない誤り4つ](/blog/ai-ocr-seikyusho/)も公開しています。
 
@@ -147,7 +147,7 @@ quality_attempts: 3
 
 **外注費の請求書の失敗は、給与に近い支払いを外注費にする、雇ったあとの源泉漏れ、登録番号の区分漏れの3つです。**
 
-あわせて[経費精算は業務委託先にどう払う？](/blog/gyomu-itaku-keihi-seisan/)もご覧ください。
+近い論点を[経費精算は業務委託先にどう払う？](/blog/gyomu-itaku-keihi-seisan/)で扱っています。
 
 関連する内容は[インボイス制度の外注費](/blog/invoice-gaichuuhi-menzei-taiou)で整理しています。
 

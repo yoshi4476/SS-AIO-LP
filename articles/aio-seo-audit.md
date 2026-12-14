@@ -55,7 +55,7 @@ faq:
 
 近い論点を[不動産の反響が来ない5つの原因とポータル依存の脱却法](/ai-marketing/fudousan-hankyou-konai/)で扱っています。
 
-関連する内容として[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)も公開しています。
+近い論点を[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)で扱っています。
 
 あわせて[不動産SEO会社への外注は必要か？](/seo/fudousan-seo-kaisha-erabikata/)もご覧ください。
 

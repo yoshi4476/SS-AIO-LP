@@ -82,7 +82,7 @@ faq:
 
 あわせて[クリニック・医療機関の記帳代行](/blog/clinic-kichodaiko/)もご覧ください。
 
-関連する内容として[不動産の記帳代行で締めは翌月20日→8日に？](/blog/fudousan-kichodaiko/)も公開しています。
+近い論点を[不動産の記帳代行で締めは翌月20日→8日に？](/blog/fudousan-kichodaiko/)で扱っています。
 
 <figure><img src="/images/kichodaiko-shikaku-nashi/nagare.png" alt="記帳代行と税理士の受け渡し: 毎月証憑を渡す、記帳代行が入力、迷う仕訳を税理士へ、年1回税理士が申告" loading="lazy"><figcaption>記帳代行と税理士の受け渡し</figcaption></figure>
 

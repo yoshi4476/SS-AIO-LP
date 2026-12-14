@@ -46,7 +46,7 @@ quality_attempts: 5
 
 クリニックの料金ページは、保険診療・自由診療・健康診断・予防接種の4区分に分けて書くのが出発点です。
 
-関連する内容として[歯科医院ホームページで治療説明はどう書く？](/aio/shika-hp-chiryou-setsumei-kakikata/)も公開しています。
+近い論点を[歯科医院ホームページで治療説明はどう書く？](/aio/shika-hp-chiryou-setsumei-kakikata/)で扱っています。
 
 あわせて[クリニック開業の集客準備で外す3つのNG](/aio/clinic-kaigyou-shukyaku/)もご覧ください。
 

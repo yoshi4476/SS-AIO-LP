@@ -49,7 +49,7 @@ faq:
 
 近い論点を[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)で扱っています。
 
-あわせて[クリニックの集客集患サポートとは？3つの型と選び方](/ai-marketing/clinic-shukyaku-shukan-support/)もご覧ください。
+近い論点を[クリニックの集客集患サポートとは？3つの型と選び方](/ai-marketing/clinic-shukyaku-shukan-support/)で扱っています。
 
 あわせて[クリニック集客の設計図](/ai-marketing/clinic-shukyaku-sekkeizu/)もご覧ください。
 

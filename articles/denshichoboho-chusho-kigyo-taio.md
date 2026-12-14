@@ -49,7 +49,7 @@ faq:
 
 検索要件への不安、経理の人手不足、猶予措置の誤解が、中小企業の対応を遅らせている主な原因です。
 
-あわせて[個人事業主の帳簿の付け方](/blog/kojin-jigyonushi-choubo-tsukekata/)もご覧ください。
+近い論点を[個人事業主の帳簿の付け方](/blog/kojin-jigyonushi-choubo-tsukekata/)で扱っています。
 
 近い論点を[経理自動化はPythonで可能か？](/blog/keiri-jidoka-python/)で扱っています。
 

@@ -52,7 +52,7 @@ quality_attempts: 2
 
 不動産の集客ホームページとは、売りたい人・買いたい人からの問い合わせを、ポータルを通さず自社で受ける自社サイトです。
 
-あわせて[不動産の反響が来ない5つの原因とポータル依存の脱却法](/ai-marketing/fudousan-hankyou-konai/)もご覧ください。
+近い論点を[不動産の反響が来ない5つの原因とポータル依存の脱却法](/ai-marketing/fudousan-hankyou-konai/)で扱っています。
 
 関連する内容を先に押さえるなら、[不動産会社ホームページの手数料説明で外す3つのNGと書く4項目](/aio/fudousan-hp-tesuryo-setsumei/)が参考になります。
 

@@ -175,7 +175,7 @@ faq:
 
 近い論点を[クリニック・医療機関の記帳代行](/blog/clinic-kichodaiko/)で扱っています。
 
-あわせて[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)もご覧ください。
+近い論点を[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)で扱っています。
 
 あわせて[不動産の記帳代行で締めは翌月20日→8日に？](/blog/fudousan-kichodaiko/)もご覧ください。
 

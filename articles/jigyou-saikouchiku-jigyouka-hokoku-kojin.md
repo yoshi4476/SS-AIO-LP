@@ -66,7 +66,7 @@ faq:
 
 近い論点を[ものづくり補助金の給与支給総額とは？](/blog/monozukuri-hojokin-kyuyo-shikyu-sogaku/)で扱っています。
 
-関連する内容として[ものづくり補助金2025年度](/blog/monozukuri-hojokin-2025-kojinjigyonushi/)も公開しています。
+近い論点を[ものづくり補助金2025年度](/blog/monozukuri-hojokin-2025-kojinjigyonushi/)で扱っています。
 
 あわせて[個人事業主がパソコンを補助金で買う方法｜3制度を比較](/blog/kojinjigyonushi-pc-hojokin-hikaku/)もご覧ください。
 

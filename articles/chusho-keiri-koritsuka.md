@@ -105,7 +105,7 @@ faq:
 
 打ち手は、業務改善・システム化・経理BPO活用という3パターンに大きく分かれます。
 
-関連する内容として[iPhoneで記帳を自動化する3ステップ](/blog/iphone-kicho-jidoka/)も公開しています。
+近い論点を[iPhoneで記帳を自動化する3ステップ](/blog/iphone-kicho-jidoka/)で扱っています。
 
 <figure><img src="/images/chusho-keiri-koritsuka/pattern3.png" alt="打ち手の選択肢3パターン: 業務改善で見直す、システムを導入する、経理BPOに任せる" loading="lazy"><figcaption>打ち手の選択肢3パターン</figcaption></figure>
 

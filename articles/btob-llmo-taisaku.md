@@ -49,7 +49,7 @@ BtoBのLLMO対策とは、生成AIが発注先候補を答えるときに自社�
 
 あわせて[歯科のLLMOとは？ChatGPTに医院を正しく紹介させる4つの手順](/aio/shika-llmo-taisaku/)もご覧ください。
 
-関連する内容として[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)も公開しています。
+近い論点を[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)で扱っています。
 
 選ぶときの基準は[BtoB向けAIO対策会社の選び方](/aio/btob-aio-taisaku-kaisha/)で整理しています。
 

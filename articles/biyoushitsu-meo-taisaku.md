@@ -49,7 +49,7 @@ faq:
 
 関連する内容として[美容室の集客方法｜新規とリピートを両立する6つの取り組み](/ai-marketing/biyoushitsu-shukyaku-houhou/)も公開しています。
 
-あわせて[美容室の集客コンサルに初回面談で聞く5つの質問は？](/aio/biyoushitsu-shukyaku-consul/)もご覧ください。
+近い論点を[美容室の集客コンサルに初回面談で聞く5つの質問は？](/aio/biyoushitsu-shukyaku-consul/)で扱っています。
 
 あわせて[美容室の集客支援で予約サイト頼みはNG](/aio/biyoushitsu-shukyaku-shien/)もご覧ください。
 

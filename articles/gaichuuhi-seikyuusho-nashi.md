@@ -51,7 +51,7 @@ faq:
 
 **外注費は請求書がなくても、支払いの事実を示す証憑があれば経費計上できます。**法人税・所得税の計算上、請求書の保存は経費計上の絶対条件ではありません。
 
-あわせて[免税の外注先に一方的な値下げは違反？](/blog/invoice-gaichuuhi-menzei-taiou/)もご覧ください。
+近い論点を[免税の外注先に一方的な値下げは違反？](/blog/invoice-gaichuuhi-menzei-taiou/)で扱っています。
 
 あわせて[請求書の作り方｜テンプレート8要素と3ステップ](/blog/seikyusho-tsukurikata/)もご覧ください。
 
@@ -203,7 +203,7 @@ faq:
 
 関連する内容として[バックオフィス外注で増える社内の手間3つ](/blog/backoffice-gaichu/)も公開しています。
 
-関連する内容として[クリニックの経理で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)も公開しています。
+近い論点を[クリニックの経理で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)で扱っています。
 
 <figure><img src="/images/gaichuuhi-seikyuusho-nashi/hikaku.png" alt="請求書なし対応のNGパターンとOKパターン: NGパターンは記録を残さず現金で払う・証憑なしで経費計上する・控除率を確認せず計算する、OKパターンは振込明細か出金伝票を残す・支払通知書を作成して送る・経過措置の控除率で計算する" loading="lazy"><figcaption>請求書なし対応のNGパターンとOKパターン</figcaption></figure>
 

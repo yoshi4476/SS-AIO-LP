@@ -221,6 +221,14 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "AIOの異常検知アラートはどう設定しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "GA4のカスタムインサイトを週単位・前週比2割減で作り、Search Consoleは28日比較を週1回行います。"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "AIOの異常検知は自社でどこまで設定できますか？",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -347,7 +355,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
       </div>
     </aside>
     <div class="article-body">
-      <p><strong>AIOの異常検知アラートは、GA4のカスタムインサイト・Search Consoleの週次比較・クローラーの到達確認の3つを組み合わせて設定します。</strong>1つの道具で全部は見張れません。AIに読まれなくなった・検索に出なくなった・AI経由の人が来なくなった、の3つは記録される場所が違うからです。当社は自社サイトをAIO対策の実験場にし、主要AIクローラー20種の許可と引用状況を日次で計測しています。その運用で実際に使っている設定と、誤報を出さない決め方をまとめました。</p>
+      <p><strong>AIOの異常検知アラートは、GA4のカスタムインサイト・Search Consoleの週次比較・クローラーの到達確認の3つを組み合わせて設定します。</strong>1つの道具で全部は見張れません。AIに読まれなくなった・検索に出なくなった・AI経由の人が来なくなった、の3つは記録される場所が違うからです。当社は自社3サイトで、2026年8月12日〜11月9日の90日に生成AIから来た訪問を185セッション計測しました。主要AIクローラー20種の許可と引用状況も日次で見ています。その運用で実際に使っている設定と、誤報を出さない決め方をまとめました。</p>
 <div class="target-reader">この記事は、AI検索からの表示や問い合わせが急に減ったときに、すぐ気づける仕組みを作りたい中小企業の経営者・Web担当者向けです。</div>
 
 <p class="freshness">※ 2026年10月時点の情報です。GA4とSearch Consoleの機能は、Googleのヘルプで確認した時点のものです。</p>
@@ -357,12 +365,6 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="aio3">AIOの異常検知とは？見張るのは「届く・出る・来る」の3段</h2>
 <p><strong>AIOの異常検知は、AIに読まれる・検索に出る・人が来るの3段のどこで落ちたかを、自動で知らせる仕組みです。</strong></p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/aio-ijou-kenchi-alert-settei/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>実測の参考として、当社は自社サイトをAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています（出典: 自社サイトの実装）。</p>
-<div class="definition-box"><span class="term">AIOの異常検知アラートとは</span>、AI検索からの表示や訪問、AIクローラーの到達が普段より大きく減ったときに、担当者へメールなどで自動的に知らせる設定のことです。</div>
-
-<p>AIOという言葉そのものの意味は<a href="/aio/aio-towa/">AIOとは何かを解説した記事</a>にまとめ、ここでは見張り方に絞ります。</p>
-<p><img alt="AIOで見張る異常の3つの種類" src="/images/aio-ijou-kenchi-alert-settei/shurui.png" /></p>
-<p>AI検索の異常は、3つの種類に分かれます。1つ目はクローラーの遮断やページの404で「届かない」状態です。2つ目は検索の表示が急に落ちて「出ない」状態です。3つ目はAI経由の訪問が減って「来ない」状態です。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -389,6 +391,12 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 </tr>
 </tbody>
 </table></div>
+<p>実測の参考として、当社は自社サイトをAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています（出典: 自社サイトの実装）。</p>
+<div class="definition-box"><span class="term">AIOの異常検知アラートとは</span>、AI検索からの表示や訪問、AIクローラーの到達が普段より大きく減ったときに、担当者へメールなどで自動的に知らせる設定のことです。</div>
+
+<p>AIOという言葉そのものの意味は<a href="/aio/aio-towa/">AIOとは何かを解説した記事</a>にまとめ、ここでは見張り方に絞ります。</p>
+<p><img alt="AIOで見張る異常の3つの種類" src="/images/aio-ijou-kenchi-alert-settei/shurui.png" /></p>
+<p>AI検索の異常は、3つの種類に分かれます。1つ目はクローラーの遮断やページの404で「届かない」状態です。2つ目は検索の表示が急に落ちて「出ない」状態です。3つ目はAI経由の訪問が減って「来ない」状態です。</p>
 <p><strong>3段のうち、上の段が止まると下の段も止まります。</strong>そのため、通知が来たら「届く」から順に疑うのが早道です。</p>
 <h2 id="_1">どの異常から先に知らせるべきか</h2>
 <p><strong>最初に設定すべきは「届かない」の見張りで、1ページが消えるだけで、そのページの表示がまるごと失われます。</strong></p>
@@ -435,7 +443,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
 <h2 id="ai_1">AIクローラーの遮断とページの消失を見張る設定</h2>
 <p><strong>「届かない」の見張りは、主要ページの応答コードとrobots.txtの中身を毎日確かめる定期チェックで作ります。</strong></p>
-<p>関連する内容として<a href="/aio/aio-junni-hendou-riyuu/">AIOの順位が変動する理由は？</a>も公開しています。</p>
+<p>近い論点を<a href="/aio/aio-junni-hendou-riyuu/">AIOの順位が変動する理由は？</a>で扱っています。</p>
 <p>確かめる項目は4つです。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -483,6 +491,9 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h3 id="3-0">失敗3: 「0件」を異常なしと読む</h3>
 <p>起きたことは、検出の仕組みが動いていないのに「異常0件」と表示されるケースです。原因は、見つからなかったことと、検査が動かなかったことを区別していないことにあります。</p>
 <p>避け方は、<strong>見つかるはずの例で検出器を一度試す</strong>ことです。わざとnoindexを付けたテスト用ページを置き、通知が来るかを確かめてください。</p>
+<h3 id="4">失敗4: 少ないクリックの割合でアラートを作る</h3>
+<p>起きたことは、当社のAI集客ラボ全体の数字です。2026年8月14日〜9月11日に、検索語254個・ページ78の組み合わせ291件はのべ2,156回表示され、クリックは7回でした。原因は、クリックが数回の規模では、1回の増減で割合が大きく動くことです。</p>
+<p>避け方は、<strong>クリックの割合ではなく、表示の実数や表示が0になったページ数で見る</strong>ことです。</p>
 <p>関連して、施策の側で避けたい行動は<a href="/aio/aio-taisaku-yattewaikenai/">AIO対策でやってはいけない5つのNG行動</a>にまとめています。</p>
 <p>AI検索への対応で抜けている箇所は、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で見られます。登録は要らず、結果はその場で出ます。</p>
 <h2 id="_5">通知が来たら何をするか：原因の切り分け</h2>
@@ -493,6 +504,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <div class="cta-box"><p>アラートの設定から、通知が来たときの原因調べと直しまで、まとめてご相談ください。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="_6">よくある質問</h2>
+<details><summary>AIOの異常検知アラートはどう設定しますか？</summary><p class="faq-a">GA4のカスタムインサイトを週単位・前週比2割減で作り、Search Consoleは28日比較を週1回行います。</p></details>
+
 <details><summary>AIOの異常検知は自社でどこまで設定できますか？</summary><p class="faq-a">GA4のカスタムインサイトとSearch Consoleの週次比較は、管理画面の操作だけで社内で設定できます。</p></details>
 
 <details><summary>運用代行に頼むと何をしてもらえますか？</summary><p class="faq-a">3種類の見張りの設定に加え、通知が来たときの原因の切り分けと記事やサイト設定の直しまで行います。</p></details>
@@ -513,7 +526,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
       <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 
-      <section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/shuhou-betsu-ctr/">手法別（AIO・SEO・MEO・補助金）の検索クリック率（表示46,673回の集計）</a>（母数46,673回（表示）・2026-09-06〜2026-12-04）</li><li><a href="/data/ai-keiyu-ryunyu/">生成AI経由の流入（90日で215セッション）</a>（母数215セッション・2026-09-06〜2026-12-04）</li><li><a href="/data/ai-shutten-no-shurui/">AIの回答で出典に選ばれたページの種類（出典908件）</a>（母数908件（出典URL）・2026-11-01〜2026-11-01）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
+      <section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/shuhou-betsu-ctr/">手法別（AIO・SEO・MEO・補助金）の検索クリック率（表示52,800回の集計）</a>（母数52,800回（表示）・2026-09-13〜2026-12-11）</li><li><a href="/data/ai-keiyu-ryunyu/">生成AI経由の流入（90日で222セッション）</a>（母数222セッション・2026-09-13〜2026-12-11）</li><li><a href="/data/ai-shutten-no-shurui/">AIの回答で出典に選ばれたページの種類（出典908件）</a>（母数908件（出典URL）・2026-11-01〜2026-11-01）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
     <li class="cat-aio"><a href="/aio/ai-kensaku-taiou-settei/"><span class="thumb"><img src="/images/shelf/aisearch-1.webp" alt="AI検索対応とは？公開前に済ませる7つの設定項目のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-09-16">2026.09.16</time><h3>AI検索対応とは？公開前に済ませる7つの設定項目<span class="tag">AIO・LLMO</span></h3></a></li>
     <li class="cat-aio"><a href="/aio/ai-kensaku-taisaku-dairiten-junbi/"><span class="thumb"><img src="/images/shelf/aisearch-2.webp" alt="AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-19">2026.10.19</time><h3>AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方<span class="tag">AIO・LLMO</span></h3></a></li>
     <li class="cat-aio"><a href="/aio/ai-overview-tenpo-shukyaku/"><span class="thumb"><img src="/images/shelf/marketing-2.webp" alt="AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-13">2026.10.13</time><h3>AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方<span class="tag">AIO・LLMO</span></h3></a></li>

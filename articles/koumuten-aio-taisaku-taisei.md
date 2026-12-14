@@ -52,7 +52,7 @@ faq:
 
 関連する内容として[工務店・注文住宅のLLMO](/aio/koumuten-chumon-jutaku-llmo/)も公開しています。
 
-あわせて[AIOという言葉の意味は？](/aio/aio-kotoba/)もご覧ください。
+近い論点を[AIOという言葉の意味は？](/aio/aio-kotoba/)で扱っています。
 
 <div class="definition-box"><span class="term">工務店のAIO対策とは</span>、施主が家づくりをAIに質問したとき、自社の性能値や施工事例が根拠として使われ、社名が候補に挙がる状態を保つ取り組みです。</div>
 

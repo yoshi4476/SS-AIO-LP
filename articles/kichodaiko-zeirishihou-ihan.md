@@ -52,7 +52,7 @@ quality_attempts: 4
 
 あわせて[介護事業の記帳代行は何を任せる？](/blog/kaigo-kichodaiko/)もご覧ください。
 
-あわせて[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)もご覧ください。
+近い論点を[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)で扱っています。
 
 つまり、無資格の会社に頼めるのは記帳までで、申告書の作成と税務の判断は税理士に頼む、というのが結論です。資格の要否は[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)にもまとめています。活用の考え方は[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)、つまずきやすい点は[記帳代行を税理士以外に頼む落とし穴](/blog/kichodaiko-zeirishi-igai/)、業種別の例は[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)で読めます。
 

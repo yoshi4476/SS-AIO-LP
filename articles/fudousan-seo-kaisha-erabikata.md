@@ -86,7 +86,7 @@ quality_attempts: 3
 
 不動産SEO会社を選ぶ基準は、業界知識・YMYL理解・AIO対応・レポートの透明性・契約の柔軟性・データの引き渡しの6点に整理できます。
 
-関連する内容として[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)も公開しています。
+近い論点を[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)で扱っています。
 
 関連する内容として[AIOとSEOの違いとは？](/aio/aio-to-seo-no-chigai/)も公開しています。
 

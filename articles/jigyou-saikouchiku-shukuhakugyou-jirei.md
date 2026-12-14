@@ -75,7 +75,7 @@ faq:
 
 関連する内容として[ものづくり補助金｜建設業の採択事例3業種と上限9,000万円](/blog/monozukuri-hojokin-kensetsugyou-jirei/)も公開しています。
 
-関連する内容として[宿泊業のIT導入補助金は有利？](/blog/it-hojokin-shukuhakugyou/)も公開しています。
+近い論点を[宿泊業のIT導入補助金は有利？](/blog/it-hojokin-shukuhakugyou/)で扱っています。
 
 あわせて[宿泊業のAI導入補助金はいくら？](/blog/shukuhakugyou-ai-hojokin-hojogaku-meyasu/)もご覧ください。
 

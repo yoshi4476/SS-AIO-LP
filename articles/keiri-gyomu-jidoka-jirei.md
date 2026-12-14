@@ -54,7 +54,7 @@ quality_attempts: 3
 
 関連する内容として[インボイス制度の経理システムで残る3つの問題](/blog/invoice-keiri-system/)も公開しています。
 
-あわせて[クリニックの経理で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)もご覧ください。
+近い論点を[クリニックの経理で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)で扱っています。
 
 関連する解説は次のとおりです。
 

@@ -148,7 +148,7 @@ AEOとGEOについては、<a href="https://developers.google.com/search/docs/fu
 
 **AIOとLLMOを別物と思い込み、同じ作業に2つの費用を払うのが最も多い失敗の型です。**
 
-関連する内容として[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)も公開しています。
+近い論点を[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)で扱っています。
 
 あわせて[不動産の集客アイデア9つ](/aio/fudousan-shukyaku-idea/)もご覧ください。
 

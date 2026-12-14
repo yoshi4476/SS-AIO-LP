@@ -57,7 +57,7 @@ faq:
 
 あわせて[AIO対策の具体例｜構造別6パターンとNG集](/aio/aio-taisaku-gutairei/)もご覧ください。
 
-関連する内容として[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-checker/)も公開しています。
+近い論点を[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-checker/)で扱っています。
 
 関連する内容として[導入事例の書き方とは？成果につながる6ステップ](/ai-marketing/donyu-jirei-kakikata/)も公開しています。
 

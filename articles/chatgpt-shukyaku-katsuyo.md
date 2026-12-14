@@ -66,7 +66,7 @@ AIの答えは公的資料に基づくとは限らず、論点も抜けること
 
 7つの活用法は、毎日の運用系（1〜4）と、仕組みづくり系（5〜7）に分かれます。
 
-関連する内容として[住宅会社のInstagram連携とは？](/ai-marketing/jutaku-instagram-renkei/)も公開しています。
+近い論点を[住宅会社のInstagram連携とは？](/ai-marketing/jutaku-instagram-renkei/)で扱っています。
 
 関連する内容として[美容室の集客代行は契約でつまずく｜確かめる4つの条項](/aio/biyoushitsu-shukyaku-daikou/)も公開しています。
 

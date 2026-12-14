@@ -60,7 +60,7 @@ faq:
 
 少額の仕入れ・3万円未満の電車代・社員に払う出張旅費などは、帳簿の保存だけで控除できます。
 
-関連する内容として[経費精算の外注で失敗する引き継ぎ](/blog/keihi-seisan-gaichuu/)も公開しています。
+近い論点を[経費精算の外注で失敗する引き継ぎ](/blog/keihi-seisan-gaichuu/)で扱っています。
 
 あわせて[管理会計まで頼む経理BPOの料金｜範囲別の増え方](/blog/kanri-kaikei-jikyu-souba/)もご覧ください。
 
@@ -162,7 +162,7 @@ No.6496は、買手が作って相手の確認を受けた仕入明細書等も�
 
 紛失や未提出の領収書のせいで月次の締めが遅れているなら、社員への注意より、受け取った日にスマホで撮影して送る仕組みに変えるほうが効きます。
 
-あわせて[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)もご覧ください。
+近い論点を[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)で扱っています。
 
 <figure><img src="/images/keihi-seisan-ryoshusho-funshitsu/yobou.png" alt="紛失を減らすための確認4点: 受け取った日に撮影する、提出期限を決めておく、紛失時の届けの書式を決める、不足分を毎週催促する" loading="lazy"><figcaption>紛失を減らすための確認4点</figcaption></figure>
 

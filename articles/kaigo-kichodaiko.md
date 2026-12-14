@@ -69,7 +69,7 @@ faq:
 
 **介護事業所の帳簿は、会計の区分・入金の時期・加算の賃金の3点で一般の会社と違います**。記帳代行を選ぶときは、この3点を扱えるかを聞きます。
 
-関連する内容として[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)も公開しています。
+近い論点を[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)で扱っています。
 
 <figure><img src="/images/kaigo-kichodaiko/nyukin-wakekata.png" alt="介護事業所の収入を国保連からの介護報酬・利用者負担・保険外のサービス代に分けた図"></figure>
 

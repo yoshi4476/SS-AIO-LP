@@ -71,7 +71,7 @@ faq:
 
 記帳代行は入力作業のみ、経理代行は請求書発行まで、経理BPOは給与計算まで範囲が広がります。
 
-あわせて[請求書発行手数料の相場｜代行サービス4タイプの料金差](/blog/seikyusho-hakko-tesuryo-souba/)もご覧ください。
+近い論点を[請求書発行手数料の相場｜代行サービス4タイプの料金差](/blog/seikyusho-hakko-tesuryo-souba/)で扱っています。
 
 あわせて[記帳代行料金表は税理士事務所でどう読む？](/blog/kichodaiko-ryokinhyo-zeirishi/)もご覧ください。
 

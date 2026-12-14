@@ -57,9 +57,9 @@ quality_attempts: 3
 
 あわせて[AIOという言葉の意味は？](/aio/aio-kotoba/)もご覧ください。
 
-関連する内容として[大阪でMEOとAIOを両方任せられる会社は？](/aio/osaka-meo-aio-kaisha/)も公開しています。
+近い論点を[大阪でMEOとAIOを両方任せられる会社は？](/aio/osaka-meo-aio-kaisha/)で扱っています。
 
-近い論点を[AIO導入事例｜自社サイトで実践した4施策と数値](/aio/aio-donyu-jirei/)で扱っています。
+あわせて[AIO導入事例｜自社サイトで実践した4施策と数値](/aio/aio-donyu-jirei/)もご覧ください。
 
 関連する内容として[AIO無料相談で聞く5つのこと](/aio/aio-muryou-soudan/)も公開しています。
 

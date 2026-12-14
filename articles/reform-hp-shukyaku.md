@@ -95,7 +95,7 @@ faq:
 
 必須要素は、施工事例・料金目安・担当者紹介・保証体制・問い合わせ導線・運営者情報の6つです。
 
-関連する内容として[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)も公開しています。
+近い論点を[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)で扱っています。
 
 <figure><img src="/images/reform-hp-shukyaku/koumoku.png" alt="反響を生む6つの必須要素: 施工事例と数値、料金目安の明示、担当者・スタッフ紹介、保証・アフター体制、複数の問い合わせ導線、運営者情報と実績" loading="lazy"><figcaption>反響を生む6つの必須要素</figcaption></figure>
 

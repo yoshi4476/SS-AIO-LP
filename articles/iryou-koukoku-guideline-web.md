@@ -169,7 +169,7 @@ Webサイトを含む医療広告で禁止される表現は、医療法6条の5
 
 あわせて[クリニックの建築事例｜失敗しない5つの視点と坪単価](/ai-marketing/clinic-kenchiku-jirei/)もご覧ください。
 
-関連する内容として[クリニックM&A後の集患再建](/meo/clinic-ma-shukyaku-jirei/)も公開しています。
+近い論点を[クリニックM&A後の集患再建](/meo/clinic-ma-shukyaku-jirei/)で扱っています。
 
 関連する内容として[クリニックのサイバー攻撃事例と集患を守る5つの初動対応](/ai-marketing/clinic-cyber-jirei/)も公開しています。
 

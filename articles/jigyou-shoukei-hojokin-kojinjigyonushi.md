@@ -56,7 +56,7 @@ faq:
 
 近い論点を[飲食店の助成金の条件](/blog/inshokuten-joseikin-jouken/)で扱っています。
 
-あわせて[歯科医院の助成金の対象は？](/blog/shika-iin-joseikin-taisho/)もご覧ください。
+近い論点を[歯科医院の助成金の対象は？](/blog/shika-iin-joseikin-taisho/)で扱っています。
 
 対象になる範囲は、[外国人雇用の助成金は個人事業主も対象](/blog/gaikokujin-koyou-joseikin-kojinjigyonushi/)で解説しています。
 

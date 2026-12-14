@@ -85,7 +85,7 @@ faq:
 
 **自動車整備業で対象になりやすいのは、広報費・ウェブサイト関連費・機械装置等費の3区分です。**いずれも新規顧客の獲得につながる目的が明確であることが条件です。
 
-関連する内容として[自動車整備の補助金コンサル選び](/blog/jidousha-seibi-hojokin-consul/)も公開しています。
+近い論点を[自動車整備の補助金コンサル選び](/blog/jidousha-seibi-hojokin-consul/)で扱っています。
 
 <figure><img src="/images/jizokuka-hojokin-jidousha-seibi/keihi3.png" alt="自動車整備業で対象になる経費の3区分: 広報費は看板・チラシ・DM等の販路開拓費、ウェブサイト関連費はHP制作・予約導線の新設費、機械装置等費はエアーコンプレッサー等の専用設備導入費" loading="lazy"><figcaption>自動車整備業で対象になる経費の3区分</figcaption></figure>
 

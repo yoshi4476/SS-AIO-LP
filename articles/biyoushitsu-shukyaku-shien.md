@@ -56,7 +56,7 @@ quality_attempts: 3
 
 美容室の集客支援とは、予約サイト・公式サイト・AI検索での見え方を、外部の会社が整えて運用することです。
 
-あわせて[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)もご覧ください。
+近い論点を[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)で扱っています。
 
 <div class="definition-box"><span class="term">美容室の集客支援とは</span>、新しいお客様が美容室を見つけて予約するまでの経路を、外部の会社が整える仕事です。対象は予約・口コミサイトの掲載、公式サイトのページ、AI検索での紹介のされ方です。</div>
 

@@ -63,7 +63,7 @@ faq:
 
 近い論点を[AIO導入事例｜自社サイトで実践した4施策と数値](/aio/aio-donyu-jirei/)で扱っています。
 
-関連する内容として[AIO代理店の選び方](/aio/aio-dairiten-erabikata/)も公開しています。
+近い論点を[AIO代理店の選び方](/aio/aio-dairiten-erabikata/)で扱っています。
 
 あわせて[AIOサービス比較で外す5つの落とし穴](/aio/aio-service-hikaku/)もご覧ください。
 

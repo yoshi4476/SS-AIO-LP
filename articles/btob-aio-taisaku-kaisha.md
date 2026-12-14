@@ -51,7 +51,7 @@ faq:
 
 **BtoB向けAIO対策会社とは、AI Overviewや生成AI検索での引用獲得を、BtoB特有の検討プロセスに合わせて支援する会社です。**
 
-関連する内容として[ウェビナー集客の平均参加率46%と申込を増やす5つの施策](/ai-marketing/webinar-shukyaku-hoho/)も公開しています。
+近い論点を[ウェビナー集客の平均参加率46%と申込を増やす5つの施策](/ai-marketing/webinar-shukyaku-hoho/)で扱っています。
 
 つまずきやすい点は[LLMO対策会社のおすすめ一覧の落とし穴](/aio/llmo-taisaku-kaisha-osusume/)で整理しています。
 

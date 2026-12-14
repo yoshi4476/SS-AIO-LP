@@ -70,7 +70,7 @@ Googleのガイドには、AI検索のための特別なファイルや書き方
 
 外注前に、自社の数字・現場の経験・サイトの更新権限・問い合わせの記録の4つを渡せる状態にします。
 
-あわせて[士業の集客代行で失敗する3つの落とし穴と依頼先の見分け方](/aio/shigyou-shukyaku-daikou/)もご覧ください。
+近い論点を[士業の集客代行で失敗する3つの落とし穴と依頼先の見分け方](/aio/shigyou-shukyaku-daikou/)で扱っています。
 
 <figure><img src="/images/aio-gaichuu/buntan.png" alt="外注先と自社の分担: 狙う語は外注先が候補を出し自社が決める、一次情報は自社が出す、記事は外注先が直し自社が事実を確かめる、報告は自社が読んで決める" loading="lazy"><figcaption>外注先と自社の分担</figcaption></figure>
 

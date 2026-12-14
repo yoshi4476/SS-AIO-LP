@@ -169,7 +169,7 @@ faq:
 
 **個人店の帳簿づけは、青色申告で65万円控除を狙うなら複式簿記に対応したクラウド会計ソフトを選ぶのが現実的です。**
 
-あわせて[現金払いは否認の落とし穴？](/blog/gaichuuhi-seikyuusho-nashi/)もご覧ください。
+近い論点を[現金払いは否認の落とし穴？](/blog/gaichuuhi-seikyuusho-nashi/)で扱っています。
 
 控除額の条件は明確です。国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2072.htm" target="_blank" rel="noopener">No.2072 青色申告特別控除</a>によると、複式簿記で記帳し、貸借対照表と損益計算書を添付して期限内に申告すると55万円控除が受けられます。さらにe-Taxで申告するか優良な電子帳簿保存を行うと、65万円控除になります。
 

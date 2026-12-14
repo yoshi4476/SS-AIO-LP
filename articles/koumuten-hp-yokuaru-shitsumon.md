@@ -69,7 +69,7 @@ faq:
 
 関連する内容として[YouTube SEO対策の費用はいつ払う？](/aio/youtube-seo-taisaku-hiyou/)も公開しています。
 
-関連する内容として[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)も公開しています。
+近い論点を[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)で扱っています。
 
 55,393件の検索を調べた<a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">2026年の学術調査（arXiv 2605.14021）</a>では、AI Overviewが出た割合は全体で13.7%でした。質問形の検索に絞ると**64.7%**まで上がります。
 

@@ -54,7 +54,7 @@ quality_attempts: 3
 
 関連する内容として[開業したばかりの経理代行、使うべき？判断基準3つ](/blog/keiri-daiko-kaigyou/)も公開しています。
 
-関連する内容として[記帳代行の自動化とは？判断基準3つ【2026年】](/blog/kichodaiko-jidoka/)も公開しています。
+近い論点を[記帳代行の自動化とは？判断基準3つ【2026年】](/blog/kichodaiko-jidoka/)で扱っています。
 
 実際の進め方は[経理AI自動化とは？できること5つと導入4ステップ](/blog/keiri-jidoka-ai/)で整理しています。
 

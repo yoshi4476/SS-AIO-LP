@@ -146,7 +146,7 @@ faq:
 
 **士業の申請でのつまずきは、契約のタイミングと申請名義の2点に集中しています。**制度が複雑だからではなく、順番と範囲の確認不足が主な原因です。
 
-関連する内容として[AI導入補助金の不採択理由7つと再申請までにやるべき対策](/blog/ai-hojokin-futaitaku-riyu/)も公開しています。
+近い論点を[AI導入補助金の不採択理由7つと再申請までにやるべき対策](/blog/ai-hojokin-futaitaku-riyu/)で扱っています。
 
 <figure><img src="/images/roudouhoken-nendokoshin-denshishinsei/ngok.png" alt="士業の申請でありがちなNG・OK比較: NG例は交付決定前の契約・顧問先分の名義違い・見込み数字、OK例は決定後の契約・自事務所分のみ・実測値"><figcaption>士業の申請でありがちなNG・OK</figcaption></figure>
 

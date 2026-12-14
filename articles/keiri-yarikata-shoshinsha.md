@@ -77,7 +77,7 @@ faq:
 
 あわせて[月次決算とは？初心者向けの基本と進め方5ステップ](/blog/getsuji-kessan-nyumon/)もご覧ください。
 
-あわせて[フリーランスの経理のやり方](/blog/freelance-keiri-yarikata/)もご覧ください。
+近い論点を[フリーランスの経理のやり方](/blog/freelance-keiri-yarikata/)で扱っています。
 
 <figure><img src="/images/keiri-yarikata-shoshinsha/gosuteppu.png" alt="経理のやり方5ステップ: 証憑を集める、帳簿に記帳する、月次で確認する、書類を保存する、申告に備える" loading="lazy"><figcaption>経理のやり方5ステップ</figcaption></figure>
 

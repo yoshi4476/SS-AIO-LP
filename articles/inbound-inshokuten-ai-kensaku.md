@@ -60,7 +60,7 @@ AIO対策とは、訪日客がGoogleで店を調べたときに出るAIの答え
 
 近い論点を[飲食店の集客支援の落とし穴](/aio/inshokuten-shukyaku-shien/)で扱っています。
 
-関連する内容として[飲食店の集客代行で丸投げはNG](/aio/inshokuten-shukyaku-daikou/)も公開しています。
+近い論点を[飲食店の集客代行で丸投げはNG](/aio/inshokuten-shukyaku-daikou/)で扱っています。
 
 <div class="definition-box"><span class="term">AI Overview（AIによる概要）とは</span>、Google検索の結果の上に、AIが複数のページをもとに作った答えと、その出典のリンクを表示する機能です。</div>
 

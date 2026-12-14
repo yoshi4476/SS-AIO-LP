@@ -56,7 +56,7 @@ quality_attempts: 3
 
 不動産の売却集客は、家や土地を売りたい人を検索やAI検索から自社サイトへ呼び、査定の依頼を直接受ける取り組みです。
 
-関連する内容として[不動産の集客アイデア9つ](/aio/fudousan-shukyaku-idea/)も公開しています。
+近い論点を[不動産の集客アイデア9つ](/aio/fudousan-shukyaku-idea/)で扱っています。
 
 <div class="definition-box"><span class="term">不動産の売却集客とは</span>、売却を考える人（売主）から、査定や売却の相談を受けるための集客です。物件を探す買主の集客とは、読む人も受けるページも違います。</div>
 

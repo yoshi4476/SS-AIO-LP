@@ -100,7 +100,7 @@ SNSの投稿はAIの答えの材料になりにくく、AIに使われるのは�
 
 関連する内容として[口コミ返信テンプレート集｜星評価別の例文とAI活用術](/meo/googlemap-kuchikomi-henshin/)も公開しています。
 
-あわせて[ホームページ集客代行で成果が出ない3つの原因と任せる前の準備](/aio/homepage-shukyaku-daikou/)もご覧ください。
+近い論点を[ホームページ集客代行で成果が出ない3つの原因と任せる前の準備](/aio/homepage-shukyaku-daikou/)で扱っています。
 
 <figure><img src="/images/koumuten-web-shukyaku/junban.png" alt="Web集客を始める3ステップ: 現状把握で検索順位とMEO登録を確認する、土台を作るでHPとMEOを整備する、発信を増やすでSNSと事例更新を継続する" loading="lazy"><figcaption>Web集客を始める3ステップ</figcaption></figure>
 

@@ -85,7 +85,7 @@ faq:
 
 関連する内容として[経理の仕事を効率化する9つの方法](/blog/keiri-shigoto-koritsuka/)も公開しています。
 
-あわせて[経理外注の費用相場｜依頼先4タイプの料金](/blog/keiri-gaichuu-hiyou-souba/)もご覧ください。
+近い論点を[経理外注の費用相場｜依頼先4タイプの料金](/blog/keiri-gaichuu-hiyou-souba/)で扱っています。
 
 近い論点を[自営業の経理のやり方](/blog/jieigyou-keiri-yarikata/)で扱っています。
 

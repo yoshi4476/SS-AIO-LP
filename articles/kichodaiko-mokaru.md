@@ -62,7 +62,7 @@ score_breakdown: {originality: 86, extractability: 89, decision: 88}
 
 関連する内容として[平均12万円台は落とし穴](/blog/gyoseishoshi-kichodaiko-souba/)も公開しています。
 
-あわせて[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)もご覧ください。
+近い論点を[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)で扱っています。
 
 関連する内容として[記帳代行を税理士以外に頼む落とし穴](/blog/kichodaiko-zeirishi-igai/)も公開しています。
 

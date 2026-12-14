@@ -55,7 +55,7 @@ diagrams:
 
 住宅会社がInstagram連携を優先すべき理由は、施主の情報収集行動・信頼性の見え方・費用対効果の3つです。
 
-あわせて[工務店のSNS集客とは？5媒体の選び方と続け方](/ai-marketing/koumuten-sns-shukyaku/)もご覧ください。
+近い論点を[工務店のSNS集客とは？5媒体の選び方と続け方](/ai-marketing/koumuten-sns-shukyaku/)で扱っています。
 
 関連する内容として[AIO SEO対策とは？](/aio/aio-seo-taisaku/)も公開しています。
 

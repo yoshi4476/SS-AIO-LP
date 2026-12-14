@@ -112,7 +112,7 @@ faq:
 
 近い論点を[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)で扱っています。
 
-関連する内容として[会計事務所と経理担当どっちに任せる？](/blog/kaikei-jimusho-keiri-docchi/)も公開しています。
+近い論点を[会計事務所と経理担当どっちに任せる？](/blog/kaikei-jimusho-keiri-docchi/)で扱っています。
 
 大阪の会計事務所が公開する<a href="https://osakacpa.com/kichodaiko-soba/" target="_blank" rel="noopener">「記帳代行の費用相場」</a>によると、フリーランスの記帳代行者は1仕訳あたり約60円、記帳代行専門会社は約100円という水準です。
 

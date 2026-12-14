@@ -79,7 +79,7 @@ JCIP自体の操作方法や画面の使い方は建設業の電子申請シス�
 
 あわせて[建設業許可の電子申請](/blog/kensetsugyou-kyoka-denshishinsei/)もご覧ください。
 
-あわせて[建設業の電子申請を閲覧するには？](/blog/kensetsugyou-denshishinsei-etsuran/)もご覧ください。
+近い論点を[建設業の電子申請を閲覧するには？](/blog/kensetsugyou-denshishinsei-etsuran/)で扱っています。
 
 関連する内容として[建設業の助成金4制度｜補助金との違いと使う順番](/blog/kensetsugyou-joseikin-hikaku/)も公開しています。
 

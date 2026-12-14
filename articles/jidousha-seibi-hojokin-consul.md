@@ -52,7 +52,7 @@ faq:
 
 あわせて建設業の電子申請は行政書士に依頼すべき？もご覧ください。
 
-関連する内容として[小規模事業者持続化補助金](/blog/jizokuka-hojokin-inshokuten-jirei/)も公開しています。
+近い論点を[小規模事業者持続化補助金](/blog/jizokuka-hojokin-inshokuten-jirei/)で扱っています。
 
 <div class="definition-box"><span class="term">補助金コンサルとは</span>、補助金の申請に向けて事業計画書の作成や書類の準備を有償で支援する民間の事業者です。認定経営革新等支援機関、行政書士、中小企業診断士、民間の支援会社などが担います。</div>
 

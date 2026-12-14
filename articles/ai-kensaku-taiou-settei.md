@@ -109,7 +109,7 @@ robots.txtの記載とサーバー側（WAF・CDN）の設定は別のレイヤ�
 
 **llms.txtは、サイトのルート直下にMarkdown形式で置き、サイトの概要と主要ページを案内するテキストファイルです。**
 
-あわせて[OB客紹介の仕組み化とは？](/ai-marketing/obkyaku-shoukai-shikumi/)もご覧ください。
+近い論点を[OB客紹介の仕組み化とは？](/ai-marketing/obkyaku-shoukai-shikumi/)で扱っています。
 
 llms.txtはサイトのルート直下にMarkdown形式で設置します。サイト概要、運営者情報、主要コンテンツへのリンクを簡潔にまとめておくと、AIがサイト全体の文脈を把握しやすくなります。
 

@@ -56,7 +56,7 @@ quality_attempts: 3
 
 関連する内容は、[経理代行のセキュリティ](/blog/keiri-daiko-security/)で解説しています。
 
-あわせて[月次決算とは？初心者向けの基本と進め方5ステップ](/blog/getsuji-kessan-nyumon/)もご覧ください。
+近い論点を[月次決算とは？初心者向けの基本と進め方5ステップ](/blog/getsuji-kessan-nyumon/)で扱っています。
 
 <figure><img src="/images/getsuji-kessan-bpo-keiyakumae/list5.png" alt="契約前に確認すべき5つのこと: 業務範囲、試算表の期日、作業の線引き、遅延時の対応、見積もりの一致" loading="lazy"><figcaption>契約前に確認すべき5つのこと</figcaption></figure>
 

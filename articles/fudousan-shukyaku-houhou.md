@@ -83,7 +83,7 @@ faq:
 
 不動産の集客方法は、ポータル・自社サイト・MEO・SNS・紹介・AI検索対応の6つに整理できます。
 
-あわせて[士業の制度解説記事で集客するには？](/aio/shigyou-seido-kaisetsu-kiji/)もご覧ください。
+近い論点を[士業の制度解説記事で集客するには？](/aio/shigyou-seido-kaisetsu-kiji/)で扱っています。
 
 関連する内容として[士業事務所が選ばれるホームページとは？](/aio/shigyou-erabareru-homepage/)も公開しています。
 

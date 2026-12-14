@@ -53,7 +53,7 @@ faq:
 
 関連する内容として[フリーランスの経理費用相場](/blog/freelance-keiri-hiyou-souba/)も公開しています。
 
-あわせて[経理代行の失敗5パターン](/blog/keiri-daiko-shippai/)もご覧ください。
+近い論点を[経理代行の失敗5パターン](/blog/keiri-daiko-shippai/)で扱っています。
 
 あわせて[バックオフィスBPOとは？](/blog/backoffice-bpo-toha/)もご覧ください。
 

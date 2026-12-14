@@ -54,7 +54,7 @@ faq:
 
 近い論点を[ものづくり補助金は個人事業主1人だと対象外？](/blog/monozukuri-hojokin-kojinjigyonushi-1nin/)で扱っています。
 
-関連する内容として[ものづくり補助金2025年度](/blog/monozukuri-hojokin-2025-kojinjigyonushi/)も公開しています。
+近い論点を[ものづくり補助金2025年度](/blog/monozukuri-hojokin-2025-kojinjigyonushi/)で扱っています。
 
 あわせて[個人事業主がパソコンを補助金で買う方法｜3制度を比較](/blog/kojinjigyonushi-pc-hojokin-hikaku/)もご覧ください。
 
@@ -102,7 +102,7 @@ faq:
 
 **法人化の予定がすでに固まっているなら、法人として申請したほうが手続きが少なくて済みます。**承継の手続き自体を丸ごと省けるためです。
 
-近い論点を[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)で扱っています。
+あわせて[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)もご覧ください。
 
 一方で、事業計画の検討に時間がかかり法人化の時期が読めない場合は、個人事業主のまま先に申請し、交付決定後に承継の手続きを進める方法もあります。どちらが正解というより、法人化の見込み時期と申請の締切のどちらを優先するかで判断が分かれます。
 

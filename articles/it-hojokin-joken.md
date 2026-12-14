@@ -50,7 +50,7 @@ faq:
 
 **IT導入補助金の条件は、事業者の条件・手続きの条件・事業計画の条件の3種類に分かれます。**3種類すべてを満たして、はじめて交付申請を出せます。
 
-あわせて[個人事業主の車購入に補助金は使える？](/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/)もご覧ください。
+近い論点を[個人事業主の車購入に補助金は使える？](/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/)で扱っています。
 
 関連する内容として[IT導入補助金のパソコン購入](/blog/it-hojokin-kojinjigyonushi-pc/)も公開しています。
 
@@ -138,7 +138,7 @@ SECURITY ACTIONは、IPAの<a href="https://www.ipa.go.jp/security/security-acti
 
 **IT導入補助金2022〜2025で交付決定を受けた事業者は、申請額150万円未満でも、給与を年平均3.5%以上伸ばす計画と表明が必須です。**初めての申請者より条件が1段重くなります。
 
-あわせて[電子カルテ情報共有サービスの補助金はクリニック対象外？](/blog/it-hojokin-denkaru-kyoyu-clinic/)もご覧ください。
+近い論点を[電子カルテ情報共有サービスの補助金はクリニック対象外？](/blog/it-hojokin-denkaru-kyoyu-clinic/)で扱っています。
 
 2026年の主な変更点がここです。過去に受給した事業者は、申請額によって次のように変わります。
 

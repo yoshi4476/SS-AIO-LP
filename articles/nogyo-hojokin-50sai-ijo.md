@@ -77,7 +77,7 @@ faq:
 
 **50歳以上の農業者は、スマ転事業・スマート農業の計画認定・デジタル化・AI導入補助金・自治体の支援の4つを確かめます。**
 
-関連する内容として[ネイルサロンがAI導入補助金に落ちる理由](/blog/nail-salon-ai-hojokin-ochiru-riyu/)も公開しています。
+近い論点を[ネイルサロンがAI導入補助金に落ちる理由](/blog/nail-salon-ai-hojokin-ochiru-riyu/)で扱っています。
 
 関連する内容として[AIシステム開発の費用は補助対象経費になる？](/blog/ai-system-kaihatsu-hojo-taisho-keihi/)も公開しています。
 

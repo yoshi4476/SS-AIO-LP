@@ -75,7 +75,7 @@ score_breakdown: {originality: 84, extractability: 88, decision: 91}
 
 関連する内容として[記帳代行を沖縄で頼むなら？](/blog/kichodaiko-okinawa/)も公開しています。
 
-関連する内容として[フルリモートの記帳代行で失敗する3つの原因](/blog/full-remote-kichodaiko/)も公開しています。
+近い論点を[フルリモートの記帳代行で失敗する3つの原因](/blog/full-remote-kichodaiko/)で扱っています。
 
 <figure><img src="/images/marunage-kichodaiko/gokai.png" alt="丸投げOKの読み違いと実際。箱で送っても取引の質問には自社が答える、件数の上限を超えると加算、税金の判断は税理士の業務、帳簿の保存は会社の義務"></figure>
 

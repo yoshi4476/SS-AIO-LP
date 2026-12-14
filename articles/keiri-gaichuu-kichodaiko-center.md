@@ -86,7 +86,7 @@ quality_attempts: 3
 
 近い論点を[不動産の記帳代行はどこまで頼める？](/blog/fudousan-kichodaiko/)で扱っています。
 
-あわせて[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)もご覧ください。
+近い論点を[記帳代行のアウトソーシング活用](/blog/kichodaiko-outsourcing/)で扱っています。
 
 関連する内容として[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)も公開しています。
 

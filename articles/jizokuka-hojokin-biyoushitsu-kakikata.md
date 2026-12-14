@@ -65,6 +65,10 @@ faq:
 
 **美容室は商業・サービス業に区分され、常時使用する従業員が5人以下なら対象です。**個人事業主の一人サロンも、法人化した複数店舗の美容室も、この人数要件で判定されます。
 
+あわせて[個人事業主の開業届を電子申請](/blog/kojinjigyonushi-kaigyoutodoke-denshishinsei/)もご覧ください。
+
+あわせて[e-Gov電子申請とは](/blog/egov-denshishinsei-kojinjigyonushi/)もご覧ください。
+
 人数で対象外になった場合は、歩合給でも使える[美容室の助成金](/blog/biyoushitsu-joseikin/)や、[ネイルサロンのIT導入補助金](/blog/it-hojokin-nail-salon/)が別の選択肢になります。
 
 複数店舗を経営している場合は、全店舗の従業員数を合算して判定します。

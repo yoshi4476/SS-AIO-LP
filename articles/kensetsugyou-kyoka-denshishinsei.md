@@ -125,7 +125,7 @@ GビズIDでログインし、画面の案内に沿って申請書を作成し�
 
 関連する内容として[建設業の電子申請は行政書士に依頼すべき？](/blog/kensetsugyou-denshishinsei-gyoseishoshi/)も公開しています。
 
-あわせて[神奈川県のJCIP電子申請](/blog/kanagawa-kensetsugyou-denshishinsei/)もご覧ください。
+近い論点を[神奈川県のJCIP電子申請](/blog/kanagawa-kensetsugyou-denshishinsei/)で扱っています。
 
 | 都道府県 | 電子申請の開始時期 | 手数料の払い方 |
 |:--|:--|:--|

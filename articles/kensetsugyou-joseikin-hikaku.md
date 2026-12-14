@@ -51,7 +51,7 @@ faq:
 
 近い論点を[ものづくり補助金 美容室で対象外になる内装・椅子と対象の投資](/blog/monozukuri-hojokin-biyoushitsu/)で扱っています。
 
-あわせて[歯科医院の助成金、対象外になる5つの失敗](/blog/shika-iin-joseikin-taisho/)もご覧ください。
+近い論点を[歯科医院の助成金、対象外になる5つの失敗](/blog/shika-iin-joseikin-taisho/)で扱っています。
 
 関連する内容として[ネイルサロンの補助金](/blog/nail-salon-hojokin-hikaku/)も公開しています。
 
@@ -140,7 +140,7 @@ faq:
 
 **建設業はまず助成金で採用・定着を固め、その後に補助金で設備投資に進むのが基本です。**申請の手順自体は、4制度ともおおむね共通しています。
 
-近い論点を[IT導入補助金の建設業事例4社｜課題別のツールと効果](/blog/it-hojokin-kensetsugyou-jirei/)で扱っています。
+関連する内容として[IT導入補助金の建設業事例4社｜課題別のツールと効果](/blog/it-hojokin-kensetsugyou-jirei/)も公開しています。
 
 <figure><img src="/images/kensetsugyou-joseikin-hikaku/nagare4.png" alt="助成金の申請から受給までの基本の流れ: 労働局へ計画届を提出、取り組みを実施、実績報告書を提出、審査後に振り込まれる" loading="lazy"><figcaption>助成金の申請から受給までの基本の流れ</figcaption></figure>
 

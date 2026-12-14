@@ -65,7 +65,7 @@ faq:
 
 **対象ツールは、施工管理・積算/見積・電子契約の3分野に整理でき、優先順位をつけやすくなります。**現場と事務のどちらがボトルネックかによって、優先して導入すべきツールが変わります。
 
-関連する内容として[ものづくり補助金｜建設業の採択事例3業種と上限9,000万円](/blog/monozukuri-hojokin-kensetsugyou-jirei/)も公開しています。
+近い論点を[ものづくり補助金｜建設業の採択事例3業種と上限9,000万円](/blog/monozukuri-hojokin-kensetsugyou-jirei/)で扱っています。
 
 <figure><img src="/images/ai-hojokin-kensetsugyou-katsuyou/tool-categories.png" alt="建設業で対象になるITツール3分野: 施工管理アプリ、積算・見積ソフト、電子契約・勤怠管理" loading="lazy"><figcaption>建設業で対象になるITツール3分野</figcaption></figure>
 

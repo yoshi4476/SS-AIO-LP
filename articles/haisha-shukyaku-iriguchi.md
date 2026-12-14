@@ -55,7 +55,7 @@ quality_attempts: 1
 
 関連する内容として[歯科医院の地域名検索で上位に出る方法](/seo/shika-chiikimei-kensaku-joui/)も公開しています。
 
-あわせて[LLMO対策会社のおすすめ一覧の落とし穴](/aio/llmo-taisaku-kaisha-osusume/)もご覧ください。
+近い論点を[LLMO対策会社のおすすめ一覧の落とし穴](/aio/llmo-taisaku-kaisha-osusume/)で扱っています。
 
 <figure><img src="/images/haisha-shukyaku-iriguchi/iriguchi.png" alt="患者が歯医者にたどり着く2つの入口: 地域名＋歯医者で医院を探す入口と、治療名＋費用・症状で調べる入口" loading="lazy"><figcaption>患者が歯医者にたどり着く2つの入口</figcaption></figure>
 

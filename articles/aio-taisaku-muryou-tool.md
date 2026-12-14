@@ -74,7 +74,7 @@ score_breakdown: {originality: 88, extractability: 88, decision: 92}
 
 関連する内容として[AIO対策を代理店に任せる前に](/aio/aio-taisaku-dairiten/)も公開しています。
 
-あわせて[AIOという言葉の意味は？](/aio/aio-kotoba/)もご覧ください。
+近い論点を[AIOという言葉の意味は？](/aio/aio-kotoba/)で扱っています。
 
 実測の参考として、当サイト自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装して計測しています（出典: 自社サイトの実装）。
 

@@ -57,7 +57,7 @@ quality_attempts: 3
 
 近い論点を[経費精算がめんどくさい会社の落とし穴](/blog/keihi-seisan-mendokusai/)で扱っています。
 
-関連する内容として[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)も公開しています。
+近い論点を[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)で扱っています。
 
 <div class="definition-box"><span class="term">業務委託先の経費精算とは</span>、外部の個人や会社に頼んだ仕事で生じた交通費・宿泊費などを、委託した会社が負担して払う手続きです。==社員の経費精算と違い、報酬の源泉徴収と請求書の扱いが一緒に動きます。==</div>
 

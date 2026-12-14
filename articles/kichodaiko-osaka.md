@@ -186,7 +186,9 @@ quality_attempts: 3
 
 **記帳代行は、資料を数える・対面かを決める・見積もる・試しに任せる、の4段階で始めます。**最初の月に資料の渡し方を合わせることが、その後の早さを決めます。
 
-あわせて[建設業の経理のやり方は？](/blog/kensetsugyou-keiri-yarikata/)もご覧ください。
+近い論点を[ATM入出金の記帳のやり方](/blog/atm-kicho-yarikata/)で扱っています。
+
+近い論点を[建設業の経理のやり方は？](/blog/kensetsugyou-keiri-yarikata/)で扱っています。
 
 <figure><img src="/images/kichodaiko-osaka/nagare.png" alt="記帳代行を始めるまでの流れ"></figure>
 

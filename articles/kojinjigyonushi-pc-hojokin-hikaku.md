@@ -53,7 +53,7 @@ faq:
 
 あわせて[歯科医院の助成金、対象外になる5つの失敗](/blog/shika-iin-joseikin-taisho/)もご覧ください。
 
-関連する内容として[農業の補助金でトラクターは買える？](/blog/nougyou-hojokin-tractor/)も公開しています。
+近い論点を[農業の補助金でトラクターは買える？](/blog/nougyou-hojokin-tractor/)で扱っています。
 
 近い論点を農業の補助金を世界と比較｜日本の3つの違いと使い方で扱っています。
 

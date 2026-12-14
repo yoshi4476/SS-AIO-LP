@@ -130,7 +130,7 @@ AI Overview・AIモードでの表示は、Search Consoleでは検索タイプ�
 
 **同じ1ページ目でも、1〜3位から4〜10位へ落ちると、当社の実測ではクリック率が約6分の1になります。**
 
-関連する内容として[BtoB向けAIO対策会社の選び方](/aio/btob-aio-taisaku-kaisha/)も公開しています。
+近い論点を[BtoB向けAIO対策会社の選び方](/aio/btob-aio-taisaku-kaisha/)で扱っています。
 
 関連する内容として[AIO対策でCTRは上がる？](/aio/aio-taisaku-ctr/)も公開しています。
 

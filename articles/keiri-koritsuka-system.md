@@ -98,7 +98,7 @@ MM総研の同調査では、<strong>会計ソフトの事業者別シェアは�
 
 あわせて[BPO事務で失敗しない分け方](/blog/bpo-jimu-wakekata/)もご覧ください。
 
-あわせて[バックオフィスのコンサルが提案で終わる3つの原因](/blog/backoffice-consul-teian/)もご覧ください。
+近い論点を[バックオフィスのコンサルが提案で終わる3つの原因](/blog/backoffice-consul-teian/)で扱っています。
 
 関連する内容として[経費精算の外注で失敗する引き継ぎ](/blog/keihi-seisan-gaichuu/)も公開しています。
 

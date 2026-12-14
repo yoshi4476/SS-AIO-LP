@@ -158,7 +158,7 @@ AIO導入事例は、終わってから書こうとすると素材が足りず�
 
 選ぶときの基準については、[AIOサービス比較で外す5つの落とし穴](/aio/aio-service-hikaku/)にまとめています。
 
-関連する内容として[税理士法人のAIO対策とは？](/aio/zeirishi-houjin-aio/)も公開しています。
+近い論点を[税理士法人のAIO対策とは？](/aio/zeirishi-houjin-aio/)で扱っています。
 
 あわせて[AIO集客とは？向いている業種と始める3つの基準](/aio/aio-shukyaku/)もご覧ください。
 

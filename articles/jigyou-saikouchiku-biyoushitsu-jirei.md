@@ -63,7 +63,7 @@ faq:
 
 近い論点を[美容室のIT導入補助金](/blog/it-hojokin-biyoushitsu/)で扱っています。
 
-あわせて[ものづくり補助金は飲食店で使える？採択事例3パターン](/blog/monozukuri-hojokin-inshokuten-jirei/)もご覧ください。
+近い論点を[ものづくり補助金は飲食店で使える？採択事例3パターン](/blog/monozukuri-hojokin-inshokuten-jirei/)で扱っています。
 
 <div class="definition-box"><span class="term">事業再構築補助金とは</span>、新型コロナウイルス対応の緊急経済対策として2021年に始まった制度です。事業転換や業態転換に伴う設備投資を、新市場開拓や新分野展開を条件に支援していました。</div>
 
@@ -75,7 +75,7 @@ faq:
 
 **美容室の採択事例は、業態転換・新分野展開・事業再編という3つのパターンに大別できます。**単なる設備更新ではなく、既存メニューからの転換を伴う投資が採択の軸でした。
 
-近い論点を[美容室の助成金とは｜歩合給でも使える5制度と金額の目安](/blog/biyoushitsu-joseikin/)で扱っています。
+あわせて[美容室の助成金とは｜歩合給でも使える5制度と金額の目安](/blog/biyoushitsu-joseikin/)もご覧ください。
 
 <figure><img src="/images/jigyou-saikouchiku-biyoushitsu-jirei/jirei3.png" alt="美容室で採択されてきた活用事例3パターン: 業態転換はパーマ・カット中心の美容室が個室型の脱毛・ハイフ専門サロンへ転換、新分野展開は美容師のノウハウを生かしオリジナル美容液を開発しECで販売、事業再編は空きスペースを改装し40〜60代向けエステブースを新設して客単価を底上げ" loading="lazy"><figcaption>美容室で採択されてきた活用事例3パターン</figcaption></figure>
 

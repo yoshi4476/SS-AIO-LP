@@ -53,7 +53,7 @@ faq:
 
 関連する内容として[飲食店の経理のやり方](/blog/inshokuten-keiri-yarikata/)も公開しています。
 
-あわせて[記帳の経理代行を断られる理由6つ｜再依頼前の対処法](/blog/kichodaiko-kotowarareru-riyu/)もご覧ください。
+近い論点を[記帳の経理代行を断られる理由6つ｜再依頼前の対処法](/blog/kichodaiko-kotowarareru-riyu/)で扱っています。
 
 <div class="definition-box"><span class="term">摘要欄とは</span>、通帳やネットバンキング明細に記載される取引相手や取引内容のメモ欄です。==「フリコミ」「フリコミテスウリヨウ」のような表示から、誰との取引で何が動いたかを読み取ります。==</div>
 

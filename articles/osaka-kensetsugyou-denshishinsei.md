@@ -44,7 +44,7 @@ faq:
 
 対象になる範囲は、[動物病院はAI導入補助金の対象になるか](/blog/inshokuten-ai-hojokin-taisho-youken/)で解説しています。
 
-あわせて[クリーニング店のAI導入補助金 対象要件](/blog/kurininguten-ai-hojokin-taisho-youken/)もご覧ください。
+近い論点を[クリーニング店のAI導入補助金 対象要件](/blog/kurininguten-ai-hojokin-taisho-youken/)で扱っています。
 
 <div class="definition-box"><span class="term">中小企業デジタル化・AI導入支援事業とは</span>、中小企業や小規模事業者がソフトウェアを導入する費用の一部を国が補助する制度です。==旧称のIT導入補助金で呼ばれることが多く、検索でもその名前で探されています==。</div>
 

@@ -67,7 +67,7 @@ faq:
 
 **自動車整備業の対象設備は、リフト・タイヤチェンジャー・ホイールバランサー・塗装ブース・洗車機の5分野に整理できます。**どの設備を優先するかは、自社のボトルネックによって変わります。
 
-あわせて[自動車整備の補助金コンサル選び](/blog/jidousha-seibi-hojokin-consul/)もご覧ください。
+近い論点を[自動車整備の補助金コンサル選び](/blog/jidousha-seibi-hojokin-consul/)で扱っています。
 
 <figure><img src="/images/monozukuri-hojokin-jidousha-seibi/setsubi5.png" alt="自動車整備業で対象になる設備投資5分野: 自動車リフト、タイヤチェンジャー、ホイールバランサー、塗装ブース、洗車機・診断機器" loading="lazy"><figcaption>自動車整備業で対象になる設備投資5分野</figcaption></figure>
 

@@ -134,7 +134,7 @@ faq:
 
 関連する内容を先に押さえるなら、[事業再構築補助金で個人事業主が出す事業化状況報告](/blog/jigyou-saikouchiku-jigyouka-hokoku-kojin/)が参考になります。
 
-関連する内容として[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)も公開しています。
+近い論点を[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)で扱っています。
 
 関連する内容については、[事業再構築補助金の確定申告](/blog/jigyou-saikouchiku-kojinjigyonushi-kakuteishinkoku/)にまとめています。
 

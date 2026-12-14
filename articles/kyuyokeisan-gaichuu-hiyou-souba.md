@@ -94,7 +94,7 @@ faq:
 
 あわせて[BPO事業とは？受託側の仕組みと断られる依頼3つ](/blog/bpo-jigyou-toha/)もご覧ください。
 
-あわせて[建設業の外注費の仕訳](/blog/kensetsugyou-gaichuuhi-shiwake/)もご覧ください。
+近い論点を[建設業の外注費の仕訳](/blog/kensetsugyou-gaichuuhi-shiwake/)で扱っています。
 
 関連する内容として[美容室の記帳代行は何を任せる？](/blog/biyoushitsu-kichodaiko/)も公開しています。
 

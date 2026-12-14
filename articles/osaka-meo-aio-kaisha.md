@@ -51,7 +51,7 @@ diagrams:
 
 近い論点を[美容室の集客支援で予約サイト頼みはNG](/aio/biyoushitsu-shukyaku-shien/)で扱っています。
 
-あわせて[飲食店の集客支援の落とし穴](/aio/inshokuten-shukyaku-shien/)もご覧ください。
+近い論点を[飲食店の集客支援の落とし穴](/aio/inshokuten-shukyaku-shien/)で扱っています。
 
 <div class="definition-box"><span class="term">MEOとAIOを両方任せられる会社とは</span>、Googleマップでの地図表示順位を上げる施策と、AI Overviewやチャット型AIの回答内で引用される施策の両方を、同じ担当者・同じ計測基準で運用できる会社を指します。<a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener">Googleビジネスプロフィールのガイドライン</a>でも、店舗情報の正確性と最新性が評価の前提とされています。</div>
 
@@ -162,7 +162,7 @@ AI検索側では、2026年5月にAIO運用を始めた10件のうち6件で、2
 
 反響の経路を確かめてから直した例もあります。2026年10月のMEOの対応事例では、初回の確認で反響の経路が分かりませんでした。営業時間と掲載情報を照合し、月次の反響を比べたところ、変更前後各4週間の該当件数は6件から10件に変わりました。1件の事例です。
 
-関連する内容として[リフォーム会社のインスタグラム運用](/ai-marketing/reform-instagram-shukyaku/)も公開しています。
+あわせて[リフォーム会社のインスタグラム運用](/ai-marketing/reform-instagram-shukyaku/)もご覧ください。
 
 当社は自社サイト自体をAIO対策の実験場にしています。構造化データ・llms.txtの設置・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています。**直近28日の実測では、319個の検索語からのべ2,287回表示され、4回のクリックがありました。**地図とAI検索の両方を自社で運用しながら検証しているからこそ、店舗側に伝えられる改善点があります。
 
@@ -174,7 +174,7 @@ AI検索側では、2026年5月にAIO運用を始めた10件のうち6件で、2
 
 **依頼から成果確認までは、初回相談・設計実装・計測改善の3ステップで進みます。**順番を飛ばすと、何が効いたのか後から検証できなくなります。
 
-近い論点を[AIO外注の丸投げで失敗する4つの判断｜渡すもの一覧](/aio/aio-gaichuu/)で扱っています。
+あわせて[AIO外注の丸投げで失敗する4つの判断｜渡すもの一覧](/aio/aio-gaichuu/)もご覧ください。
 
 <figure><img src="/images/osaka-meo-aio-kaisha/irai-3step.png" alt="依頼から成果確認までの3ステップを示した図" loading="lazy"><figcaption>依頼から成果確認までの3ステップ</figcaption></figure>
 

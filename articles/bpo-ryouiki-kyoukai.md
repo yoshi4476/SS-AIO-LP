@@ -71,7 +71,7 @@ BPOという言葉の意味は、[BPOとは？意味と業務の種類5つ](/blo
 
 **BPOの主な領域は経理・人事労務・総務・情報システム・顧客対応の5つで、どの領域にも社内か士業に残る業務があります。**
 
-関連する内容として[バックオフィスのコンサルが提案で終わる3つの原因](/blog/backoffice-consul-teian/)も公開しています。
+近い論点を[バックオフィスのコンサルが提案で終わる3つの原因](/blog/backoffice-consul-teian/)で扱っています。
 
 <figure><img src="/images/bpo-ryouiki-kyoukai/ryouiki.png" alt="経理・人事労務・総務・情報システム・顧客対応の5つの領域で、BPOに任せやすい業務と士業・社内に残る業務を比べた表" loading="lazy"><figcaption>BPOの領域ごとに任せる業務と士業に頼む業務</figcaption></figure>
 

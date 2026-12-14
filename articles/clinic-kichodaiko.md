@@ -58,7 +58,7 @@ quality_attempts: 6
 
 近い論点を[青色申告会で記帳代行は頼める？](/blog/aoiro-shinkokukai-kichodaiko/)で扱っています。
 
-あわせて[記帳代行を会計事務所が外に出す落とし穴](/blog/kichodaiko-kaikei-jimusho/)もご覧ください。
+近い論点を[記帳代行を会計事務所が外に出す落とし穴](/blog/kichodaiko-kaikei-jimusho/)で扱っています。
 
 関連する内容として[フルリモートの記帳代行で失敗する3つの原因](/blog/full-remote-kichodaiko/)も公開しています。
 

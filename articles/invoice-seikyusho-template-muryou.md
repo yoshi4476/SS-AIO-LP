@@ -114,7 +114,7 @@ quality_attempts: 3
 
 あわせて[個人事業主の外注費の請求書で見落とす3点](/blog/kojinjigyonushi-gaichuuhi-seikyusho/)もご覧ください。
 
-あわせて[AI OCRの請求書読み取りで防げない誤り4つ](/blog/ai-ocr-seikyusho/)もご覧ください。
+近い論点を[AI OCRの請求書読み取りで防げない誤り4つ](/blog/ai-ocr-seikyusho/)で扱っています。
 
 国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm" target="_blank" rel="noopener">タックスアンサーNo.6498</a>は、適格請求書を出せるのは登録を受けた事業者だけとしています。
 

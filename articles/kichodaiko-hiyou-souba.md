@@ -51,7 +51,7 @@ quality_attempts: 3
 
 関連する内容として[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)も公開しています。
 
-関連する内容として[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)も公開しています。
+近い論点を[記帳代行を札幌で頼むなら](/blog/kichodaiko-sapporo/)で扱っています。
 
 あわせて[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)もご覧ください。
 

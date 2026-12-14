@@ -44,7 +44,7 @@ faq:
 
 BtoBリード獲得とは、自社の商材に関心を持つ法人担当者の連絡先や興味関心の情報を、商談前の段階で獲得する活動です。
 
-あわせて[SaaS指名検索の増やし方｜AI時代に効く5つの施策](/aio/saas-shimei-kensaku-fuyashikata/)もご覧ください。
+近い論点を[SaaS指名検索の増やし方｜AI時代に効く5つの施策](/aio/saas-shimei-kensaku-fuyashikata/)で扱っています。
 
 <div class="definition-box"><span class="term">BtoBリード獲得とは</span>、法人向け商材の見込み客が課題認識から比較検討へ進む過程で、資料請求・問い合わせ・名刺交換・セミナー参加などの形で連絡先を獲得し、その後の商談・受注につなげるための入口を作る活動全般を指します。個人が即決するBtoCと異なり、複数の関係者が段階的に検討を進めるため、1回の接点だけで完結しない設計が前提になります。</div>
 
@@ -173,7 +173,7 @@ BtoBリード獲得の成果は、獲得数だけでなく商談化率・受注�
 
 AI検索時代のBtoBリード獲得では、営業と話す前の情報収集をAIチャットで済ませる購買担当者が増え、AIの回答に自社が挙がるかどうかが比較候補入りを左右し始めています。
 
-あわせて[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)もご覧ください。
+近い論点を[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)で扱っています。
 
 <a href="https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience" target="_blank" rel="noopener">Gartnerが2026年3月に発表した調査</a>によると、<strong>B2B購買担当者の45%が直近の購買検討でAIツールを活用した</strong>と回答しています。営業と話す前の段階で、AIの回答に自社が挙がるかどうかが比較候補入りの分かれ目になり始めています。
 

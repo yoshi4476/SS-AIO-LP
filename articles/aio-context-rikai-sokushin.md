@@ -80,7 +80,7 @@ faq:
 
 関連する内容として[外壁塗装のAI検索集客](/aio/gaiheki-tosou-ai-kensaku-shukyaku/)も公開しています。
 
-あわせて[クリニックの患者集客は5つの入口で考える](/ai-marketing/clinic-kanja-shukyaku/)もご覧ください。
+近い論点を[クリニックの患者集客は5つの入口で考える](/ai-marketing/clinic-kanja-shukyaku/)で扱っています。
 
 あわせて[歯科医院の集客方法とは？新患を増やす5つの基本施策](/ai-marketing/shika-iin-shukyaku/)もご覧ください。
 

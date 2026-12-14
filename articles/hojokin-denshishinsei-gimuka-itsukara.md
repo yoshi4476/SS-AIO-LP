@@ -81,7 +81,7 @@ faq:
 
 近い論点を[会計ソフトの補助金｜IT導入補助金で個人事業主が使える2枠と補助率](/blog/it-hojokin-kojinjigyonushi-kaikeisoft/)で扱っています。
 
-あわせて[事業承継の補助金は個人事業主も対象](/blog/jigyou-shoukei-hojokin-kojinjigyonushi/)もご覧ください。
+関連する内容として[事業承継の補助金は個人事業主も対象](/blog/jigyou-shoukei-hojokin-kojinjigyonushi/)も公開しています。
 
 | 制度 | 申請方法 | GビズID | 出典 |
 |:--|:--|:--|:--|

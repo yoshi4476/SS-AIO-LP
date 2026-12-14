@@ -59,7 +59,7 @@ faq:
 
 あわせて[美容室の集客コンサルに初回面談で聞く5つの質問は？](/aio/biyoushitsu-shukyaku-consul/)もご覧ください。
 
-関連する内容として[美容室のMEO対策とは？](/meo/biyoushitsu-meo-taisaku/)も公開しています。
+近い論点を[美容室のMEO対策とは？](/meo/biyoushitsu-meo-taisaku/)で扱っています。
 
 今日から着手できる具体的な[美容室の集客アイデア](/ai-marketing/biyoushitsu-shukyaku-idea/)を無料施策から順に12個まとめているので、あわせてご覧ください。
 

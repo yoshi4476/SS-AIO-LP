@@ -218,7 +218,7 @@ LLMO代理店の始め方は、情報収集・契約・実務準備という3ス
 
 自社で代理店を運営せず、専門会社にLLMO対策の実務を直接依頼する選択肢もあります。
 
-関連する内容として[LLMO店舗集客とは？](/aio/llmo-tenpo-shukyaku/)も公開しています。
+近い論点を[LLMO店舗集客とは？](/aio/llmo-tenpo-shukyaku/)で扱っています。
 
 あわせて[インバウンド飲食店のAI検索](/aio/inbound-inshokuten-ai-kensaku/)もご覧ください。
 

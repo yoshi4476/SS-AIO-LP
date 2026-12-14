@@ -7,10 +7,11 @@
   "site": "ai-lab"
  },
  "aio-taisaku-muryou-tool": {
-  "at": "2026-12-07",
-  "pos": 26.2,
-  "site": "ai-lab",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 25.9,
+  "imp": 1029,
+  "band": "21〜50位",
+  "site": "ai-lab"
  },
  "ai-kantan-shukyaku": {
   "at": "2026-10-05",
@@ -109,9 +110,9 @@
   "site": "subsidy"
  },
  "monozukuri-hojokin-nougyou-souko": {
-  "at": "2026-12-07",
-  "pos": 8.8,
-  "imp": 37,
+  "at": "2026-12-14",
+  "pos": 8.9,
+  "imp": 34,
   "band": "4〜10位",
   "site": "subsidy"
  },
@@ -179,9 +180,9 @@
   "site": "ai-lab"
  },
  "chumon-jutaku-seo-taisaku": {
-  "at": "2026-12-07",
-  "pos": 24.2,
-  "imp": 40,
+  "at": "2026-12-14",
+  "pos": 25.6,
+  "imp": 51,
   "band": "21〜50位",
   "site": "ai-lab"
  },
@@ -193,16 +194,16 @@
   "site": "ai-lab"
  },
  "seikotsuin-shukyaku-seminar": {
-  "at": "2026-12-07",
-  "pos": 28.2,
-  "imp": 43,
+  "at": "2026-12-14",
+  "pos": 27.6,
+  "imp": 42,
   "band": "21〜50位",
   "site": "ai-lab"
  },
  "aio-taisaku-keisoku-houhou": {
-  "at": "2026-12-07",
-  "pos": 12.4,
-  "imp": 30,
+  "at": "2026-12-14",
+  "pos": 12.6,
+  "imp": 35,
   "band": "11〜20位",
   "site": "ai-lab"
  },
@@ -249,9 +250,9 @@
   "site": "ai-lab"
  },
  "koumuten-hp-shukyaku": {
-  "at": "2026-12-07",
-  "pos": 15.3,
-  "imp": 174,
+  "at": "2026-12-14",
+  "pos": 17.2,
+  "imp": 211,
   "band": "11〜20位",
   "site": "ai-lab"
  },
@@ -311,9 +312,9 @@
   "site": "corporate"
  },
  "monozukuri-hojokin-unsougyou": {
-  "at": "2026-12-07",
-  "pos": 11.4,
-  "imp": 29,
+  "at": "2026-12-14",
+  "pos": 12.6,
+  "imp": 35,
   "band": "11〜20位",
   "site": "subsidy"
  },
@@ -359,9 +360,9 @@
   "by": "auto_rewrite"
  },
  "monozukuri-hojokin-biyoushitsu": {
-  "at": "2026-12-07",
-  "pos": 16.4,
-  "imp": 71,
+  "at": "2026-12-14",
+  "pos": 14.2,
+  "imp": 61,
   "band": "11〜20位",
   "site": "subsidy"
  },
@@ -386,9 +387,9 @@
   "site": "subsidy"
  },
  "it-hojokin-gakushujuku": {
-  "at": "2026-11-16",
-  "pos": 5,
-  "imp": 23,
+  "at": "2026-12-14",
+  "pos": 6.3,
+  "imp": 38,
   "band": "4〜10位",
   "site": "subsidy"
  },
@@ -432,17 +433,18 @@
   "by": "auto_merge"
  },
  "llmo-dairiten-boshu": {
-  "at": "2026-12-07",
-  "pos": 27.4,
-  "imp": 133,
+  "at": "2026-12-14",
+  "pos": 30,
+  "imp": 157,
   "band": "21〜50位",
   "site": "ai-lab"
  },
  "btob-aio-taisaku-kaisha": {
-  "at": "2026-11-12",
-  "pos": 8.0,
-  "site": "ai-lab",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 9.2,
+  "imp": 20,
+  "band": "4〜10位",
+  "site": "ai-lab"
  },
  "seikotsuin-hiyou-iryouhikojo": {
   "at": "2026-10-05",
@@ -452,10 +454,11 @@
   "site": "ai-lab"
  },
  "gaichuuhi-seikyuusho-nashi": {
-  "at": "2026-11-30",
-  "pos": 6.905967450271247,
-  "site": "corporate",
-  "by": "auto_merge"
+  "at": "2026-12-14",
+  "pos": 6.5,
+  "imp": 758,
+  "band": "4〜10位",
+  "site": "corporate"
  },
  "keiri-marunage-dekiru-hani": {
   "at": "2026-10-26",
@@ -486,9 +489,9 @@
   "site": "subsidy"
  },
  "seikyusho-excel-jidoka": {
-  "at": "2026-12-07",
-  "pos": 6.9,
-  "imp": 24,
+  "at": "2026-12-14",
+  "pos": 6.8,
+  "imp": 20,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -499,9 +502,9 @@
   "by": "auto_merge"
  },
  "aio-towa": {
-  "at": "2026-12-07",
-  "pos": 27.7,
-  "imp": 884,
+  "at": "2026-12-14",
+  "pos": 29.5,
+  "imp": 723,
   "band": "21〜50位",
   "site": "ai-lab"
  },
@@ -547,10 +550,10 @@
   "site": "ai-lab"
  },
  "backoffice-bpo-toha": {
-  "at": "2026-12-07",
-  "pos": 20.7,
-  "imp": 823,
-  "band": "21〜50位",
+  "at": "2026-12-14",
+  "pos": 18.1,
+  "imp": 742,
+  "band": "11〜20位",
   "site": "corporate"
  },
  "keiri-daiko-service": {
@@ -588,9 +591,9 @@
   "site": "subsidy"
  },
  "vendor-touroku-toha": {
-  "at": "2026-12-07",
-  "pos": 4.4,
-  "imp": 284,
+  "at": "2026-12-14",
+  "pos": 4.3,
+  "imp": 249,
   "band": "4〜10位",
   "site": "subsidy"
  },
@@ -602,9 +605,9 @@
   "site": "subsidy"
  },
  "aio-checker": {
-  "at": "2026-12-07",
-  "pos": 13.4,
-  "imp": 280,
+  "at": "2026-12-14",
+  "pos": 14.7,
+  "imp": 324,
   "band": "11〜20位",
   "site": "ai-lab"
  },
@@ -637,9 +640,9 @@
   "site": "ai-lab"
  },
  "keiri-haken-jikyu-souba": {
-  "at": "2026-12-07",
-  "pos": 5.1,
-  "imp": 43,
+  "at": "2026-12-14",
+  "pos": 4.8,
+  "imp": 41,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -740,16 +743,17 @@
   "site": "subsidy"
  },
  "gemini-inyou-noru-houhou": {
-  "at": "2026-12-07",
-  "pos": 2.4,
-  "site": "ai-lab",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 4.5,
+  "imp": 68,
+  "band": "4〜10位",
+  "site": "ai-lab"
  },
  "shika-reform-hiyou": {
-  "at": "2026-12-07",
-  "pos": 26.0,
-  "imp": 165,
-  "band": "21〜50位",
+  "at": "2026-12-14",
+  "pos": 19.1,
+  "imp": 139,
+  "band": "11〜20位",
   "site": "ai-lab"
  },
  "meo-kaisha-llmo-taiou": {
@@ -760,30 +764,30 @@
   "site": "ai-lab"
  },
  "corporate-backoffice-chigai": {
-  "at": "2026-11-30",
-  "pos": 8.6,
-  "imp": 717,
+  "at": "2026-12-14",
+  "pos": 8.3,
+  "imp": 1022,
   "band": "4〜10位",
   "site": "corporate"
  },
  "keiri-bu-keiri-ka-chigai": {
-  "at": "2026-12-07",
-  "pos": 6.8,
-  "imp": 583,
+  "at": "2026-12-14",
+  "pos": 6.3,
+  "imp": 751,
   "band": "4〜10位",
   "site": "corporate"
  },
  "keiri-jimu-hojo-chigai": {
-  "at": "2026-12-07",
-  "pos": 10.1,
-  "imp": 339,
+  "at": "2026-12-14",
+  "pos": 6.8,
+  "imp": 372,
   "band": "4〜10位",
   "site": "corporate"
  },
  "gyoseishoshi-kichodaiko-souba": {
-  "at": "2026-12-07",
-  "pos": 18.1,
-  "imp": 40,
+  "at": "2026-12-14",
+  "pos": 15.0,
+  "imp": 42,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -828,16 +832,16 @@
   "by": "auto_rewrite"
  },
  "kojin-jigyonushi-kuruma-kounyu-hojokin": {
-  "at": "2026-12-07",
-  "pos": 7.9,
-  "imp": 313,
+  "at": "2026-12-14",
+  "pos": 7.7,
+  "imp": 333,
   "band": "4〜10位",
   "site": "subsidy"
  },
  "it-hojokin-denkaru-kyoyu-clinic": {
-  "at": "2026-12-07",
-  "pos": 17.6,
-  "imp": 280,
+  "at": "2026-12-14",
+  "pos": 14.8,
+  "imp": 262,
   "band": "11〜20位",
   "site": "subsidy"
  },
@@ -860,10 +864,11 @@
   "by": "auto_rewrite"
  },
  "sweeep-seikyusho": {
-  "at": "2026-11-09",
-  "pos": 14.8,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 7.0,
+  "imp": 138,
+  "band": "4〜10位",
+  "site": "corporate"
  },
  "kichodaiko-ryokinhyo-zeirishi": {
   "at": "2026-12-07",
@@ -880,16 +885,16 @@
   "site": "subsidy"
  },
  "nail-salon-hojokin-hikaku": {
-  "at": "2026-12-07",
-  "pos": 14.8,
-  "imp": 198,
+  "at": "2026-12-14",
+  "pos": 15.0,
+  "imp": 230,
   "band": "11〜20位",
   "site": "subsidy"
  },
  "aio-taisaku-gutairei": {
-  "at": "2026-12-07",
-  "pos": 12.4,
-  "imp": 75,
+  "at": "2026-12-14",
+  "pos": 14.1,
+  "imp": 95,
   "band": "11〜20位",
   "site": "ai-lab"
  },
@@ -901,23 +906,23 @@
   "site": "ai-lab"
  },
  "aio-mojisuu": {
-  "at": "2026-12-07",
-  "pos": 30.3,
-  "imp": 48,
-  "band": "21〜50位",
+  "at": "2026-12-14",
+  "pos": 14.3,
+  "imp": 24,
+  "band": "11〜20位",
   "site": "ai-lab"
  },
  "seikyusho-mitsuori-yarikata": {
-  "at": "2026-12-07",
-  "pos": 9.4,
-  "imp": 1632,
+  "at": "2026-12-14",
+  "pos": 9.2,
+  "imp": 2001,
   "band": "4〜10位",
   "site": "corporate"
  },
  "keiri-gaichuu-hiyou-souba": {
-  "at": "2026-12-07",
-  "pos": 15.9,
-  "imp": 315,
+  "at": "2026-12-14",
+  "pos": 16.6,
+  "imp": 439,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -929,9 +934,9 @@
   "site": "corporate"
  },
  "shiwake-miss-fusegu-houhou": {
-  "at": "2026-12-07",
-  "pos": 6.0,
-  "imp": 21,
+  "at": "2026-12-14",
+  "pos": 6.6,
+  "imp": 28,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -942,23 +947,23 @@
   "by": "auto_rewrite"
  },
  "getsuji-kessan-itsumade": {
-  "at": "2026-12-07",
-  "pos": 14.9,
-  "imp": 158,
+  "at": "2026-12-14",
+  "pos": 14.2,
+  "imp": 186,
   "band": "11〜20位",
   "site": "corporate"
  },
  "inshokuten-kicho-daiko": {
-  "at": "2026-12-07",
-  "pos": 17.7,
-  "imp": 66,
+  "at": "2026-12-14",
+  "pos": 16.8,
+  "imp": 61,
   "band": "11〜20位",
   "site": "corporate"
  },
  "invoice-seido-keiri-jitsumu": {
-  "at": "2026-12-07",
-  "pos": 16.6,
-  "imp": 20,
+  "at": "2026-12-14",
+  "pos": 16,
+  "imp": 23,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -970,16 +975,15 @@
   "site": "corporate"
  },
  "nogyo-hojokin-hensai-fuyou": {
-  "at": "2026-12-07",
-  "pos": 3.8,
-  "imp": 609,
-  "band": "4〜10位",
-  "site": "subsidy"
+  "at": "2026-12-14",
+  "pos": 5.6,
+  "site": "subsidy",
+  "by": "auto_rewrite"
  },
  "ai-hojokin-security-action-hoshi2": {
-  "at": "2026-12-07",
-  "pos": 15.9,
-  "imp": 25,
+  "at": "2026-12-14",
+  "pos": 10.6,
+  "imp": 34,
   "band": "11〜20位",
   "site": "subsidy"
  },
@@ -1004,9 +1008,9 @@
   "by": "auto_rewrite"
  },
  "aio-muryou-soudan": {
-  "at": "2026-12-07",
-  "pos": 24.6,
-  "imp": 35,
+  "at": "2026-12-14",
+  "pos": 21.1,
+  "imp": 27,
   "band": "21〜50位",
   "site": "ai-lab"
  },
@@ -1045,10 +1049,10 @@
   "site": "ai-lab"
  },
  "aio-taisaku-dairiten": {
-  "at": "2026-11-23",
-  "pos": 18.5,
-  "imp": 23,
-  "band": "11〜20位",
+  "at": "2026-12-14",
+  "pos": 34.6,
+  "imp": 32,
+  "band": "21〜50位",
   "site": "ai-lab"
  },
  "clinic-shukyaku-consaru-erabikata": {
@@ -1066,16 +1070,16 @@
   "site": "ai-lab"
  },
  "clinic-kanja-shukyaku": {
-  "at": "2026-12-07",
-  "pos": 29.6,
-  "imp": 23,
+  "at": "2026-12-14",
+  "pos": 24.9,
+  "imp": 21,
   "band": "21〜50位",
   "site": "ai-lab"
  },
  "kensetsugyou-gaichuuhi-shiwake": {
-  "at": "2026-12-07",
-  "pos": 7.4,
-  "imp": 349,
+  "at": "2026-12-14",
+  "pos": 7.7,
+  "imp": 376,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -1087,9 +1091,9 @@
   "site": "corporate"
  },
  "gaichuuhi-seikyuusho-shiwake": {
-  "at": "2026-12-07",
-  "pos": 5.9,
-  "imp": 27,
+  "at": "2026-12-14",
+  "pos": 6.5,
+  "imp": 20,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -1115,10 +1119,10 @@
   "site": "corporate"
  },
  "keiri-bpo-donyu-nagare": {
-  "at": "2026-12-07",
-  "pos": 29.3,
-  "imp": 39,
-  "band": "21〜50位",
+  "at": "2026-12-14",
+  "pos": 8.8,
+  "imp": 41,
+  "band": "4〜10位",
   "site": "corporate"
  },
  "kichodaiko-sapporo": {
@@ -1129,9 +1133,9 @@
   "site": "corporate"
  },
  "gaikokujin-koyou-joseikin-kojinjigyonushi": {
-  "at": "2026-12-07",
-  "pos": 34.5,
-  "imp": 94,
+  "at": "2026-12-14",
+  "pos": 26.4,
+  "imp": 87,
   "band": "21〜50位",
   "site": "subsidy"
  },
@@ -1149,18 +1153,17 @@
   "by": "auto_rewrite"
  },
  "aio-context-rikai-sokushin": {
-  "at": "2026-12-07",
-  "pos": 5.9,
-  "imp": 81,
+  "at": "2026-12-14",
+  "pos": 5.2,
+  "imp": 77,
   "band": "4〜10位",
   "site": "ai-lab"
  },
  "aio-ijou-kenchi-alert-settei": {
-  "at": "2026-11-23",
-  "pos": 9.8,
-  "imp": 24,
-  "band": "4〜10位",
-  "site": "ai-lab"
+  "at": "2026-12-14",
+  "pos": 1.4,
+  "site": "ai-lab",
+  "by": "auto_rewrite"
  },
  "zeirishi-seo-keyword": {
   "at": "2026-11-23",
@@ -1177,16 +1180,16 @@
   "site": "corporate"
  },
  "keiri-gyomu-flowchart-kakikata": {
-  "at": "2026-11-12",
-  "pos": 7.9,
-  "imp": 36,
+  "at": "2026-12-14",
+  "pos": 6.6,
+  "imp": 60,
   "band": "4〜10位",
   "site": "corporate"
  },
  "excel-keiri-koritsuka": {
-  "at": "2026-12-07",
-  "pos": 12.0,
-  "imp": 44,
+  "at": "2026-12-14",
+  "pos": 12.5,
+  "imp": 58,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -1219,11 +1222,10 @@
   "site": "corporate"
  },
  "aio-dairiten-erabikata": {
-  "at": "2026-11-30",
-  "pos": 9.2,
-  "imp": 30,
-  "band": "4〜10位",
-  "site": "ai-lab"
+  "at": "2026-12-14",
+  "pos": 8.6,
+  "site": "ai-lab",
+  "by": "auto_rewrite"
  },
  "shika-hp-chiryou-setsumei-kakikata": {
   "at": "2026-11-23",
@@ -1240,10 +1242,10 @@
   "site": "ai-lab"
  },
  "keihi-seisan-rule-tsukurikata": {
-  "at": "2026-11-30",
-  "pos": 10.4,
-  "imp": 31,
-  "band": "4〜10位",
+  "at": "2026-12-14",
+  "pos": 12.9,
+  "imp": 27,
+  "band": "11〜20位",
   "site": "corporate"
  },
  "keihi-seisan-bpo": {
@@ -1254,21 +1256,22 @@
   "site": "corporate"
  },
  "gyomu-itaku-keihi-seisan": {
-  "at": "2026-12-07",
-  "pos": 8.5,
-  "imp": 890,
+  "at": "2026-12-14",
+  "pos": 7.5,
+  "imp": 1129,
   "band": "4〜10位",
   "site": "corporate"
  },
  "keihi-seisan-fusei-jirei": {
-  "at": "2026-12-07",
-  "pos": 23.1,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 20.0,
+  "imp": 320,
+  "band": "11〜20位",
+  "site": "corporate"
  },
  "ai-overview-tenpo-shukyaku": {
-  "at": "2026-11-30",
-  "pos": 3.0,
+  "at": "2026-12-14",
+  "pos": 3.2,
   "site": "ai-lab",
   "by": "auto_rewrite"
  },
@@ -1287,17 +1290,17 @@
   "site": "ai-lab"
  },
  "aio-tool-hyouban-kuchikomi": {
-  "at": "2026-12-07",
-  "pos": 5.4,
-  "imp": 56,
+  "at": "2026-12-14",
+  "pos": 4.8,
+  "imp": 60,
   "band": "4〜10位",
   "site": "ai-lab"
  },
  "shika-llmo-taisaku": {
-  "at": "2026-12-07",
-  "pos": 18.9,
-  "imp": 37,
-  "band": "11〜20位",
+  "at": "2026-12-14",
+  "pos": 21.2,
+  "imp": 24,
+  "band": "21〜50位",
   "site": "ai-lab"
  },
  "fudousan-shukyaku-idea": {
@@ -1308,36 +1311,39 @@
   "site": "ai-lab"
  },
  "seikyusho-yuso-yarikata": {
-  "at": "2026-12-07",
-  "pos": 7.2,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 8.3,
+  "imp": 286,
+  "band": "4〜10位",
+  "site": "corporate"
  },
  "kichodaiko-mokaru": {
-  "at": "2026-12-07",
-  "pos": 2.9,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 7.2,
+  "imp": 143,
+  "band": "4〜10位",
+  "site": "corporate"
  },
  "kichodaiko-kotowarareru-riyu": {
-  "at": "2026-12-07",
-  "pos": 18.6,
-  "imp": 49,
-  "band": "11〜20位",
+  "at": "2026-12-14",
+  "pos": 21.4,
+  "imp": 38,
+  "band": "21〜50位",
   "site": "corporate"
  },
  "jigyou-shoukei-hojokin-kojinjigyonushi": {
-  "at": "2026-12-07",
-  "pos": 24.8,
-  "imp": 20,
+  "at": "2026-12-14",
+  "pos": 25.3,
+  "imp": 21,
   "band": "21〜50位",
   "site": "subsidy"
  },
  "clinic-kaigyou-shukyaku": {
-  "at": "2026-12-07",
+  "at": "2026-12-14",
   "pos": 15.3,
-  "site": "ai-lab",
-  "by": "auto_rewrite"
+  "imp": 493,
+  "band": "11〜20位",
+  "site": "ai-lab"
  },
  "fudousan-hankyou-konai": {
   "at": "2026-11-30",
@@ -1354,9 +1360,9 @@
   "site": "ai-lab"
  },
  "keiri-macro-jidoka": {
-  "at": "2026-12-07",
-  "pos": 7.9,
-  "imp": 26,
+  "at": "2026-12-14",
+  "pos": 7.7,
+  "imp": 28,
   "band": "4〜10位",
   "site": "corporate"
  },
@@ -1375,23 +1381,23 @@
   "site": "corporate"
  },
  "zeirishi-houshu-kichodaiko-souba": {
-  "at": "2026-12-07",
-  "pos": 15.7,
-  "imp": 45,
+  "at": "2026-12-14",
+  "pos": 15.4,
+  "imp": 46,
   "band": "11〜20位",
   "site": "corporate"
  },
  "getsuji-shihanki-kessan-chigai": {
-  "at": "2026-12-07",
-  "pos": 19.5,
-  "imp": 152,
+  "at": "2026-12-14",
+  "pos": 18.7,
+  "imp": 230,
   "band": "11〜20位",
   "site": "corporate"
  },
  "kojin-jigyonushi-choubo-tsukekata": {
-  "at": "2026-12-07",
-  "pos": 15.5,
-  "imp": 28,
+  "at": "2026-12-14",
+  "pos": 15.0,
+  "imp": 29,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -1410,17 +1416,18 @@
   "site": "ai-lab"
  },
  "seo-taisaku-hiyou-google": {
-  "at": "2026-12-07",
+  "at": "2026-12-14",
   "pos": 80.6,
   "imp": 25,
   "band": "51位以下",
   "site": "ai-lab"
  },
  "tekikaku-kohyo-site": {
-  "at": "2026-12-07",
-  "pos": 7.0,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 6.7,
+  "imp": 89,
+  "band": "4〜10位",
+  "site": "corporate"
  },
  "bpo-ryouiki-kyoukai": {
   "at": "2026-12-07",
@@ -1430,23 +1437,23 @@
   "site": "corporate"
  },
  "clinic-kichodaiko": {
-  "at": "2026-12-07",
-  "pos": 11.9,
-  "imp": 90,
+  "at": "2026-12-14",
+  "pos": 11.3,
+  "imp": 147,
   "band": "11〜20位",
   "site": "corporate"
  },
  "getsuji-kessan-nyumon": {
-  "at": "2026-12-07",
-  "pos": 19.4,
-  "imp": 396,
+  "at": "2026-12-14",
+  "pos": 19.6,
+  "imp": 516,
   "band": "11〜20位",
   "site": "corporate"
  },
  "seikyusho-check-koritsuka": {
-  "at": "2026-12-07",
-  "pos": 17.0,
-  "imp": 90,
+  "at": "2026-12-14",
+  "pos": 15.2,
+  "imp": 89,
   "band": "11〜20位",
   "site": "corporate"
  },
@@ -1465,10 +1472,11 @@
   "site": "corporate"
  },
  "marunage-kichodaiko": {
-  "at": "2026-12-07",
-  "pos": 20.8,
-  "site": "corporate",
-  "by": "auto_rewrite"
+  "at": "2026-12-14",
+  "pos": 19.3,
+  "imp": 95,
+  "band": "11〜20位",
+  "site": "corporate"
  },
  "notion-kicho-jidoka": {
   "at": "2026-11-30",
@@ -1485,9 +1493,9 @@
   "site": "corporate"
  },
  "keiri-shiwake-jidoka-genkai": {
-  "at": "2026-12-07",
-  "pos": 38.8,
-  "imp": 49,
+  "at": "2026-12-14",
+  "pos": 37.2,
+  "imp": 84,
   "band": "21〜50位",
   "site": "corporate"
  },
@@ -1506,114 +1514,182 @@
   "site": "subsidy"
  },
  "seo-taisaku-hiyou-kanjoukamoku": {
-  "at": "2026-12-07",
-  "pos": 8.2,
-  "imp": 26,
+  "at": "2026-12-14",
+  "pos": 9.8,
+  "imp": 38,
   "band": "4〜10位",
   "site": "ai-lab"
  },
  "fudousan-hp-tesuryo-setsumei": {
-  "at": "2026-12-07",
-  "pos": 13.0,
-  "imp": 24,
+  "at": "2026-12-14",
+  "pos": 13.7,
+  "imp": 28,
   "band": "11〜20位",
   "site": "ai-lab"
  },
  "btob-cvr-kaizen": {
-  "at": "2026-12-07",
-  "pos": 18.5,
-  "imp": 23,
+  "at": "2026-12-14",
+  "pos": 19.6,
+  "imp": 29,
   "band": "11〜20位",
   "site": "ai-lab"
  },
  "reform-gaiheki-tosou-llmo": {
-  "at": "2026-12-07",
-  "pos": 17.6,
-  "imp": 21,
+  "at": "2026-12-14",
+  "pos": 17.1,
+  "imp": 26,
   "band": "11〜20位",
   "site": "ai-lab"
  },
  "seo-taisaku-gaichuu-hiyou": {
-  "at": "2026-12-07",
-  "pos": 38,
-  "imp": 26,
+  "at": "2026-12-14",
+  "pos": 39.5,
+  "imp": 58,
   "band": "21〜50位",
   "site": "ai-lab"
  },
  "seo-taisaku-hiyou-seika-houshu": {
-  "at": "2026-12-07",
-  "pos": 42.7,
-  "imp": 24,
-  "band": "21〜50位",
+  "at": "2026-12-14",
+  "pos": 52.1,
+  "imp": 51,
+  "band": "51位以下",
   "site": "ai-lab"
  },
  "bpo-gyoukai-toha": {
-  "at": "2026-12-07",
-  "pos": 8.8,
-  "imp": 113,
+  "at": "2026-12-14",
+  "pos": 10.3,
+  "imp": 231,
   "band": "4〜10位",
   "site": "corporate"
  },
  "aoiro-shinkokukai-kichodaiko": {
-  "at": "2026-12-07",
-  "pos": 7.4,
-  "imp": 50,
+  "at": "2026-12-14",
+  "pos": 6.8,
+  "imp": 74,
   "band": "4〜10位",
   "site": "corporate"
  },
  "clinic-keiri-gyomu": {
-  "at": "2026-12-07",
+  "at": "2026-12-14",
   "pos": 7.9,
   "imp": 39,
   "band": "4〜10位",
   "site": "corporate"
  },
  "bpo-jigyou-toha": {
-  "at": "2026-12-07",
+  "at": "2026-12-14",
   "pos": 12.3,
   "imp": 61,
   "band": "11〜20位",
   "site": "corporate"
  },
  "kichodaiko-freelance": {
-  "at": "2026-12-07",
+  "at": "2026-12-14",
   "pos": 14.8,
   "imp": 31,
   "band": "11〜20位",
   "site": "corporate"
  },
  "keiri-gyomu-itaku": {
-  "at": "2026-12-07",
-  "pos": 18,
-  "imp": 23,
+  "at": "2026-12-14",
+  "pos": 15.7,
+  "imp": 27,
   "band": "11〜20位",
   "site": "corporate"
  },
  "keiri-bpo-toha": {
-  "at": "2026-12-07",
-  "pos": 13.5,
-  "imp": 22,
+  "at": "2026-12-14",
+  "pos": 16.1,
+  "imp": 28,
   "band": "11〜20位",
   "site": "corporate"
  },
  "kichodaiko-outsourcing": {
-  "at": "2026-12-07",
-  "pos": 14,
-  "imp": 20,
+  "at": "2026-12-14",
+  "pos": 14.3,
+  "imp": 21,
   "band": "11〜20位",
   "site": "corporate"
  },
  "keiri-shigoto-koritsuka": {
-  "at": "2026-12-07",
-  "pos": 26.4,
+  "at": "2026-12-14",
+  "pos": 22.5,
+  "imp": 22,
+  "band": "21〜50位",
+  "site": "corporate"
+ },
+ "ai-hojokin-fusaitaku-riyu": {
+  "at": "2026-12-14",
+  "pos": 11.3,
+  "imp": 131,
+  "band": "11〜20位",
+  "site": "subsidy"
+ },
+ "homepage-seo-taisaku-hiyou": {
+  "at": "2026-12-14",
+  "pos": 18.7,
+  "imp": 26,
+  "band": "11〜20位",
+  "site": "ai-lab"
+ },
+ "zouen-shukyaku-daikou": {
+  "at": "2026-12-14",
+  "pos": 13.7,
+  "imp": 21,
+  "band": "11〜20位",
+  "site": "ai-lab"
+ },
+ "kaji-daikou-shukyaku-houhou": {
+  "at": "2026-12-14",
+  "pos": 13.7,
+  "site": "ai-lab",
+  "by": "auto_rewrite"
+ },
+ "shika-kaigyou-hiyou": {
+  "at": "2026-12-14",
+  "pos": 25.9,
+  "imp": 78,
+  "band": "21〜50位",
+  "site": "ai-lab"
+ },
+ "seo-taisaku-hiyou-setsuyaku": {
+  "at": "2026-12-14",
+  "pos": 70.8,
+  "imp": 179,
+  "band": "51位以下",
+  "site": "ai-lab"
+ },
+ "clinic-meo-taisaku": {
+  "at": "2026-12-14",
+  "pos": 55.7,
+  "imp": 27,
+  "band": "51位以下",
+  "site": "ai-lab"
+ },
+ "keihi-seisan-suica": {
+  "at": "2026-12-14",
+  "pos": 8.4,
+  "imp": 368,
+  "band": "4〜10位",
+  "site": "corporate"
+ },
+ "shokokai-kichodaiko-ryokin": {
+  "at": "2026-12-14",
+  "pos": 6.1,
+  "imp": 54,
+  "band": "4〜10位",
+  "site": "corporate"
+ },
+ "app-kaihatsu-hiyou-souba": {
+  "at": "2026-12-14",
+  "pos": 16.5,
   "site": "corporate",
   "by": "auto_rewrite"
  },
- "ai-hojokin-fusaitaku-riyu": {
-  "at": "2026-12-07",
-  "pos": 11.1,
-  "imp": 138,
-  "band": "11〜20位",
-  "site": "subsidy"
+ "keiri-daiko-shippai": {
+  "at": "2026-12-14",
+  "pos": 21.3,
+  "site": "corporate",
+  "by": "auto_rewrite"
  }
 }

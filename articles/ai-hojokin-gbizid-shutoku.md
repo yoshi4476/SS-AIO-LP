@@ -51,7 +51,7 @@ faq:
 
 関連する内容として[スマート農業の補助金は誰が申請するかで決まる](/blog/smart-nougyou-hojokin/)も公開しています。
 
-関連する内容として[事業承継の補助金は個人事業主も対象](/blog/jigyou-shoukei-hojokin-kojinjigyonushi/)も公開しています。
+近い論点を[事業承継の補助金は個人事業主も対象](/blog/jigyou-shoukei-hojokin-kojinjigyonushi/)で扱っています。
 
 関連する内容として開業届の電子申請｜個人事業主がe-Taxで出す5ステップも公開しています。
 
@@ -126,7 +126,7 @@ GビズIDアプリは、iOSならApp Store、AndroidならGoogle Playからそ�
 
 あわせて[省エネルギー補助金は中小企業も使える？](/blog/shoene-hojokin-chusho-kigyo/)もご覧ください。
 
-関連する内容として[中小企業成長加速化補助金](/blog/seicho-kasokuka-hojokin-schedule/)も公開しています。
+近い論点を[中小企業成長加速化補助金](/blog/seicho-kasokuka-hojokin-schedule/)で扱っています。
 <a href="https://gbiz-id.go.jp/top/apply/prime_document_01.html" target="_blank" rel="noopener">GビズID公式サイトの案内</a>では、書類申請について「申請から審査、アカウント発行まで最大1か月の時間がかかる」と明記されています。
 
 一方で<a href="https://it-shien.smrj.go.jp/applicant/measures/" target="_blank" rel="noopener">IT導入補助金事務局の申請前手続きページ</a>は、実務上の目安を案内しています。「GビズIDプライムの発行までおおむね2週間、SECURITY ACTION宣言の発行までおおむね2〜3日」を見込む内容です。

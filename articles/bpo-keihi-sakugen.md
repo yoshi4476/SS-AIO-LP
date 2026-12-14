@@ -81,7 +81,7 @@ quality_attempts: 3
 
 **当社が経理代行を担当した9社では、月次の締めが平均で翌月20日から翌月8日に、約12日早まりました。**
 
-あわせて[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)もご覧ください。
+近い論点を[経費精算の不正事例6つ](/blog/keihi-seisan-fusei-jirei/)で扱っています。
 
 <figure><img src="/images/bpo-keihi-sakugen/shimebi.png" alt="経理代行を担当した9社で、月次の締め日が委託前の翌月20日から委託後の翌月8日へ早まったことを示す棒グラフ"></figure>
 

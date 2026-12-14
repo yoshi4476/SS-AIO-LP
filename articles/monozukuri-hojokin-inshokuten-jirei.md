@@ -54,7 +54,7 @@ faq:
 
 あわせて[小規模事業者持続化補助金](/blog/jizokuka-hojokin-inshokuten-jirei/)もご覧ください。
 
-あわせて[小規模事業者持続化補助金2025](/blog/jizokuka-hojokin-kensetsugyou/)もご覧ください。
+近い論点を[小規模事業者持続化補助金2025](/blog/jizokuka-hojokin-kensetsugyou/)で扱っています。
 
 <div class="definition-box"><span class="term">ものづくり補助金とは</span>、中小企業が行う生産性向上のための設備投資を支援する国の補助金です。正式名称は「ものづくり・商業・サービス生産性向上促進補助金」で、飲食店を含むサービス業も対象に含まれます。</div>
 

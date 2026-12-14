@@ -47,7 +47,7 @@ faq:
 
 関連する内容として[ネイルサロンの補助金3種を比較](/blog/nail-salon-hojokin-hikaku/)も公開しています。
 
-関連する内容として[小規模事業者持続化補助金2025](/blog/jizokuka-hojokin-kensetsugyou/)も公開しています。
+近い論点を[小規模事業者持続化補助金2025](/blog/jizokuka-hojokin-kensetsugyou/)で扱っています。
 
 近い論点を[建設業の助成金4制度｜補助金との違いと使う順番](/blog/kensetsugyou-joseikin-hikaku/)で扱っています。
 

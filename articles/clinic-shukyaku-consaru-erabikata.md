@@ -57,7 +57,7 @@ quality_attempts: 3
 
 <div class="definition-box"><span class="term">集客コンサルとは</span>、Googleビジネスプロフィールの整備、SEO記事の設計、AI検索対応、口コミ運用などを組み合わせ、新患増加につながる導線を設計・運用する専門職です。</div>
 
-あわせて[整骨院の集客セミナーは受けるべき？](/ai-marketing/seikotsuin-shukyaku-seminar/)もご覧ください。
+近い論点を[整骨院の集客セミナーは受けるべき？](/ai-marketing/seikotsuin-shukyaku-seminar/)で扱っています。
 
 つまずきやすい点は[クリニックSEOコンサル活用術｜依頼の目安と注意点](/seo/clinic-seo-consulting-erabikata/)、実際の進め方は[クリニック開業のやり方](/ai-marketing/clinic-kaigyou-yarikata/)で整理しています。
 

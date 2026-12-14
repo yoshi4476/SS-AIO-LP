@@ -69,7 +69,7 @@ AI向けの特別な書き方はありません。Googleは<a href="https://deve
 
 **賃貸仲介は費用と入居までの日数、売買仲介は査定と売却期間、賃貸管理は管理の範囲と空室の対策をAIに聞かれます。**
 
-関連する内容として[相場記事の作り方｜不動産・住宅会社が信頼される6つの要素](/ai-marketing/souba-kiji-tsukurikata/)も公開しています。
+近い論点を[相場記事の作り方｜不動産・住宅会社が信頼される6つの要素](/ai-marketing/souba-kiji-tsukurikata/)で扱っています。
 
 <figure><img src="/images/fudousan-aio-taisaku-yarikata/shitsumon.png" alt="賃貸仲介・売買仲介・賃貸管理ごとの読者と質問と答えるページの比較表"></figure>
 

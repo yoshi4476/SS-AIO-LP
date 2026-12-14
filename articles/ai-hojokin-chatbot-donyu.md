@@ -74,7 +74,7 @@ faq:
 
 **チャットボットが対象になるかどうかは、他の業務プロセスと組み合わせて登録されているかで決まります。**単独のチャット機能だけを理由にした交付申請は認められません。
 
-あわせて[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)もご覧ください。
+近い論点を[インボイス補助金は個人事業主いつまで？](/blog/invoice-hojokin-kojinjigyonushi-itsumade/)で扱っています。
 
 <figure><img src="/images/ai-hojokin-chatbot-donyu/taisho-jouken.png" alt="チャットボットが補助対象になる3つの条件: 業務プロセスを持つツールと組み合わせる、IT導入支援事業者の登録ツールから選ぶ、GビズID・SECURITY ACTIONを取得する" loading="lazy"><figcaption>チャットボットが補助対象になる3つの条件</figcaption></figure>
 

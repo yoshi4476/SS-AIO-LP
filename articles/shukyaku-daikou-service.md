@@ -69,6 +69,8 @@ quality_attempts: 1
 
 集客代行サービスは広告・SNS・サイト・ポータル・営業の5種類で、契約を止めた後に会社に残るものが違います。
 
+あわせて[リフォーム会社のインスタグラム運用](/ai-marketing/reform-instagram-shukyaku/)もご覧ください。
+
 <figure><img src="/images/shukyaku-daikou-service/shurui-matrix.png" alt="集客代行サービス5種類の主な作業と、契約を止めた後に残るものの比較" loading="lazy"></figure>
 
 5種類を同じ観点で並べると、次のとおりです。

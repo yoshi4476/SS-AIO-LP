@@ -53,7 +53,7 @@ faq:
 
 関連する内容として[返済不要の農業補助金は？](/blog/nogyo-hojokin-hensai-fuyou/)も公開しています。
 
-関連する内容として[農業の補助金を世界と比較｜日本の3つの違いと使い方](/blog/nougyou-hojokin-sekai-hikaku/)も公開しています。
+近い論点を[農業の補助金を世界と比較｜日本の3つの違いと使い方](/blog/nougyou-hojokin-sekai-hikaku/)で扱っています。
 
 関連記事として、[ものづくり補助金は運送業も使える？](/blog/monozukuri-hojokin-unsougyou/)、[運送業の実績報告書｜傭車の契約名義とデジタコ対応の壁](/blog/unsougyou-jissekihoukokusho/)、[農業用倉庫に補助金は使える？](/blog/monozukuri-hojokin-nougyou-souko/)も公開しています。
 
@@ -121,7 +121,7 @@ ITツールへの置き換えは、慢性的な人手不足と労働時間規制
 
 **通常枠は補助率1/2以内・上限450万円で、賃上げ要件を満たすと2/3に引き上がります。**枠によって数字が変わるため、自社がどの枠に当てはまるかを先に確認してください。
 
-近い論点を[事業再構築補助金は法人成り後も続く？](/blog/jigyou-saikouchiku-kojinjigyonushi-houjinnari/)で扱っています。
+あわせて[事業再構築補助金は法人成り後も続く？](/blog/jigyou-saikouchiku-kojinjigyonushi-houjinnari/)もご覧ください。
 
 <a href="https://it-shien.smrj.go.jp/applicant/subsidy/normal/" target="_blank" rel="noopener">通常枠の補助率・補助上限額のページ</a>によると、<strong>1プロセス以上の導入で5万円以上150万円未満、4プロセス以上の導入で150万円以上450万円以下</strong>の補助額が設定されています。*ソフトウェア*の月額利用料も、最大2年分がまとめて補助対象になります。
 

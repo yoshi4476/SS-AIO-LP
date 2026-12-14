@@ -70,7 +70,7 @@ quality_attempts: 4
 
 関連する内容として[リフォーム・外壁塗装のLLMO](/aio/reform-gaiheki-tosou-llmo/)も公開しています。
 
-関連する内容として[YouTube SEO対策の費用はいつ払う？](/aio/youtube-seo-taisaku-hiyou/)も公開しています。
+近い論点を[YouTube SEO対策の費用はいつ払う？](/aio/youtube-seo-taisaku-hiyou/)で扱っています。
 
 <a href="https://www.jbn-support.jp/builder/business/seminar/" target="_blank" rel="noopener">JBN・全国工務店協会</a>のような業界団体は、動画運用による受注増加や人手不足対策といった実務テーマのセミナーを会員向けに開催しています。商工会議所や中小企業基盤整備機構（中小機構）も、経営全般を扱う無料セミナーを多く開いています。
 

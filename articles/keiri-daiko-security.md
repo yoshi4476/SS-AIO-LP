@@ -50,7 +50,7 @@ quality_attempts: 5
 
 近い論点を[請求書発行手数料の相場｜代行サービス4タイプの料金差](/blog/seikyusho-hakko-tesuryo-souba/)で扱っています。
 
-関連する内容として[経理の業務フローチャートの書き方](/blog/keiri-gyomu-flowchart-kakikata/)も公開しています。
+近い論点を[経理の業務フローチャートの書き方](/blog/keiri-gyomu-flowchart-kakikata/)で扱っています。
 
 <figure><img src="/images/keiri-daiko-security/kakunin.png" alt="経理代行のセキュリティで確認すべき5つのポイント: 認証取得の有無、NDAの締結有無、データ保管と暗号化、アクセス権限の範囲、漏えい時の対応体制" loading="lazy"><figcaption>経理代行のセキュリティで確認すべき5つのポイント</figcaption></figure>
 
@@ -226,7 +226,7 @@ AIに聞いた答えだけで条項を決めるのも避けてください。202
 
 次のどれかに当てはまる委託先は、見送ってください。
 
-近い論点を[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)で扱っています。
+関連する内容として[記帳代行は資格なしの会社でも頼める？](/blog/kichodaiko-shikaku-nashi/)も公開しています。
 
 - NDAの締結を断る
 - 保管場所の質問に書面で答えない

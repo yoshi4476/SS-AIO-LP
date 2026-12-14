@@ -53,7 +53,7 @@ faq:
 
 関連する内容として[ネイルサロンの補助金3種を比較](/blog/nail-salon-hojokin-hikaku/)も公開しています。
 
-あわせて[中小企業成長加速化補助金](/blog/seicho-kasokuka-hojokin-schedule/)もご覧ください。
+近い論点を[中小企業成長加速化補助金](/blog/seicho-kasokuka-hojokin-schedule/)で扱っています。
 
 <div class="definition-box"><span class="term">デジタル化・AI導入補助金とは</span>、中小企業庁が実施する「中小企業デジタル化・AI導入支援事業」の愛称です。ソフトウェアやクラウドサービスの導入費用の一部を補助します。</div>
 

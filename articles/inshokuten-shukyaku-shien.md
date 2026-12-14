@@ -125,7 +125,7 @@ quality_attempts: 3
 
 あわせて[不動産会社ホームページの手数料説明で外す3つのNGと書く4項目](/aio/fudousan-hp-tesuryo-setsumei/)もご覧ください。
 
-関連する内容として[不動産会社の集客方法](/aio/fudousan-kaisha-shukyaku-houhou/)も公開しています。
+近い論点を[不動産会社の集客方法](/aio/fudousan-kaisha-shukyaku-houhou/)で扱っています。
 
 <figure><img src="/images/inshokuten-shukyaku-shien/katachi.png" alt="飲食店の集客支援の形: 無料の相談はよろず支援拠点、部分支援はページづくりだけ頼む、一括の運用は設計から測定まで頼む" loading="lazy"><figcaption>飲食店の集客支援の形</figcaption></figure>
 

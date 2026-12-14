@@ -53,7 +53,7 @@ faq:
 
 関連する内容を先に押さえるなら、[省エネルギー補助金は中小企業も使える？](/blog/shoene-hojokin-chusho-kigyo/)が参考になります。
 
-あわせて[AI導入補助金で会計ソフトは対象？](/blog/ai-hojokin-kaikeisoft-taisho/)もご覧ください。
+近い論点を[AI導入補助金で会計ソフトは対象？](/blog/ai-hojokin-kaikeisoft-taisho/)で扱っています。
 
 <div class="definition-box"><span class="term">省力化投資とは</span>、人手に頼っていた作業を機械やシステムに置き換え、少ない人数でも同じ業務量をこなせるようにする投資のことです。単なる経費削減ではなく、人手不足の解消そのものを目的とした投資が想定されています。</div>
 

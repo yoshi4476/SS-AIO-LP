@@ -54,7 +54,7 @@ faq:
 
 近い論点を[請求書テンプレ無料の入手先4種と確認6点](/blog/seikyusho-template-muryou/)で扱っています。
 
-関連する内容として[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)も公開しています。
+近い論点を[飲食店の記帳代行｜任せる範囲と選び方・失敗しない5つの確認点](/blog/inshokuten-kicho-daiko/)で扱っています。
 
 あわせて[個人事業主の帳簿の付け方](/blog/kojin-jigyonushi-choubo-tsukekata/)もご覧ください。
 

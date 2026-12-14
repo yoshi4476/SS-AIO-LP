@@ -122,7 +122,7 @@ faq:
 
 **頼み先は、資格名ではなく「いま困っている作業」から逆算すると迷いません。**4つの質問に順に答えてください。
 
-関連する内容として[BPOの領域5つと士業の境目](/blog/bpo-ryouiki-kyoukai/)も公開しています。
+近い論点を[BPOの領域5つと士業の境目](/blog/bpo-ryouiki-kyoukai/)で扱っています。
 
 ![頼み先を決める4つの質問](/images/keiri-kaikeishi-chigai/bunki.png)
 

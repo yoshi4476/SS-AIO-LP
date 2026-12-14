@@ -68,7 +68,7 @@ AIを導入済みの企業のうち82.6%が生成AIを利用しており、**AI�
 
 費用の目安は[飲食店の補助金はいくら？](/blog/inshokuten-hojokin-ikura/)で整理しています。
 
-関連する内容として[飲食店の助成金の条件](/blog/inshokuten-joseikin-jouken/)も公開しています。
+近い論点を[飲食店の助成金の条件](/blog/inshokuten-joseikin-jouken/)で扱っています。
 
 <figure><img src="/images/ai-donyu-hojokin-jirei/wakugumi.png" alt="AI導入補助金2026の5つの申請枠: 通常枠、インボイス対応類型、電子取引類型、セキュリティ対策推進枠、複数者連携枠" loading="lazy"><figcaption>AI導入補助金2026 5つの申請枠</figcaption></figure>
 

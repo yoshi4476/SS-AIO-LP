@@ -56,7 +56,7 @@ faq:
 
 関連する内容として[農業の補助金は50歳以上でも使える？年齢要件の線引き](/blog/nogyo-hojokin-50sai-ijo/)も公開しています。
 
-関連する内容として[返済不要の農業補助金は？](/blog/nogyo-hojokin-hensai-fuyou/)も公開しています。
+近い論点を[返済不要の農業補助金は？](/blog/nogyo-hojokin-hensai-fuyou/)で扱っています。
 
 あわせて[農業の補助金を世界と比較｜日本の3つの違いと使い方](/blog/nougyou-hojokin-sekai-hikaku/)もご覧ください。
 
