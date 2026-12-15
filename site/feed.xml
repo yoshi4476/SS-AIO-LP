@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-15T00:00:00+09:00</updated>
+  <updated>2026-12-16T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>学習塾の集客はポータル任せでよい？AIの答え132件で見た分かれ目</title>
+    <link href="https://ai.7senses.co.jp/aio/gakushujuku-shukyaku/"/>
+    <id>https://ai.7senses.co.jp/aio/gakushujuku-shukyaku/</id>
+    <updated>2026-12-16T00:00:00+09:00</updated>
+    <summary>学習塾の集客は、地域で探す保護者にはポータル、成績や受験の悩みで調べる保護者には自社サイトで答える分担が基本です。当社が3つのAIへ学習塾の50問を聞いた調査では、受験・成績の悩みの出典の47.4%が塾の公式サイトでした。失敗例と判断の基準も解説します。</summary>
+  </entry>
   <entry>
     <title>不動産売買の集客は売主と買主のどちらが先？入口の分け方と失敗3つ</title>
     <link href="https://ai.7senses.co.jp/aio/fudousan-baibai-shukyaku/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/</id>
     <updated>2026-12-06T00:00:00+09:00</updated>
     <summary>クリニックの建築事例は、立地・動線・駐車場・法規制・外観の5つの視点で見ると失敗しません。坪単価の目安に加え、当社が集客を支援した歯科の改装・移転10〜14件の工期・追加費用の記録と、開院後のMEO対応まで解説します。</summary>
-  </entry>
-  <entry>
-    <title>クリニックM&amp;A後の集患再建｜GBP引き継ぎ事例と5つの注意点</title>
-    <link href="https://ai.7senses.co.jp/meo/clinic-ma-shukyaku-jirei/"/>
-    <id>https://ai.7senses.co.jp/meo/clinic-ma-shukyaku-jirei/</id>
-    <updated>2026-12-06T00:00:00+09:00</updated>
-    <summary>クリニックM&amp;Aでは、Googleビジネスプロフィールの引き継ぎ方が集患を左右します。当社が支援した承継で権限を1週間未満で移し口コミを残した例をもとに、新規開設のリスク、所有権リクエストの手順、名称変更と口コミの扱いを解説します。</summary>
   </entry>
 </feed>
