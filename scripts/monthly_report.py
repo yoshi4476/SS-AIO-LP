@@ -1700,7 +1700,8 @@ def weekly_blocks(domain, weeks_n=8):
             imp.append(int(rows[0]["impressions"]) if rows else 0)
             for x in wr.query(sc, domain, s, e, ["query"]):
                 series.setdefault(x["keys"][0], [None] * len(ws))[i] = x["position"]
-        cand = [(k, v) for k, v in series.items()
+        # 表と同じ外し方を通す。当社の代表の名前で検索された語がお客様名義の順位推移に出て、発行が止まった（2026-12-15）
+        cand = [(k, v) for k, v in drop_operator_queries(series.items(), lambda kv: kv[0])
                 if sum(1 for x in v if x) >= max(2, len(ws) // 3)]
         cand.sort(key=lambda kv: min(x for x in kv[1] if x))
         # 紙面が1ページに決まっている。表示回数の推移は別ページの6か月折れ線と

@@ -29,6 +29,18 @@ def pdf_text(path):
     return "\n".join(p.get_text() for p in d), d.page_count
 
 
+def context_issues(text, through):
+    """下がった指標に改善を添えたか・途中の月の但し書きがあるか。PDF の文字は行の端で改行が入り、「ただし同じ」と「期間に」に
+    分かれて、添えてある改善を見落とした（2026-12-15）。語は空白と改行を除いた文字で探す"""
+    flat = re.sub(r"\s", "", text)
+    bad = []
+    if "が下がりました" in flat and "ただし同じ期間に" not in flat and "改善した指標はありません" not in flat:
+        bad.append("下がった指標に、同じ期間の改善が添えられていません")
+    if through and "途中経過です" not in flat:
+        bad.append("途中経過であることが書かれていません")
+    return bad
+
+
 def num(s):
     return int(str(s).replace(",", ""))
 
@@ -84,19 +96,10 @@ def audit(pdf, month, through=None):
         bad.append("語数を『全体』として書いています"
                    "（query次元は一部しか返しません）")
 
-    # ── 4. 下がった指標に文脈が添えてあるか ──────────────
-    if "が下がりました" in text:
-        if "ただし同じ期間に" not in text and "改善した指標はありません" not in text:
-            bad.append("下がった指標に、同じ期間の改善が添えられていません")
-        else:
-            print("   下落への文脈 … OK")
-
-    # ── 5. 途中の月なら、その旨が書いてあるか ────────────
-    if through:
-        if "途中経過です" not in text:
-            bad.append("途中経過であることが書かれていません")
-        else:
-            print("   途中経過の明記 … OK")
+    # ── 4・5. 下がった指標の文脈・途中の月の但し書き ──────────
+    ctx = context_issues(text, through)
+    bad += ctx
+    print(f"   下落への文脈・途中経過の明記 … {'★あり' if ctx else 'OK'}")
 
     # ── 6. 同じ指標に2つの前月比が載っていないか ──────────
     # 実際に「セッション -13%」と「セッション +12%」が同じページに並んだ。
