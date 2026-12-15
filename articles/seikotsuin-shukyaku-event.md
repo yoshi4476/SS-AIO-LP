@@ -213,7 +213,9 @@ AIの答えには、この使い方はほとんど出てきません。当社が
 
 公式サイトに加え、検索・予約・口コミサイトにも出典が3割ある以上、イベント情報は自院のサイトとGoogleビジネスプロフィールの両方に揃えて載せてください。
 
-近い論点は[整骨院のAIO対策でやりがちな失敗5つ](/aio/seikotsuin-aio-taisaku-shippai/)でも扱っています。整骨院の集客成功事例は[整骨院の集客成功事例5選](/ai-marketing/seikotsuin-shukyaku-jirei/)、AI検索全体への対応は[クリニックのAIO対策](/aio/clinic-ai-kensaku-taisaku/)でも解説しています。
+近い論点は[整骨院のAIO対策でやりがちな失敗5つ](/aio/seikotsuin-aio-taisaku-shippai/)でも扱っています。
+
+整骨院の集客成功事例は[整骨院の集客成功事例5選](/ai-marketing/seikotsuin-shukyaku-jirei/)、AI検索全体への対応は[クリニックのAIO対策](/aio/clinic-ai-kensaku-taisaku/)でも解説しています。
 
 ## よくある質問
 
