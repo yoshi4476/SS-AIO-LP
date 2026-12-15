@@ -7,8 +7,6 @@ category: keiri-jitsumu
 date: 2026-09-08
 modified: 2026-12-05
 depth: standard
-score: 96
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 20}
 eyecatch: /images/kojinten-keiri-yarikata/eyecatch.png
 diagrams:
   - name: santen
@@ -44,6 +42,9 @@ faq:
     a: 青色申告者の前々年分の事業所得などが300万円以下で届出をすれば、現金主義で記帳できます。
   - q: 個人店の経理はどこから外注できますか？
     a: 記帳だけ、給与計算だけというように、業務の単位で切り出して外注できます。
+score: 86
+score_breakdown: {originality: 81, extractability: 88, decision: 90}
+quality_attempts: 5
 ---
 **個人店の経理のやり方は、現金・在庫・スタッフという3点を先に仕組み化することです。**現金は閉店後のレジ締めと現金出納帳を毎日、在庫は年末の棚卸しで売上原価を確定させ、スタッフは毎月の給与計算と源泉所得税の納付を回します。店舗を構えて商売をすると、自宅で完結する事業にはない処理が一気に増え、この3つは後からまとめて処理できません。
 

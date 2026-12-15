@@ -7,8 +7,6 @@ category: keiri-jitsumu
 date: 2026-08-29
 modified: 2026-12-05
 depth: standard
-score: 98
-score_breakdown: {design: 19, seo: 20, editorial: 18, expert: 20, persona: 20, aio: 20}
 eyecatch: /images/keiri-yarikata-shoshinsha/eyecatch.png
 diagrams:
   - name: gosuteppu
@@ -38,6 +36,9 @@ faq:
     a: 帳簿は原則7年、請求書や領収書などの書類は原則5年の保存が必要とされています。
   - q: 経理を自分でやるか外注するかはどう判断すればいいですか？
     a: 月の仕訳が100件に満たず内容を自分で見られるなら自分で、それ以外は外注を検討します。
+score: 89
+score_breakdown: {originality: 88, extractability: 88, decision: 92}
+quality_attempts: 3
 ---
 **経理とは、日々の取引を記録して資金の流れを把握する仕事です。初めて自分で行う個人事業主・フリーランスは、証憑を集める→記帳する→月次で確認する→保存する→申告に備える、の5ステップで進めます。**最初の一歩は、個人と事業の口座を分けることです。分かれていれば銀行口座を1つ会計ソフトに連携し、それも済んでいれば週1回の確認日を決めます。
 

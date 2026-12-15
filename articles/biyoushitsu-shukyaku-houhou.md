@@ -8,8 +8,6 @@ date: 2026-08-13
 modified: 2026-12-05
 eyecatch: /images/biyoushitsu-shukyaku-houhou/eyecatch.png
 updated: 2026-09-05
-score: 97
-score_breakdown: {design: 19, seo: 20, editorial: 18, expert: 19, persona: 20, aio: 20}
 diagrams:
   - name: mondai
     type: list
@@ -36,6 +34,9 @@ faq:
     a: 美容室のInstagramは、フォロワーが少なくても効果があります。保存・検索経由での接点づくりが目的のため、投稿を続けること自体に価値があります。
   - q: 開業したばかりの美容室でも集客できますか？
     a: 開業したばかりの美容室でも集客できます。まずはマップの基本情報登録と口コミ依頼だけでも、地図検索での見え方が変わります。
+score: 89
+score_breakdown: {originality: 88, extractability: 88, decision: 92}
+quality_attempts: 5
 ---
 **美容室の集客方法とは、Googleマップ・口コミ・Instagram・指名検索・リピート化・広告表示ルールという6つの施策を組み合わせ、新規獲得とリピート化を両輪で進める取り組みです。**新規のお客様を集めるだけでは客数は安定しません。来店後にもう一度選んでもらう仕組みまでセットで設計してください。本記事では、美容室の集客が伸び悩む原因と、AIO・SEO・MEOで累計3,200件以上を支援してきた実務から見えた6つの施策、値引き広告で注意すべき法規制を解説します。
 

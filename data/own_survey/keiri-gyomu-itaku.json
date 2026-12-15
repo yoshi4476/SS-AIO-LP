@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "keiri-gyomu-itaku",
  "ok": true,
- "date": "2026-11-10",
+ "date": "2026-12-15",
  "questions": [
   "経理業務委託について教えてください",
   "経理業務委託について、「経理の業務委託とは？準委任と請負の2つの型」を教えてください",
@@ -11,7 +11,7 @@
   "経理業務委託について、「頼み先で変わる注意点｜個人・会社・税理士」を教えてください"
  ],
  "engines": [
-  "Gemini"
+  "ChatGPT"
  ],
  "answers": 5,
  "topics": [
@@ -34,7 +34,7 @@
     "責任",
     "報酬"
    ],
-   "hits": 2,
+   "hits": 4,
    "of": 4
   },
   {
@@ -90,29 +90,30 @@
   }
  ],
  "sources": {
-  "all-senmonka.jp": "portal",
-  "b-pos.jp": "peer",
-  "bricks-outsourcing.com": "peer",
-  "cloudsolution.co.jp": "peer",
-  "engineer117.com": "peer",
-  "ht-tax.or.jp": "peer",
-  "keiri-marugoto.com": "peer",
-  "marugotoinc.jp": "peer",
-  "osakacpa.com": "peer",
-  "rstandard.co.jp": "peer",
-  "vws-biz.com": "peer"
+  "bunka.go.jp": "public",
+  "catalog.monex.co.jp": "media",
+  "corp.7senses.co.jp": "self",
+  "freelance110.mhlw.go.jp": "public",
+  "jftc.go.jp": "public",
+  "kanto.meti.go.jp": "public",
+  "laws.e-gov.go.jp": "public",
+  "mhlw.go.jp": "public",
+  "nta.go.jp": "public",
+  "ppc.go.jp": "public",
+  "templex.jp": "portal",
+  "zeirishikensaku.jp": "public"
  },
  "dims": {
-  "費用の金額（◯円）": 0,
-  "期間（◯か月・◯日など）": 1,
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 2,
   "注意点・失敗・リスク": 5,
   "進め方の手順": 0,
-  "専門家への相談": 4
+  "専門家への相談": 2
  },
- "chars": 10549,
+ "chars": 8912,
  "claims": [
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、公正取引委員会の資料にある「事業者間取引適正化等法」に触れたものは0件でした。",
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、進め方の手順は0件、期間（◯か月・◯日など）は1件でした。",
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは11件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件、ポータル・比較サイトが1件でした。"
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、公正取引委員会の資料にある「事業者間取引適正化等法」に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは進め方の手順は0件、費用の金額（◯円）は1件、期間（◯か月・◯日など）は2件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは12件で、公的機関・学会・業界団体が9件、ニュース・メディア・まとめが1件、ポータル・比較サイトが1件でした。"
  ]
 }
