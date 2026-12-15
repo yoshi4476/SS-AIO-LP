@@ -6,8 +6,6 @@ keyword: 経理BPO とは
 category: keiri-bpo
 date: 2026-08-04
 modified: 2026-12-05
-score: 96
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 20}
 eyecatch: /images/keiri-bpo-toha/eyecatch.png
 diagrams:
   - name: hani
@@ -35,6 +33,9 @@ faq:
     a: 情報共有にタイムラグが生じやすく、社内にノウハウが残りにくい点に注意が必要です。
   - q: 経理BPO会社はどう選べばよいですか？
     a: 対応範囲の明確さ、セキュリティ体制、報告頻度の3点で、複数社の見積もりを比較して選びます。
+score: 89
+score_breakdown: {originality: 88, extractability: 88, decision: 90}
+quality_attempts: 3
 ---
 **経理BPOとは、記帳・請求書処理・経費精算・給与計算といった経理業務の一部または全体を、外部の専門会社に業務プロセスごと委託する仕組みのことです。**単なる作業の代行にとどまらず、業務フローの整理やクラウド会計ソフトの活用まで含めて任せられる点が特徴です。経理担当者が1人しかいない中小企業や、月次決算の遅れに悩む企業を中心に導入が広がっています。本記事では、経理BPOの定義、記帳代行・人材派遣との違い、任せられる業務範囲を解説します。メリットとデメリット、費用相場、導入の流れと会社選びのポイントも、バックオフィス支援の実務を踏まえて説明します。
 

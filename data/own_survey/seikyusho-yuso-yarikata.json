@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "seikyusho-yuso-yarikata",
  "ok": true,
- "date": "2026-11-05",
+ "date": "2026-12-15",
  "questions": [
   "請求書 郵送 やり方について教えてください",
   "請求書 郵送 やり方について、「請求書を郵送する5つの手順」を教えてください",
@@ -11,10 +11,9 @@
   "請求書 郵送 やり方について、「請求書が着く日から逆算して出す日を決める」を教えてください"
  ],
  "engines": [
-  "ChatGPT",
-  "Gemini"
+  "ChatGPT"
  ],
- "answers": 10,
+ "answers": 5,
  "topics": [
   {
    "topic": "請求書をクリックポストやゆうメールで送れない理由",
@@ -22,61 +21,40 @@
     "クリックポスト",
     "メール"
    ],
-   "hits": 6,
-   "of": 8
+   "hits": 3,
+   "of": 4
   },
   {
    "topic": "請求書を送る郵便の種類と料金の比較",
    "words": [
     "郵便"
    ],
-   "hits": 8,
-   "of": 8
+   "hits": 4,
+   "of": 4
   }
  ],
  "official": [],
  "sources": {
-  "biz.moneyforward.com": "peer",
-  "busifro-search.jp": "peer",
-  "catalog.monex.co.jp": "media",
-  "dm-osaka.com": "peer",
-  "dm-respo.jp": "peer",
-  "dm.nexway.co.jp": "peer",
+  "corp.7senses.co.jp": "self",
   "freee.co.jp": "peer",
-  "futo-tatujin.com": "peer",
-  "generalasahi.co.jp": "peer",
-  "hansoku-create.jp": "peer",
-  "heart-group.co.jp": "peer",
-  "infomart.co.jp": "peer",
-  "insatsu-ichiba.co.jp": "peer",
-  "japanmail.co.jp": "peer",
-  "keihi.com": "peer",
-  "macaro-ni.jp": "media",
-  "makeleaps.com": "peer",
-  "media.wwg.co.jp": "peer",
-  "merrybiz.jp": "media",
-  "nice-system.co.jp": "peer",
-  "note.com": "video",
-  "ohashi-planning.com": "peer",
-  "onamae.com": "peer",
-  "orico.co.jp": "peer",
-  "pca.jp": "peer",
+  "nta.go.jp": "public",
   "post.japanpost.jp": "peer",
   "rakus.co.jp": "peer",
-  "sellmarke.jp": "media",
+  "shop.post.japanpost.jp": "peer",
+  "templex.jp": "portal",
   "yayoi-kk.co.jp": "peer"
  },
  "dims": {
-  "費用の金額（◯円）": 4,
-  "期間（◯か月・◯日など）": 2,
-  "注意点・失敗・リスク": 7,
-  "進め方の手順": 4,
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 2,
+  "進め方の手順": 1,
   "専門家への相談": 0
  },
- "chars": 14594,
+ "chars": 6611,
  "claims": [
-  "2026年11月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。ほかの論点を聞いた答え8件のうち、『クリックポスト』に触れたものは6件でした。",
-  "2026年11月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えのうち、触れていたのは専門家への相談は0件、期間（◯か月・◯日など）は2件、費用の金額（◯円）は4件でした。",
-  "2026年11月に当社が2つのAI（ChatGPT・Gemini）に本記事の論点5問を聞き、10件の答えを集めました。10件の答えの出典に挙がったページは29件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが4件、動画・SNS・ブログが1件でした。"
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『クリックポスト』に触れたものは3件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは専門家への相談は0件、期間（◯か月・◯日など）は1件、進め方の手順は1件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは8件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが0件、ポータル・比較サイトが1件でした。"
  ]
 }

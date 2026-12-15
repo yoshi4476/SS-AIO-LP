@@ -1,6 +1,103 @@
 {
+ "v": 2,
  "slug": "reform-instagram-shukyaku",
- "ok": false,
- "why": "答えが0件（4件以上で数える）",
- "claims": []
+ "ok": true,
+ "date": "2026-12-15",
+ "questions": [
+  "リフォーム 集客 インスタについて教えてください",
+  "リフォーム 集客 インスタについて、「リフォームのインスタ集客とは」を教えてください",
+  "リフォーム 集客 インスタについて、「リフォーム会社にインスタ集客が向く3つの理由」を教えてください",
+  "リフォーム 集客 インスタについて、「反響につながる投稿5パターン」を教えてください",
+  "リフォーム 集客 インスタについて、「エリア・ハッシュタグで地域の施主に届ける方法」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "反響につながる投稿5パターン",
+   "words": [
+    "反響"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "エリア・ハッシュタグで地域の施主に届ける方法",
+   "words": [
+    "ハッシュタグ",
+    "エリア",
+    "地域",
+    "施主"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "リフォームのインスタ集客で注意すべきNG例",
+   "words": [
+    "NG例"
+   ],
+   "hits": 0,
+   "of": 5
+  },
+  {
+   "topic": "ホームページ・SEOとの役割分担",
+   "words": [
+    "ホームページ",
+    "役割分担",
+    "SEO"
+   ],
+   "hits": 2,
+   "of": 5
+  },
+  {
+   "topic": "生成AI検索時代に意識すべきこと",
+   "words": [
+    "生成AI検索時代"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "景品表示法",
+   "org": "公正取引委員会",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "ai.7senses.co.jp": "self",
+  "business.facebook.com": "video",
+  "catalog.monex.co.jp": "media",
+  "cb-iq.facebook.com": "video",
+  "delight-solutions.co.jp": "peer",
+  "docodoor.co.jp": "peer",
+  "eventsmanager.facebook.com": "video",
+  "giverlink-marketing.com": "peer",
+  "goraque.com": "peer",
+  "gu-in.facebook.com": "video",
+  "indianexpress.com": "peer",
+  "ja-jp.facebook.com": "video",
+  "media.paipro.jp": "peer",
+  "pro-marketing.jp": "media",
+  "reform-online.jp": "peer",
+  "sinmido.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 1,
+  "専門家への相談": 2
+ },
+ "chars": 9087,
+ "claims": [
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、公正取引委員会の資料にある「景品表示法」に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、注意点・失敗・リスクは0件、進め方の手順は1件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは16件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件、動画・SNS・ブログが5件でした。"
+ ]
 }

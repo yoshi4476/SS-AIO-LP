@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "keiri-kyujin-gaichuu",
  "ok": true,
- "date": "2026-11-23",
+ "date": "2026-12-15",
  "questions": [
   "経理 外注 求人について教えてください",
   "経理 外注 求人について、「経理の求人になぜ応募が来ないのか？3つの構造的原因」を教えてください",
@@ -11,7 +11,7 @@
   "経理 外注 求人について、「経理担当者が採用できないまま放置するリスク」を教えてください"
  ],
  "engines": [
-  "Gemini"
+  "ChatGPT"
  ],
  "answers": 5,
  "topics": [
@@ -21,7 +21,7 @@
     "構造的原因",
     "応募"
    ],
-   "hits": 2,
+   "hits": 3,
    "of": 4
   },
   {
@@ -30,7 +30,7 @@
     "採用コスト",
     "内訳"
    ],
-   "hits": 1,
+   "hits": 0,
    "of": 4
   },
   {
@@ -48,7 +48,7 @@
     "リスク",
     "採用"
    ],
-   "hits": 4,
+   "hits": 3,
    "of": 4
   },
   {
@@ -56,49 +56,45 @@
    "words": [
     "BPO"
    ],
-   "hits": 3,
+   "hits": 0,
    "of": 5
   }
  ],
  "official": [],
  "sources": {
-  "assist.purple-onions.com": "peer",
-  "b-stylejob.jp": "peer",
-  "bricks-outsourcing.com": "peer",
-  "business.sokudan.work": "peer",
-  "crosslink.jp.net": "peer",
+  "bsearch.co.jp": "peer",
+  "catalog.monex.co.jp": "media",
+  "chusho.meti.go.jp": "public",
   "crowdworks.jp": "portal",
-  "employment.en-japan.com": "portal",
-  "go.taxita.com": "portal",
-  "hr-media.offers.jp": "peer",
-  "hr.jobseeker-navi.com": "peer",
-  "jmsc.co.jp": "peer",
-  "keiri.harbors-inc.com": "peer",
-  "local-saiyo.jp": "peer",
-  "lxcareer.com": "peer",
-  "marugotoinc.jp": "peer",
-  "megubiz.com": "peer",
-  "neo-career.co.jp": "peer",
+  "deloitte.com": "peer",
+  "fukui-pro.pref.fukui.lg.jp": "public",
+  "hr.boxil.jp": "portal",
+  "itpropartners.com": "peer",
+  "jftc.go.jp": "public",
+  "jp.corp-sansan.com": "peer",
+  "missiona.co": "peer",
+  "mjs.co.jp": "peer",
+  "nta.go.jp": "public",
+  "ntt-finance.co.jp": "peer",
+  "recruit-staff.com": "peer",
   "roberthalf.com": "peer",
-  "saiyo-doda.jp": "peer",
+  "saponet.mynavi.jp": "peer",
+  "scalaintl.jp": "peer",
   "staff.merrybiz.co.jp": "peer",
-  "tempstaff.co.jp": "peer",
-  "vertexaisearch.cloud.google.com": "peer",
-  "xn--pckua2a7gp15o89zb.com": "peer",
-  "zaitaku.sal.ne.jp": "peer",
-  "zeeta.co.jp": "peer"
+  "wantedly.com": "portal"
  },
  "dims": {
   "費用の金額（◯円）": 2,
-  "期間（◯か月・◯日など）": 3,
-  "注意点・失敗・リスク": 3,
-  "進め方の手順": 1,
-  "専門家への相談": 1
+  "期間（◯か月・◯日など）": 5,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 0,
+  "専門家への相談": 2
  },
- "chars": 9766,
+ "chars": 7189,
  "claims": [
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『採用コスト』に触れたものは1件でした。",
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは進め方の手順は1件、専門家への相談は1件、費用の金額（◯円）は2件でした。",
-  "当社は2026年11月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは25件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件、ポータル・比較サイトが3件でした。"
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『採用コスト』に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『構造的原因』に触れたものは3件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは進め方の手順は0件、注意点・失敗・リスクは1件、費用の金額（◯円）は2件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは20件で、公的機関・学会・業界団体が4件、ニュース・メディア・まとめが1件、ポータル・比較サイトが3件でした。"
  ]
 }

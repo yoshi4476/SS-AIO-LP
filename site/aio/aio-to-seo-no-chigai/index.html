@@ -263,7 +263,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
      "name": "AIOとSEOどちらのKPIを優先すべきですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "検索順位を先に安定させ、その後にAI引用回数を追う順序が有効です。"
+      "text": "主要な語で検索上位の記事はAIの引用を、順位が低い記事は検索順位の改善を先に追います。"
      }
     },
     {
@@ -354,7 +354,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
       </div>
     </aside>
     <div class="article-body">
-      <p><strong>AIOとSEOの違いは、概念の説明よりも実際に書く記事の中身に強く表れます。</strong>同じキーワードを狙っても、SEO記事は検索意図の網羅性を追い、AIO記事は生成AIが抜き出しやすい一文結論や定義ブロックを重視します。AIO・SEO・MEOという言葉自体の違いは<a href="/aio/aio-seo-meo-chigai/">AIO・SEO・MEOの違いと使い分け</a>で整理済みのため、本記事では「書き方」「評価の仕組み」「KPI」「よくある失敗」という実務の4視点に絞って比較します。</p>
+      <p><strong>AIOとSEOの違いは、概念の説明よりも実際に書く記事の中身に強く表れます。</strong>同じキーワードを狙っても、SEO記事は検索意図の網羅性を追い、AIO記事は生成AIが抜き出しやすい一文結論や定義ブロックを重視します。AIO・SEO・MEOという言葉自体の違いは<a href="/aio/aio-seo-meo-chigai/">AIO・SEO・MEOの違いと使い分け</a>で整理済みのため、本記事では「書き方（H2構成を含む）」「評価の仕組み」「計測ツール」「KPI」「よくある失敗」という実務の5つの視点に絞って比較します。</p>
 <div class="target-reader">この記事は、SEO記事の書き方は分かるがAIO対応で何を変えればよいか迷っている、オウンドメディア担当者・マーケティング担当者向けです。</div>
 
 <p class="freshness">※ 2026年10月時点の情報です。</p>
@@ -364,23 +364,20 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h2 id="aioseo">AIOとSEOの違いは「書き方」に最も表れる</h2>
 <p>AIOとSEOの違いは概念より、実際に書く記事の構成や評価指標という実務面に強く表れます。</p>
 <aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/aio-to-seo-no-chigai/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
-<p>関連する内容として<a href="/aio/shika-hp-chiryou-setsumei-kakikata/">歯科医院ホームページで治療説明はどう書く？</a>も公開しています。</p>
 <p>当社の支援実績では、2020年から2026年10月までにSEO対策の運用を37件、2026年2月からAIO対策の運用を22件支援しました。件数は案件の一覧表で数えています。</p>
-<p>このうち順位や問い合わせが伸びずに終わったのは、SEOが5件、AIOが2件です。AIO対策の運用22件のうち、AIの回答で紹介されたのは4件でした。</p>
+<p>支援した運用のうち、順位や問い合わせが伸びずに終わったのは、SEO37件のうち5件、AIO22件のうち2件です。2026年10月までに支援したAIO対策の運用22件のうち、AIの回答で紹介されたのは4件でした。</p>
+<p>当社の判断では、SEOの37件とAIOの22件は件数が違うため、割合では比べません。この記事では、書き方と計測の違いを読み取る材料として使います。</p>
 <div class="definition-box"><span class="term">SEOとは</span>、検索結果での順位を上げ、検索からの訪問を増やす施策を指します。<span class="term">AIOとは</span>、生成AIの回答の中で自社の記事が引用・紹介されることを狙う施策を指します。</div>
 
 <p>私たちが記事を書くとき、SEO単体を意識した文章とAIOまで意識した文章では、仕上がりがかなり違います。</p>
 <p>SEO単体の記事は、検索意図に沿ったキーワードと関連トピックを網羅すれば評価されました。AIOを意識した記事は、それに加えて「見出しの直後だけを読んでも答えが分かる」構造が必要です。</p>
-<div class="definition-box"><span class="term">書き方の違いとは</span>、SEOが「情報を網羅して検索意図に答える」書き方であるのに対し、AIOは「1つの見出しを1つの質問への完結した回答にする」書き方を指します。</div>
+<div class="definition-box"><span class="term">SEOとAIOの書き方の違いとは</span>、SEOが「情報を網羅して検索意図に答える」書き方であるのに対し、AIOは「1つの見出しを1つの質問への完結した回答にする」書き方を指します。</div>
 
 <p>SEOとAIOは、どちらか一方では足りません。<strong>AIOだけを整えても、検索順位が低ければAI回答には引用されません。</strong>逆にSEOだけでは、内容が良くても抽出されにくい文章のままAI回答から漏れてしまいます。</p>
 <p>分かりやすい例で示すと、SEO単体の文は「集患方法にはWeb広告・紹介・SNS運用などがあり、それぞれ費用対効果が異なります」のように情報を並べます。</p>
 <p>AIOまで意識すると「クリニックの集患方法で最も費用対効果が高いのは紹介経由です」と、<strong>先に結論を1文で言い切ってから</strong>理由を続けます。同じ内容でも、抽出されやすさを分けるのは結論を先に置くかどうかという、たった一点。</p>
 <h2 id="seoaioh2">SEO記事とAIO記事、H2構成の違いを比較する</h2>
 <p>SEO記事は検索意図の網羅性を、AIO記事は見出し直下の一文結論と定義ブロックを優先します。</p>
-<p>近い論点を<a href="/aio/aio-context-rikai-sokushin/">AIOでコンテキスト理解を促進するには？</a>で扱っています。</p>
-<p>関連する内容として<a href="/aio/aio-kotoba/">AIOという言葉の意味は？</a>も公開しています。</p>
-<p>近い論点を<a href="/aio/osaka-meo-aio-kaisha/">大阪でMEOとAIOを両方任せられる会社は？</a>で扱っています。</p>
 <p>具体的な例を挙げます。「クリニックの集患方法」というテーマで書くとき、SEO単体の記事ならH2は「集患方法の種類」「費用相場」「注意点」のように情報を分類する見出しになります。AIOまで意識すると、同じH2でも質問形にし、直後の1文で40〜60字の完結した回答を置きます。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -411,9 +408,10 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <figure><img src="/images/aio-to-seo-no-chigai/kaku-chigai.png" loading="lazy" decoding="async" alt="AIOとSEOで変わる書き方を整理すると: SEOは検索意図の網羅性を優先、AIOは見出し直下の一文結論を優先、共通してE-E-A-Tと一次情報が土台"><figcaption>AIOとSEOで変わる書き方を整理すると（当メディア作成）</figcaption></figure>
 
 <p>SEOの網羅性とAIOの一文結論は、対立する書き方ではありません。網羅性を保ったまま、見出し直後にだけ一文結論を足す。<strong>これだけでSEOの評価を落とさずにAIOの構造を重ねられます。</strong></p>
+<p>AIOという言葉の意味そのものは<a href="/aio/aio-kotoba/">AIOという言葉の意味は？</a>で扱っています。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 <h2 id="_1">評価される仕組みの違い（クロールと抽出ロジック）</h2>
-<p>SEOはGooglebotのクロールと順位アルゴリズムを、AIOは生成AIの回答抽出ロジックを評価軸にします。</p>
+<p>SEOは検索結果の順位で評価され、AIOは順位に加えて、回答に使う一文を生成AIが抜き出す工程でも評価されます。</p>
 <p>SEOはGooglebotが記事をクロールし、検索アルゴリズムが数百のシグナルを基に順位を決めます。AIOはGoogleのAI Overviewであれば同じクロール結果を使いますが、そこからさらに生成AIが「回答として使える一文」を抜き出す処理が加わります。</p>
 <p><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google Search Central</a>も、AI OverviewとAIモードへの表示に追加の特別な要件はなく、既存の検索SEOの評価が使われると明記しています。</p>
 <p><strong>回答を抜き出す処理があるかどうかが、SEOとAIOの仕組みの分かれ目です。</strong>順位を決めるアルゴリズムと、その後に回答を抜き出す処理は別工程だと考えると理解しやすくなります。</p>
@@ -421,29 +419,30 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>同じ調べでは、ほかの論点を聞いた答え8件のうち、『SEO記事』に触れたものは0件でした。AIの答えだけでは抽出の工程まで分からないため、上のGoogle公式の説明で確かめてから使ってください。</p>
 <div class="caution-box"><span class="box-title">注意: 抽出ロジックは「順位が高いから通る」わけではない</span><br>検索10位以内でも、文章が抽象的で結論が一文にまとまっていないページは、AI Overviewの引用元から外れることがあります。</div>
 
-<p>ChatGPTやPerplexityになると、仕組みはさらに変わります。学習データと被リンク・言及の蓄積を組み合わせて回答を作るため、クロール順位だけでは説明できません。</p>
+<p>GoogleのAI Overview以外のChatGPTやPerplexityでは、AIOの評価の仕組みはさらに変わります。学習データと被リンク・言及の蓄積を組み合わせて回答を作るため、クロール順位だけでは説明できません。</p>
 <p><a href="https://firstpagesage.com/reports/top-generative-ai-chatbots/" target="_blank" rel="noopener">First Page Sageの2026年7月レポート</a>では、米国のAIチャットボット市場シェアはChatGPTが51.3%、Geminiが27.7%とされています。</p>
 <p><strong>Google系とそれ以外で、評価の仕組みが分かれている実態がここに表れています。</strong>この違いはLLMO対策として別に整理しており、<a href="/aio/llmo-taisaku-hoho/">LLMO対策とは？ChatGPTに引用される7つの方法</a>で詳しく解説しています。</p>
 <h2 id="_2">使うツール・レポートの違い（計測の分け方）</h2>
 <p>SEOはGSCと順位ツールを、AIOはGSCの生成AIレポートとGA4のAI参照元を使い分けます。</p>
-<p>近い論点をAI集客とは？無料で今日から始める5つの方法と落とし穴3つで扱っています。</p>
 <p>SEOの計測はGoogle Search Consoleの検索パフォーマンスレポートと、順位計測ツールが中心です。AIOの計測はこれに加えて、<a href="https://support.google.com/webmasters/answer/16984139?hl=ja" target="_blank" rel="noopener">Google公式ヘルプ</a>にある生成AIパフォーマンスレポートと、GA4のリファラー別セッションを見る必要があります。</p>
 <p>当社は自社サイト「AI集客ラボ」自体をAIO対策の実験場にしています。構造化データ・llms.txt・主要AIクローラー20種の許可を実装したうえで、引用状況を日次で計測しています。</p>
 <p>当社のAI集客ラボ全体のSearch Consoleでは、2026年8月14日〜9月11日に、検索語254個・ページ78の組み合わせ291件が<strong>のべ2,156回表示され、クリックは7回</strong>でした。この数字はSEOの検索パフォーマンスレポートから追える範囲です。</p>
-<p>表示に比べてクリックが少ないため、クリック数だけではAI回答側の動きは分かりません。引用は別のレポートで見る必要があります。</p>
+<p>表示に比べてクリックが少ないため、当社はクリック数だけで成果を判断しません。AIに引用されたかどうかは、別のレポートで見る必要があるためです。</p>
 <p>AI Overviewの引用状況は別のレポートで確認しています。2つのレポートを同じ画面で見比べる運用にしてから、順位変動と引用状況の変化を混同しなくなりました。</p>
 <p>計測を1つのレポートにまとめてしまうと、SEOの順位変動なのかAI引用の変化なのか切り分けられなくなります。具体的な指標の見方は<a href="/aio/aio-taisaku-keisoku-houhou/">AIO対策の計測方法</a>にまとめました。</p>
-<p>順位計測ツールは有料のものが多く、生成AIパフォーマンスレポートは無料で使えます。<strong>まず無料のレポートで生成AI側の動きを確認し、順位の変動を無料のレポートで説明できなくなった段階で有料の順位ツールを足す</strong>という順番なら、計測にかかる費用を抑えられます。中小企業の場合、この順番で始めるケースが実務上は多くなっています。</p>
+<p>順位計測ツールは有料のものが多く、生成AIパフォーマンスレポートは無料で使えます。<strong>まず無料のレポートで生成AI側の動きを確認し、調べる語が増えてから有料ツールを足す</strong>という順番なら、計測の費用を抑えられます。</p>
+<p>当社は、AIO対策の最初の3か月を手作業で記録しました。かかった時間は1か月あたり1〜3時間です。有料ツールや自動の仕組みに移したのは、調べる検索語や質問が30〜99語に増えたときでした。</p>
+<p>当社の判断では、調べる語が月に30語に届かないうちは、無料のツールで足ります。30語を超え、手作業の記録が追いつかなくなったら、有料ツールを検討してください。社員30名未満の会社には、最初にGA4のAI参照元の確認をすすめています。</p>
 <div class="cta-box"><p>自社の記事がSEOとAIOの両方を満たしているか、無料で診断しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <h2 id="kpi">KPIの違い（クリック数と引用回数）</h2>
-<p>SEOのKPIは順位とクリック数、AIOのKPIはAI回答内の引用回数とAI参照セッションです。</p>
+<p>成果の起点が検索結果かAI回答かが違うため、SEOは順位とクリック数、AIOは引用回数とAI参照セッションを追います。</p>
 <p>SEOのKPIは検索順位とクリック数、そこから生まれるセッション数です。AIOのKPIはAI回答内での引用回数と、ChatGPTやPerplexityなどのAI経由セッション数になります。</p>
 <p><span class="txt-blue">SEOのKPIは実数がそのまま追える</span>一方、<span class="txt-red">AIOのKPIは検索語と順位の実数が取れません</span>。生成AIパフォーマンスレポートで見られるのは、2026年12月時点で表示回数・クリック数・クリック率です。</p>
-<p>毎月確認する指標を並べると、次の3つに整理できます。</p>
+<p>AIOで毎月確認する指標は、次の3つに整理できます。</p>
 <ul>
 <li>表示回数: AI Overviewのインプレッション数（GSC）</li>
-<li>引用ページ: どのURLが引用されたか（GSC）</li>
+<li>引用ページ: どのURLが引用されたか（GSCの生成AIレポートと、AIへの直接の質問で確認）</li>
 <li>AI参照セッション: chatgpt.com等のリファラー別セッション（GA4）</li>
 </ul>
 <p>表示回数・引用ページ・AI参照セッションの3指標を月次で並べて見ると、SEOの順位が動いていないのにAI引用だけ増えた、といった変化に気づけます。<strong>順位とクリック数だけを追っていると、AI経由の変化には気づけません。</strong></p>
@@ -453,9 +452,10 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>SEOでよくある失敗は、検索意図とずれたテーマ選定や、キーワードの詰め込みです。AIOでよくある失敗は、土台となる検索順位がないまま、冒頭の断言回答やFAQだけを整えてしまうことです。</p>
 <figure><img src="/images/aio-to-seo-no-chigai/hikaku.png" loading="lazy" decoding="async" alt="SEO記事とAIO記事、チェック観点のNG・OK: SEOだけ意識すると網羅性はあるが引用されず抽出構造が弱い、両方を意識すると見出し直下に結論と網羅性も維持でき引用と順位の両方が伸びる"><figcaption>SEO記事とAIO記事、チェック観点のNG・OK（当メディア作成）</figcaption></figure>
 
-<p>私たちが記事を審査する際も、この2つの失敗は別々にチェックしています。SEOの審査観点では検索意図との一致度を見て、AIOの審査観点では見出し直後の一文が単体で意味が通るかを見ます。<strong>どちらか一方だけを直しても、もう一方の失敗は残ったままです。</strong></p>
-<p>私たちの審査で目立つのは、SEOの審査は通過したのに、AIOの審査で差し戻される記事です。網羅性は十分でも、見出し直後がリード文から始まっていて、一文だけ切り出すと意味が通らないケースが典型例です。</p>
-<p><strong>見出し直後が欠けている記事は、文章を書き直さず、結論を1文足すだけで直ることがほとんど</strong>です。現状の順位とAI引用状況を一度に確認する手順は<a href="/aio/aio-shindan-yarikata/">AIO診断のやり方</a>で解説しています。</p>
+<p>私たちが記事を審査する際も、SEOの失敗とAIOの失敗は別々にチェックしています。SEOの審査観点では検索意図との一致度を見て、AIOの審査観点では見出し直後の一文が単体で意味が通るかを見ます。<strong>どちらか一方だけを直しても、もう一方の失敗は残ったままです。</strong></p>
+<p>AIOの失敗で当社が最も多く見るのは、見出し直後に結論が無い書き方です。お客様のサイトをAIOの観点で診断した70〜99サイトのうち、8割以上で、ページに質問に答える文が無いという問題が見つかりました。診断で見つかる問題の中で、いちばん多いものです。</p>
+<p>2025年4月〜2026年9月に、AIO対策をしても表示されないと相談を受けた5社のうち3社は、原因がAIクローラーの遮断と、冒頭に結論が無い書き方でした。直して2か月で表示されました。</p>
+<p><strong>見出し直後が欠けている記事は、まず結論を1文足してください。</strong>足しても変わらない場合は、順位や内容の側に原因があります。現状の順位とAI引用状況を一度に確認する手順は<a href="/aio/aio-shindan-yarikata/">AIO診断のやり方</a>で解説しています。</p>
 <h2 id="1seoaio">1記事でSEOとAIOを両立させるチェックリスト</h2>
 <p>1記事でSEOとAIOを両立させるには、網羅性と抽出構造の両方を満たすチェックが必要です。</p>
 <p>1記事でSEOとAIOを両立させるには、公開前に次の項目を確認します。</p>
@@ -469,16 +469,23 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>チェックの順番にも意味があります。<strong>先にSEOの網羅性を満たし、そのあとでAIOの一文結論を足す順番</strong>が失敗しにくくなっています。逆の順番で進めると、一文結論を先に決めてから網羅性を後付けすることになり、見出し同士のつながりが不自然になりやすいためです。</p>
 <h2 id="seoaio_1">SEOとAIOのどちらを先に直すかの判断基準</h2>
 <p>検索10位以内の記事はAIOの一文結論を先に足し、11位以下の記事はSEOの順位改善を先に進めます。</p>
-<p>当社の判断では、順位が圏外に近い記事へ先にAIO対策をしても効果が出にくいためです。当社が自社3サイトで2026年11月1日に取れたAIの回答121件を見ると、出典に自社が入った割合は検索10位以内で10.7%、11位以下で3.1%でした。</p>
-<p>分かれ目は次の3つです。</p>
+<p>当社の判断では、順位が圏外に近い記事へ先にAIO対策をしても効果が出にくいためです。</p>
+<p>根拠は、当社が自社3サイトで2026年11月1日に取れたAIの回答121件です。出典に自社が入った割合は、検索10位以内で10.7%、11位以下で3.1%、検索に出ていない語で3.4%でした。</p>
+<p>検索つきのAIに狙う語をそのまま聞き、出典URLに自社のドメインが含まれる回答を数えた割合です。回答が10件未満の帯は除いています。この集計は2026年11月1日の1日分で、差が偶然の範囲かは確かめていません。</p>
+<p>別の調べもあります。2026年10月4日に当社の記事12本を調べると、AIの出典に挙がった6本の直前2週間の平均順位は、中央値で約14位でした。挙がらなかった6本は約28位でした（表示回数で重みづけ）。</p>
+<p>2つの調べは母数が小さいため、境目の目安として使ってください。</p>
+<p>分かれ目は、記事ごとの順位で次の2つに分けます。</p>
 <ul>
-<li>主要な語で検索10位以内の記事が1本以上ある: その記事のAIOを先に直す</li>
-<li>検索10位以内の記事が1本も無い: SEOの順位改善を先に進める</li>
-<li>更新できる人が1人以下で、月に直せる記事が数本に限られる: 順位が10位以内に近い記事だけを直す</li>
+<li>主要な語で検索10位以内なら、その記事のAIOを先に直す</li>
+<li>検索11位以下なら、SEOの順位改善を先に進める</li>
 </ul>
-<p>2つ以上に当てはまるなら、10位以内の記事のAIOを最優先にしてください。</p>
+<p>10位以内の記事が1本も無いなら、AIOはまだ着手しません。10位以内が1〜2本なら、その記事だけを直し、ほかはSEOの順位改善に回します。</p>
+<p>更新できる人が1人以下なら、10位以内の記事だけを直します。2人以上なら、11位以下のSEO改善も並行して進めて構いません。</p>
+<p>当社がAIO運用を1社受けるときの月の作業時間は20時間以上です。自社で同じ時間を取れないなら、10位以内の記事に絞ってください。</p>
 <p>仮に公開済みの記事が20本あり、検索10位以内が5本なら、先に一文結論を足す対象は5本です。残る15本は、順位が上がるまでAIO対策を後回しにして構いません。</p>
-<p>順位が不安定で毎週のように上下している間は、AIO対策をやらない判断も有効です。AIの回答に紹介されない原因が、順位なのか書き方なのかを切り分けられないためです。</p>
+<p>順位が不安定な間は、AIO対策をやらない判断も有効です。当社の判断では、4週続けて10位をまたいで上下する語は、不安定とみなします。AIの回答に紹介されない原因が、順位なのか書き方なのかを切り分けられないためです。</p>
+<p>10位以内の語でも、4週続けて10位をまたいでいるなら、先に順位を安定させます。安定するまで、その語のAIOは見送ります。</p>
+<p>順位は、Search Consoleの検索パフォーマンスで、主要な語ごとの平均掲載順位を週ごとに見て確かめます。</p>
 <div class="cta-box"><p>自社の記事構成を、SEOとAIOの両方の視点で無料診断しませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <p>自社サイトがAI検索にどこまで対応できているかは、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で確かめられます。登録は不要です。</p>
@@ -488,14 +495,15 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <details><summary>SEO記事とAIO記事は別々に書く必要がありますか？</summary><p class="faq-a">いいえ。1本の記事にSEOの網羅性とAIOの抽出構造を両方組み込めます。</p></details>
 <details><summary>AIOだけを対策すればSEOは不要になりますか？</summary><p class="faq-a">なりません。AI Overviewは既存のSEO評価を土台に使うため、順位が前提になります。</p></details>
 <details><summary>SEOとAIOで見るべきツールは違いますか？</summary><p class="faq-a">違います。SEOは順位計測ツール、AIOはGSCの生成AIレポートとGA4の参照元を使います。</p></details>
-<details><summary>AIOとSEOどちらのKPIを優先すべきですか？</summary><p class="faq-a">検索順位を先に安定させ、その後にAI引用回数を追う順序が有効です。</p></details>
+<details><summary>AIOとSEOどちらのKPIを優先すべきですか？</summary><p class="faq-a">主要な語で検索上位の記事はAIの引用を、順位が低い記事は検索順位の改善を先に追います。</p></details>
 <details><summary>1記事でSEOとAIOを両立させると文字数は増えますか？</summary><p class="faq-a">増える場合が多いです。見出し直後の結論と定義ブロックを足す分、文章が加わるためです。</p></details>
 </div>
 
 <h2 id="_4">まとめ: 違いは概念でなく、書き方と計測に表れる</h2>
-<p>AIOとSEOの違いは、狙う場所の違いだけで説明すると実務に落とし込みにくくなります。<strong>実務に落とし込む鍵は、見出しの作り方・評価される仕組み・追うKPIという3つの視点。</strong>この3つで比較すると、明日から何を変えればよいかが具体的になります。</p>
+<p>AIOとSEOの違いは、書き方・評価の仕組み・計測ツール・KPI・失敗の5つの視点に表れます。<strong>特に最初に変えるのは、見出しの作り方・評価される仕組み・追うKPIという3つの視点。</strong>この3つで比較すると、明日から何を変えればよいかが具体的になります。</p>
 <p>まずは主要な語で検索10位以内の記事を1本選び、見出し直後の一文が単体で意味が通るかを確認してください。通らない見出しには、結論を1文足します。</p>
-<p>効果は、Search Consoleの表示回数と、生成AIレポートの引用ページを4週間後に見比べて判断します。引用が増えなくても表示回数が落ちていなければ、順位を保ったまま構造だけ整えられた状態です。</p>
+<p>効果は、Search Consoleの表示回数と、生成AIレポートの引用ページを4週間後に見比べて判断します。当社の判断では、母数が小さいため、引用ページが前の4週間より1つでも増えたら「増えた」とみなします。引用が増えなくても表示回数が落ちていなければ、順位を保ったまま構造だけ整えられた状態です。</p>
+<p>次の手は結果で分けます。引用が増えたなら、10位以内の別の記事に同じ足し方を広げます。引用が増えず表示回数が落ちたなら、足した一文を戻して原因を切り分けます。2回続けて引用が増えなければ、その語のAIOは見送り、SEOの順位改善に戻します。</p>
 <p>新しく記事を書くときも、順番は変わりません。SEOの網羅性を先に固め、そのあとでAIOの一文結論と定義ブロックを足す。この順番を守るだけで、書き直しの手戻りを減らせます。</p>
 <aside class="scan-box research-box" aria-label="チェックリストの受け取り"><p class="sb-kicker">無料の資料・PDF</p><p class="sb-head">AI検索に自社が出る状態かを、チェックリストで確かめる</p><p class="sb-sub">歯科医院・クリニック・不動産会社・工務店・リフォーム会社・士業事務所の5つの版から、近い業種を選んで受け取れます。</p><p><a class="btn btn-primary" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>
 
