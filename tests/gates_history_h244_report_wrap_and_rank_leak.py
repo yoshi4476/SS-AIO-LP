@@ -24,6 +24,22 @@ def test_audit_finds_phrases_across_pdf_line_breaks():
           ["途中経過であることが書かれていません"])
 
 
+def test_client_own_address_is_not_a_leak():
+    """お客様の社の所在地が当社と同じ区（当社の印「東成区」）で、レポートの末尾のお客様自身の住所を当社の情報とみなし、
+    発行が止まった（2026-12-16）。お客様名義の発行元（社名・住所・URL）は外してから当社の印を探す"""
+    import monthly_report as M
+    ward = [m for m in M._sites_mod.OPERATOR_MARKS if m.endswith("区")][0]
+    own = {"operator": False, "name": "株式会社ZZ", "address": f"〒000-0000 大阪府大阪市{ward}9-9-9", "urls": "https://zz.example"}
+    keep_issuer, keep_cfg = M.issuer, M.site_cfg
+    try:
+        M.issuer = lambda: own
+        M.site_cfg = lambda: {}
+        check("お客様自身の住所の区は当社の印に当たらない", M.issuer_leaks(f"<p>{own['address']}</p>"), [])
+        check("本文に当社の印が別に出ていれば止める", M.issuer_leaks(f"<p>{own['address']}</p><p>{ward}の当社</p>"), [ward])
+    finally:
+        M.issuer, M.site_cfg = keep_issuer, keep_cfg
+
+
 def test_monthly_rank_chart_drops_operator_queries():
     import monthly_report as M
     mark = M._sites_mod.OPERATOR_MARKS[1]

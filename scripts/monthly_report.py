@@ -118,6 +118,12 @@ def issuer_leaks(page):
     for ok in site_cfg().get("operator_ok") or []:
         if ok:
             page = page.replace(ok, "")
+    # お客様自身の発行元（社名・住所・URL）は当社の情報ではない。所在地が当社と同じ区で、末尾の住所が当社の印に当たり
+    # 発行が止まった（2026-12-16）
+    iss = issuer()
+    for own in (iss.get("address"), iss.get("name"), iss.get("urls")):
+        if own:
+            page = page.replace(own, "")
     return [m for m in _sites_mod.OPERATOR_MARKS if m in page]
 
 
