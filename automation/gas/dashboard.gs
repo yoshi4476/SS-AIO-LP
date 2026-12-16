@@ -52,7 +52,9 @@ function refreshDashboard() {
   // 問い合わせの件数は相談だけ。温度が「営業」（売り込み）・「テスト」（社内の試し送信）の行は数えず、除いた数を別に出す
   // （scripts/lead_reconcile.py の ledger_counts と同じ数え方。2026-10-10 運用者の指示）
   const kindOf = function (r) { return String(r[12]).trim(); };
-  const inq = allInq.filter(function (r) { return kindOf(r) !== '営業' && kindOf(r) !== 'テスト'; });
+  // ニュースレターの登録（lead_reconcile.NEWSLETTER_TYPES）は相談でも申し込みでもないので数えない
+  const isNews = function (r) { return /^(newsletter|ニュースレター登録)$/.test(String(r[2]).trim()); };
+  const inq = allInq.filter(function (r) { return kindOf(r) !== '営業' && kindOf(r) !== 'テスト' && !isNews(r); });
   const salesN = allInq.filter(function (r) { return kindOf(r) === '営業'; }).length;
   const testN = allInq.filter(function (r) { return kindOf(r) === 'テスト'; }).length;
   const hot = inq.filter(function (r) { return String(r[12]).trim() === 'HOT'; }).length;

@@ -252,11 +252,11 @@ def ledger_counts(rows, sid=None, start=None, end=None):
     """相談（売り込み・テスト以外）・売り込み・テストの件数と、相談の種別ごとの内訳"""
     s = start.isoformat() if start else ""
     e = end.isoformat() if end else "9999"
-    c = {"consult": 0, "form": 0, "apply": 0, "sales": 0, "test": 0, "by_type": collections.Counter()}
+    c = {"consult": 0, "form": 0, "apply": 0, "sales": 0, "test": 0, "newsletter": 0, "by_type": collections.Counter()}
     for x in rows:
         if (sid and x["sid"] != sid) or not (s <= x["day"] <= e):
             continue
-        k = EXCLUDED.get(x["temp"])
+        k = EXCLUDED.get(x["temp"]) or ("newsletter" if x["type"] in NEWSLETTER_TYPES else None)
         if k:
             c[k] += 1
         else:
@@ -269,12 +269,15 @@ def ledger_counts(rows, sid=None, start=None, end=None):
 # 相談のフォームから来た種類。無料診断・資料ダウンロード・AIチェックは連絡先をもらった申し込みで、相談ではない。
 # 合計だけを「相談」と書いていたため、無料診断1件しか無いお客様の社を「相談1件」と報告した（2026-11-03 運用者「送信1件もきていない」）
 FORM_TYPES = ("無料相談",)
+# ニュースレターの登録（別事業のサイトが type: newsletter で送る）。連絡先をもらっただけで相談でも申し込みでもない
+NEWSLETTER_TYPES = ("newsletter", "ニュースレター登録")
 
 
 def consult_text(c):
     """レポート・検査に出す1行。合計は「問い合わせ」と呼び、相談のフォームと申し込みを必ず分ける"""
+    news = f"・ニュースレターの登録 {c['newsletter']}件" if c.get("newsletter") else ""
     return (f"問い合わせ {c['consult']}件（相談のフォーム {c.get('form', 0)}件・無料診断などの申し込み {c.get('apply', 0)}件。"
-            f"ほかに売り込み {c['sales']}件・テスト {c['test']}件を除いた）")
+            f"ほかに売り込み {c['sales']}件・テスト {c['test']}件{news}を除いた）")
 
 
 def leads(sid, start, end, prop=None, ga4_n=None):

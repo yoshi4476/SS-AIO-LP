@@ -263,6 +263,18 @@ def test_lead_counts_exclude_sales_and_tests():
         check("月次レポートの内訳: 相談のフォームと申し込みを分け、除いた売り込み・テストを出し、GA4 は照合だけと書く",
               all(w in html for w in ("問い合わせ 2件（相談のフォーム 0件・無料診断などの申し込み 2件。", "うち相談のフォーム",
                                       "除いた売り込み", "除いたテスト", "照合にだけ使います")), True)
+        # CONFLUX のニュースレターの登録は type: newsletter で台帳に入る（受付の名前の表に無ければ newsletter のまま）。
+        # 連絡先をもらっただけで相談でも申し込みでもないので、問い合わせから除き、除いた数を添える（2026-12-16）
+        LR._LEDGER["rows"] = [
+            {"day": "2026-12-16", "sid": "client-zz", "type": "無料相談", "temp": "HOT", "route": ""},
+            {"day": "2026-12-16", "sid": "client-zz", "type": "newsletter", "temp": "COOL", "route": ""},
+            {"day": "2026-12-16", "sid": "client-zz", "type": "ニュースレター登録", "temp": "COOL", "route": ""},
+            {"day": "2026-12-16", "sid": "client-zz", "type": "資料ダウンロード", "temp": "COOL", "route": ""},
+        ]
+        c = LR.ledger_counts(LR.ledger_rows(), sid="client-zz")
+        check("ニュースレターの登録は問い合わせに入れず、除いた数を数える",
+              (c["consult"], c["form"], c["apply"], c.get("newsletter")), (2, 1, 1, 2))
+        check("除いたニュースレターの登録を1行に添える", "ニュースレターの登録 2件" in LR.consult_text(c), True)
     finally:
         LR._LEDGER.clear()
         LR._LEDGER.update(saved)

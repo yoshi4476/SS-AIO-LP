@@ -21,6 +21,7 @@ const LEAD_HOT_WORDS = ['補助金', '見積', '見積もり', '見積り', '導
 const LEAD_TYPE_LABELS = {
   contact: '無料相談', diagnosis: '無料診断',
   download: '資料ダウンロード', site_audit: 'サイト無料診断', ai_check: 'AIチェック',
+  newsletter: 'ニュースレター登録',
 };
 const DIAG_KIND_LABELS = { hojokin: 'AI補助金診断', meo: 'MEO集客診断', ai: 'AI活用診断' };
 // 同じメールから24時間以内の再送信は、新しい行を作らず既存行に追記する
