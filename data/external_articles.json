@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-17",
   "sites": {
     "corporate": [
       {
@@ -41,6 +41,31 @@
         "url": "https://corp.7senses.co.jp/blog/theme/kojin",
         "slug": "kojin",
         "title": "個人事業主・小規模事業者"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/theme/system-dev",
+        "slug": "system-dev",
+        "title": "システム開発の費用・外注"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-ai-hikaku",
+        "slug": "system-kaihatsu-ai-hikaku",
+        "title": "システム開発にAIは要る？通常の開発との比較と向かない3条件"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/web-system-kaihatsu-hiyou",
+        "slug": "web-system-kaihatsu-hiyou",
+        "title": "Webシステム開発の費用相場は？社外向けで増える3つの費用"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-hiyou",
+        "slug": "kikan-system-kaihatsu-hiyou",
+        "title": "基幹システムの開発費用は？作り方別の目安と膨らむ3つの落とし穴"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-hiyoutaikouka",
+        "slug": "system-kaihatsu-hiyoutaikouka",
+        "title": "システム開発の費用対効果は？元が取れない3つの落とし穴"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",

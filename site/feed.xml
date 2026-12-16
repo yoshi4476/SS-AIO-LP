@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-16T00:00:00+09:00</updated>
+  <updated>2026-12-17T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>歯科医院ホームページの初診案内とは？書く6項目と3つのNG</title>
+    <link href="https://ai.7senses.co.jp/aio/shika-hp-shoshin-annai/"/>
+    <id>https://ai.7senses.co.jp/aio/shika-hp-shoshin-annai/</id>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>歯科医院ホームページの初診案内は、予約方法・持ち物・当日の流れ・費用の目安・問診票・アクセスの6項目を文字で書くページです。従来の保険証の有効期限が終わった後の持ち物の書き方、よくある3つのNG、自院で直すか頼むかの分かれ目を整理します。</summary>
+  </entry>
   <entry>
     <title>学習塾の集客はポータル任せでよい？AIの答え132件で見た分かれ目</title>
     <link href="https://ai.7senses.co.jp/aio/gakushujuku-shukyaku/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/seo/seo-kiji-sakusei-daikou/</id>
     <updated>2026-12-07T00:00:00+09:00</updated>
     <summary>SEO記事の作成代行は、1本の料金に入る作業で執筆のみ型・構成込み型・運用込み型の3つに分かれます。納品で止まる契約では、公開後に順位を見て直す人がいません。自社の集計では、AIの出典に入った割合は検索10位以内で10.7%、11位以下で3.1%でした。</summary>
-  </entry>
-  <entry>
-    <title>クリニックの建築事例｜失敗しない5つの視点と坪単価</title>
-    <link href="https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/"/>
-    <id>https://ai.7senses.co.jp/ai-marketing/clinic-kenchiku-jirei/</id>
-    <updated>2026-12-06T00:00:00+09:00</updated>
-    <summary>クリニックの建築事例は、立地・動線・駐車場・法規制・外観の5つの視点で見ると失敗しません。坪単価の目安に加え、当社が集客を支援した歯科の改装・移転10〜14件の工期・追加費用の記録と、開院後のMEO対応まで解説します。</summary>
   </entry>
 </feed>

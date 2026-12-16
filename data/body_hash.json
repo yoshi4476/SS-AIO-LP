@@ -260,7 +260,7 @@
 "modified": "2026-11-05"
 },
 "clinic-cyber-jirei": {
-"hash": "4a6a5a3910ef96e076a19d539c014f27",
+"hash": "8054c0c5bd5005af8c0ec7123474aae7",
 "modified": "2026-12-05"
 },
 "clinic-denwa-yoyaku-yarikata": {
@@ -276,7 +276,7 @@
 "modified": "2026-11-04"
 },
 "clinic-hp-hissu-koumoku": {
-"hash": "380f072dcb73f2d27996db34275b5f93",
+"hash": "1f41cf42c09bd09eed6313f725264634",
 "modified": "2026-12-05"
 },
 "clinic-hp-ryokin-nosekata": {
@@ -724,7 +724,7 @@
 "modified": "2026-12-05"
 },
 "seikotsuin-shukyaku": {
-"hash": "635480b52c44909f06e079726caa4117",
+"hash": "7753a3d8db39aba3bf0cdf447ffaeeaa",
 "modified": "2026-12-05"
 },
 "seikotsuin-shukyaku-chirashi": {
@@ -836,7 +836,7 @@
 "modified": "2026-11-05"
 },
 "shika-heiin-hiyou": {
-"hash": "8ff1de1e1a9f9cfefb5f0d699cffdbfa",
+"hash": "bf6c2ac5d9773bf5750c5ce0d55d4530",
 "modified": "2026-12-06"
 },
 "shika-hp-chiryou-setsumei-kakikata": {
@@ -844,8 +844,12 @@
 "modified": "2026-12-05"
 },
 "shika-hp-ryokinhyou-kakikata": {
-"hash": "77124e2dcb82dbda40395cfba48ae3c4",
+"hash": "97c62f3a95e67c3f6ea3b65acd614eef",
 "modified": "2026-12-05"
+},
+"shika-hp-shoshin-annai": {
+"hash": "1373b29dd338d8c57af1d41e078b0863",
+"modified": "2026-12-17"
 },
 "shika-iin-shukyaku": {
 "hash": "62f05ed761d14944fc294a2641db0210",
