@@ -369,6 +369,12 @@
         "ai 学習"
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    },
+    "short": {
+      "date": "2026-12-16",
+      "sec": 49,
+      "title": "GA4でAIクローラーは見えますか？",
+      "youtube": "rkjUNzEvn1M"
     }
   },
   "aio-service-hikaku": {
