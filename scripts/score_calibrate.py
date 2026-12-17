@@ -53,9 +53,15 @@ NARROW = 6.0
 RHO_MIN = 0.2
 AXIS_KEYS = [a["key"] for a in R.AXES]
 NAMES = {**{a["key"]: a["name"] for a in R.AXES}, "total": "総合"}
-METRICS = {"clk": "クリック（指名検索を除く）", "pos": "平均順位", "imp": "表示", "ctr": "CTR"}
-JUDGED = ("clk", "pos")
-TOL = {"clk": 0.0, "imp": 0.0, "ctr": 0.0, "pos": 1.0}
+METRICS = {"clk": "クリック（指名検索を除く）", "pos": "平均順位", "kw": "狙った語の順位", "imp": "表示", "ctr": "CTR"}
+# ページ平均の順位は細かい語で良く見える（10位前後でもクリックは月0.1〜0.4回だった。2026-12-17 の実測）。
+# 狙った語のそのページの順位を判定に足す
+JUDGED = ("clk", "pos", "kw")
+TOL = {"clk": 0.0, "imp": 0.0, "ctr": 0.0, "pos": 1.0, "kw": 1.0}
+ALL = "全サイト"
+# 当てていない観点に付ける案。公開の合否（rubric.py の基準）は人が決めるので、案に留める
+PROPOSAL = ("案: 総合点（3観点の平均）でこの観点の重みを下げる（例 1→0.5）か、採点の指示でこの観点の見方を直す。"
+            "公開の基準（rubric.py）は人が決めるので自動では変えない")
 KINDS = {"v3": "今の基準の3観点", "old": "旧基準の総合点（参考・判定に使わない）"}
 UNKNOWN, HIT, MISS = "判断できない", "当てている", "当てていない"
 
@@ -107,7 +113,11 @@ def method_b(pairs, tol):
 
 
 def value(r, metric):
-    """成果の値。大きいほど良いにそろえる（順位は符号を反転）"""
+    """成果の値。大きいほど良いにそろえる（順位は符号を反転）。全サイトを合わせた行はサイトの中の順位（pool）"""
+    if "_v" in r:
+        return r["_v"].get(metric)
+    if metric == "kw":
+        return -r["kwpos"] if r.get("kwpos") else None
     if metric in ("clk", "imp"):
         return r[metric]
     if r["imp"] < MIN_IMP:
@@ -117,9 +127,39 @@ def value(r, metric):
     return -r["pos"] if r.get("pos") else None
 
 
+def pool(by_site):
+    """サイトごとの行を合わせる。成果はサイトの中の順位（0〜1）に直す。サイトの人の多さの差を、点と成果の関係と
+    取り違えないため（点の低い社が人の多い社だと、そのまま混ぜると「点が高いほど成果が少ない」に見える）"""
+    out = []
+    for site, rows in by_site.items():
+        pct = {}
+        for m in METRICS:
+            vals = [(i, value(r, m)) for i, r in enumerate(rows)]
+            vals = [(i, v) for i, v in vals if v is not None]
+            rk = _ranks([v for _, v in vals])
+            pct[m] = {i: (k - 0.5) / len(vals) for (i, _), k in zip(vals, rk)}
+        for i, r in enumerate(rows):
+            out.append({**r, "site": site, "_v": {m: pct[m].get(i) for m in METRICS}})
+    return out
+
+
+def kw_rank(hist_rows, keyword, url):
+    """狙った語の、そのページの順位（その日の語×ページの記録から）。無ければ None"""
+    want = " ".join(str(keyword or "").lower().replace("　", " ").split())
+    if not want:
+        return None
+    u = _norm(url)
+    for r in hist_rows or []:
+        if _norm(r.get("url") or "") == u and " ".join(str(r.get("kw") or "").lower().replace("　", " ").split()) == want:
+            return float(r["pos"])
+    return None
+
+
 def judge(rows, axis, metric):
-    pairs = [(r["scores"][axis], value(r, metric)) for r in rows if axis in r["scores"]]
-    pairs = [(s, o) for s, o in pairs if o is not None]
+    used = [(r["scores"][axis], value(r, metric), r) for r in rows if axis in r["scores"]]
+    used = [(s, o, r) for s, o, r in used if o is not None]
+    pairs = [(s, o) for s, o, _ in used]
+    pooled = bool(rows) and "_v" in rows[0]
     n = len(pairs)
     out = {"n": n, "verdict": UNKNOWN, "a": None, "rho": None, "b": None, "med_hi": None, "med_lo": None,
            "spread": None, "reason": ""}
@@ -131,9 +171,10 @@ def judge(rows, axis, metric):
     out["spread"] = round(dec[-1] - dec[0], 1)
     out["a"], rho = method_a(pairs)
     out["rho"] = None if rho is None else round(rho, 3)
-    out["b"], out["med_hi"], out["med_lo"] = method_b(pairs, TOL[metric])
-    if metric in ("clk", "ctr") and sum(1 for _, o in pairs if o > 0) < MIN_NONZERO:
-        out["reason"] = f"クリックのあった記事が{sum(1 for _, o in pairs if o > 0)}本（{MIN_NONZERO}本未満）"
+    out["b"], out["med_hi"], out["med_lo"] = method_b(pairs, 0.0 if pooled else TOL[metric])
+    clicked = sum(1 for _, _, r in used if (r.get("clk") or 0) > 0)
+    if metric in ("clk", "ctr") and clicked < MIN_NONZERO:
+        out["reason"] = f"クリックのあった記事が{clicked}本（{MIN_NONZERO}本未満）"
         return out
     a, b = out["a"], out["b"]
     if a is None or b is None:
@@ -144,6 +185,9 @@ def judge(rows, axis, metric):
     elif a != "+" and b != "+":
         if a == b == "-":
             out["verdict"], out["reason"] = MISS, "2つの方法がそろって逆向き"
+        elif metric in ("clk", "ctr") and clicked < n / 2:
+            # 0クリックの記事が半分を超えると、上位も下位も中央値が0（全サイトでは0の記事のサイト内順位）になり差が出ない
+            out["reason"] = f"クリックのあった記事が半分未満（{clicked}/{n}本）。中央値どうしで比べられず、無相関は見かけの恐れ"
         elif out["spread"] < NARROW:
             out["reason"] = f"点数の幅が狭い（上下10%点の差{out['spread']}点）。無相関は見かけの恐れ"
         else:
@@ -188,18 +232,20 @@ def pages(site):
     except (OSError, ValueError, KeyError):
         return None
     cur = _merge((u, int(v[0]), int(v[1]), float(v[2] or 0)) for u, v in (pg.get("cur") or {}).items())
-    brand, day = {}, ""
+    brand, day, kw_rows = {}, "", []
     pat = B.pattern_for(site)
     try:
         hist = json.loads((RANKS / f"{site}.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         hist = {}
-    if hist and pat:
+    if hist:
         want = (end + timedelta(days=3)).isoformat()
         day = want if want in hist else sorted(hist)[-1]
+        kw_rows = hist[day]
+    if hist and pat:
         brand = _merge((r["url"], int(r["imp"]), int(r["clicks"]), float(r["pos"]))
-                       for r in hist[day] if pat.search(r.get("kw") or ""))
-    return cur, end - timedelta(days=WINDOW - 1), end, brand, day
+                       for r in kw_rows if pat.search(r.get("kw") or ""))
+    return cur, end - timedelta(days=WINDOW - 1), end, brand, day, kw_rows
 
 
 def ai_sessions(cfg, start, end):
@@ -231,7 +277,7 @@ def collect(site, min_age, ga4=True):
     got = pages(site)
     if got is None:
         return None
-    cur, start, end, brand, bday = got
+    cur, start, end, brand, bday, kw_rows = got
     cfg = S.load(site)
     cut = start - timedelta(days=min_age)
     rows, skip = [], Counter()
@@ -268,6 +314,7 @@ def collect(site, min_age, ga4=True):
         mod = str(meta.get("modified") or "")[:10]
         rows.append({"slug": a["slug"], "kind": kind, "scores": scores, "date": pub.isoformat(), "url": url,
                      "imp": imp, "clk": clk, "pos": round(posw / imp, 1) if imp else None,
+                     "kwpos": kw_rank(kw_rows, meta.get("keyword"), url),
                      "brand_clk": bc, "touched": bool(mod and mod >= start.isoformat()), "ai": None})
     ai_note = "取らない（--no-ga4）"
     if ga4:
@@ -317,16 +364,27 @@ def markdown(result):
         out += [f"## {site}（{s['start']}〜{s['end']}）", "",
                 "除いた記事: " + ("・".join(f"{k} {v}本" for k, v in s["skip"].items()) or "なし") +
                 f"　AI 経由（GA4）: {s['ai_note']}", ""]
-        for kind, k in s["analysis"].items():
-            out += [f"### {KINDS[kind]}（{k['n']}本・期間中に手が入った記事 {k['touched']}本）", "",
-                    "| 観点 | 結論 | 成果 | n | 方法A ρ | A | 方法B 上位 | 下位 | B | 点の幅 | 判定 | 理由 |",
-                    "|:--|:--|:--|--:|--:|:-:|--:|--:|:-:|--:|:--|:--|"]
-            for ax, res in k["axes"].items():
-                for m, j in res["metrics"].items():
-                    out.append(f"| {NAMES[ax]} | {res['verdict']} | {METRICS[m]} | {j['n']} | {j['rho']} | {j['a']} | "
-                               f"{j['med_hi']} | {j['med_lo']} | {j['b']} | {j['spread']} | {j['verdict']} | {j['reason']} |")
-            out.append("")
+        out += _tables(s["analysis"])
+    if result.get("pooled"):
+        p = result["pooled"]
+        out += [f"## {ALL}（{'・'.join(p['sites'])}）", "",
+                "成果はサイトの中の順位（0〜1）に直してから合わせた。方法B の上位・下位はその順位の中央値。", ""]
+        out += _tables(p["analysis"])
     return nl.join(out) + nl
+
+
+def _tables(analysis):
+    out = []
+    for kind, k in analysis.items():
+        out += [f"### {KINDS[kind]}（{k['n']}本・期間中に手が入った記事 {k['touched']}本）", "",
+                "| 観点 | 結論 | 成果 | n | 方法A ρ | A | 方法B 上位 | 下位 | B | 点の幅 | 判定 | 理由 |",
+                "|:--|:--|:--|--:|--:|:-:|--:|--:|:-:|--:|:--|:--|"]
+        for ax, res in k["axes"].items():
+            for m, j in res["metrics"].items():
+                out.append(f"| {NAMES[ax]} | {res['verdict']} | {METRICS[m]} | {j['n']} | {j['rho']} | {j['a']} | "
+                           f"{j['med_hi']} | {j['med_lo']} | {j['b']} | {j['spread']} | {j['verdict']} | {j['reason']} |")
+        out.append("")
+    return out
 
 
 def main(argv=None):
@@ -368,6 +426,21 @@ def main(argv=None):
     if not ran:
         print("  照合できたサイトがありません（順位の控えが無い）")
         return 1
+    by_site = {s: v["rows"] for s, v in result["sites"].items() if "rows" in v}
+    if len(by_site) >= 2:
+        # 1サイトでは母数が30本に届かない（2026-12 は1サイト23〜24本）。サイトの中の順位に直して合わせる
+        an = analyse(pool(by_site))
+        result["pooled"] = {"sites": sorted(by_site), "analysis": an}
+        print(f"  {ALL}（サイトの中の順位に直して合わせた・{len(by_site)}サイト）: " +
+              "・".join(f"{KINDS[k]} {an[k]['n']}本" for k in KINDS))
+        for kind in KINDS:
+            if not an[kind]["n"]:
+                continue
+            print(f"   {KINDS[kind]}")
+            for ax, res in an[kind]["axes"].items():
+                print(_line(ax, res))
+                if kind == "v3" and res["verdict"] == MISS:
+                    flagged.append(f"{ALL}: {NAMES[ax]}")
     d = PS.reports_dir() / "score_cal"
     d.mkdir(parents=True, exist_ok=True)
     ym = result["at"][:7]
@@ -375,8 +448,8 @@ def main(argv=None):
     (d / f"{ym}.md").write_text(markdown(result), encoding="utf-8", newline="\n")
     print(f"  明細は非公開の置き場 reports/score_cal/{ym}.md")
     if flagged:
-        print(f"要対応: 採点の観点が公開後の成果を当てていません（{'・'.join(flagged)}）。"
-              f"rubric.py の重みと基準は自動では変えません。見直すかを人が判断してください（明細 reports/score_cal/{ym}.md）")
+        print(f"要対応: 採点の観点が公開後の成果を当てていません（{'・'.join(flagged)}）。{PROPOSAL}。"
+              f"見直すかを人が判断してください（明細 reports/score_cal/{ym}.md）")
     print("SCORE_CAL_OK=" + ("no" if flagged else "yes"))
     return 0
 

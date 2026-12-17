@@ -72,6 +72,11 @@ def test_score_cal_does_not_read_noise_as_no_relation():
     check("クリックのあった記事が10本未満なら「判断できない」（0ばかりを無相関と読まない）",
           (j["verdict"], "クリックのあった記事が2本" in j["reason"]), (C.UNKNOWN, True))
 
+    zeros = _rows(_wide(), [1 if i % 4 == 0 else 0 for i in range(40)], [10.0] * 40)
+    j = C.judge(zeros, "originality", "clk")
+    check("クリックのある記事が半分未満で、上位も下位も中央値が0なら「当てていない」と読まない（2026-12-18 の実データ）",
+          (j["verdict"], "半分未満" in j["reason"]), (C.UNKNOWN, True))
+
     tied = [90] * 12 + [95] * 20 + [99] * 12
     j = C.judge(_rows(tied, [0] * 12 + [3] * 20 + [9] * 12, [10.0] * 44), "originality", "clk")
     check("半数が同じ点でも、重なった点より上と下で2群に分けて比べる",
@@ -111,6 +116,66 @@ def test_score_cal_reports_counts_and_keeps_details_private():
         with redirect_stdout(io.StringIO()) as o:
             rc = C.main(["--no-ga4"])
     check("順位の控えが1つも無く照合できなかったときだけ 1 で終わる（8.7）", (rc, "SCORE_CAL_OK" in o.getvalue()), (1, False))
+
+
+def _site_rows(site, scores, clk, kwpos=None):
+    return [{"slug": f"{site}-art{i}", "kind": "v3", "scores": {"originality": float(s), "total": float(s)},
+             "imp": 100, "clk": c, "pos": 10.0, "kwpos": None if kwpos is None else kwpos[i], "touched": False,
+             "ai": None, "url": f"https://{site}.example/art{i}"} for i, (s, c) in enumerate(zip(scores, clk))]
+
+
+def test_score_cal_pools_sites_within_site_ranks():
+    import score_calibrate as C
+    print("\n■ 採点と成果の照合: 1サイトでは母数が足りない。サイトの中の順位に直してから3サイトを合わせる（2026-12-18）")
+    # zz-a は点が低いが人の多いサイト、zz-b は点が高いが人の少ないサイト。どちらもサイトの中では点が高いほどクリックが多い
+    a = _site_rows("zz-a", [60 + i for i in range(20)], [100 + i for i in range(20)])
+    b = _site_rows("zz-b", [80 + i for i in range(20)], [1 + i for i in range(20)])
+    check("1サイト20本ずつでは母数が足りず「判断できない」", C.judge(a, "originality", "clk")["verdict"], C.UNKNOWN)
+    naive = C.judge(a + b, "originality", "clk")
+    check("そのまま混ぜると、サイトの人の多さの差で逆向きに見える（混ぜ方の誤りの例）", naive["verdict"], C.MISS)
+    pooled = C.pool({"zz-a": a, "zz-b": b})
+    j = C.judge(pooled, "originality", "clk")
+    check("サイトの中の順位に直して合わせると「当てている」", (j["n"], j["verdict"]), (40, C.HIT))
+    check("合わせた行も元のクリックを残し、クリックのあった記事の数で足りるかを見る",
+          sum(1 for r in pooled if r["clk"] > 0), 40)
+
+
+def test_score_cal_uses_target_keyword_rank():
+    import score_calibrate as C
+    print("\n■ 採点と成果の照合: 成果に「狙った語の順位」を足す（ページ平均の順位は細かい語で良く見えるため）")
+    check("狙った語の順位は判定に使う成果に入る", "kw" in C.JUDGED, True)
+    rows = _site_rows("zz-a", [60 + i for i in range(40)], [0] * 40, kwpos=[40 - i * 0.8 for i in range(40)])
+    rows[0]["kwpos"] = None
+    j = C.judge(rows, "originality", "kw")
+    check("点が高いほど狙った語の順位が良ければ「当てている」・順位の無い記事は数えない", (j["n"], j["verdict"]), (39, C.HIT))
+    hist = [{"kw": "ZZ 対策", "url": "https://zz-a.example/art1/", "pos": 12.4, "imp": 30, "clicks": 0},
+            {"kw": "zz　対策", "url": "https://zz-a.example/art2", "pos": 3.0, "imp": 9, "clicks": 1}]
+    check("狙った語は大文字・全角の空白をそろえて引き、ページの末尾のスラッシュ違いも同じページとみなす",
+          C.kw_rank(hist, "zz 対策", "https://zz-a.example/art1"), 12.4)
+
+
+def test_score_cal_proposes_weight_change_without_touching_rubric():
+    import score_calibrate as C
+    import sites as S
+    print("\n■ 採点と成果の照合: 当てていない観点には重みの変更の案を出す。公開の基準は人が決める（rubric.py は変えない）")
+    rev = {sid: _site_rows(sid, [60 + i for i in range(20)], [20 - i for i in range(20)],
+                           kwpos=[5 + i for i in range(20)]) for sid in ("zz-a", "zz-b")}
+    got = {sid: {"rows": rs, "start": "2026-10-01", "end": "2026-10-28", "skip": {}, "brand_day": "", "ai_note": "-"}
+           for sid, rs in rev.items()}
+    before = (ROOT / "scripts" / "rubric.py").read_bytes()
+    with tempfile.TemporaryDirectory() as td:
+        (Path(td) / "clients").mkdir()
+        with mock.patch.dict(os.environ, {"SS_PRIVATE_DIR": td}), \
+                mock.patch.object(S, "own_ids", lambda: ["zz-a", "zz-b"]), \
+                mock.patch.object(C, "collect", lambda site, age, ga4=True: got[site]):
+            with redirect_stdout(io.StringIO()) as o:
+                rc = C.main(["--no-ga4"])
+        out = o.getvalue()
+        md = next((Path(td) / "reports" / "score_cal").glob("*.md")).read_text(encoding="utf-8")
+    check("全サイトを合わせた結果を出す", ("全サイト" in out, "全サイト" in md), (True, True))
+    check("当てていない観点に重みの変更の案を付けて要対応にする",
+          (rc, "要対応: 採点の観点" in out, "案:" in out, "全サイト: 一次性" in out), (0, True, True, True))
+    check("案を出しても rubric.py（公開の基準）は変えない", (ROOT / "scripts" / "rubric.py").read_bytes() == before, True)
 
 
 def test_score_cal_runs_in_the_monthly_job():
