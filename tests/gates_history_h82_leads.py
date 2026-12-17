@@ -263,7 +263,7 @@ def test_lead_counts_exclude_sales_and_tests():
         check("月次レポートの内訳: 相談のフォームと申し込みを分け、除いた売り込み・テストを出し、GA4 は照合だけと書く",
               all(w in html for w in ("問い合わせ 2件（相談のフォーム 0件・無料診断などの申し込み 2件。", "うち相談のフォーム",
                                       "除いた売り込み", "除いたテスト", "照合にだけ使います")), True)
-        # CONFLUX のニュースレターの登録は type: newsletter で台帳に入る（受付の名前の表に無ければ newsletter のまま）。
+        # 別事業のサイトのニュースレターの登録は type: newsletter で台帳に入る（受付の名前の表に無ければ newsletter のまま）。
         # 連絡先をもらっただけで相談でも申し込みでもないので、問い合わせから除き、除いた数を添える（2026-12-16）
         LR._LEDGER["rows"] = [
             {"day": "2026-12-16", "sid": "client-zz", "type": "無料相談", "temp": "HOT", "route": ""},
