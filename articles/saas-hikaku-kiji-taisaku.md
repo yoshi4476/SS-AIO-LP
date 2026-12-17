@@ -7,8 +7,6 @@ category: aio
 date: 2026-08-02
 modified: 2026-12-05
 eyecatch: /images/saas-hikaku-kiji-taisaku/eyecatch.png
-score: 92
-score_breakdown: {design: 19, seo: 18, editorial: 17, expert: 19, persona: 18, aio: 19}
 diagrams:
   - name: mistakes
     type: list
@@ -33,6 +31,9 @@ faq:
     a: 比較ページが未整備なら先に検索向けの土台を作り、掲載済みなら同じ表をAI向けに整えてください。
   - q: SaaS比較記事対策の効果はどのくらいで出ますか？
     a: 自社の比較ページは、3か月を目安に見てください。当社がAIO運用を2026年5月に始めた10件では、主要な語の平均順位が全件上がるまで3か月かかりました（わずかな上昇も含みます）。見る指標は、比較の語の検索順位、AIの回答に自社名が出た回数、比較ページ経由の資料請求数の3つです。
+score: 85
+score_breakdown: {originality: 80, extractability: 85, decision: 89}
+quality_attempts: 10
 ---
 **SaaS比較記事対策とは、第三者の比較サイトと自社の比較コンテンツの両方で、検索エンジンと生成AIから正確かつ有利に紹介される状態をつくる情報整備です。**BtoB SaaSの購買担当者は今、Google検索だけでなくAIチャットボットに「◯◯ 比較」「◯◯ おすすめ」と尋ねています。その回答に出てくる候補から検討が始まるため、比較サイトに古い情報や偏った評価が載ったままでは営業と話す前に候補から外れます。本記事では、比較記事で不利になる原因から、自社比較コンテンツでAIに引用されるための5つの打ち手までを解説します。
 

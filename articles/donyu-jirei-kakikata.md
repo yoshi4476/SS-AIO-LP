@@ -7,8 +7,6 @@ category: ai-marketing
 date: 2026-08-03
 modified: 2026-12-05
 eyecatch: /images/donyu-jirei-kakikata/eyecatch.png
-score: 92
-score_breakdown: {design: 18, seo: 18, editorial: 18, expert: 19, persona: 19, aio: 19}
 diagrams:
   - name: mistakes
     type: list
@@ -41,6 +39,9 @@ faq:
     a: 基本構成は同じですが、AIが引用しやすい具体的な数値と現場の発言の記述が新たに重要になります。
   - q: 導入事例の掲載許諾がなかなか下りない場合はどうすればいいですか？
     a: 社名非公開・数値のみ表現・担当者名を伏せるなど複数の公開レベルを用意し先方に選んでもらってください。
+score: 86
+score_breakdown: {originality: 80, extractability: 87, decision: 90}
+quality_attempts: 9
 ---
 **導入事例の書き方とは、既存顧客への取材で得た課題・比較検討の経緯・導入の決め手・効果を、固有の数値と本人の発言のまま構成に落とし込む手順のことです。**一般論の要約や取材メモの垂れ流しでは、比較検討中の担当者に「自社と同じ状況だ」と思ってもらえず、資料として読み流されて終わります。本記事では、読まれる導入事例の型・取材の質問リスト・書き方6ステップから、AI検索時代に見るべきポイントまで実務目線で解説します。
 

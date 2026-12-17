@@ -8,8 +8,6 @@ date: 2026-08-19
 modified: 2026-12-05
 eyecatch: /images/seikotsuin-shukyaku-event/eyecatch.png
 depth: standard
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 19, persona: 19, aio: 20}
 faq:
   - q: 整骨院の集客イベントにはどんな種類がありますか？
     a: 体験会・健康相談会・季節イベント・地域連携・SNS企画の5種類が中心です。
@@ -36,6 +34,9 @@ diagrams:
     type: flow
     title: 整骨院の集客イベントを成功させる4ステップ
     items: ["目的の明確化", "ターゲット設定", "告知と集客", "効果測定とフォロー"]
+score: 87
+score_breakdown: {originality: 80, extractability: 88, decision: 93}
+quality_attempts: 9
 ---
 **整骨院の集客イベントは、体験会・健康相談会・季節イベント・地域連携イベント・SNSキャンペーンの5種類を、柔整広告ガイドラインの範囲内で企画するのが基本です。**イベント告知も、来院を誘う意図（誘引性）、施術所が分かること（特定性）、一般の人が見られること（認知性）の3つを満たすと広告とみなされます。本記事では、AIO・SEO・MEOで累計3,200件以上を支援してきた当社の実務経験をもとに、規制内でできるイベント企画と失敗しない進め方を解説します。
 

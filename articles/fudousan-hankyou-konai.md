@@ -8,8 +8,6 @@ date: 2026-08-27
 modified: 2026-12-05
 eyecatch: /images/fudousan-hankyou-konai/eyecatch.png
 depth: standard
-score: 96
-score_breakdown: {design: 20, seo: 19, editorial: 18, expert: 19, persona: 19, aio: 20}
 diagrams:
   - name: signs
     type: list
@@ -36,6 +34,9 @@ faq:
     a: 店舗ごとに現状把握から始め、反響が少ない店舗から優先して着手してください。
   - q: 自社で取り組むか外部に頼むかの目安はありますか？
     a: 月に割ける時間で決めます。当社がAIO運用を1社受けるときの月の作業時間は20時間以上です（2026年12月時点）。記録をつけるだけなら、当社が自社で始めたときは月1〜3時間でした。月20時間を社内で確保できなければ、外部に頼むか、発信を月1本に絞ります。
+score: 85
+score_breakdown: {originality: 81, extractability: 84, decision: 90}
+quality_attempts: 7
 ---
 **不動産会社の反響が来ない状態とは、ポータルサイトへの掲載を続けているのに、自社が選ばれる理由が伝わらず問い合わせが増えない状態を指します。**原因は「発信不足」「対応の遅さ」「情報の不一致」の3系統に大きく分かれ、ポータルの掲載料を増やすだけでは解決しません。本記事では、反響が減っている会社に共通する5つの共通点と、共通点ごとの具体的な対処法を、不動産会社の支援の記録をもとに解説します。
 
