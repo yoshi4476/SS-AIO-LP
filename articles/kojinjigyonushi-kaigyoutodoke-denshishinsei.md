@@ -106,7 +106,9 @@ faq:
 
 迷ったら、直近で金融機関からの借入や補助金の申請予定があるかどうかで判断してください。予定がなければ電子申請、予定があるなら窓口提出が確実です。電子申請後に控えへ収受印をもらう「持参との併用」は、税務署が受け付けるかを事前に電話で確かめてから選んでください。どちらを選んでも、開業届そのものの効力に違いはありません。
 
-補助金でパソコンを買う場合は[IT導入補助金のパソコン購入](/blog/it-hojokin-kojinjigyonushi-pc/)、電子申請の事例は[社労士事務所のAI導入補助金](/blog/roudouhoken-nendokoshin-denshishinsei/)で解説しています。関連する内容として[e-Gov電子申請とは](/blog/egov-denshishinsei-kojinjigyonushi/)も公開しています。
+補助金でパソコンを買う場合は[IT導入補助金のパソコン購入](/blog/it-hojokin-kojinjigyonushi-pc/)、電子申請の事例は[社労士事務所のAI導入補助金](/blog/roudouhoken-nendokoshin-denshishinsei/)で解説しています。
+
+関連する内容として[e-Gov電子申請とは](/blog/egov-denshishinsei-kojinjigyonushi/)も公開しています。
 
 ## e-Taxで開業届を電子申請する5つの手順
 
