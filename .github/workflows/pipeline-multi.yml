@@ -845,10 +845,11 @@ jobs:
           r=$(sed -n 's/^QUALITY_LOOP=//p' "$RUNNER_TEMP/quality_new.txt" | tail -1)
           echo "公開前の品質ループ（${{ steps.site.outputs.pub }}）: ${r:-結果の印がありません}" >> "$GITHUB_STEP_SUMMARY"
 
-      # 2人目の採点（cross_score）: この回に採点を終えた記事のうち点が境目のものを、別の AI（契約の Codex）が採点し直し、
-      # 2つの AI の点を軸ごとに平均して合否を決め直す（同じ AI の読み直しは独立した確かめにならない。一次性は採点ごとに2〜5点動いた。
-      # 2026-11-02）。基準の数字は変えない。届けば合格、届かなければ改善中に戻す。鍵のある機械の手順で動かし、ログには件数だけ
-      - name: 2人目の採点（境目の記事・鍵のある機械の手順）
+      # 別の AI の採点（cross_score）: この回に採点を終えた新しい記事を、境目の記事から3本まで別の AI（契約の Codex）が採点し、
+      # Claude の2回と合わせた3人の軸ごとの中央値で合否を決め直す（同じ AI の読み直しは独立した確かめにならない。2026-11-02 に
+      # 境目だけの平均で始め、2026-12-18 に全部・中央値へ）。基準の数字は変えない。届けば合格、届かなければ改善中に戻す。
+      # Codex が使えない回は Claude 2回の平均のまま。鍵のある機械の手順で動かし、ログには件数だけ
+      - name: 別の AI の採点（3人の中央値・鍵のある機械の手順）
         if: always() && steps.lock.outcome == 'success' && steps.site.outputs.skip != 'yes' && steps.site.outputs.mode != 'rewrite'
         timeout-minutes: 25
         uses: ./.github/actions/own-survey

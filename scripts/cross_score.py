@@ -1,4 +1,6 @@
-"""別の AI（ChatGPT・契約の Codex）による2人目の採点。合否が採点のぶれで変わりうる記事だけを採点し直し、軸ごとに平均する。
+"""別の AI（ChatGPT・契約の Codex）による採点。この回に採点を終えた新しい記事を（境目の記事から・本数と時間の上限まで）採点し、
+Claude の2回と合わせた3人の軸ごとの中央値で合否を決め直す（2026-12-18。それまでは境目の記事だけを2つの AI の平均で）。
+Codex が使えない回は Claude の2回の平均のまま（止めない）。
 
 公開前の採点は Claude が2回採点して平均していたが、書くのも採点するのも同じ AI で、一次性は採点ごとに2〜5点動いた
 （2026-11-02 の集計。一次性で止めた8本は77〜79点に集まっていた）。同じ AI の読み直しは独立した確かめにならないので、
@@ -95,26 +97,35 @@ def targets(sites=(), run_id=None, today=None, path=None):
             last[s] = r
     out = []
     for s, r in last.items():
-        if r and Q.path_of(s).is_file() and Q._in_sites(s, sites) and Q.near(r["axes"]):
+        if r and Q.path_of(s).is_file() and Q._in_sites(s, sites):
             out.append((s, r))
+    # 新しい記事は全部が対象（2026-12-18）。本数の上限があるので、合否が採点のぶれで変わりうる境目の記事から
+    out.sort(key=lambda x: not Q.near(x[1]["axes"]))
     return out[:MAX_PER_RUN]
 
 
-def combine(mine, other):
-    """2つの AI の点を軸ごとに平均する（Q.lower と同じまとめ方）"""
+def combine(mine, other, runs=None):
+    """Claude の2回と別の AI の3人の点を、軸ごとの中央値でまとめる（1人の外れた点に引っぱられない）。
+    Claude の採点が1回分しか残っていなければ、今までどおり2つの AI の平均"""
+    if runs and len(runs) >= 2:
+        axes = {k: int(sorted([runs[0][k], runs[1][k], other["axes"][k]])[1]) for k in Q.AXIS_KEYS}
+        got = R.judge(axes)
+        return {"axes": axes, "quotes": other["quotes"], "weak": other["weak"], "judges": 3,
+                "total": got["total"], "ok": got["ok"], "why": got["why"]}
     first = {"axes": mine, "quotes": {k: "" for k in Q.AXIS_KEYS}, "weak": {k: [] for k in Q.AXIS_KEYS}}
     res = Q.lower(first, other)
     got = R.judge(res["axes"])
-    return {**res, "total": got["total"], "ok": got["ok"], "why": got["why"]}
+    return {**res, "judges": 2, "total": got["total"], "ok": got["ok"], "why": got["why"]}
 
 
 def apply(slug, row, other):
-    """平均で合否を決め直す。返すのは "promoted"（合格にした）/ "demoted"（改善中に戻した）/ "same" """
-    sc = combine(row["axes"], other)
+    """3人の中央値（Claude の採点が1回分なら2つの AI の平均）で合否を決め直す。
+    返すのは "promoted"（合格にした）/ "demoted"（改善中に戻した）/ "same" """
+    sc = combine(row["axes"], other, row.get("runs"))
     was = row.get("action") == "pass"
     base = {"site": row.get("site") or Q.site_of(slug), "slug": slug, "mode": row.get("mode")}
     Q.record({**base, "action": "cross", "engine": ENGINE, "mine": row["axes"], "other": other["axes"],
-              "axes": sc["axes"], "total": sc["total"], "ok": sc["ok"]})
+              "axes": sc["axes"], "total": sc["total"], "ok": sc["ok"], "judges": sc["judges"]})
     if sc["ok"] and not was:
         old_day = str(Q.meta_of(Q.read(slug)).get("date") or "")[:10]
         Q.write_pass(slug, sc, attempts=int(row.get("rounds") or 0) + 1,

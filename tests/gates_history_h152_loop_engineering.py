@@ -51,6 +51,7 @@ def test_cross_score_averages_two_ais():
                 (Path(d) / f"{s}.md").write_text(ART, encoding="utf-8")
             got = X.targets(run_id="9")
             out["対象"] = sorted(s for s, _ in got)
+            out["先頭"] = sorted(s for s, _ in got[:2])
             rows = dict(got)
             # 落ちた記事: 別の AI は一次性86 → 平均82 で届く
             other, why = X.score_other("zz-miss", ask=lambda p, cwd: _answer(86, 90, 88))
@@ -65,8 +66,9 @@ def test_cross_score_averages_two_ais():
             out["台帳"] = [r["action"] for r in log]
     finally:
         Q.ARTICLES, Q.rows, Q.record = arts, rows_, rec
-    check("対象は、この回に採点を終えた境目の記事（遠い点・2人目が済んだ記事・別の回の記事は除く）",
-          out["対象"], ["zz-miss", "zz-pass"])
+    check("対象は、この回に採点を終えた新しい記事の全部（2人目が済んだ記事・別の回の記事は除く。2026-12-18 から遠い点も）",
+          out["対象"], ["zz-far", "zz-miss", "zz-pass"])
+    check("上限があるので境目の記事が先", out["先頭"], ["zz-miss", "zz-pass"])
     check("平均で届けば合格・届かなければ改善中に戻す",
           (out["落ちた記事"], out["合格の印"], out["通った記事"], out["改善中に戻した"]), ("promoted", True, "demoted", True))
     check("本文に無い引用の採点は使わない", out["作った引用"], True)

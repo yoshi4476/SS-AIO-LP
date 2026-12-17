@@ -395,14 +395,27 @@ def score(slug, ask=None, text=None):
     first, calls, why = _score_once(slug, ask, text)
     if not first:
         return None, why
-    res, double = first, False
+    res, double, runs = first, False, [first["axes"]]
     if near(first["axes"]):
         second, c2, _ = _score_once(slug, ask, text)
         calls += c2
         if second:
-            res, double = lower(first, second), True
+            res, double, runs = lower(first, second), True, [first["axes"], second["axes"]]
     got = R.judge(res["axes"])
-    return {**res, "total": got["total"], "ok": got["ok"], "why": got["why"], "calls": calls, "double": double}, ""
+    return {**res, "total": got["total"], "ok": got["ok"], "why": got["why"], "calls": calls, "double": double,
+            "runs": runs}, ""
+
+
+def second_opinion(slug, sc):
+    """1回だけの採点に、同じ原稿の採点をもう1回足して2回の平均にする（採点できなければ元のまま）。
+    公開前の記事の合否は Claude 2回と別の AI（cross_score）の3人の中央値で決めるので、2回分の点を台帳に残す"""
+    more, _, _ = _score_once(slug, ASK)
+    if not more:
+        return sc
+    res = lower(sc, more)
+    got = R.judge(res["axes"])
+    return {**sc, **res, "total": got["total"], "ok": got["ok"], "why": got["why"], "double": True,
+            "runs": [sc["axes"], more["axes"]]}
 
 
 # ── 直す（auto_rewrite の検算つき） ─────────────────────────────────
@@ -1015,12 +1028,19 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
                 "ok": conf["ok"], "double": conf["double"]})
         print(f"     確かめの採点: 総合{conf['total']}（選んだ回は{sc['total']}点）")
         sc = conf
+    if not published and len(sc.get("runs") or []) < 2 and budget.ok(SCORE_MIN):
+        # 合否の前に Claude の採点を2回にする。続く cross_score が別の AI の点と合わせ、3人の中央値で決め直す（2026-12-18）
+        before = sc["total"]
+        sc = second_opinion(slug, sc)
+        if sc.get("double"):
+            record({**base, "action": "second", "axes": sc["axes"], "total": sc["total"], "ok": sc["ok"]})
+            print(f"     2回目の採点: 総合{sc['total']}（1回目は{before}点。2回の平均）")
     if sc["ok"]:
         old_day = str(meta_of(read(slug)).get("date") or "")[:10]
         write_pass(slug, sc, attempts=prior + tries + 1,
                    refresh_date=(mode == "pending" and old_day and old_day < date.today().isoformat()))
         record({**base, "action": "pass", "state": "passed", "total": sc["total"], "axes": sc["axes"],
-                "rounds": prior + tries, "since": since})
+                "rounds": prior + tries, "since": since, "runs": sc.get("runs")})
         try:
             import material
             # 依頼は台帳と同じフォルダに置く（門が台帳を一時フォルダへ差し替えたとき、本物の依頼に架空の記事を書かない）
@@ -1043,7 +1063,7 @@ def process(slug, mode, budget, rounds=ROUNDS, ctx=None):
             print(f"  （材料の依頼を残せませんでした: {type(e).__name__}）")
     record({**base, "action": "hold", "state": state, "total": sc["total"], "rounds": prior + tries, "since": since,
             "axes": sc["axes"], "need": need, "materials": asked, "survey": survey_of(slug, site)[0],
-            "body": body_of(slug)})
+            "body": body_of(slug), "runs": sc.get("runs")})
     if need and not published and shelve(slug):
         # 機械で作れる材料（当社調べ・業種調査・自社の実測）まで当てても一次性が届かない題は、材料が届くまでしまい、
         # 次の枠は材料のある題を書く（2026-10-22 運用者「シートがなくても基準点に行くように」。届かない下書きを
@@ -1208,6 +1228,69 @@ def _well_read(sid):
     return out
 
 
+STRIKE_BAND = (10.5, 20.5)  # 狙った語が1ページ目の手前（11〜20位）。上がればクリックが数倍になる層から直す
+STRIKE_MIN_IMP = 10         # 28日の表示。これ未満は偶然と区別できない
+
+
+def _rank_rows(sid):
+    """data/ranks/<sid>.json の最新の28日（語×ページ）。rank_track が毎日残す。Search Console を呼ばない"""
+    import client_private as CP
+    try:
+        hist = json.loads(CP.find_file(f"data/ranks/{sid}.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001  順位が読めなければ順位で選ばない
+        return []
+    return hist[sorted(hist)[-1]] if hist else []
+
+
+def _kw(s):
+    return " ".join(str(s or "").lower().replace("　", " ").split())
+
+
+def _striking(sid):
+    """{(slug, 語): (順位, 表示)} と、語を問わないページ全体の {(slug, None): (表示で重みを付けた順位, 表示)}。
+    URL の最後の段を slug とみなす。狙った語が記録に無い記事が多い（ai-lab は239本中39本）ので、無ければページ全体で見る"""
+    out, page = {}, {}
+    for r in _rank_rows(sid):
+        slug = str(r.get("url", "")).rstrip("/").rsplit("/", 1)[-1]
+        pos, imp = float(r.get("pos") or 99), int(r.get("imp") or 0)
+        out[(slug, _kw(r.get("kw")))] = (pos, imp)
+        p = page.setdefault(slug, [0, 0.0])
+        p[0] += imp
+        p[1] += pos * imp
+    for slug, (imp, ps) in page.items():
+        out[(slug, None)] = (ps / imp if imp else 99.0, imp)
+    return out
+
+
+def _page_two(strike, slug, keyword):
+    pos, imp = strike.get((slug, _kw(keyword)) if _kw(keyword) else None) or strike.get((slug, None)) or (99.0, 0)
+    return STRIKE_BAND[0] <= pos <= STRIKE_BAND[1] and imp >= STRIKE_MIN_IMP
+
+
+RANK_KINDS = ("stuck", "title", "early", "retarget")   # auto_rewrite の台帳で、週次の順位の直しが付ける種類
+
+
+def _rank_busy(days=LOW_SKIP_RECENT_DAYS):
+    """週次の順位の直し（rank_up の内部リンク・rank_rescue などからの auto_rewrite）が days 日以内に触った記事。
+    効果を28日で測っている最中なので、順位で選ぶ枠では重ねて直さない。採点の直し自身の行（quality_loop）は数えない"""
+    import auto_rewrite as AR
+    import client_private as CP
+    since = (date.today() - timedelta(days=days)).isoformat()
+    try:
+        log = CP.load_dict("data/rank_up.json", pub=ROOT / "data" / "rank_up.json") or {}
+    except Exception:  # noqa: BLE001
+        log = {}
+    out = {s for s, v in log.items() if str((v or {}).get("at", ""))[:10] >= since}
+    for line in CP.read_lines(AR.LOG):
+        try:
+            d = json.loads(line)
+        except ValueError:
+            continue
+        if d.get("kind") in RANK_KINDS and str(d.get("at", ""))[:10] >= since and d.get("slug"):
+            out.add(d["slug"])
+    return out
+
+
 def control(slug, month=None):
     """対照群（触らない記事）。月ごとに5本に1本を入れ替える。全部を直すと、直した効果を比べる相手がいなくなる"""
     import hashlib
@@ -1237,7 +1320,8 @@ def _low_rank(sid, rank):
 
 def rescore_targets(per_site=None, sites=(), path=None):
     """公開済みの記事の採点し直し: 社ごとに per_site 本。前に届かなかった記事を点の低い順に、次に一度も採点していない
-    記事を、公開後の抜き取り採点の点が低い順（点が無ければ公開の古い順）に。よく読まれている記事（10位以内でクリックあり）は
+    記事を、公開後の抜き取り採点の点が低い順（点が無ければ公開の古い順）に。どちらでも、狙った語が11〜20位で表示のある記事を
+    先にする（週次の順位の直しが28日以内に触った記事は外す）。よく読まれている記事（10位以内でクリックあり）は
     後回しにし、対照群（月ごとに5本に1本）は触らない（一気に直したときの順位の揺れと、効果を比べられなくなることを防ぐ）"""
     import sites as S
     seen, last_total, recent, recent_low = {}, {}, set(), set()
@@ -1256,7 +1340,7 @@ def rescore_targets(per_site=None, sites=(), path=None):
             if r.get("total") is not None:
                 last_total[r["slug"]] = r["total"]
     audit = _audit_scores()
-    read_well = {}
+    read_well, strike, rank_busy = {}, {}, None
     by_site = {}
     low_sites = {}
     for s in _articles():
@@ -1288,12 +1372,21 @@ def rescore_targets(per_site=None, sites=(), path=None):
         if AH.protected(s, "quality", sid):
             continue
         busy = any(u.endswith(f"/{s}") for u in read_well[sid])
+        if sid not in strike:
+            strike[sid] = _striking(sid)
+        near = _page_two(strike[sid], s, m.get("keyword"))
+        if near:
+            if rank_busy is None:
+                rank_busy = _rank_busy()
+            if s in rank_busy:
+                continue
         score = last_total.get(s, 100) if rank == 0 else audit.get(s, 100)
         first = LOW_FIRST.get(health, len(LOW_FIRST)) if low_sites[sid] else rank
         import kw_intent as KI
         # 同じ分類の中では、買い手の語の記事から直す（問い合わせに近い）
         seller = 0 if not low_sites[sid] or KI.is_buyer(m.get("keyword") or "") else 1
-        by_site.setdefault(sid, []).append((not legacy, first, seller, busy, AH.ORDER.get(health, 2), score,
+        # 前の基準の点の採点し直しの次に、狙った語が1ページ目の手前の記事から（2026-12-18）
+        by_site.setdefault(sid, []).append((not legacy, not near, first, seller, busy, AH.ORDER.get(health, 2), score,
                                             str(m.get("date") or ""), s))
     groups = []
     for sid, items in sorted(by_site.items()):

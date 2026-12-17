@@ -126,7 +126,8 @@ def test_pass_on_first_score_machine_writes_score():
         rows = [json.loads(x) for x in e.log.read_text(encoding="utf-8").splitlines()]
         check("台帳に合格の記録", any(r.get("action") == "pass" and r.get("total") == 95 for r in rows), True)
         check("合格の記録を機械の採点と認める", QL.machine_passed("zz-aio", m, e.log), True)
-        check("基準の近くでなければ1回だけ採点する", e.calls["ask"], 1)
+        # 基準の近くでなくても、公開前の記事は合否の前に2回採点する（3人の中央値のため。2026-12-18・門 h246）
+        check("公開前の記事は2回採点する", e.calls["ask"], 2)
 
 
 def test_pass_after_one_improvement():
@@ -142,7 +143,8 @@ def test_pass_after_one_improvement():
         check("回数は2（採点→直し→採点）", m.get("quality_attempts"), 2)
         rows = [json.loads(x) for x in e.log.read_text(encoding="utf-8").splitlines()]
         # 直して届いた版は、選ぶのに使っていない採点で確かめてから合格にする（2026-11-30。門 h223）
-        check("直した記録が残る", [r["action"] for r in rows], ["score", "improve", "score", "confirm", "pass"])
+        # 確かめの採点が1回分なら、合否の前に2回目を足す（門 h246）
+        check("直した記録が残る", [r["action"] for r in rows], ["score", "improve", "score", "confirm", "second", "pass"])
 
 
 def test_still_failing_after_two_rounds_stays_unpublished():

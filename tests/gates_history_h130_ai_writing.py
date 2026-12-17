@@ -290,8 +290,8 @@ def test_quality_loop_polishes_before_scoring():
         with patched(*base, (QL, "ASK", lambda pr, cwd: answer(95)), (QL, "AIWRITE", aiw_ok)):
             res, out = quiet(QL.run, ["zz-aio"], "new", QL.Budget(None))
         rows = [json.loads(x) for x in (root / "q.jsonl").read_text(encoding="utf-8").splitlines()]
-        check("採点の前に言い回しを直す（台帳の順: aiwriting → score → pass）",
-              [r["action"] for r in rows], ["aiwriting", "score", "pass"])
+        check("採点の前に言い回しを直す（台帳の順: aiwriting → score → 合否の前の2回目（h246） → pass）",
+              [r["action"] for r in rows], ["aiwriting", "score", "second", "pass"])
         check("直した後の指摘の数を残す", (rows[0]["before"], rows[0]["after"]), (1, 0))
         check("届いた（言い回しの直しで公開を止めない）", res, {"passed": 1})
         # 2) 言い回しが残ったまま届かない → 直しの指示に残った指摘を添える

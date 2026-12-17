@@ -9,7 +9,7 @@ description: >-
 inputs:
   script:
     description: >-
-      動かすスクリプト（own_survey＝当社調べ／cross_score＝境目の記事を Codex が2人目として採点し、2つの AI の平均で合否を決める）。
+      動かすスクリプト（own_survey＝当社調べ／cross_score＝新しい記事を Codex が採点し、Claude の2回と合わせた3人の中央値で合否を決める）。
       どちらも Codex のログイン情報をこの部品の中だけに置く
     default: own_survey
   args:

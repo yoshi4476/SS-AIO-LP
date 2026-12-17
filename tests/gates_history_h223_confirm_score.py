@@ -43,5 +43,5 @@ def test_confirm_after_selection():
         with patched(*e.patches(QL, [_answer(95, 94, 96)])):
             res, out = quiet(QL.run, ["zz-aio"], "new", QL.Budget(None))
         rows = [json.loads(x) for x in e.log.read_text(encoding="utf-8").splitlines()]
-        check("1回目でそのまま届いた記事は確かめない（採点1回・確かめの記録なし）",
-              (res, e.calls["ask"], any(r.get("action") == "confirm" for r in rows)), ({"passed": 1}, 1, False))
+        check("1回目でそのまま届いた記事は確かめない（確かめの記録なし。採点は合否の前の2回目（h246）を足して2回）",
+              (res, e.calls["ask"], any(r.get("action") == "confirm" for r in rows)), ({"passed": 1}, 2, False))
