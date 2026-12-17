@@ -399,6 +399,12 @@
         "サービスとは"
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    },
+    "short": {
+      "date": "2026-12-17",
+      "sec": 45,
+      "title": "AIOサービス、llms.txt売りは避けるべき？",
+      "youtube": "hiwJ1sYV3xE"
     }
   },
   "aio-dairiten-erabikata": {
