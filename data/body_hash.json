@@ -284,7 +284,7 @@
 "modified": "2026-12-05"
 },
 "clinic-hp-yoyaku-annai": {
-"hash": "3e9ffa011960301341d49561483b6b28",
+"hash": "096ecc27486d0bea1d3bbb302d198048",
 "modified": "2026-12-18"
 },
 "clinic-instagram-yarikata": {
@@ -482,6 +482,10 @@
 "haisha-shukyaku-iriguchi": {
 "hash": "a3c516da279ef080b8f2553b0494de15",
 "modified": "2026-11-19"
+},
+"haisha-web-shukyaku": {
+"hash": "a3b81f858b56eb55f94275168ec59c4e",
+"modified": "2026-12-19"
 },
 "homepage-seo-taisaku-hiyou": {
 "hash": "2bc0e4397086d91f82030ba386479a1a",
