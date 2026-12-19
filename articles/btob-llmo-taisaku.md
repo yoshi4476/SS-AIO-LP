@@ -159,6 +159,8 @@ chatgpt.com・perplexity.ai・gemini.google.com等からのセッションをGA4
 
 BtoB SEOとLLMOの違いは狙う場所です。SEOは検索結果の順位、LLMOはAIの回答文そのものを狙います。対立せず、SEOの上位表示がLLMOの前提になります。
 
+あわせて[歯医者のSEOは自院でやる？](/seo/haisha-seo-makaseru/)もご覧ください。
+
 | 比較項目 | BtoB SEO | BtoBのLLMO |
 |:--|:--|:--|
 | ゴール | 検索結果での上位表示とクリック獲得 | AIの回答内での言及・引用獲得 |
