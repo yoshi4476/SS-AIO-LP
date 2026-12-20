@@ -107,7 +107,12 @@ runs:
         [ "$SCRIPT" = own_survey ] && [ "$MINUTES" -gt 3 ] && extra="--budget-min $((MINUTES - 2))"
         # -u: 止められたときも、それまでの OWN_SURVEY・CROSS_SCORE の行を失わない
         # shellcheck disable=SC2086
-        timeout -k 15 "$((MINUTES * 60))" python -u "scripts/$SCRIPT.py" $ARGS $extra $SITES 2>&1 | grep -E '^(OWN_SURVEY|CROSS_SCORE)' || true
+        timeout -k 15 "$((MINUTES * 60))" python -u "scripts/$SCRIPT.py" $ARGS $extra $SITES 2>&1 | grep -E '^(OWN_SURVEY|CROSS_SCORE)' | tee "$RUNNER_TEMP/own_survey_out.txt" || true
+        # 2026-12-12〜21 に Codex のログイン切れで2人目の採点が毎回落ち、ログに1行出るだけで誰も気づかなかった。
+        # 決まった文だけを書く（エラーの本文にはお客様の語が混ざりうる）
+        if [ "$SCRIPT" = cross_score ] && grep -q '^CROSS_SCORE_ENGINE=.*失敗' "$RUNNER_TEMP/own_survey_out.txt" 2>/dev/null; then
+          echo "要対応: 別の AI（ChatGPT・Codex）の採点が動きませんでした。合否は Claude の採点だけで決めています。ログイン切れなら手元で CODEX_HOME=~/.codex-ci の codex login をやり直し、Secret CODEX_AUTH_JSON を差し替えてください" >> automation/logs/findings.txt
+        fi
 
     # 当社調べで Gemini が行った検索の回数を、AI を動かさない手順で台帳へ送る（AI 診断と合わせて月の上限を数える）
     - shell: bash
