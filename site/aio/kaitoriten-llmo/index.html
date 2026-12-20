@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方</title>
+<meta name="description" content="買取店のLLMOは、売り手がChatGPTなどに買取先を相談したとき、自店のページを答えの出典に使わせる取り組みです。4つのAIで出典の出し方が違う実測と、AIの答えに店が出ない4つの原因、月1回の確かめ方を解説します。">
+<link rel="canonical" href="https://ai.7senses.co.jp/aio/kaitoriten-llmo/">
+<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#071a38">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方">
+<meta property="og:description" content="買取店のLLMOは、売り手がChatGPTなどに買取先を相談したとき、自店のページを答えの出典に使わせる取り組みです。4つのAIで出典の出し方が違う実測と、AIの答えに店が出ない4つの原因、月1回の確かめ方を解説します。">
+<meta property="og:url" content="https://ai.7senses.co.jp/aio/kaitoriten-llmo/">
+<meta property="og:image" content="https://ai.7senses.co.jp/images/shelf/aisearch-3.jpg">
+<meta property="og:site_name" content="AI集客ラボ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/icon-192.png">
+<link rel="apple-touch-icon" href="/images/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="AI集客ラボ 新着記事" href="/feed.xml">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X6KNN36L9J');
+/* 計測タグ(172KB)は描画の後に読む。先に読むと文字が出るのが遅れる。それまでの出来事は dataLayer に溜まり、読み込み後にまとめて送られる */
+window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-X6KNN36L9J';document.head.appendChild(s);},1200);});</script>
+<link rel="stylesheet" href="/css/style.css?v=dddb9851">
+<link rel="stylesheet" href="/css/article.css?v=4ba2ea92">
+<script>document.documentElement.classList.add('js');</script>
+<script defer src="/js/site.js?v=7e3258b1"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "headline": "買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方",
+   "description": "買取店のLLMOは、売り手がChatGPTなどに買取先を相談したとき、自店のページを答えの出典に使わせる取り組みです。4つのAIで出典の出し方が違う実測と、AIの答えに店が出ない4つの原因、月1回の確かめ方を解説します。",
+   "mainEntityOfPage": "https://ai.7senses.co.jp/aio/kaitoriten-llmo/",
+   "image": "https://ai.7senses.co.jp/images/shelf/aisearch-3.jpg",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "author": {
+    "@type": "Person",
+    "name": "原口 優",
+    "url": "https://ai.7senses.co.jp/author/haraguchi/",
+    "jobTitle": "セブンセンシズ株式会社 代表取締役／MEO・AI検索対策の実務歴6年",
+    "sameAs": [
+     "https://www.linkedin.com/in/yu-haraguchi",
+     "https://note.com/yu_haraguchi",
+     "https://corp.7senses.co.jp/",
+     "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001227825"
+    ],
+    "worksFor": {
+     "@type": "Organization",
+     "name": "セブンセンシズ株式会社",
+     "alternateName": "SEVEN SENSES Inc.",
+     "url": "https://ai.7senses.co.jp",
+     "telephone": "06-4305-7547",
+     "identifier": {
+      "@type": "PropertyValue",
+      "name": "法人番号",
+      "propertyID": "https://www.houjin-bangou.nta.go.jp/",
+      "value": "3120001227825"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "JP",
+      "postalCode": "537-0003",
+      "addressRegion": "大阪府",
+      "addressLocality": "大阪市東成区",
+      "streetAddress": "神路1丁目7-4 コンフォートビル901・902"
+     },
+     "sameAs": [
+      "https://x.com/sevensensece",
+      "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001227825",
+      "https://alarmbox.jp/companyinfo/entities/3120001227825",
+      "https://corp.7senses.co.jp/",
+      "https://lp.7senses.co.jp/",
+      "https://www.7senses.co.jp/",
+      "https://www.google.com/maps?cid=815053100031552916",
+      "https://www.youtube.com/channel/UCOwGCk8A1xgUXMsFwQ5QaMw"
+     ],
+     "location": {
+      "@type": "Place",
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 34.6791137,
+       "longitude": 135.555196
+      },
+      "hasMap": "https://www.google.com/maps?cid=815053100031552916"
+     },
+     "knowsAbout": [
+      "MEO（マップ検索最適化）",
+      "AIO（AI検索最適化）",
+      "LLMO（大規模言語モデル最適化）",
+      "SEO",
+      "Googleビジネスプロフィール運用",
+      "店舗集客",
+      "AI導入支援",
+      "IT導入補助金",
+      "ものづくり補助金",
+      "小規模事業者持続化補助金",
+      "経理BPO"
+     ]
+    }
+   },
+   "editor": {
+    "@type": "Person",
+    "name": "原口 優",
+    "jobTitle": "代表取締役",
+    "url": "https://ai.7senses.co.jp/author/haraguchi/",
+    "sameAs": [
+     "https://www.linkedin.com/in/yu-haraguchi",
+     "https://note.com/yu_haraguchi",
+     "https://corp.7senses.co.jp/",
+     "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001227825"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "セブンセンシズ株式会社",
+    "alternateName": "SEVEN SENSES Inc.",
+    "url": "https://ai.7senses.co.jp",
+    "telephone": "06-4305-7547",
+    "identifier": {
+     "@type": "PropertyValue",
+     "name": "法人番号",
+     "propertyID": "https://www.houjin-bangou.nta.go.jp/",
+     "value": "3120001227825"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "JP",
+     "postalCode": "537-0003",
+     "addressRegion": "大阪府",
+     "addressLocality": "大阪市東成区",
+     "streetAddress": "神路1丁目7-4 コンフォートビル901・902"
+    },
+    "sameAs": [
+     "https://x.com/sevensensece",
+     "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3120001227825",
+     "https://alarmbox.jp/companyinfo/entities/3120001227825",
+     "https://corp.7senses.co.jp/",
+     "https://lp.7senses.co.jp/",
+     "https://www.7senses.co.jp/",
+     "https://www.google.com/maps?cid=815053100031552916",
+     "https://www.youtube.com/channel/UCOwGCk8A1xgUXMsFwQ5QaMw"
+    ],
+    "location": {
+     "@type": "Place",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 34.6791137,
+      "longitude": 135.555196
+     },
+     "hasMap": "https://www.google.com/maps?cid=815053100031552916"
+    },
+    "knowsAbout": [
+     "MEO（マップ検索最適化）",
+     "AIO（AI検索最適化）",
+     "LLMO（大規模言語モデル最適化）",
+     "SEO",
+     "Googleビジネスプロフィール運用",
+     "店舗集客",
+     "AI導入支援",
+     "IT導入補助金",
+     "ものづくり補助金",
+     "小規模事業者持続化補助金",
+     "経理BPO"
+    ]
+   },
+   "inLanguage": "ja",
+   "mentions": [
+    {
+     "@type": "Thing",
+     "name": "Google AI Overview",
+     "sameAs": "https://support.google.com/websearch/answer/14901683"
+    },
+    {
+     "@type": "Thing",
+     "name": "ChatGPT",
+     "sameAs": "https://ja.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "@type": "Thing",
+     "name": "Perplexity",
+     "sameAs": "https://www.perplexity.ai/"
+    },
+    {
+     "@type": "Thing",
+     "name": "Gemini",
+     "sameAs": "https://gemini.google.com/"
+    },
+    {
+     "@type": "Thing",
+     "name": "検索エンジン最適化（SEO）",
+     "sameAs": "https://ja.wikipedia.org/wiki/%E6%A4%9C%E7%B4%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E6%9C%80%E9%81%A9%E5%8C%96"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ホーム",
+     "item": "https://ai.7senses.co.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AIO・LLMO運用",
+     "item": "https://ai.7senses.co.jp/aio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方",
+     "item": "https://ai.7senses.co.jp/aio/kaitoriten-llmo/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "買取店のLLMOは店のスタッフだけでどこまでできますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "4つのAIへ同じ質問を月1回聞く記録と、減額の理由を品目ページに文で書く作業は店内でできます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "買取店のLLMOを任せると何をしてもらえますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "聞く質問の選定と毎月の記録、AIの巡回の設定の点検、品目ページの書き足しと直す順番の判断です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "買取店のLLMOはどのくらいで変化が見えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "当社が支援した買取店10件以上のうち、6か月以内に電話や来店予約が増えた店は6〜9店です（2026年12月時点）。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "LLMOを後回しにしてよい買取店はありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "査定の予約がすでに埋まっている店と、古物商の許可が下りる前の店です。先に受けきれる体制を整えてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ChatGPTの答えに出典が出ないときはどう確かめますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "本文の店名を記録し、出典はClaudeで確かめます。当社の計測でChatGPTは15回中10回、出典が空でした。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<div class="progress-bar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="utility">
+    <div class="utility-in">
+      <p class="utility-tel"><a href="tel:0643057547" data-cta="tel_header">TEL 06-4305-7547（9:00〜20:00 / 土日祝休）</a></p>
+    </div>
+  </div>
+  <div class="inner">
+    <a class="brand" href="/">
+      <img class="brand-logo" src="/images/company/logo.png" alt="SEVEN SENSES" width="371" height="147">
+      <span class="mark">AI集客ラボ<span class="by">by セブンセンシズ株式会社</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+    <nav class="global-nav" aria-label="グローバルナビゲーション">
+      <a href="/aio/">AIO・LLMO</a>
+      <a href="/seo/">SEO運用</a>
+      <a href="/ai-marketing/">AI集客</a>
+      <a href="/industry/">業種から探す</a>
+      <a href="/lab/">実装ラボ</a>
+      <a href="/lp/#service" data-cta="nav_service">サービス・料金</a>
+      <a href="https://lp.7senses.co.jp/" target="_blank" rel="noopener">AI導入補助金</a>
+      <a href="https://corp.7senses.co.jp/" target="_blank" rel="noopener">コーポレートサイト</a>
+      <a href="/tools/" class="nav-tool" data-cta="nav_tools">無料ツール</a>
+      <a href="/lp/" class="nav-cta" data-cta="nav_consult">無料相談</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="breadcrumb" aria-label="パンくずリスト">
+  <ol>
+    <li><a href="/">ホーム</a></li>
+    <li><a href="/aio/">AIO・LLMO運用</a></li>
+    <li aria-current="page">買取店のLLMOとは？AIの答えに店が出ない</li>
+  </ol>
+</nav>
+
+<main class="article cat-aio">
+  <header class="article-header">
+    <span class="cat-badge">AIO・LLMO運用</span>
+    <h1>買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方</h1>
+    <div class="article-meta">
+      <span>公開: <time datetime="2026-12-21">2026年12月21日</time></span>
+      <span>更新: <time datetime="2026-12-21">2026年12月21日</time></span>
+      <span>執筆: 原口 優</span>
+      <span class="share-row">
+        <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=%E8%B2%B7%E5%8F%96%E5%BA%97%E3%81%AELLMO%E3%81%A8%E3%81%AF%EF%BC%9FAI%E3%81%AE%E7%AD%94%E3%81%88%E3%81%AB%E5%BA%97%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%844%E3%81%A4%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%A8%E7%A2%BA%E3%81%8B%E3%82%81%E6%96%B9&url=https%3A%2F%2Fai.7senses.co.jp%2Faio%2Fkaitoriten-llmo%2F" target="_blank" rel="noopener" aria-label="Xでシェア">𝕏 ポスト</a>
+        <a class="share-btn share-hatena" href="https://b.hatena.ne.jp/entry/https://ai.7senses.co.jp/aio/kaitoriten-llmo/" target="_blank" rel="noopener" aria-label="はてなブックマークに追加">B! はてブ</a>
+        <button type="button" class="share-btn copy-url" data-url="https://ai.7senses.co.jp/aio/kaitoriten-llmo/" aria-label="この記事のURLをコピー">🔗 URLコピー</button>
+        <button type="button" class="share-btn listen-btn" aria-label="この記事を音声で聴く">🎧 聴く</button>
+      </span>
+    </div>
+    <figure class="article-eyecatch"><img src="/images/shelf/aisearch-3.webp" srcset="/images/shelf/aisearch-3-800.webp 800w, /images/shelf/aisearch-3.webp 1600w" sizes="(max-width: 860px) 100vw, 980px" alt="買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+  </header>
+
+  <div class="article-layout">
+    <aside class="article-side">
+      <div class="side-sticky">
+        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">9項目</span></summary><ol><li><a href="#llmoai">買取店のLLMOとは？AIの相談に自店の事実を使わせること</a></li><li><a href="#ai">買取の相談でAIが出典に使うのは会社などのサイト</a></li><li><a href="#chatgptgeminiperplexityclaude">ChatGPT・Gemini・Perplexity・Claudeで自店が出典に出る回数は違う</a></li><li><a href="#ai4">AIの答えに買取店が出ない4つの原因</a></li><li><a href="#ai_1">AIの答えに抜けている法令と減額の理由を自店のページで補う</a></li><li><a href="#14ai">月1回、4つのAIに同じ質問をして効果を確かめる</a></li><li><a href="#llmo">LLMOに今取り組む買取店・後回しにする買取店</a></li><li><a href="#_1">よくある質問</a></li><li><a href="#llmo4ai">まとめ: 買取店のLLMOは4つのAIで店名と出典を分けて測る</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
+        <div class="side-cta">
+          <div class="t">AI検索時代の集客、<br>無料で現状分析します</div>
+          <a class="btn btn-primary" href="/lp/" data-cta="article_side_lp">無料相談を見てみる</a>
+          <div class="s">監修: セブンセンシズ株式会社</div>
+        </div>
+        <a class="side-banner" href="https://lp.7senses.co.jp/" target="_blank" rel="noopener" data-cta="article_side_hojokin">
+          <span class="sb-kicker">当社の申請サポート</span>
+          <span class="sb-title">AI導入補助金で<br>最大350万円</span>
+          <span class="sb-sub">補助金申請から導入・集客まで一気通貫 →</span>
+        </a>
+      </div>
+    </aside>
+    <div class="article-body">
+      <p><strong>買取店のLLMOは、売り手がChatGPTなどのAIに買取先を相談したとき、自店のページを答えの出典に使わせる取り組みです。</strong>検索の順位とは別に、AIの答えの中で店名と品目ページが挙がるかを見ます。</p>
+<p>当社が2026年11月1日に自社3サイトの15語を4つのAIへ聞くと、答えが返った48回のうち、自社サイトのURLが出典に挙がったのは7回でした。<strong>同じ語でも、AIによって出典の出し方が大きく違います。</strong>この記事では、その違いと、買取店がAIの答えに出ない4つの原因を説明します。</p>
+<div class="target-reader">この記事は、ブランド品・貴金属・時計などの買取店を営み、ChatGPTやGeminiに買取先を聞かれたときに店名を出したい経営者向けです。</div>
+
+<p class="freshness">※ 2026年12月時点の情報です。AIの調べと法令の確認には、個別に日付を添えています。</p>
+
+<div class="lead-summary"><p class="lst-title">この記事でわかること</p><ul><li>当社の自社3サイトの計測で、出典に挙がった回数はClaude5回・ChatGPT0回と差があった</li><li>「買取店 集客」の質問への答え10件で、AIが出典にしたサイト25件のうち20件は会社などのサイト</li><li>AIの答えに買取店が出ない4つの原因と直し方</li><li>LLMOに今取り組む店と、後回しにする店の分かれ目</li></ul></div>
+
+<h2 id="llmoai">買取店のLLMOとは？AIの相談に自店の事実を使わせること</h2>
+<p><strong>買取店のLLMOとは、AIが買取の相談に答えるとき、自店の品目・査定・信用の事実を根拠に使わせる取り組みです。</strong>検索語を入れる人だけでなく、文章で相談する人にも店を見つけてもらうためのものです。</p>
+<aside class="inline-tool" aria-label="AIでの見え方の確認" data-tool="url_check"><p class="it-head">御社のサイト、ChatGPTやGoogleのAIに読まれていますか？</p><p class="it-sub">URLを入れると、AIのクローラーが入れるか・内容を読めるかを無料で確かめられます（登録不要）</p><form class="it-form" action="/tools/url-check/" method="get"><input type="hidden" name="src" value="article_inline"><input type="hidden" name="from" value="/aio/kaitoriten-llmo/"><input type="url" name="url" required inputmode="url" placeholder="https://" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_inline_url_check">確かめる</button></form></aside>
+<div class="definition-box"><span class="term">LLMO（Large Language Model Optimization）とは</span>、ChatGPT・Gemini・Claude・Perplexityなどの生成AIが答えを作るとき、自社の情報が正しく出典や候補に使われるよう整えることです。</div>
+
+<p>売り手の相談は「箱が無いロレックスでも売れる？」のような文章になります。AIはその答えを作るために、品目と状態を扱うページを探します。GoogleのAI Overviewを狙う取り組みはAIOと呼ばれ、買取店の集客全体は<a href="/aio/kaitoriten-shukyaku/">買取店の集客で失敗する3つの原因</a>で扱っています。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">項目</th>
+<th style="text-align: left;">検索のSEO</th>
+<th style="text-align: left;">買取店のLLMO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">売り手の使い方</td>
+<td style="text-align: left;">「金 買取 梅田」と語を入れる</td>
+<td style="text-align: left;">状態や事情を文章で相談する</td>
+</tr>
+<tr>
+<td style="text-align: left;">成果の見え方</td>
+<td style="text-align: left;">検索結果の順位</td>
+<td style="text-align: left;">AIの答えの店名と出典</td>
+</tr>
+<tr>
+<td style="text-align: left;">確かめる道具</td>
+<td style="text-align: left;">Search Console</td>
+<td style="text-align: left;">4つのAIへの同じ質問の記録</td>
+</tr>
+</tbody>
+</table></div>
+<p>当社が買取業の会社から受けたのは、サイトの運用を任せたいという問い合わせでした。当社はそうした相談で、まず検索の順位とAIの答えを分けて測ることを勧めています。2つは重なりますが、片方だけを見ると直す順番を誤るためです。</p>
+<h2 id="ai">買取の相談でAIが出典に使うのは会社などのサイト</h2>
+<p><strong>買取の相談にAIが答えるとき、出典の多くはポータルやメディアではなく、会社などのサイトです。</strong>自店のページが根拠に選ばれる余地は、思われているより大きいと当社は見ています。</p>
+<p>当社は2026年11月6日に、ChatGPTとGeminiへ「買取店 集客」の論点5問を聞き、答え10件を得ました。10件の出典サイトは、重複を除いて25件でした。</p>
+<p>内訳は、公的機関1件・ニュースやメディア3件・ポータル1件です。残る20件は、それ以外の会社などのサイトでした。25件のうち20件が会社などのサイトという結果は、品目の事実を書いた店のページが根拠になりうることを示します。</p>
+<p>同じ調べで、品目と地域を直接たずねた問いを除く8件の答えは、全てが『品目』か『地域』の語に触れていました。AIの答えは、品目と地域を軸に組み立てられています。品目ページに地域名と扱う品目の状態を書くことが、根拠に選ばれる前提です。</p>
+<p>検索の順位も無関係ではありません。当社が2026年10月4日に、3つのAIへ当社の記事12本の論点48問を聞いた調べがあります。出典に挙がった6本の直前2週間の平均順位は10.0〜29.4位（中央値約14位）でした。挙がらなかった6本は15.4〜32.5位（中央値約28位）です。</p>
+<p>検索で20位より下にいる品目ページは、AIの出典にも挙がりにくいと読めます。ただし記事12本の調べで、買取店のページではありません。順位の上げ方は<a href="/seo/ai-jidai-seo-taisaku/">AI時代のSEO対策とは？</a>にまとめています。</p>
+<aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
+<h2 id="chatgptgeminiperplexityclaude">ChatGPT・Gemini・Perplexity・Claudeで自店が出典に出る回数は違う</h2>
+<p><strong>同じ語を聞いても、自社のURLを出典に出す回数はAIごとに大きく違い、ChatGPTは出典の一覧自体が空の回が多くなります。</strong>1つのAIだけで「出た・出ない」を決めると、判断を誤ります。</p>
+<p>当社が2026年11月1日に、自社3サイトから各5語（計15語）を4つのAIに検索つきで聞きました。答えが返った48回のうち、出典に自社サイトのURLが挙がったのは7回です。AIごとの回数は次のとおりです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">AI</th>
+<th style="text-align: left;">自社サイトのURLが出典に挙がった回数（2026年11月1日）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Claude</td>
+<td style="text-align: left;">5</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perplexity</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Gemini</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">ChatGPT</td>
+<td style="text-align: left;">0</td>
+</tr>
+</tbody>
+</table></div>
+<figure><img src="/images/kaitoriten-llmo/shutten-kaisuu.png" alt="自社サイトのURLが出典に挙がった回数: Claude5回、Perplexity1回、Gemini1回、ChatGPT0回" loading="lazy"><figcaption>自社サイトのURLが出典に挙がった回数（当社の計測・2026年11月1日）</figcaption></figure>
+
+<p>同じ計測で、ChatGPTは15回のうち10回、Geminiは15回のうち6回、出典の一覧が空でした。<strong>ChatGPTで出典が出ないことは、自店が使われていない証拠になりません。</strong>本文の店名と、出典の欄を分けて記録してください。</p>
+<p>AIごとの出典の出し方の差は、相談の現場でもつまずきになっています。当社が2026年4月〜11月に扱ったAIO・LLMO・AI検索の相談77件のうち、最も多かったのは「引用URLが取れない」の25件でした。当社は、答えの本文を保存し、出典URLと照らし合わせる記録を勧めています。</p>
+<h2 id="ai4">AIの答えに買取店が出ない4つの原因</h2>
+<p><strong>買取店がAIの答えに出ない原因は、巡回の遮断・画像だけの相場表・結論の遅い書き方・形だけのよくある質問の4つです。</strong>どれも広告費をかけずに直せます。</p>
+<p>なお、次の診断の数字は買取店に限りません。2025年4月〜2026年9月にAIOのSEO診断をした20社と、AIO対策をしても表示されないと相談を受けた5社を、当社が記録から数えました。5社は母数が小さいため、直せば必ず2か月で表示されるとは言えません。</p>
+<figure><img src="/images/kaitoriten-llmo/deinai-genin.png" alt="AIの答えに出ない店・出る店の違い: 出ない店はAIの巡回を止め、相場を画像だけで載せ、結論が段落の最後にある。出る店は検索用の巡回を通し、減額の理由を文で書き、各節の1文目で答える" loading="lazy"><figcaption>AIの答えに出ない店・出る店の違い</figcaption></figure>
+
+<p><strong>原因1: AIの巡回をrobots.txtで止めている。</strong>起きることは、AIの検索機能が店のページを読めないことです。当社が2025年4月〜2026年9月に診断した20社のサイトのうち、AIクローラーの遮断が見つかったのは4社でした。避け方は、robots.txtで検索用の巡回を止めていないかを確かめることです。設定の書き方は<a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener">Google検索セントラルのrobots.txtの説明</a>にあります。</p>
+<p><strong>原因2: 買取の相場表を画像だけで載せている。</strong>起きることは、品目ごとの価格の目安がAIに読まれないことです。原因は、チラシの画像をそのまま貼ることです。避け方は、品目・状態・付属品の有無と目安を、本文か表に文字で書くことです。</p>
+<p><strong>原因3: 結論を段落の最後に書いている。</strong>当社が2025年4月〜2026年9月に「AIO対策をしても表示されない」と相談を受けた5社のうち、3社は原因がAIクローラーの遮断と冒頭に結論が無い書き方でした。3社は直して2か月で表示されました。避け方は、各見出しの1文目で問いに答えることです。</p>
+<p><strong>原因4: 形だけのよくある質問を量で増やしている。</strong>同じ20社の診断で、よくある質問の本文と構造化データが合っていないサイトは7社でした。当社自身も2026年2月に、内容の薄い「よくある質問と回答」を約30問載せましたが、表示もAIでの紹介も増えませんでした。<span class="txt-red">質問の数だけ増やすのはNGです。</span>自店の査定でしか答えられない問いに絞ってください。</p>
+<h2 id="ai_1">AIの答えに抜けている法令と減額の理由を自店のページで補う</h2>
+<p><strong>AIの答えは法令と注意点に触れることが少ないため、買取店が自店のページで補うと、他店と違う根拠として選ばれる余地があります。</strong>ここは当社の調べからの判断です。</p>
+<p>2026年11月6日の「買取店 集客」の答え10件のうち、古物営業法に触れたものは1件、特定商取引法に触れたものは0件でした。同じ10件で、注意点・失敗・リスクに触れたものは2件、専門家への相談に触れたものは1件です。</p>
+<p>次の数字は、この記事が扱う買取店のLLMOの論点5問を、ChatGPTだけに聞き直した結果です。母数は小さい点に注意してください。</p>
+<p>当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、消費者庁の資料にある「特定商取引法」に触れたものは0件でした。</p>
+<p>同じ調べでは、5件の答えのうち、触れていたのは費用の金額は0件、期間は0件、注意点・失敗・リスクは0件でした。AIの答えだけで足りるとは言えないため、法令と費用は自店のページで補います。</p>
+<p>自店のページで補うものは、次の3つです。</p>
+<ol>
+<li>古物商の許可の表示は、<a href="https://www.keishicho.metro.tokyo.lg.jp/tetsuzuki/kobutsu/kaisetsu/kobutu_eigyo_r6.html" target="_blank" rel="noopener">警視庁の案内</a>では、2024年4月1日から、サイトに氏名または名称・許可をした公安委員会の名称・許可証の番号を載せます。</li>
+</ol>
+<p>ネットで取引する<em>特定古物商</em>は、常時5人以下の店でも載せます
+2. 出張買取の勧誘の線引きは、<a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" target="_blank" rel="noopener">消費者庁の特定商取引法ガイド</a>は、査定の依頼だけで査定を超えて勧誘することを、法に抵触すると説明しています。</p>
+<p>売り手は書面を受け取った日から8日以内ならクーリング・オフができます
+3. 減額の理由は、キズ・付属品の欠け・年式など、査定額が下がる理由を品目ごとに文で書きます。比較サイトには無い、自店の査定でしか書けない情報です</p>
+<p>減額の理由は、宅配で送る前の売り手が最も知りたいことだと当社は考えています。送った後に下げられる不安に、答えの形で応えられるためです。許可の表示の詳しい扱いは、買取店の集客で失敗する3つの原因で説明しています。</p>
+<h2 id="14ai">月1回、4つのAIに同じ質問をして効果を確かめる</h2>
+<p><strong>買取店のLLMOの効果は、月1回、同じ質問を4つのAIに聞き、店名と出典を分けて記録すると確かめられます。</strong>質問を毎月変えると、前の月と比べられません。</p>
+<figure><img src="/images/kaitoriten-llmo/tsukiichi.png" alt="月1回の確かめ方: 同じ質問を4つのAIに聞く、店名と出典を分けて記録する、直すページを1つ選ぶ、翌月に同じ質問で聞き直す" loading="lazy"><figcaption>月1回の確かめ方</figcaption></figure>
+
+<p>質問は、扱いの多い品目と地域から作ります。例えば「梅田でブランドバッグを売るならどこ？」「箱が無い時計の査定で下がる額は？」のような形です。</p>
+<p>試算：仮に質問を15個にして4つのAIへ聞くと、記録は月60回です。1回の記録に2分かけるなら、月120分です。2分は仮の置き方なので、自店で1回記録した時間に置き換えてください。なお、この計測で使った自社3サイトは買取店のサイトではありません。買取店の実測は、前の節の5問・答え10件だけです。</p>
+<p>記録する列は、質問・AIの名前・本文に店名が出たか・出典に自店のURLがあるか・出典に並んだ他店の4つです。出典に他店の品目ページが並ぶなら、その品目の減額の理由を他店より具体的に書き足します。</p>
+<p>Googleの側の成果は、Search Consoleで見ます。<a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google検索セントラルのAI機能の説明</a>では、生成AI機能に出るには、ページが登録され、スニペット付きで表示できることが条件です。同じページは、Search Consoleの生成AIのレポートで成果を見るよう案内しています（2026年12月21日に確認）。</p>
+<p>AIから来た訪問は、GA4の参照元でも数えられます。当社が自社3サイトのGA4を生成AIのドメインで分けると、2026年8月12日〜11月9日の90日の訪問は185セッションでした。内訳はChatGPT158・Claude17・Gemini8・Perplexity1・その他1です。</p>
+<p>出典が空になりやすいChatGPTからも、訪問は来ています。急な減りに気づく設定は<a href="/aio/aio-ijou-kenchi-alert-settei/">AIOの異常検知アラート設定</a>で扱っています。</p>
+<h2 id="llmo">LLMOに今取り組む買取店・後回しにする買取店</h2>
+<p><strong>買取店がLLMOに今取り組むかは、買取の受け方と、査定の枠に空きがあるかで決まります。</strong>当社の判断の目安を、条件ごとに並べます。</p>
+<p>当社が集客を支援した買取店（ブランド・貴金属など）10件以上のうち、始めてから6か月以内に電話や来店予約が始める前より増えた店は6〜9店です（2026年12月時点）。</p>
+<p>件数を幅で示したのは、店ごとの正確な数を載せない運用者の回答のためです。「増えた」の基準は、始める前より増えたかどうかだけで、増えた幅は店により違います。AIの答えに出るまでも時間がかかります。当社が2026年10月までに支援したAIO対策の運用22件のうち、AIの回答で紹介されたのは4件でした。<strong>半年は続けられる店から始めてください。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">店の状況</th>
+<th style="text-align: left;">選ぶこと</th>
+<th style="text-align: left;">先にやること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">査定の予約が埋まっている</td>
+<td style="text-align: left;">見送る</td>
+<td style="text-align: left;">受けきれる人員と査定枠を先に整える</td>
+</tr>
+<tr>
+<td style="text-align: left;">古物商の許可が下りる前</td>
+<td style="text-align: left;">待つ</td>
+<td style="text-align: left;">許可番号を載せられるまで開業準備</td>
+</tr>
+<tr>
+<td style="text-align: left;">宅配買取で全国から集めたい</td>
+<td style="text-align: left;">今取り組む</td>
+<td style="text-align: left;">減額の理由を品目ページに書く</td>
+</tr>
+<tr>
+<td style="text-align: left;">店頭買取が中心で品目が少ない</td>
+<td style="text-align: left;">検索の順位から始める</td>
+<td style="text-align: left;">品目と地域のページを20位以内へ</td>
+</tr>
+<tr>
+<td style="text-align: left;">出張買取が中心</td>
+<td style="text-align: left;">フォームの直しを先に</td>
+<td style="text-align: left;">「査定だけ」と「売却の相談まで」を分ける</td>
+</tr>
+</tbody>
+</table></div>
+<p>宅配買取で全国から集める店なら、LLMOを先に始めてください。売り手が店を見に行けず、信用と減額の扱いを文章で確かめるためです。</p>
+<p>店頭買取が中心なら、検索の順位を先に上げてください。前の調べで、出典に挙がった記事の順位の中央値は約14位、挙がらなかった記事は約28位でした。順位が20位より下のままでは、AIの出典にも挙がりにくいと当社は判断しています。</p>
+<p>査定の予約がすでに埋まっている店は、見送ってください。AIの答えに出て問い合わせが増えても、待たせた売り手の悪評が先に広がります。予約表で3か月先に空いた枠が出始めたら、始めどきです。</p>
+<p>人員の目安も置きます。当社がAIO運用を1社受けるときの月の作業時間は20時間以上です。店の担当者が記録と書き足しを兼ねるなら、月の数時間を空けられない店は見送る側と当社は判断します。</p>
+<p>表の2つ以上に当てはまるなら、上の行を先に選んでください。例えば宅配買取で全国から集めたくても、査定の予約が埋まっているなら見送りを優先します。受けきれない依頼は、AIの答えに出るほど悪評として残るためです。</p>
+<p>自店で進めるか任せるかは、月1回の記録を続けられる人がいるかで決めます。記録と品目ページの書き足しを両方続けられないなら、任せる側を選んでください。</p>
+<p>当社が手作業で記録した最初の3か月は、1か月あたり1〜3時間でした。仮に品目ページ1枚の書き足しに2時間かけ、月2枚書くなら、記録と合わせて月5〜7時間です。この時間を店で確保できるなら自店で進め、できないなら下の相場の外部委託を選びます。</p>
+<p>始めた後の見直しも決めておきます。当社の判断では、半年続けても電話や来店予約が始める前より増えず、4つのAIの本文にも店名が出ないなら、品目ページの書き方を変えるか、いったん止めて検索の順位に戻します。支援先の買取店で6か月以内に増えた店が6〜9店だったためです。</p>
+<p>費用の目安は、2026年10月時点の相場の見立てです。記事作成ツールは月4〜5万円前後、内製＋有料ツールは月数万〜数十万円です。</p>
+<p>外部委託は、部分支援が月数十万円〜、キーワード設計から運用まで一括なら月20万円以上です（相場の見立て）。ツールは全体のキーワード設計が無いことがあり、記事の質は低〜中になりやすい点が、一括委託との差です。</p>
+<p>費用の考え方は<a href="/aio/llmo-taisaku-hiyou/">LLMO対策の費用</a>で比べられます。</p>
+<p>まず、ChatGPTとClaudeに「自店の地域名＋扱いの多い品目＋買取 どこがいい」と聞いてください。本文に店名が出るか、出典の欄に自店のURLがあるかを確かめるのが、今日できる一歩です。</p>
+<ul>
+<li><strong>どちらのAIにも出ないなら</strong>、robots.txtで巡回を止めていないかを今日確かめます</li>
+<li><strong>出典に他店の品目ページが並ぶなら</strong>、その品目の減額の理由を文で書き足します</li>
+<li><strong>自店が出るなら</strong>、出典に挙がったページの書き方を、次に扱いの多い品目へ広げます</li>
+</ul>
+<p>AIに引用される書き方の全体は<a href="/aio/llmo-taisaku-hoho/">LLMO対策とは？ChatGPTに引用される7つの方法</a>で解説しています。</p>
+<div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
+
+<h2 id="_1">よくある質問</h2>
+<div class="faq">
+<details><summary>買取店のLLMOは店のスタッフだけでどこまでできますか？</summary><p class="faq-a">4つのAIへ同じ質問を月1回聞く記録と、減額の理由を品目ページに文で書く作業は店内でできます。</p></details>
+<details><summary>買取店のLLMOを任せると何をしてもらえますか？</summary><p class="faq-a">聞く質問の選定と毎月の記録、AIの巡回の設定の点検、品目ページの書き足しと直す順番の判断です。</p></details>
+<details><summary>買取店のLLMOはどのくらいで変化が見えますか？</summary><p class="faq-a">当社が支援した買取店10件以上のうち、6か月以内に電話や来店予約が増えた店は6〜9店です（2026年12月時点）。</p></details>
+<details><summary>LLMOを後回しにしてよい買取店はありますか？</summary><p class="faq-a">査定の予約がすでに埋まっている店と、古物商の許可が下りる前の店です。先に受けきれる体制を整えてください。</p></details>
+<details><summary>ChatGPTの答えに出典が出ないときはどう確かめますか？</summary><p class="faq-a">本文の店名を記録し、出典はClaudeで確かめます。当社の計測でChatGPTは15回中10回、出典が空でした。</p></details>
+</div>
+
+<div class="cta-box"><p>自店の品目ページがAIの答えでどう使われているか、無料で確かめませんか。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
+
+<p>AI検索への対応で抜けている箇所は、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で確かめられます。登録は不要で、その場で点数が出ます。</p>
+<h2 id="llmo4ai">まとめ: 買取店のLLMOは4つのAIで店名と出典を分けて測る</h2>
+<p>買取店のLLMOは、売り手がAIに買取先を相談したとき、自店のページを答えの出典に使わせる取り組みです。<strong>AIごとに出典の出し方が違う</strong>ため、4つのAIで店名と出典を分けて記録してください。</p>
+<p>直す順番は、巡回の遮断の確認・相場と減額の理由の文字化・各節の1文目の答え・形だけのよくある質問の整理です。公開前の設定の全体は<a href="/aio/ai-kensaku-taiou-settei/">AI検索対応とは？公開前に済ませる7つの設定項目</a>にまとめています。</p>
+<aside class="scan-box research-box" aria-label="チェックリストの受け取り"><p class="sb-kicker">無料の資料・PDF</p><p class="sb-head">AI検索に自社が出る状態かを、チェックリストで確かめる</p><p class="sb-sub">歯科医院・クリニック・不動産会社・工務店・リフォーム会社・士業事務所の5つの版から、近い業種を選んで受け取れます。</p><p><a class="btn btn-primary" href="/download/" data-cta="article_checklist_general">チェックリスト（PDF）を受け取る</a></p></aside>
+
+      <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">御社のサイトは、AIの回答に使われる状態ですか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
+
+      <section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/shuhou-betsu-ctr/">手法別（AIO・SEO・MEO・補助金）の検索クリック率（表示52,800回の集計）</a>（母数52,800回（表示）・2026-09-13〜2026-12-11）</li><li><a href="/data/ai-keiyu-ryunyu/">生成AI経由の流入（90日で222セッション）</a>（母数222セッション・2026-09-13〜2026-12-11）</li><li><a href="/data/ai-shutten-no-shurui/">AIの回答で出典に選ばれたページの種類（出典908件）</a>（母数908件（出典URL）・2026-11-01〜2026-11-01）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
+    <li class="cat-aio"><a href="/aio/ai-kensaku-taiou-settei/"><span class="thumb"><img src="/images/shelf/aisearch-1.webp" alt="AI検索対応とは？公開前に済ませる7つの設定項目のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-09-16">2026.09.16</time><h3>AI検索対応とは？公開前に済ませる7つの設定項目<span class="tag">AIO・LLMO</span></h3></a></li>
+    <li class="cat-aio"><a href="/aio/ai-kensaku-taisaku-dairiten-junbi/"><span class="thumb"><img src="/images/shelf/aisearch-2.webp" alt="AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-19">2026.10.19</time><h3>AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方<span class="tag">AIO・LLMO</span></h3></a></li>
+    <li class="cat-aio"><a href="/aio/ai-overview-tenpo-shukyaku/"><span class="thumb"><img src="/images/shelf/marketing-2.webp" alt="AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-13">2026.10.13</time><h3>AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方<span class="tag">AIO・LLMO</span></h3></a></li>
+  </ul></section>
+
+      <nav class="prev-next" aria-label="前後の記事"><a class="pn" href="/seo/haisha-seo-makaseru/"><span>← 前の記事</span><strong>歯医者のSEOは自院でやる？任せる？業者の提案で断る3つのNG</strong></a><span class="pn pn-empty" aria-hidden="true"></span></nav>
+
+      <section class="cta">
+        <p class="cta-copy">ChatGPTやAI Overviewが御社を出典に選んでいるか、一緒に確かめませんか？</p>
+        <a class="btn btn-primary" href="/lp/" data-cta="article_bottom_lp">SEO・AIO・LLMO集客支援の詳細を見る <span class="arw">→</span></a>
+        <p class="cta-sub">無料相談・資料ダウンロードはリンク先から</p>
+      </section>
+
+      <aside class="author-box">
+        <div class="avatar" style="background:#0b2447;padding:23px;"><img src="/images/company/star-white.png" alt="SEVEN SENSES" style="width:100%;height:100%;object-fit:contain;"></div>
+        <div>
+          <div class="name">原口 優</div>
+          <div class="role">セブンセンシズ株式会社 代表取締役／MEO・AI検索対策の実務歴6年｜監修（集客・Web施策）: <a href="/author/haraguchi/">代表取締役 原口 優</a></div>
+          
+          <p>AIO・SEO・MEOで累計3,200件以上（うちMEO支援「G-ran」で2,000件以上）の集客支援の実務経験をもとに、AIO・LLMO・SEO・MEOの実践情報を発信しています。</p>
+          <p class="how-made">制作の流れ: 一次情報と出典を集め、AIツールで下書き → 機械検査18項目と3観点の採点（85点以上のみ公開・公開後も90点を目指して直す）→ 監修者が事実と表現を確認。<a href="/editorial-policy/">編集・訂正ポリシー</a></p>
+        </div>
+      </aside>
+
+      <aside class="newsletter-box">
+        <div class="nl-text">
+          <strong>週1本のメールで、AI集客の最新実務を。</strong>
+          <span>新着記事とAI検索の動きを毎週まとめてお届けします（無料・いつでも解除できます）。</span>
+        </div>
+        <form class="nl-form" action="/api/subscribe" method="post">
+          <input type="hidden" name="form_type" value="ニュースレター購読">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
+          <input type="email" name="email" required placeholder="メールアドレス" aria-label="メールアドレス" autocomplete="email">
+          <button type="submit" class="btn btn-primary" data-cta="article_newsletter">購読する</button>
+        </form>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <div>
+      <img class="footer-logo" src="/images/company/logo-white.png" alt="SEVEN SENSES セブンセンシズ株式会社" width="371" height="147" loading="lazy">
+      <div class="brand-f">AI集客ラボ</div>
+      <p style="font-size:.8rem;color:rgba(255,255,255,.6);margin:.5em 0 0;">AIに選ばれる集客を、実務からつくる。</p>
+      <p class="addr">運営: <a href="https://corp.7senses.co.jp/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">セブンセンシズ株式会社</a><br>〒537-0003 大阪府大阪市東成区神路1丁目7-4 コンフォートビル901・902<br>TEL 06-4305-7547（9:00〜20:00 / 土日祝休）</p>
+      <ul class="social-links" aria-label="外部プロフィール"><li><a href="https://x.com/sevensensece" target="_blank" rel="noopener me" aria-label="X（セブンセンシズ株式会社）" data-net="x"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li><li><a href="https://www.linkedin.com/in/yu-haraguchi" target="_blank" rel="noopener me" aria-label="LinkedIn（原口 優）" data-net="linkedin"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a></li><li><a href="https://note.com/yu_haraguchi" target="_blank" rel="noopener me" aria-label="note（原口 優）" data-net="note"><span>note</span></a></li></ul>
+    </div>
+    <nav aria-label="フッターナビゲーション">
+      <a href="/start/">はじめての方へ</a>
+      <a href="/industry/">業種から探す</a>
+      <a href="/data/">実測データ（一次データ）</a>
+      <a href="/research/">業種別のAI調査</a>
+      <a href="/download/">無料資料ダウンロード</a>
+      <a href="/blog/">記事一覧</a>
+      <a href="/glossary/">用語集</a>
+      <a href="/compare/">比較表から探す</a>
+      <a href="/tools/">無料ツール一覧</a>
+      <a href="/tools/site-health/">Webサイト健康診断（11分野・67項目）</a>
+      <a href="/tools/url-check/">URL診断（サイトの14項目を採点）</a>
+      <a href="/tools/ai-check/">AI診断（AIにどう紹介されているか）</a>
+      <a href="/tools/aio-check/">AIO診断（AI検索の対応度・30秒）</a>
+      <a href="/tools/kuchikomi-henshin/">口コミ返信文の作成ツール</a>
+      <a href="/tools/meo-check/">マップ集客の整備度チェック（30秒）</a>
+      <a href="/aio/">AIO・LLMO運用</a>
+      <a href="/seo/">SEO運用</a>
+      <a href="/meo/">MEO運用</a>
+      <a href="/ai-marketing/">AI集客・活用</a>
+      <a href="/about/">運営者情報</a>
+      <a href="/author/haraguchi/">監修者プロフィール</a>
+      <a href="https://lp.7senses.co.jp/" target="_blank" rel="noopener">AI導入補助金サポート</a>
+      <a href="https://corp.7senses.co.jp/" target="_blank" rel="noopener">コーポレートサイト</a>
+      <a href="/lp/">集客支援サービス</a>
+      <a href="/faq/">ご契約前のよくある質問</a>
+      <a href="/contact/">お問い合わせ</a>
+      <a href="/editorial-policy/">編集・訂正ポリシー</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/tokushoho/">特定商取引法に基づく表記</a>
+    </nav>
+    <div class="copyright">© 2026 SEVEN SENSES Inc. All rights reserved.</div>
+    <div class="footer-credit"><p>AIO 対策・サイト制作：YW（<a href="https://conflux-partners.jp/works/7senses-aio" target="_blank" rel="noopener">CONFLUX PARTNERS</a>）</p></div>
+  </div>
+</footer>
+
+<!-- スマホで記事を半分ほど読んだら出る「30秒診断」（site.js が出し入れする） -->
+<div class="scan-sticky" hidden><a class="btn btn-primary" href="/tools/ai-check/" data-cta="article_sticky_ai_check" data-ab="sticky_ai" data-ab-b="ChatGPTやGeminiに御社が出るか見る（無料）">AIに御社が出るか無料で確かめる <span class="arw">→</span></a></div>
+</body>
+</html>

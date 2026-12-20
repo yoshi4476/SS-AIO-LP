@@ -284,7 +284,7 @@
 "modified": "2026-12-05"
 },
 "clinic-hp-yoyaku-annai": {
-"hash": "03edb03e574addcd80e6c0866b4dfb8e",
+"hash": "4185f0b12f8117600bfe19cf9a9deeee",
 "modified": "2026-12-18"
 },
 "clinic-instagram-yarikata": {
@@ -546,6 +546,10 @@
 "jutaku-instagram-renkei": {
 "hash": "5ddefc8465b6a7577ae54045d88bf300",
 "modified": "2026-12-05"
+},
+"kaitoriten-llmo": {
+"hash": "8f24aa1ae7d26178f72f21ecf9028096",
+"modified": "2026-12-21"
 },
 "kaitoriten-shukyaku": {
 "hash": "3492588875e65ea83cd4ffdf0034c784",

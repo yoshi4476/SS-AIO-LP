@@ -1,0 +1,112 @@
+{
+ "v": 2,
+ "slug": "kaitoriten-llmo",
+ "ok": true,
+ "date": "2026-12-21",
+ "questions": [
+  "買取店 LLMOについて教えてください",
+  "買取店 LLMOについて、「買取店のLLMOとは？AIの相談に自店の事実を使わせること」を教えてください",
+  "買取店 LLMOについて、「買取の相談でAIが出典に使うのは会社などのサイト」を教えてください",
+  "買取店 LLMOについて、「ChatGPT・Gemini・Perplexity・Claudeで自店が出典に出る回数は違う」を教えてください",
+  "買取店 LLMOについて、「AIの答えに買取店が出ない4つの原因」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "買取店のLLMOとは？AIの相談に自店の事実を使わせること",
+   "words": [
+    "AI",
+    "相談"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "買取の相談でAIが出典に使うのは会社などのサイト",
+   "words": [
+    "サイト",
+    "買取",
+    "相談",
+    "AI"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "ChatGPT・Gemini・Perplexity・Claudeで自店が出典に出る回数は違う",
+   "words": [
+    "Perplexity",
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+   ],
+   "hits": 2,
+   "of": 4
+  },
+  {
+   "topic": "AIの答えに買取店が出ない4つの原因",
+   "words": [
+    "AI",
+    "原因"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "AIの答えに抜けている法令と減額の理由を自店のページで補う",
+   "words": [
+    "ページ",
+    "AI",
+    "法令",
+    "減額"
+   ],
+   "hits": 5,
+   "of": 5
+  },
+  {
+   "topic": "月1回、4つのAIに同じ質問をして効果を確かめる",
+   "words": [
+    "AI",
+    "質問"
+   ],
+   "hits": 5,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "特定商取引法",
+   "org": "消費者庁",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "cinc-j.co.jp": "peer",
+  "help.openai.com": "peer",
+  "lunalink.jp": "peer",
+  "pdien.co.jp": "peer",
+  "perplexity.ai": "peer",
+  "querylift.co.jp": "peer",
+  "support.claude.com": "peer",
+  "support.google.com": "peer",
+  "uravation.com": "peer",
+  "w-endless.co.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 0,
+  "専門家への相談": 0
+ },
+ "chars": 5856,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、消費者庁の資料にある「特定商取引法」に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は0件、注意点・失敗・リスクは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは10件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}
