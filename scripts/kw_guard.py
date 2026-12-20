@@ -21,6 +21,7 @@
           3=判定不能（GSCを読めない。鍵・通信を確かめてから審査し直す）
 """
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -119,6 +120,34 @@ def page_owner(kw, pages):
     """GSC を読めない社の代わりの照合: 狙う語の語がすべて題に入っている、仕組みの外で書いたページ（link_pages）"""
     want = terms(kw)
     return [p for p in pages if len(want) >= 2 and want <= terms(p.get("title", ""))]
+
+
+def retired():
+    """統合・取り下げで 301 にした旧URL。(slug の集合, 転送元のパスの集合)
+
+    Search Console の実績は直近90日なので、転送した旧URLの行がしばらく残る。数えると、転送先の記事そのものを
+    「既に順位を持つページがある」で止めた（2026-12-21: 9/28 に統合済みの旧URLで、統合の検算が着手禁止になった）。
+    _merged から戻した記事など、今も articles/ にある slug は生きているので外さない"""
+    import client_private as CP
+    live = {p.stem for p in (ROOT / "articles").glob("*.md")}
+    slugs = {p.stem for p in (ROOT / "articles" / "_merged").glob("*.md")}
+    for x in CP.read_lines(ROOT / "data" / "retractions.jsonl"):
+        try:
+            slugs.add(json.loads(x).get("slug") or "")
+        except ValueError:
+            continue
+    paths = set()
+    rd = ROOT / "site" / "_redirects"
+    for line in (rd.read_text(encoding="utf-8").splitlines() if rd.is_file() else []):
+        src = (line.split() or [""])[0]
+        if src.startswith("/") and "*" not in src and ":" not in src:
+            paths.add(src.rstrip("/") + "/")
+    return slugs - live - {""}, paths
+
+
+def _path(page):
+    p = "/" + page.split("//", 1)[-1].split("/", 1)[-1] if "//" in page else page
+    return p.split("#")[0].split("?")[0].rstrip("/") + "/"
 
 
 def owned(rows):
@@ -280,6 +309,10 @@ def judge(kw, site_id, title="", h2=None, use_gsc=True, exclude_slug=""):
     if ex:
         own = [o for o in own if not any(f"/{e}/" in o["page"] or o["page"].rstrip("/").endswith("/" + e)
                                          for e in ex)]
+    if own:
+        gone_slugs, gone_paths = retired()
+        own = [o for o in own if _path(o["page"]) not in gone_paths
+               and _path(o["page"]).rstrip("/").rsplit("/", 1)[-1] not in gone_slugs]
     # 用語集は記事の定義から作るページなので、記事と同じ扱い（書き足す先・着手禁止）にはしない。
     # 審査中の記事自身の定義から作った用語集は相手に数えない（数えると、その記事の書き直しが
     # 自分の写しを相手に毎回差し戻される）。残りは用語集が上に出る語として知らせる

@@ -329,6 +329,15 @@ def url_of(site, slug):
     return f"{prefix}/{slug}/" if prefix else f"/{fm(slug)['category']}/{slug}/"
 
 
+def guard_ng(rc, before_rc):
+    """統合の後の食い合いの検査の結果を、止める理由にする（空なら通す）。
+    「要差別化（1）」は、統合の前の題でも同じなら統合のせいではない（別の記事との近さ。2026-12-21 に、統合の前から
+    出ていた要差別化で正しい統合が止まった）。悪くなったとき・着手禁止・判定不能だけ止める"""
+    if not rc or (rc == 1 and before_rc() == 1):
+        return ""
+    return AR.guard_message(rc)
+
+
 def check(pair, before, before_warns, loser_text, snap):
     """統合の結果を検算する。通らない理由を返す（空なら合格）"""
     s = pair["survivor"]
@@ -379,10 +388,11 @@ def check(pair, before, before_warns, loser_text, snap):
         return worse
     # 残す記事と消す記事の両方を照合から外す。消す側はまだ検索の実績を持っているため、
     # 外さないと「既に順位を持つページがある」で必ず止まった（統合の目的そのものなのに）
-    r = AR.sh([sys.executable, "scripts/kw_guard.py", kw, "--site", pair["site"], "--title", title,
-               "--exclude-slug", f"{s},{pair['loser']}"], timeout=600)
-    if r.returncode:
-        return AR.guard_message(r.returncode)
+    guard = lambda t: AR.sh([sys.executable, "scripts/kw_guard.py", kw, "--site", pair["site"], "--title", t,
+                             "--exclude-slug", f"{s},{pair['loser']}"], timeout=600).returncode
+    ng = guard_ng(guard(title), lambda: guard(before[0]))
+    if ng:
+        return ng
     r = AR.sh([sys.executable, "scripts/build.py"], timeout=1800)
     if r.returncode or "BLOCKED" in (r.stdout or ""):
         return "ビルドが通りません"

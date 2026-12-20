@@ -464,7 +464,7 @@
    "cells": {
     "self-static": {
      "status": "ok",
-     "evidence": "scripts/auto_merge.py:443",
+     "evidence": "scripts/auto_merge.py:453",
      "anchor": "rd = SITE / \"_redirects\""
     },
     "external-md": {
