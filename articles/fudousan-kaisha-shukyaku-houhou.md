@@ -59,7 +59,7 @@ quality_attempts: 15
 
 実測の参考として、2026年10月までに、AIOの運用を全て任された不動産会社は4社、AIOのコンサルティングのみの不動産会社は12社です（出典: 自社の支援実績）。
 
-法人向けのリード獲得は[BtoBリード獲得の方法とは？](/ai-marketing/btob-lead-kakutoku-hoho/)に、AI検索での表示と引用の見分け方は[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-checker/)にまとめています。
+法人向けのリード獲得は[BtoBリード獲得の方法とは？](/ai-marketing/btob-lead-kakutoku-hoho/)に、AI検索での表示と引用の見分け方は[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-taisaku-muryou-tool/)にまとめています。
 
 <figure><img src="/images/fudousan-kaisha-shukyaku-houhou/kikan.png" alt="不動産会社の集客方法を、すぐ反響が出る方法・数か月で効く方法・年単位で積み上がる方法に分けた図"></figure>
 

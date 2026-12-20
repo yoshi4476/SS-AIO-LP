@@ -38,6 +38,10 @@
 # 統合（2026-11-23）: clinic-kaigyou-shukyaku-junbi → clinic-kaigyou-shukyaku
 /aio/clinic-kaigyou-shukyaku-junbi/  /aio/clinic-kaigyou-shukyaku/  301
 
+# 統合（2026-12-21）: aio-checker → aio-taisaku-muryou-tool
+/aio/aio-checker/ /aio/aio-taisaku-muryou-tool/ 301
+/aio/aio-checker /aio/aio-taisaku-muryou-tool/ 301
+
 # 用語集（1語1ページ → 1ページ）。旧URLはまとめたページの該当箇所へ
 /glossary/f7ad398a6b/  /glossary/#f7ad398a6b  301
 /glossary/b1622b608b/  /glossary/#b1622b608b  301
@@ -51,7 +55,7 @@
 /glossary/14bc44292f/  /aio/aio-taisaku-keyword-sentei/  301
 /glossary/d61b7937e6/  /aio/aio-taisaku-guide/  301
 /glossary/a78c74142b/  /aio/aio-service-hikaku/  301
-/glossary/c2f9a2e53f/  /aio/aio-checker/  301
+/glossary/c2f9a2e53f/  /glossary/#c2f9a2e53f  301
 /glossary/a0d60938b9/  /glossary/#a0d60938b9  301
 /glossary/e49ced7b93/  /aio/aio-dairiten-erabikata/  301
 /glossary/60c565b916/  /aio/aio-gaichuu/  301

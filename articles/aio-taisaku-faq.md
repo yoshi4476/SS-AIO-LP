@@ -201,7 +201,7 @@ GA4でAI参照元を分類していないと、AI経由の流入を「その他�
 
 あわせて[AIO対策の具体例｜構造別6パターンとNG集](/aio/aio-taisaku-gutairei/)もご覧ください。
 
-近い論点を[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-checker/)で扱っています。
+近い論点を[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-taisaku-muryou-tool/)で扱っています。
 
 <span class="txt-red">とくに次の2つは、成果を出せなくするだけでなく信頼を落とします。</span>
 

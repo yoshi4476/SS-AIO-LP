@@ -59,7 +59,7 @@ quality_attempts: 3
 
 4つの役割は、患者が医院を知ってから予約するまでの順に並んでいます。どれか1つが欠けると、集客の流れが途中で止まります。
 
-AIの表示と引用を見分けたいときは、[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-checker/)が役立ちます。オンライン診療を扱う医院は、[オンライン診療チェックリスト](/ai-marketing/online-shinryo-checklist/)で予約までの流れを確かめられます。
+AIの表示と引用を見分けたいときは、[AIOチェッカーとは？表示と引用を見分ける使い方](/aio/aio-taisaku-muryou-tool/)が役立ちます。オンライン診療を扱う医院は、[オンライン診療チェックリスト](/ai-marketing/online-shinryo-checklist/)で予約までの流れを確かめられます。
 
 ポータルに頼りすぎる歯科医院のつまずきは、[歯医者の集客はポータル任せで失敗？](/aio/haisha-shukyaku-iriguchi/)にまとめています。
 

@@ -1,4 +1,6 @@
 ---
+merged_into: aio-taisaku-muryou-tool
+merged_at: 2026-12-21
 title: AIOチェッカーとは？表示と引用を見分ける使い方
 description: AIOチェッカーは、AI Overviewの表示と自社の引用を確かめる道具です。測るもの別の4種類、点数を信じすぎない理由、結果別に次にやることを自社の実測つきで解説します。確かめられるものは「表示」と「引用」の2つだけで、点数でサイトを採点する診断ツールとは役割が違います。
 slug: aio-checker

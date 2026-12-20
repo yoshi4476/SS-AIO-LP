@@ -167,7 +167,7 @@ Ahrefsが75,000ブランドを調べた相関では、YouTubeでの言及が0.71
 
 **記事をAIの学習に使われたくない会社は、無理にGeminiを狙う必要はありません。**Google-Extendedの拒否は検索順位に影響しないため、AI Overviewと通常の検索は続けられます。
 
-計測は月1回で十分です。GA4で参照元「gemini.google.com」の流入を見て、狙う質問を実際にGeminiへ聞きます。手順は[AIO対策の計測方法](/aio/aio-taisaku-keisoku-houhou/)、出典の見分け方は[AIOチェッカーの使い方](/aio/aio-checker/)で解説しています。
+計測は月1回で十分です。GA4で参照元「gemini.google.com」の流入を見て、狙う質問を実際にGeminiへ聞きます。手順は[AIO対策の計測方法](/aio/aio-taisaku-keisoku-houhou/)、出典の見分け方は[AIOチェッカーの使い方](/aio/aio-taisaku-muryou-tool/)で解説しています。
 
 <div class="cta-box"><p>SEO・AIO・LLMOの現状分析を無料で行います。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談</a></div>
 

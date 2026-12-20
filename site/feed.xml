@@ -4,7 +4,7 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-20T00:00:00+09:00</updated>
+  <updated>2026-12-21T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
   <entry>
     <title>歯医者のSEOは自院でやる？任せる？業者の提案で断る3つのNG</title>
@@ -63,13 +63,6 @@
     <summary>集客代行を個人（フリーランス）に頼むと、費用と話の早さで有利な一方、止まったときにサイトの権限や記録が残らないことがあります。当社のSEO・AIO運用で伸びずに終わった7件のうち3件は更新の権限が理由でした。頼む前に確かめる4点と分かれ道を解説します。</summary>
   </entry>
   <entry>
-    <title>AIOチェッカーとは？表示と引用を見分ける使い方</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-checker/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-checker/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOチェッカーは、AI Overviewの表示と自社の引用を確かめる道具です。測るもの別の4種類、点数を信じすぎない理由、結果別に次にやることを自社の実測つきで解説します。確かめられるものは「表示」と「引用」の2つだけで、点数でサイトを採点する診断ツールとは役割が違います。</summary>
-  </entry>
-  <entry>
     <title>AIOの異常検知アラート設定｜引用と流入の急減を3つの道具で知る</title>
     <link href="https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/"/>
     <id>https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/</id>
@@ -105,11 +98,11 @@
     <summary>AIO対策の計測方法は、GSCの生成AIパフォーマンスレポートとGA4のAI参照元セッションを組み合わせ、表示・引用・流入を追う仕組みです。見るべき5つの指標、そのまま使えるレポートの雛形、週次と月次の運用手順を解説します。</summary>
   </entry>
   <entry>
-    <title>AIO対策の無料ツール6選｜計測の手順と安い有料ツールの選び方</title>
+    <title>AIO対策の無料ツール6選とAIOチェッカーの使い方｜安い有料ツールの選び方</title>
     <link href="https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/"/>
     <id>https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOツールは無料のSearch Console・GA4・リッチリザルトテストなど6つで足ります。6つの使い分けとAI引用状況・構造化データを毎月測る手順、足りなくなったときの安い有料ツールの価格帯まで解説します。</summary>
+    <summary>AIOツールは無料のSearch Console・GA4・リッチリザルトテストなど6つで足ります。AIOチェッカーで表示と引用を分けて記録する手順、結果別の次の一手、足りなくなったときの安い有料ツールの価格帯まで解説します。</summary>
   </entry>
   <entry>
     <title>AIOとSEOの違いとは？記事の書き方と評価指標を5つの視点で比較</title>
@@ -145,5 +138,12 @@
     <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/</id>
     <updated>2026-12-09T00:00:00+09:00</updated>
     <summary>集客代行の成果報酬は、問い合わせ・予約・成約のどこを1件と数えるかで払う額が変わります。売り込みやテストの送信、受付経路が不明な反響、AI検索経由の反響が穴になります。当社が扱った集客代行・成果報酬・代理店の53件では、受付経路が不明が13件でした。</summary>
+  </entry>
+  <entry>
+    <title>家事代行の集客方法は？ポータル任せで失敗する3つの理由</title>
+    <link href="https://ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/"/>
+    <id>https://ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/</id>
+    <updated>2026-12-08T00:00:00+09:00</updated>
+    <summary>家事代行の集客方法は、ポータル・自社サイト・地図・紹介の4つの経路を役割で分けることです。当社が3つのAIへ50問を聞いた調査では、業者を探す質問の回答の93.3%が事業者の公式サイトを出典にしていました。ポータル任せの失敗と自社サイトの書き方を解説します。</summary>
   </entry>
 </feed>

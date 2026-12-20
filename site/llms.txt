@@ -33,7 +33,7 @@
 - [AI集客の完全ガイド｜AIO・LLMO・SEO・MEOの全体像](https://ai.7senses.co.jp/ai-marketing/ai-shukyaku-guide/): 4施策の関係と着手順をまとめたピラー記事
 - [AIOコンサルティングとは？依頼の判断基準と費用の目安](https://ai.7senses.co.jp/aio/aio-taisaku-guide/): AI検索に引用されるための5つの実践手順を解説
 - [LLMO対策とは？ChatGPTに引用される7つの方法](https://ai.7senses.co.jp/aio/llmo-taisaku-hoho/): AIチャットに引用されるための7つの実践方法と計測のやり方
-- [AIO対策の無料ツール6選｜計測の手順と安い有料ツールの選び方](https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/): AI引用状況・構造化データ・クローラー許可を無料で確認する6つのツールと使い方
+- [AIO対策の無料ツール6選とAIOチェッカーの使い方｜安い有料ツールの選び方](https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/): AI引用状況・構造化データ・クローラー許可を無料で確認する6つのツールと使い方
 - [AI時代のSEO対策とは？中小企業がやるべき5つの基本](https://ai.7senses.co.jp/seo/ai-jidai-seo-taisaku/): 検索上位とAI引用の両方を狙うSEOの基本を優先順位つきで解説
 - [MEO対策のやり方7ステップ｜マップ上位表示の手順](https://ai.7senses.co.jp/meo/meo-taisaku-yarikata/): Googleマップ上位表示までの手順を無料でできる範囲中心に解説
 - [Googleマップの口コミを増やす方法5選と返信のコツ](https://ai.7senses.co.jp/meo/kuchikomi-fuyasu-hoho/): ポリシー違反にならない口コミの増やし方と返信の型を解説
@@ -153,7 +153,6 @@
 - [AIO対策の費用相場は月数十万〜数百万円｜任せる範囲で決まる](https://ai.7senses.co.jp/aio/aio-taisaku-souba/): AIO対策の相場は、診断のみの単発依頼で月3万円台、構造改善から運用まで任せる契約で月10万〜30万円台が目安です。相場を決める4つの要因、価格帯別にできることの違い、依頼先タイプ別の相場、見積もり比較のチェックポイントを解説します。
 - [AIO対策の具体例｜構造別6パターンとNG集](https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/): AIO対策の具体例として、冒頭の断言回答・1文結論・定義ブロック・比較表・FAQ・数値ファクトという6つの構造ごとに、そのまま使えるNG→OKの書き方を自社の実測データとあわせて解説します。
 - [工務店・注文住宅のAIO対策｜AIに候補として挙がる4つの書き方](https://ai.7senses.co.jp/aio/koumuten-chumon-jutaku-aio/): 工務店・注文住宅のAIO対策は、性能値・価格の決まり方・対応エリア・保証を数字で書くことが出発点です。AIが工務店を候補から外す原因、広告表示ルールとの両立、状況別の進め方と成果の測り方を解説します。
-- [AIOチェッカーとは？表示と引用を見分ける使い方](https://ai.7senses.co.jp/aio/aio-checker/): AIOチェッカーは、AI Overviewの表示と自社の引用を確かめる道具です。測るもの別の4種類、点数を信じすぎない理由、結果別に次にやることを自社の実測つきで解説します。
 - [AIOとは？AI Overviewの仕組みとGoogleが否定した5つの通説](https://ai.7senses.co.jp/aio/aio-towa/): AIOとは、GoogleのAI Overview・AIモードで自社ページが引用される状態をつくる施策です。表示される検索の実測、Googleが公式に否定した5つの通説、効くと明記された3条件、成果の測り方を整理します。
 - [税理士法人のAIO対策とは？AI検索に引用される5つの準備](https://ai.7senses.co.jp/aio/zeirishi-houjin-aio/): 税理士法人のAIO対策は、所属税理士・拠点・得意業務をAIが取り違えない形で書くことから始まります。個人事務所との違い、引用される5つの準備、広告ルールとの両立、自社で進めるか外部に任せるかの判断基準を解説します。
 - [外壁塗装のAIO対策｜AIに候補から外される業者の5つの共通点](https://ai.7senses.co.jp/aio/gaiheki-tosou-aio-taisaku/): 外壁塗装のAIO対策は、見積もりの内訳・使う塗料・施工事例の条件・保証を、確かめられる形でサイトに書くことから始まります。AIが塗装業者を候補から外す5つの原因と、一括見積もりサイト頼みの会社が取る順番を解説します。
