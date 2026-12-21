@@ -1,24 +1,15 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "asked": 0,
   "items": [
     {
-      "kw": "aio 外注 依頼 注意点",
-      "imp": 52,
-      "pos": 21.7,
-      "src": "gsc",
-      "written": true,
-      "ai": null,
-      "score": 7.7
-    },
-    {
       "kw": "aio 導入 メリット 費用",
-      "imp": 21,
-      "pos": 9.2,
+      "imp": 14,
+      "pos": 7.9,
       "src": "gsc",
       "written": false,
       "ai": null,
-      "score": 7.3
+      "score": 7.2
     },
     {
       "kw": "aio 対策 費用",
@@ -28,6 +19,15 @@
       "written": true,
       "ai": null,
       "score": 7.0
+    },
+    {
+      "kw": "aio 外注 依頼 注意点",
+      "imp": 49,
+      "pos": 20.3,
+      "src": "gsc",
+      "written": true,
+      "ai": null,
+      "score": 6.7
     }
   ]
 }
