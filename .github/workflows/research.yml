@@ -60,7 +60,7 @@ jobs:
             npm install -g @anthropic-ai/claude-code@2.1.302
           fi
           if [ "$MODE" = "full" ]; then
-            python -m playwright install --with-deps chromium
+            bash scripts/ci_playwright.sh
           fi
           git config user.name "AIO Pipeline Bot"
           git config user.email "noreply@7senses.co.jp"

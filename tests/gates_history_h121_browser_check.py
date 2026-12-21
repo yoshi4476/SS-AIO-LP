@@ -141,5 +141,11 @@ def test_browser_check_is_wired_weekly():
     check("optimize に Chromium を入れる手順があり、実測の後・findings の前",
           i_meas < i_inst < i_find, True)
     run = steps[i_inst].get("run", "")
-    check("入れ方は月次と同じ（playwright install --with-deps chromium）・失敗しても週次は止めない",
-          ("python -m playwright install --with-deps chromium" in run, "|| " in run), (True, True))
+    check("入れ方は月次と同じ（scripts/ci_playwright.sh）・失敗しても週次は止めない",
+          ("bash scripts/ci_playwright.sh" in run, "|| " in run), (True, True))
+    # 2026-12-21: packages.microsoft.com の 403 で apt が止まり Daily KPI が落ちた。入れる5か所とも共通の手順を通す
+    sh = (ROOT / "scripts" / "ci_playwright.sh").read_text(encoding="utf-8")
+    direct = [p.name for p in (ROOT / ".github" / "workflows").glob("*.yml")
+              if "playwright install --with-deps" in p.read_text(encoding="utf-8")]
+    check("Chromium は共通の手順で入れ、壊れた apt の置き場を外してから入れる",
+          (direct, "packages.microsoft.com" in sh, "playwright install chromium" in sh), ([], True, True))

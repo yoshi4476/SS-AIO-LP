@@ -456,7 +456,7 @@ jobs:
           # まとめの工程は always() で、各社分が作られていなくても success になる。両方の成功を見る
           [ "${sent:-0}" -ge 2 ] && sent=1 || sent=0
           pip install --quiet playwright google-analytics-data google-api-python-client google-auth pymupdf
-          python -m playwright install --with-deps chromium
+          bash scripts/ci_playwright.sh
           printf '%s' "$GCP_SERVICE_ACCOUNT_JSON" > indexing-service-account.json
           { echo "GA4_PROPERTY_ID=$GA4_ID"; echo "GSC_SITE_URL=https://ai.7senses.co.jp/"
             echo "SPREADSHEET_ID=$SPREADSHEET_ID"

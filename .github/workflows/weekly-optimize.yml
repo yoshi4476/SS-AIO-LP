@@ -1161,7 +1161,7 @@ jobs:
       - name: ブラウザでの表示確認の準備（Chromium）
         run: |
           python -c "from playwright.sync_api import sync_playwright as s; p=s().start(); p.chromium.launch().close(); p.stop()" 2>/dev/null \
-            || python -m playwright install --with-deps chromium \
+            || bash scripts/ci_playwright.sh \
             || echo "::warning::Chromium を入れられませんでした（ブラウザでの表示確認は動かせず）"
 
       # 実利用者の表示速度（cwv_check の CrUX）。お客様の分は .gitignore なので、月次レポートへキャッシュで渡す
