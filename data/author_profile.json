@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "same_as": [
   "https://www.linkedin.com/in/yu-haraguchi",
   "https://note.com/yu_haraguchi",
@@ -8,12 +8,6 @@
  ],
  "mentions": [],
  "works": [
-  {
-   "kind": "動画",
-   "title": "飲食店の集客コンサルの落とし穴｜依頼前に数える3つの数字",
-   "url": "https://www.youtube.com/watch?v=Rf1-vUGjFfc",
-   "date": "2026-10-21"
-  },
   {
    "kind": "動画",
    "title": "士業の集客代行で失敗する3つの落とし穴と依頼先の見分け方",
@@ -127,6 +121,12 @@
    "title": "research-hotel",
    "url": "https://www.youtube.com/watch?v=cGnMRztkUpU",
    "date": "2026-12-14"
+  },
+  {
+   "kind": "動画",
+   "title": "research-inshoku",
+   "url": "https://www.youtube.com/watch?v=8Lcm2wTHOyo",
+   "date": "2026-12-21"
   }
  ],
  "credentials": [],
@@ -257,9 +257,9 @@
   }
  ],
  "counts": {
-  "articles": 359,
+  "articles": 271,
   "datasets": 14,
-  "videos": 30,
+  "videos": 31,
   "research": 31
  }
 }

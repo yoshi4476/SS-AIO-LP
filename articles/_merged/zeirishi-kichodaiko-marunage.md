@@ -1,4 +1,6 @@
 ---
+merged_into: kichodaiko-ryokinhyo-zeirishi
+merged_at: 2026-12-21
 title: 税理士に記帳代行を丸投げすると月次が遅れる？任せ方3つ
 description: 税理士に記帳代行を丸投げすれば、記帳から申告までを1か所に任せられます。ただし資料集めと帳簿の保存は自社に残り、記帳が申告向けの処理になると月次の数字が遅れがちです。税理士への丸投げ・記帳だけ経理BPO・自計化の3つの任せ方を条件ごとに比べます。
 slug: zeirishi-kichodaiko-marunage

@@ -1,4 +1,6 @@
 ---
+merged_into: inshokuten-ai-hojokin-ochiru-riyu
+merged_at: 2026-12-21
 title: 飲食店のAI導入補助金｜申請の進め方5ステップと準備物【2026年】
 description: 飲食店がAI導入補助金を申請する進め方を、ツール選定・事業者選び・閑散期の公募回選定・営業を止めない導入・実績報告まで5ステップで2026年9月時点の情報で解説します。制度の骨格自体は難しくありませんが、飲食店には営業を止められないという他業種にない制約があり、進め方の順番を誤ると現場が混乱します。
 slug: inshokuten-ai-hojokin-shinsei-susumekata

@@ -3279,10 +3279,178 @@
     }
    },
    "cited": true
+  },
+  "biyoushitsu-shukyaku-consul": {
+   "checked": "2026-12-21",
+   "site": "ai-lab",
+   "kw": "美容室 集客コンサル",
+   "published": "2026-11-11",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "coconala.com",
+      "colet-lab.jp",
+      "freeconsul.co.jp",
+      "funaisoken.co.jp",
+      "sales-dx.jp",
+      "stock-sun.com",
+      "web-kanji.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ai-bouz.com",
+      "biz.ne.jp",
+      "crex-sales.com",
+      "freeconsul.co.jp",
+      "freelance-meikan.com",
+      "haward-joyman.com",
+      "openiso.link",
+      "readycrew.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "clinic-kichodaiko": {
+   "checked": "2026-12-21",
+   "site": "corporate",
+   "kw": "クリニック・医療機関 記帳代行",
+   "published": "2026-11-11",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ai-kicho.com",
+      "luca-tax.jp",
+      "misora-tax.or.jp",
+      "nktax.or.jp",
+      "search-advisors.freee.co.jp",
+      "sun-tax.or.jp",
+      "syachi9.black",
+      "tax-handson.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "accounting.cast-er.com",
+      "all-senmonka.jp",
+      "asanomed.com",
+      "fx-fukuoka.com",
+      "grand-f.jp",
+      "iryou-zeirisi.com",
+      "m-assets.com",
+      "octax.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "biyou-clinic-shukyaku": {
+   "checked": "2026-12-21",
+   "site": "ai-lab",
+   "kw": "美容 クリニック 集客",
+   "published": "2026-11-12",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "bardofficial.com",
+      "byoin-clinic-keiei.funaisoken.co.jp",
+      "cyberhorn.co.jp",
+      "faise-inc.com",
+      "funaisoken.co.jp",
+      "m-p-h.jp",
+      "med.beauty-park.jp",
+      "no-lang.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "coomil.co.jp",
+      "cyberhorn.co.jp",
+      "dr-c.jp",
+      "e-pace.co.jp",
+      "ks-m.co.jp",
+      "m-p-h.jp",
+      "paraworks.jp",
+      "rrch-inc.com"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "bpo-service-awanai-kaisha": {
+   "checked": "2026-12-21",
+   "site": "corporate",
+   "kw": "bpoサービス 合わない会社",
+   "published": "2026-11-12",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": true,
+     "ours": [
+      "https://corp.7senses.co.jp/blog/bpo-service-awanai-kaisha",
+      "https://corp.7senses.co.jp/blog/bpo-service-tanomikata",
+      "https://corp.7senses.co.jp/blog/bpo-jigyou-toha"
+     ],
+     "sources": [
+      "corp.7senses.co.jp",
+      "jitsuzo.jp",
+      "liberence.co.jp",
+      "note.com",
+      "sunaneko.jp"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "4stella.co.jp",
+      "dl.ndl.go.jp",
+      "kashika.biz",
+      "mama-sun.com",
+      "media.realgate.co.jp",
+      "persol-bd.co.jp",
+      "persol-wsc.co.jp",
+      "uniforce.co.jp"
+     ]
+    }
+   },
+   "cited": true
   }
  },
  "last_run": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "state": "ok",
   "checked": 8,
   "failed": 0,

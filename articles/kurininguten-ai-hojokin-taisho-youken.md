@@ -53,7 +53,7 @@ faq:
 
 関連する内容については、[飲食店のAI導入補助金｜落ちる理由と現場の6つの原因](/blog/inshokuten-ai-hojokin-ochiru-riyu/)にまとめています。
 
-関連する内容については、[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-shinsei-susumekata/)にまとめています。
+関連する内容については、[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-ochiru-riyu/)にまとめています。
 
 対象になる範囲は[飲食店のAI導入補助金 対象要件](/blog/inshokuten-ai-hojokin-taisho-youken/)でも扱っています。
 

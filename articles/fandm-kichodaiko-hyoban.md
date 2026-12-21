@@ -69,7 +69,7 @@ quality_attempts: 5
 
 対象は個人事業主が中心です。公式ページには「売上高5,000万円以下の法人にも対応」とも書かれています。
 
-関連する記事は、[記帳代行を沖縄で頼むなら？](/blog/kichodaiko-okinawa/)、[税理士に記帳代行を丸投げすると月次が遅れる？](/blog/zeirishi-kichodaiko-marunage/)、[記帳代行料金表は税理士事務所でどう読む？](/blog/kichodaiko-ryokinhyo-zeirishi/)です。
+関連する記事は、[記帳代行を沖縄で頼むなら？](/blog/kichodaiko-okinawa/)、[税理士に記帳代行を丸投げすると月次が遅れる？](/blog/kichodaiko-ryokinhyo-zeirishi/)、[記帳代行料金表は税理士事務所でどう読む？](/blog/kichodaiko-ryokinhyo-zeirishi/)です。
 
 ## 「エフアンドエム 評判」で出てくる口コミは何の評価か？
 

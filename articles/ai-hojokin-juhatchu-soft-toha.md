@@ -50,7 +50,7 @@ faq:
 
 関連する内容については、[建設業のAI導入補助金｜必要書類10点と揃える順番](/blog/kanagawa-kensetsugyou-denshishinsei/)にまとめています。
 
-費用の目安を先に押さえるなら、[建設業のAI導入補助金はいくら？](/blog/fukuoka-kensetsugyou-denshishinsei/)が参考になります。
+費用の目安を先に押さえるなら、[建設業のAI導入補助金はいくら？](/blog/ai-hojokin-ikura-moraeru/)が参考になります。
 
 対象になる範囲については、[AI導入補助金で会計ソフトは対象？](/blog/ai-hojokin-kaikeisoft-taisho/)にまとめています。
 

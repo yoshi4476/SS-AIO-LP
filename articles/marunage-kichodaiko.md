@@ -193,7 +193,7 @@ score_breakdown: {originality: 84, extractability: 88, decision: 91}
 
 税金の判断は条件で分けてください。勘定科目が毎月同じ定型の取引だけなら、科目は自社と委託先で決めてよい範囲です。経費にできるかの判断が要る取引が毎月あるなら、その取引だけ税理士に聞きます。
 
-記帳と税理士のどちらへ頼むかは[税理士に記帳代行を丸投げすると月次が遅れる？任せ方3つ](/blog/zeirishi-kichodaiko-marunage/)で比べています。経理全体の丸投げの範囲は[経理の外注は丸投げNG？任せてはいけない4業務](/blog/keiri-marunage-dekiru-hani/)で扱っています。
+記帳と税理士のどちらへ頼むかは[税理士に記帳代行を丸投げすると月次が遅れる？任せ方3つ](/blog/kichodaiko-ryokinhyo-zeirishi/)で比べています。経理全体の丸投げの範囲は[経理の外注は丸投げNG？任せてはいけない4業務](/blog/keiri-marunage-dekiru-hani/)で扱っています。
 
 ## 丸投げ記帳代行を頼む前に今日確かめること
 

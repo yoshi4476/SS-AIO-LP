@@ -124,7 +124,7 @@ faq:
 
 近い論点を[飲食店のAI導入補助金｜落ちる理由と現場の6つの原因](/blog/inshokuten-ai-hojokin-ochiru-riyu/)で扱っています。
 
-あわせて[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-shinsei-susumekata/)もご覧ください。
+あわせて[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-ochiru-riyu/)もご覧ください。
 
 <a href="https://hansokunodaigaku.com/keiei_post/9336/" target="_blank" rel="noopener">学習塾業界のトレンドを扱う業界メディアの記事</a>によると、<strong>学習塾の繁忙期は春期講習（3〜4月）・夏期講習（7〜8月）・冬期講習（12〜1月）に加えて定期テストや入試シーズンで、閑散期は秋（9〜11月）とされています。</strong>飲食店の「ニッパチ」とは逆に、学習塾は長期休みのない秋が最も動きやすい時期です。
 

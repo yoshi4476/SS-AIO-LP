@@ -1326,5 +1326,13 @@
     "rolled_back": false,
     "control_n": 17,
     "kind": "stuck"
+  },
+  "jigyou-saikouchiku-kojinjigyonushi-houjinnari@2026-11-17": {
+    "ratio": 1.08,
+    "control": 0.82,
+    "pos_gain": -1.5514054678475162,
+    "rolled_back": false,
+    "control_n": 11,
+    "kind": "stuck"
   }
 }

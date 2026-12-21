@@ -628,7 +628,7 @@
     }
   },
   "measured": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "engines": [
       "ChatGPT",
       "Gemini",
@@ -637,9 +637,9 @@
     ],
     "sites": {
       "ai-lab": {
-        "queries": 21,
-        "asked": 21,
-        "cited": 11,
+        "queries": 23,
+        "asked": 23,
+        "cited": 12,
         "items": [
           {
             "kw": "クリニック 集客",
@@ -689,25 +689,39 @@
                 "ours": [],
                 "sources": []
               },
-              "Gemini": {
-                "cited": false,
-                "ours": [],
-                "sources": []
-              },
               "Perplexity": {
                 "cited": false,
                 "ours": [],
-                "sources": []
+                "sources": [
+                  "ai-and-marketing.jp",
+                  "ai-hack.co.jp",
+                  "aiosoken.com",
+                  "digimarl.com",
+                  "easy-aio.com",
+                  "glama.ai",
+                  "icrossborderjapan.com",
+                  "koukoku.jp"
+                ]
               },
               "Claude": {
                 "cited": true,
-                "ours": [],
-                "sources": []
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-shindan-yarikata/"
+                ],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-and-marketing.jp",
+                  "ai.7senses.co.jp",
+                  "analyzer.aiosoken.com",
+                  "curumi.co.jp",
+                  "frank-pr.jp",
+                  "gmotech.jp",
+                  "lab.llmo-optimization.com"
+                ]
               }
             },
             "cited": true,
-            "answered": true,
-            "from": "2026-12-01 の実行ログ"
+            "answered": true
           },
           {
             "kw": "aio チェック",
@@ -1328,12 +1342,99 @@
             },
             "cited": false,
             "answered": true
+          },
+          {
+            "kw": "aio チェッカー",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/",
+                  "https://ai.7senses.co.jp/glossary/c2f9a2e53f/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aiopulse.jp",
+                  "devo.jp",
+                  "mediareach.co.jp",
+                  "note.com",
+                  "tv-tokyo.co.jp",
+                  "unomas.jp"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "aio.re-fine.llc",
+                  "aiopulse.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp",
+                  "jinrai.co.jp",
+                  "llmocheki.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "llmo対策 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "sedesign.co.jp",
+                  "threesix36.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "brand-up.net",
+                  "cloudcircus.jp",
+                  "corp.fourm.jp",
+                  "encolors.co.jp",
+                  "geo.ascentnet.co.jp",
+                  "media-growth.co.jp",
+                  "pengi-n.co.jp",
+                  "plan-b.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adcal-inc.com",
+                  "ai-search.techsuite.co.jp",
+                  "bell-co.jp",
+                  "bridge-world.jp",
+                  "bring-flower.com",
+                  "ces-up.co.jp",
+                  "cloudcircus.jp",
+                  "note.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
           }
         ]
       },
       "corporate": {
-        "queries": 21,
-        "asked": 21,
+        "queries": 23,
+        "asked": 23,
         "cited": 4,
         "items": [
           {
@@ -2009,6 +2110,75 @@
                   "ma-la.co.jp",
                   "shiiiro.co.jp",
                   "workvision.net"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "クリニック 会計",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "2ndlabo.com",
+                  "atsoho.com",
+                  "biz.moneyforward.com",
+                  "deloitte.com",
+                  "fitgap.com",
+                  "fujifilm.com",
+                  "hidaki-kaikei.com",
+                  "japan-practice.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "freee.co.jp",
+                  "fujifilm.com",
+                  "hidaki-kaikei.com",
+                  "japan-practice.jp",
+                  "keiri-walker.com",
+                  "phchd.com",
+                  "tax-miyajima.com",
+                  "tokyo-doctors.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "適格請求書 要件",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "keisan.nta.go.jp",
+                  "nta.go.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "nta.go.jp",
+                  "shinjuku-kanzeikai.jp"
                 ]
               }
             },

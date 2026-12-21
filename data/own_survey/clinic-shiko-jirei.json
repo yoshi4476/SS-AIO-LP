@@ -1,0 +1,87 @@
+{
+ "v": 2,
+ "slug": "clinic-shiko-jirei",
+ "ok": true,
+ "date": "2026-12-21",
+ "questions": [
+  "クリニック 施工 事例について教えてください",
+  "クリニック 施工 事例について、「クリニックの施工事例は5つのポイントで見る」を教えてください",
+  "クリニック 施工 事例について、「なぜ施工事例のチェックがMEO集患に直結するのか」を教えてください",
+  "クリニック 施工 事例について、「施工事例で見るべき5つのポイント」を教えてください",
+  "クリニック 施工 事例について、「施工会社選びのNG・OK比較」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "なぜ施工事例のチェックがMEO集患に直結するのか",
+   "words": [
+    "MEO集患",
+    "チェック"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "施工会社選びのNG・OK比較",
+   "words": [
+    "OK比較",
+    "NG"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "開院・リニューアル後にやるべきMEO対応",
+   "words": [
+    "リニューアル後",
+    "MEO対応",
+    "開院"
+   ],
+   "hits": 2,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "医療広告ガイドライン",
+   "org": "厚生労働省",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "ai.7senses.co.jp": "self",
+  "alphatechno.jp": "peer",
+  "clinic-design-lab.com": "peer",
+  "clius.jp": "peer",
+  "enisys.net": "peer",
+  "hokuto-const.co.jp": "peer",
+  "hospitalspace.jp": "portal",
+  "ideal-clinic.com": "peer",
+  "kokensha.com": "peer",
+  "mhlw.go.jp": "public",
+  "misawa-reform-kanto.co.jp": "peer",
+  "misawa-reform.co.jp": "peer",
+  "orbis-design.jp": "peer",
+  "shuken.jp": "peer",
+  "support.google.com": "peer",
+  "takeoff.link": "peer",
+  "yoshitake.ne.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 0,
+  "専門家への相談": 0
+ },
+ "chars": 6531,
+ "claims": [
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、厚生労働省の資料にある「医療広告ガイドライン」に触れたものは0件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は0件、費用の金額（◯円）は1件でした。",
+  "当社調べでは2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは17件で、公的機関・学会・業界団体が1件、ニュース・メディア・まとめが0件、ポータル・比較サイトが1件でした。"
+ ]
+}

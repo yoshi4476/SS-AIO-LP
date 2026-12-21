@@ -1,0 +1,1 @@
+{"at": "2026-12-21T04:18:37+00:00", "job": "週次", "site": "", "turns": 801, "sessions": 337, "input_tokens": 1604, "output_tokens": 517037, "cache_creation_input_tokens": 5496113, "cache_read_input_tokens": 17633511, "models": {"claude-sonnet-5-5": {"input_tokens": 1604, "output_tokens": 517037, "cache_creation_input_tokens": 5496113, "cache_read_input_tokens": 17633511}}}

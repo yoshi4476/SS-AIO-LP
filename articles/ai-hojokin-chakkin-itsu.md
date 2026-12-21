@@ -77,7 +77,7 @@ faq:
 
 **確定検査から着金まで、当社が支援した実績報告では1〜2か月程度かかる例が多く見られます。**証憑に不備がなければ短く、差し戻しが発生すればさらに延びます。
 
-近い論点を[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-shinsei-susumekata/)で扱っています。
+近い論点を[飲食店のAI導入補助金](/blog/inshokuten-ai-hojokin-ochiru-riyu/)で扱っています。
 
 <a href="https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/260723001.html" target="_blank" rel="noopener">中小企業庁が2026年7月に公表した採択結果</a>によると、この回は応募5,699者に対して2,936者が採択され、採択率は51.5%でした。採択者数が多い回ほど、その後の実績報告と確定検査も件数が集中しやすくなります。<strong>繁忙期に重なると、確定検査の順番待ちだけで数週間の差が出ることがあります。</strong>
 

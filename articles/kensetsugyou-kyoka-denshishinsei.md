@@ -55,7 +55,7 @@ faq:
 
 あわせて開業届の電子申請｜個人事業主がe-Taxで出す5ステップもご覧ください。
 
-つまずきやすい点は[福岡県の建設業電子申請「JCIP」窓口と手数料の注意点3つ](/blog/fukuoka-kensetsugyou-denshishinsei/)でも扱っています。
+つまずきやすい点は[福岡県の建設業電子申請「JCIP」窓口と手数料の注意点3つ](/blog/ai-hojokin-ikura-moraeru/)でも扱っています。
 
 <div class="definition-box"><span class="term">JCIPとは</span>、正式名称「建設業許可・経営事項審査電子申請システム」の略称です。<a href="https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk1_000001_00019.html" target="_blank" rel="noopener">国土交通省の案内</a>によると、<strong>2023年1月から建設業許可・経営事項審査の電子申請の受付が始まりました。</strong></div>
 

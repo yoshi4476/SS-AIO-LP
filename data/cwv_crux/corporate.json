@@ -33,25 +33,25 @@
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
+   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
    "form": "PHONE",
    "status": "nodata"
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
+   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
    "form": "DESKTOP",
    "status": "nodata"
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
+   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
    "form": "PHONE",
    "status": "nodata"
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/keiri-zaimu-chigai",
+   "id": "https://corp.7senses.co.jp/blog/backoffice-bpo-toha",
    "form": "DESKTOP",
    "status": "nodata"
   },
@@ -69,18 +69,18 @@
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
+   "id": "https://corp.7senses.co.jp/blog/seikyusho-hakko-tesuryo-souba",
    "form": "PHONE",
    "status": "nodata"
   },
   {
    "kind": "url",
-   "id": "https://corp.7senses.co.jp/blog/corporate-backoffice-chigai",
+   "id": "https://corp.7senses.co.jp/blog/seikyusho-hakko-tesuryo-souba",
    "form": "DESKTOP",
    "status": "nodata"
   }
  ],
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "log": [
   {
    "date": "2026-11-30",
@@ -89,6 +89,11 @@
   },
   {
    "date": "2026-12-14",
+   "PHONE": "nodata",
+   "DESKTOP": "nodata"
+  },
+  {
+   "date": "2026-12-21",
    "PHONE": "nodata",
    "DESKTOP": "nodata"
   }

@@ -1571,10 +1571,9 @@
  },
  "clinic-keiri-gyomu": {
   "at": "2026-12-21",
-  "pos": 7.9,
-  "imp": 40,
-  "band": "4〜10位",
-  "site": "corporate"
+  "pos": 11.2,
+  "site": "corporate",
+  "by": "auto_rewrite"
  },
  "bpo-jigyou-toha": {
   "at": "2026-12-21",
