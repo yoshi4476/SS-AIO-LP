@@ -1760,5 +1760,15 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/hotel-ai-sources/",
     "youtube": "cGnMRztkUpU"
+  },
+  "research-inshoku": {
+    "site": "ai-lab",
+    "kind": "research",
+    "date": "2026-12-21",
+    "sec": 183,
+    "mp4": "automation/video/research-inshoku.mp4",
+    "format": "duo",
+    "url": "https://ai.7senses.co.jp/research/inshoku-ai-sources/",
+    "youtube": "8Lcm2wTHOyo"
   }
 }
