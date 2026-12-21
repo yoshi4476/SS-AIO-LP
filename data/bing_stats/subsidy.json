@@ -267,6 +267,34 @@
 "2026-12-12": {
 "imp": 13,
 "clicks": 1
+},
+"2026-12-13": {
+"imp": 52,
+"clicks": 1
+},
+"2026-12-14": {
+"imp": 45,
+"clicks": 2
+},
+"2026-12-15": {
+"imp": 39,
+"clicks": 1
+},
+"2026-12-16": {
+"imp": 70,
+"clicks": 6
+},
+"2026-12-17": {
+"imp": 44,
+"clicks": 0
+},
+"2026-12-18": {
+"imp": 10,
+"clicks": 0
+},
+"2026-12-19": {
+"imp": 5,
+"clicks": 0
 }
 },
 "weeks": {
@@ -2351,9 +2379,243 @@
 "pos": 10
 }
 ]
+},
+"2026-12-18": {
+"queries": [
+{
+"key": "株式会社セブンセンシズ",
+"imp": 6,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "デジタル化・ａｉ導入補助金の申請は社労士でもできる？",
+"imp": 3,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "電子申請 義務化 中小企業 いつから",
+"imp": 3,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "電子申請届出システムはどの程度の事業所が使用しているのか",
+"imp": 3,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "国土交通省　jcipの稼働状況について",
+"imp": 2,
+"clicks": 1,
+"pos": 44
+},
+{
+"key": "農家に必要な初期費用　750蔓延",
+"imp": 2,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "it補助金　公募要領に記載の申請要件を満たしておりませんでした",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "it補助金　年平均成長率　いくら以上必要か",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "デジタル化・ai導入補助金 理由が不明瞭",
+"imp": 2,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "ベンダー登録",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "再構築補助金 ５年間決算書必要",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "社会保険　電子申告　義務化　会社規模",
+"imp": 2,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "(有)セブンセンス",
+"imp": 1,
+"clicks": 1,
+"pos": 9
+},
+{
+"key": "ai導入補助金 採択後　減点になる",
+"imp": 1,
+"clicks": 1,
+"pos": 4
+},
+{
+"key": "ものづくり補助金 給与支給総額",
+"imp": 1,
+"clicks": 1,
+"pos": 5
+},
+{
+"key": "ジャガイモ農家 初期費用 負担",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "原口 優",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "it 導入補助金個人事業主会計ソフト",
+"imp": 1,
+"clicks": 0,
+"pos": 1
+},
+{
+"key": "個人しかできない電子申請",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "成長加速化補助金は何回までやるの",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "社会保険の電子申請義務化",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+}
+],
+"pages": [
+{
+"key": "https://lp.7senses.co.jp/blog/nougyou-shoki-hiyou-hojokin/",
+"imp": 20,
+"clicks": 4,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/jigyou-saikouchiku-jigyouka-hokoku-kojin/",
+"imp": 9,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-joken/",
+"imp": 8,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://lp.7senses.co.jp/blog/vendor-touroku-toha/",
+"imp": 7,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://lp.7senses.co.jp/blog/monozukuri-hojokin-kyuyo-shikyu-sogaku/",
+"imp": 6,
+"clicks": 1,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/kensetsugyou-denshishinsei-etsuran/",
+"imp": 4,
+"clicks": 1,
+"pos": 26
+},
+{
+"key": "https://lp.7senses.co.jp/about/",
+"imp": 3,
+"clicks": 1,
+"pos": 7
+},
+{
+"key": "https://lp.7senses.co.jp/blog/roudouhoken-nendokoshin-denshishinsei/",
+"imp": 3,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://lp.7senses.co.jp/",
+"imp": 3,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://lp.7senses.co.jp/blog/ai-hojokin-fusaitaku-riyu/",
+"imp": 3,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://lp.7senses.co.jp/blog/ai-hojokin-miradigi-keieicheck/",
+"imp": 3,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/shakaihoken-denshishinsei-gimuka-chusho/",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://lp.7senses.co.jp/blog/jizokuka-hojokin-clinic/",
+"imp": 2,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://lp.7senses.co.jp/blog/ai-hojokin-futaitaku-riyu/",
+"imp": 1,
+"clicks": 1,
+"pos": 4
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-kojinjigyonushi-kaikeisoft/",
+"imp": 1,
+"clicks": 0,
+"pos": 1
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-nagoya/",
+"imp": 1,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://lp.7senses.co.jp/blog/seicho-kasokuka-hojokin-schedule/",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+}
+]
 }
 },
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "site": "subsidy",
 "domain": "lp.7senses.co.jp"
 }

@@ -547,6 +547,34 @@
 "2026-12-12": {
 "imp": 18,
 "clicks": 1
+},
+"2026-12-13": {
+"imp": 21,
+"clicks": 0
+},
+"2026-12-14": {
+"imp": 32,
+"clicks": 1
+},
+"2026-12-15": {
+"imp": 16,
+"clicks": 0
+},
+"2026-12-16": {
+"imp": 39,
+"clicks": 2
+},
+"2026-12-17": {
+"imp": 18,
+"clicks": 0
+},
+"2026-12-18": {
+"imp": 9,
+"clicks": 1
+},
+"2026-12-19": {
+"imp": 8,
+"clicks": 1
 }
 },
 "weeks": {
@@ -4419,9 +4447,279 @@
 "pos": 6
 }
 ]
+},
+"2026-12-18": {
+"queries": [
+{
+"key": "aioとは",
+"imp": 4,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "ob客とは",
+"imp": 3,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "声診断　url",
+"imp": 2,
+"clicks": 1,
+"pos": 5
+},
+{
+"key": "aio 協定",
+"imp": 2,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "aio 対策 faqの冒頭文の名称",
+"imp": 2,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "aio　とは？",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "aio相談",
+"imp": 2,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "ai自動運転時代の集客完全攻略",
+"imp": 2,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "webサイト　自動診断　ツール",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "あいおい　コンサルティング費用",
+"imp": 2,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "医療広告ガイドライン hpも？",
+"imp": 2,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "aioコンサルティング（株）plan-b",
+"imp": 1,
+"clicks": 1,
+"pos": 3
+},
+{
+"key": "予約 病院 電話対応",
+"imp": 1,
+"clicks": 1,
+"pos": 8
+},
+{
+"key": "整骨院 集客 成功事例",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "aio 対策 評価　計測方法",
+"imp": 1,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "aio 指標　95",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "aio 機械が読めないもの 一覧",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "aio・meoなどとは",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "aio対策 具体例",
+"imp": 1,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "seo不動産",
+"imp": 1,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "url 診断",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "予約設計とは",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "個人的なｏｂ紹介　トラブル",
+"imp": 1,
+"clicks": 0,
+"pos": 12
+},
+{
+"key": "声診断　url入力",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "施工事例 と施工案件",
+"imp": 1,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "ｏｂ紹介　トラブル",
+"imp": 1,
+"clicks": 0,
+"pos": 4
+}
+],
+"pages": [
+{
+"key": "https://ai.7senses.co.jp/aio/aio-towa/",
+"imp": 13,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/obkyaku-shoukai-shikumi/",
+"imp": 9,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://ai.7senses.co.jp/tools/",
+"imp": 7,
+"clicks": 1,
+"pos": 5
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-guide/",
+"imp": 6,
+"clicks": 1,
+"pos": 4
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/shiko-jirei-kakikata/",
+"imp": 4,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/",
+"imp": 2,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/clinic-instagram-yarikata/",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "https://ai.7senses.co.jp/seo/iryou-koukoku-guideline-web/",
+"imp": 2,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/clinic-denwa-yoyaku-yarikata/",
+"imp": 1,
+"clicks": 1,
+"pos": 8
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/seikotsuin-shukyaku-jirei/",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/whitepaper-tsukurikata/",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-seo-meo-chigai/",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/",
+"imp": 1,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "https://ai.7senses.co.jp/aio/clinic-hp-ryokin-nosekata/",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "https://ai.7senses.co.jp/research/inshoku-ai-sources/",
+"imp": 1,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://ai.7senses.co.jp/seo/yoyaku-tsunagaru-dosen-sekkei/",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "https://ai.7senses.co.jp/tools/aio-check/",
+"imp": 1,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://ai.7senses.co.jp/tools/url-check/",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+}
+]
 }
 },
-"updated": "2026-12-14",
+"updated": "2026-12-21",
 "site": "ai-lab",
 "domain": "ai.7senses.co.jp"
 }
