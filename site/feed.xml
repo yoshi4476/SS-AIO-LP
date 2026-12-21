@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-21T00:00:00+09:00</updated>
+  <updated>2026-12-22T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>買取店のSEOで地名ページを量産すると失敗？狙う語4種と作る順番</title>
+    <link href="https://ai.7senses.co.jp/aio/kaitoriten-seo/"/>
+    <id>https://ai.7senses.co.jp/aio/kaitoriten-seo/</id>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>買取店のSEOは、売りたい人が品目名や相場で検索したとき、自店の品目ページを上位に出す取り組みです。地名だけ替えた店舗ページの量産がGoogleの誘導ページに当たる理由と、狙う語の4つの型、最初の8週間の手順を解説します。</summary>
+  </entry>
   <entry>
     <title>買取店のLLMOとは？AIの答えに店が出ない4つの原因と確かめ方</title>
     <link href="https://ai.7senses.co.jp/aio/kaitoriten-llmo/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-service/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>集客代行サービスとは、広告・SNS・サイトなど集客の作業を外の会社に任せる契約です。種類は5つで、契約を止めた後に会社に残るものが違います。AIの答えの出典908件の71.4%は同業・競合などの会社のサイトでした。</summary>
-  </entry>
-  <entry>
-    <title>集客代行の成果報酬は何を数える？AI経由の反響が漏れる4つの穴</title>
-    <link href="https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/"/>
-    <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-seika-houshu/</id>
-    <updated>2026-12-09T00:00:00+09:00</updated>
-    <summary>集客代行の成果報酬は、問い合わせ・予約・成約のどこを1件と数えるかで払う額が変わります。売り込みやテストの送信、受付経路が不明な反響、AI検索経由の反響が穴になります。当社が扱った集客代行・成果報酬・代理店の53件では、受付経路が不明が13件でした。</summary>
   </entry>
 </feed>
