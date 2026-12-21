@@ -20,11 +20,11 @@
   }
  },
  "subsidy": {
-  "at": "2026-12-14",
-  "fp": "976a49aecd1f",
+  "at": "2026-12-21",
+  "fp": "6747bd644daa",
   "parts": {
    "dest/template": "9fe725666cc5",
-   "sites": "c94e2fc9542d"
+   "sites": "3e354fe7d9a0"
   }
  }
 }
