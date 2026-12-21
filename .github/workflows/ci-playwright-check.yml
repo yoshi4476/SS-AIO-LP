@@ -1,0 +1,33 @@
+# Chromium の入れ方（scripts/ci_playwright.sh）だけを、本番の工程と同じ実行環境で試す（手動だけ）。
+# 月次・週次・調査・自動修復は動かすとお客様への送信や課金の AI まで走るので、入れ方の確認はこちらで行う
+# （2026-12-21 運用者の決定。packages.microsoft.com の 403 で Daily KPI が落ちた件の確かめ）
+name: Chromium の入れ方の確認
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: 実行環境と apt の置き場
+        run: |
+          . /etc/os-release && echo "OS: $PRETTY_NAME"
+          echo "packages.microsoft.com を含む置き場: $(grep -l packages.microsoft.com /etc/apt/sources.list.d/* 2>/dev/null | wc -l)件"
+      - name: Chromium を入れる（本番の工程と同じ手順）
+        run: |
+          pip install --quiet playwright
+          bash scripts/ci_playwright.sh
+      - name: Chromium を起動して閉じる
+        run: |
+          python -c "from playwright.sync_api import sync_playwright as s; p=s().start(); b=p.chromium.launch(); pg=b.new_page(); pg.set_content('<p>ok</p>'); print('起動できました:', pg.inner_text('p')); b.close(); p.stop()"
