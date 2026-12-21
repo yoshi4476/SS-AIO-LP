@@ -49,6 +49,14 @@ quality_attempts: 2
 
 **歯科医院のMEO対策とは、「地域名×歯医者」の検索でGoogleマップの上位3枠に自院を出すための運用で、自由診療の専門性を追加カテゴリと院内写真で伝える点が一般のクリニックと違います。**
 
+あわせて[AIO集客とは？向いている業種と始める3つの基準](/aio/aio-shukyaku/)もご覧ください。
+
+あわせて[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)もご覧ください。
+
+関連する内容として[クリニックの患者集客は5つの入口で考える](/ai-marketing/clinic-kanja-shukyaku/)も公開しています。
+
+関連する内容として[歯医者の集客はポータル任せで失敗？](/aio/haisha-shukyaku-iriguchi/)も公開しています。
+
 関連記事は、[歯科のLLMOとは？ChatGPTに医院を正しく紹介させる4つの手順](/aio/shika-llmo-taisaku/)、[美容クリニックの集客は何から始める？](/aio/biyou-clinic-shukyaku/)、[クリニック開業の集客は開業後6か月が分かれ目](/aio/clinic-kaigyou-shukyaku/)、[クリニック開業のやり方](/ai-marketing/clinic-kaigyou-yarikata/)です。
 
 <div class="definition-box"><span class="term">歯科医院のMEO（Map Engine Optimization）とは</span>、Googleマップの上位に自院を表示させるための最適化のことです。「地域名×歯医者」「駅名×矯正歯科」といった検索で、特に目立つ上位3枠へ入ることを狙います。保険診療の新患集客と、矯正・インプラント・審美歯科といった自由診療のブランディングを、同じプロフィール上で両立させる必要がある点が特徴です。</div>

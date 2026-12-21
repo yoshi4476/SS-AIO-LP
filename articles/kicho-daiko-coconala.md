@@ -77,6 +77,8 @@ quality_attempts: 3
 
 **個人出品と法人BPOは、継続性・守秘・対応範囲・責任の所在・費用の5点が違います。**
 
+近い論点を[請求書テンプレート、個人事業主が直す欄は4つ？](/blog/seikyusho-template-kojinjigyonushi/)で扱っています。
+
 <figure><img src="/images/kicho-daiko-coconala/hikaku.png" alt="ココナラの個人出品と法人の経理BPOを、継続性や守秘など5つの観点で比べた表"></figure>
 
 ココナラは、個人が自分のスキルを出品し、依頼者が選んで頼むサービスです。記帳代行の出品も、料金・対応範囲・納期が出品者ごとに違います。法人の経理BPOは、会社と契約し、体制で業務を引き受ける形です。
@@ -104,6 +106,8 @@ quality_attempts: 3
 ## ココナラで頼む前に確認する7項目
 
 **ココナラで頼む前は、範囲・納期・使うソフト・守秘・修正の回数・継続の可否・データの返却の7項目を出品者に質問します。**
+
+あわせて[営業が請求を兼ねる3つの失敗｜営業経理と経理の違い](/blog/eigyo-keiri-chigai/)もご覧ください。
 
 <figure><img src="/images/kicho-daiko-coconala/kakunin.png" alt="依頼前に範囲を決め、質問し、少量で試して、継続か切り替えかを決める流れを示した図"></figure>
 

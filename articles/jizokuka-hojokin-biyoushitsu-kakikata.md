@@ -49,6 +49,8 @@ faq:
 
 **経営計画書（様式2）は、経営計画4項目と補助事業計画4項目の合計8項目で構成されます。**8項目の型に沿って埋めれば、初めての申請でも骨格を作れます。
 
+近い論点を[エステサロンのAI導入補助金の補助額の目安](/blog/esute-ai-hojokin-hojogaku-mokuyasu/)で扱っています。
+
 エステ・ネイルなど近い業態の書き方は、[エステサロンの持続化補助金の解説](/blog/jizokuka-hojokin-esute/)にまとめています。
 
 <figure><img src="/images/jizokuka-hojokin-biyoushitsu-kakikata/keikaku.png" alt="経営計画に書く4つの項目: 企業概要（沿革・客単価・商品構成）、顧客ニーズ（市場動向とお客様の声）、自社の強み（競合と比較した強み）、経営方針（今後の展開と数値目標）"><figcaption>経営計画に書く4つの項目</figcaption></figure>
@@ -64,6 +66,8 @@ faq:
 ## 美容室が対象になる条件｜従業員5人以下の数え方
 
 **美容室は商業・サービス業に区分され、常時使用する従業員が5人以下なら対象です。**個人事業主の一人サロンも、法人化した複数店舗の美容室も、この人数要件で判定されます。
+
+あわせて[飲食店の助成金の条件](/blog/inshokuten-joseikin-jouken/)もご覧ください。
 
 開業届の出し方は[個人事業主の開業届の電子申請](/blog/kojinjigyonushi-kaigyoutodoke-denshishinsei/)と[e-Gov電子申請の解説](/blog/egov-denshishinsei-kojinjigyonushi/)で確認できます。
 

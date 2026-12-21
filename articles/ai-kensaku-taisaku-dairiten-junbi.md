@@ -160,6 +160,8 @@ AIの回答に自社サイトが載る準備ができているかは、[AIO診�
 
 代理店に頼むのは、月1時間の聞き取りに答えられるなら今すぐ、割けないなら社内の段取りを整えてからです。
 
+あわせて[AIOツールの評判・口コミは信じていい？](/aio/aio-tool-hyouban-kuchikomi/)もご覧ください。
+
 関連する内容として[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)と、[AIO対策でやってはいけない5つのNG行動](/aio/aio-taisaku-yattewaikenai/)も公開しています。
 
 分かれ目は次のとおりです。

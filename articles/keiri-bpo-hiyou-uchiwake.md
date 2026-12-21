@@ -50,6 +50,14 @@ quality_attempts: 5
 
 経理BPOの月額料金は、基本委託料・従量部分・オプション料金という3つの費目の合計で決まります。
 
+関連する内容として[請求書を銀行振込で支払う手順](/blog/seikyusho-ginko-furikomi-yarikata/)も公開しています。
+
+費用の目安については、[管理会計まで頼む経理BPOの料金｜範囲別の増え方](/blog/kanri-kaikei-jikyu-souba/)にまとめています。
+
+あわせて[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)もご覧ください。
+
+あわせて[商工会の記帳代行の料金は？](/blog/shokokai-kichodaiko-ryokin/)もご覧ください。
+
 <div class="definition-box"><span class="term">経理BPOの料金の内訳とは</span>、月額の合計金額を、何にいくらかかっているかで分解した費目ごとの明細のことです。</div>
 
 合計額だけを比べると、範囲の狭い会社が安く見えるだけ、ということが起こります。

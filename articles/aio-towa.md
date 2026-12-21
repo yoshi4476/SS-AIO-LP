@@ -142,6 +142,8 @@ Googleの<a href="https://developers.google.com/search/docs/fundamentals/ai-opti
 
 **Googleがガイドで効くと明記しているのは、独自の視点・非コモディティの内容・クロールできることの3つだけです。**
 
+関連する内容として[クリニックM&A後の集患再建](/meo/clinic-ma-shukyaku-jirei/)も公開しています。
+
 <figure><img src="/images/aio-towa/kiku-jouken.png" alt="Googleが効くと明記しているAIOの3条件: 一次体験にもとづく独自の視点、一般論に留まらない非コモディティの内容、インデックス済みでスニペット表示できるクロール可能な状態"><figcaption>Googleが効くと明記しているAIOの3条件（当メディア作成）</figcaption></figure>
 
 3つの条件は次のとおりです。

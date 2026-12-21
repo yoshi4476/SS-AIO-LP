@@ -44,6 +44,12 @@ quality_attempts: 2
 
 **クリニックSEOは、地図検索ではなく一般検索での自院サイトの掲載順位を高める施策です。**同じ集患施策でも、狙う検索結果の場所がMEO・AIOとは異なります。
 
+関連する内容として[AIOでコンテキスト理解を促進するには？](/aio/aio-context-rikai-sokushin/)も公開しています。
+
+関連する内容として[クリニックの患者集客は5つの入口で考える](/ai-marketing/clinic-kanja-shukyaku/)も公開しています。
+
+あわせて[美容皮膚科のMEO対策とは？](/meo/biyou-hifuka-meo/)もご覧ください。
+
 3つの施策のどれを先にするかは、患者が地図・一般検索・AIのどこで院を探すかで決めます。詳しい使い分けは[AIO・SEO・MEOの違いと使い分け](/aio/aio-seo-meo-chigai/)、AIOとの比較は[AIOとSEOの違いとは？](/aio/aio-to-seo-no-chigai/)、地図側の施策は[医療機関のMEO対策](/meo/iryou-meo-taisaku/)で解説しています。
 
 <div class="definition-box"><span class="term">クリニックSEOとは</span>、症状名や治療法など地域名を伴わない検索クエリで、自院サイトの掲載順位を上げるための施策のことです。</div>
@@ -90,7 +96,7 @@ YMYLとは「Your Money or Your Life」の略で、健康や生命に影響す�
 
 **検索順位を左右するクリニックSEOの施策は、監修医の明示・症状KWでの構成・内部リンク・構造化データ・NG表現の確認の5つです。**優先順位をつけずに全部を同時に進めようとすると、どれも中途半端になりがちです。
 
-関連する内容として[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)も公開しています。
+あわせて[クリニックのLLMOは公式サイトだけでは足りない](/aio/clinic-llmo-taisaku/)もご覧ください。
 
 <figure><img src="/images/clinic-seo-taisaku/steps.png" alt="クリニックSEO5つの施策: 監修者情報を明示、症状KWで構成、内部リンクを整備、構造化データ実装、NG表現をチェック" width="1200" height="675" loading="lazy"><figcaption>クリニックSEO5つの施策（当メディア作成）</figcaption></figure>
 

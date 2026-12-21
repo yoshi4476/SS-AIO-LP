@@ -53,6 +53,12 @@ quality_attempts: 3
 
 **AIOで書く記事の文字数に決まった基準は無く、Googleは優先する文字数は存在しないと明言しています。**
 
+近い論点を[歯科医院の開業費用は5000万円？内訳と抑え方](/meo/shika-kaigyou-hiyou/)で扱っています。
+
+関連する内容として[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)も公開しています。
+
+関連する内容として[歯科医院の閉院費用は？](/meo/shika-heiin-hiyou/)も公開しています。
+
 <div class="definition-box"><span class="term">AIO（AI Overview Optimization）とは</span>、GoogleのAI OverviewやChatGPTなどが回答を作るときに、自社サイトの情報が根拠として使われるよう整える取り組みです。</div>
 
 Googleの「有用で信頼性の高い、ユーザー第一のコンテンツの作成」には、避けるべき作り方の1つとして次の問いが載っています。Googleが優先する文字数があると聞いて、特定の文字数に合わせて書いていないか、という問いです。

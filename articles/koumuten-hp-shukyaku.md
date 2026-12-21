@@ -50,6 +50,12 @@ quality_attempts: 3
 
 工務店のホームページ集客とは、施工事例と対応エリアを軸に見込み客を問い合わせへ導く仕組みです。
 
+近い論点を[BtoB向けAIO対策のおすすめ会社は？](/aio/btob-aio-taisaku-kaisha/)で扱っています。
+
+関連する内容として[家事代行の集客方法は？](/aio/kaji-daikou-shukyaku-houhou/)も公開しています。
+
+関連する内容は、[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)で解説しています。
+
 <div class="definition-box"><span class="term">工務店のホームページ集客とは</span>、施工事例・対応エリア・料金の目安・会社の信頼性という4つの情報を軸に、検索やAI回答から訪れた見込み客を問い合わせまで導く設計を持つホームページ運用を指します。名刺代わりの1ページサイトとは役割が異なります。
 
 </div>

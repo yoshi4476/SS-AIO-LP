@@ -76,6 +76,8 @@ OB客紹介の仕組みとは、フォロー接点と依頼タイミングを設
 
 OB客紹介が増えない原因は、引き渡し後に接点が途切れること、依頼のタイミングが無いこと、紹介するメリットが伝わらないことの3つです。
 
+近い論点を[不動産売買の集客は売主と買主のどちらが先？](/aio/fudousan-baibai-shukyaku/)で扱っています。
+
 小さな会社が紹介以外の入口も持つ考え方は、[不動産の個人集客とは？会社に頼らず伸ばす5つの施策](/ai-marketing/fudousan-kojin-shukyaku/)と[工務店の集客セミナー](/ai-marketing/koumuten-shukyaku-seminar/)にあります。
 
 <figure><img src="/images/obkyaku-shoukai-shikumi/genin.png" alt="OB客紹介が増えない3つの原因: 引き渡し後に接点が途切れる、紹介を頼むタイミングがない、紹介するメリットが伝わらない" loading="lazy"><figcaption>OB客紹介が増えない3つの原因</figcaption></figure>

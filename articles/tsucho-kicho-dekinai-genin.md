@@ -148,6 +148,14 @@ faq:
 
 通帳が記帳できない間も、ネットバンキングの明細か銀行の取引明細証明書があれば、帳簿づけと月次の締めは進められます。
 
+近い論点を[経理仕訳の自動化とは？人の確認が必要な5パターン](/blog/keiri-shiwake-jidoka-genkai/)で扱っています。
+
+あわせて[請求書の郵送のやり方は5手順](/blog/seikyusho-yuso-yarikata/)もご覧ください。
+
+あわせて[営業が請求を兼ねる3つの失敗｜営業経理と経理の違い](/blog/eigyo-keiri-chigai/)もご覧ください。
+
+関連する内容として[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)も公開しています。
+
 通帳はあくまで明細を見る道具の1つです。**帳簿の根拠になるのは取引の記録で、通帳への印字ではありません。**ネットバンキングを使っていれば、通帳の復旧を待たずに明細をダウンロードして仕訳を進められます。
 
 明細の内訳が見えない「合算」も、同じ発想で埋めます。ゆうちょ銀行は<a href="https://faq.jp-bank.japanpost.jp/faq_detail.html?id=2042" target="_blank" rel="noopener">未記帳の明細が30行を超えると「合算」と印字</a>します。三菱UFJ銀行も<a href="https://faq01.bk.mufg.jp/faq/show/255?site_domain=default" target="_blank" rel="noopener">5月と11月に合計記帳</a>を行います。内訳は、各行の明細証明書や内訳書で取り寄せます。

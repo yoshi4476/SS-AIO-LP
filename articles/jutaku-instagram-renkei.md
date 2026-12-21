@@ -56,6 +56,10 @@ quality_attempts: 3
 
 住宅会社がInstagram連携を優先すべき理由は、検討者がInstagramで情報を集めること、施主のリアルな情報が信頼されること、無料で投稿を再利用できることの3つです。
 
+あわせて[AIOでコンテキスト理解を促進するには？](/aio/aio-context-rikai-sokushin/)もご覧ください。
+
+あわせて[不動産SEO記事のライター選び方](/seo/fudousan-seo-kiji-writer/)もご覧ください。
+
 Instagram以外の媒体との比較は[工務店のSNS集客とは？5媒体の選び方と続け方](/ai-marketing/koumuten-sns-shukyaku/)、検索側の対策は[AIO SEO対策とは？](/aio/aio-seo-taisaku/)と[注文住宅SEO対策とは？](/seo/chumon-jutaku-seo-taisaku/)で扱っています。
 
 第一に、==注文住宅の検討者はInstagramを情報収集の中心に据えている==ことです。ゼロシード株式会社が注文住宅購入者674名を対象に調査を行いました。
@@ -199,6 +203,10 @@ AI経由の集客で自社がどこまで準備できているかは、[AIO診�
 ## AI検索時代のInstagram連携で気をつけること
 
 **Instagramの投稿そのものはAI検索に直接引用されませんが、サイトの施工事例ページに書いた本文は引用対象になります。**
+
+関連する内容として[AIOでGeminiの引用に載る方法は？](/aio/gemini-inyou-noru-houhou/)も公開しています。
+
+関連する内容として[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)も公開しています。
 
 AIチャットに「◯◯市 工務店 施工事例」のように聞かれたとき、回答の材料になるのはサイトの本文です。Instagramに載せた工夫や数値も、サイト側の施工事例ページに文章として書き残しておくことで、初めてAIが参照できる情報になります。私たちが運営するこのサイト自体も、構造化データ・llms.txt・主要AIクローラー20種の許可を実装してAIO対策の実験場にしています。
 

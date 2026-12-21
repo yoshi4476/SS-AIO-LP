@@ -72,6 +72,8 @@ AIOを提案してくる代理店は、広告代理店・制作会社・取り�
 
 今の代理店には、提案の中身・書く人・報告の数字・サイトの設定の4つを質問してください。
 
+あわせて[AIO対策のFAQ｜よくある質問12問に一次データで回答](/aio/aio-taisaku-faq/)もご覧ください。
+
 ### 質問1: AIO対策で、具体的に何を変えますか
 
 **最初に確かめるのは、提案の柱が何かです。**Googleは「AI最適化ガイド」で、llms.txtを検索に使わないと明言しています。構造化データもAI検索に必須ではないとしています（<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google 検索セントラル「AI最適化ガイド」</a>）。

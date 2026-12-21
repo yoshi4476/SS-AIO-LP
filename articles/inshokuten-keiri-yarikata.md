@@ -58,6 +58,8 @@ quality_attempts: 3
 
 **飲食店の経理は、日次処理と月次処理の2つの周期に分けて仕組み化すると、現金商売特有の煩雑さがあっても回りやすくなります。**
 
+あわせて[営業が請求を兼ねる3つの失敗｜営業経理と経理の違い](/blog/eigyo-keiri-chigai/)もご覧ください。
+
 <figure><img src="/images/inshokuten-keiri-yarikata/shuukan.png" alt="飲食店経理の日次・月次サイクル4ステップ: レジを締めて日計表をつける、現金とキャッシュレスを分けて記録する、月末に仕入れ原価を集計する、シフト実績から人件費を確定する" loading="lazy"><figcaption>飲食店経理の日次・月次サイクル4ステップ</figcaption></figure>
 
 <div class="definition-box"><span class="term">飲食店経理の2周期とは</span>、営業日ごとに行う日次処理と、月末にまとめて締める月次処理を指します。日次を怠ると月次の集計そのものができなくなります。</div>

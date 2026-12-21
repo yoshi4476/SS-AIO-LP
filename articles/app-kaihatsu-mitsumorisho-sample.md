@@ -52,6 +52,10 @@ quality_since: 2026-12-21
 
 **アプリ開発の見積書サンプルに載る欄は、お金・範囲・約束の3つに分かれる7つです**。総額の行は、お金の欄の一部にすぎません。
 
+関連する内容として[計理と経理は何が違う？](/blog/keiri-kanji-chigai/)も公開しています。
+
+関連する内容として[平均12万円台は落とし穴](/blog/gyoseishoshi-kichodaiko-souba/)も公開しています。
+
 <figure><img src="/images/app-kaihatsu-mitsumorisho-sample/ran.png" alt="アプリ開発の見積書の7つの欄を、お金・範囲・約束の3つに分けた図" loading="lazy"></figure>
 
 <div class="definition-box"><span class="term">アプリ開発の見積書とは</span>、開発会社が作業の範囲・工程ごとの作業量・金額・条件を書き、発注の前に示す書面です。金額と同じ重さで、何を含み何を含まないかが書かれます。</div>
@@ -75,6 +79,10 @@ quality_since: 2026-12-21
 ## 見積書サンプルの工程の行はどう読む？
 
 **アプリ開発の見積書の工程の行は、工程ごとの人月に単価を掛けた金額を、工程の割合で読みます**。合計の金額より、どの工程に人月が寄っているかを見ます。
+
+近い論点を[記帳のやり方に迷うゆうちょ口座｜送金と振込の見分け方](/blog/yucho-kicho-yarikata/)で扱っています。
+
+近い論点を[システム開発にAIは要る？](/blog/system-kaihatsu-ai-hikaku/)で扱っています。
 
 <figure><img src="/images/app-kaihatsu-mitsumorisho-sample/sample.png" alt="要件定義・設計・開発とテスト・移し替えと進行管理の人月と試算の金額を並べた見積書サンプルの表" loading="lazy"></figure>
 

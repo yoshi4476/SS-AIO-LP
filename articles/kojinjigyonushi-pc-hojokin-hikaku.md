@@ -51,6 +51,12 @@ faq:
 
 **個人事業主が検討しがちな補助金は3つありますが、パソコン購入に使えるのは実質1つだけです。**対象になるのはIT導入補助金のインボイス枠だけで、小規模事業者持続化補助金とものづくり補助金は原則対象外です。
 
+あわせて[個人事業主の開業届を電子申請](/blog/kojinjigyonushi-kaigyoutodoke-denshishinsei/)もご覧ください。
+
+あわせて[事業再構築補助金で個人事業主が出す事業化状況報告](/blog/jigyou-saikouchiku-jigyouka-hokoku-kojin/)もご覧ください。
+
+関連する内容として[飲食店の助成金の条件](/blog/inshokuten-joseikin-jouken/)も公開しています。
+
 先に分かれ道を示します。対象ソフトを同時に入れるなら、インボイス枠です。パソコンだけが欲しいなら、補助金は使わず自費で買うのが妥当です。10万円を超える機種でも、補助は上限10万円までで、超えた分は自己負担です。
 
 <figure><img src="/images/kojinjigyonushi-pc-hojokin-hikaku/hantei3.png" alt="パソコンが補助対象になるかの判断基準3つ: 対象ソフトとセットで導入するか、汎用品ではなく専用用途に限定されるか、交付決定後に購入する計画か" loading="lazy"><figcaption>パソコンが補助対象になるかの判断基準3つ</figcaption></figure>
