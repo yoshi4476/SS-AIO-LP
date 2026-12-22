@@ -587,6 +587,18 @@ def rehome_rewrite_before(slugs):
     return moved
 
 
+def _deleted_in_store(b, rels, snap):
+    """置き場に無いファイルのうち、置き場で消した・統合したものの写し（書き戻してはいけないもの）。
+    統合済み（articles/_merged/）に同じ名前がある記事と、この回の始めに置き場から重ねて置き（snap）、この回で
+    手を付けていない（中身が始めのまま）のに、回の途中で置き場から消えたもの。
+    「過去のどこかの版と同じ」では見分けない（しまった下書きを原稿へ戻す回の記事まで消してしまう）。
+    2026-12-14 統合済みの記事を置き場から外した14分後、記事を書く回が作業場所に残っていた写しを新しい記事として
+    書き戻し、本番の sitemap と台帳に転送済みの URL が残った"""
+    return {r for r in rels if (ROOT / r).is_file() and (
+        (r.startswith("articles/") and r.count("/") == 1 and (b / "articles" / "_merged" / r.split("/", 1)[1]).is_file())
+        or snap.get(r) == _digest(ROOT / r))}
+
+
 def overlay_out(unstage=True):
     """公開側の作業場所のお客様の社のファイルを非公開の置き場へ戻し、公開側の git から外す（追跡されていれば
     git rm --cached）。重ねて置いた後に消えた・移ったファイルは非公開の置き場からも消す。戻したファイルを返す"""
@@ -601,6 +613,10 @@ def overlay_out(unstage=True):
         if tracked:
             _public_git("rm", "--cached", "-q", "--", *tracked)
     snap = _snap()
+    gone = _deleted_in_store(b, [r for r in files if not (b / r).is_file()], snap)
+    for rel in gone:
+        (ROOT / rel).unlink()
+    files = [r for r in files if r not in gone]
     for rel in files:
         src, dst = ROOT / rel, b / rel
         if dst.is_file() and snap.get(rel) == _digest(src):

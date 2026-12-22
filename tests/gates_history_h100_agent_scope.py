@@ -215,6 +215,60 @@ def test_overlay_out_keeps_newer_private_edits():
                    "別の工程の新しい本文" in (priv / "articles" / "zz-b.md").read_text(encoding="utf-8")), (True, True))
 
 
+def test_overlay_out_does_not_revive_deleted_articles():
+    print("\n■ 重ね置きの戻し: 置き場で消した記事を、作業場所の古い写しから書き戻さない（2026-12-14 統合済みの記事が14分後に原稿へ戻った）")
+    import os
+    from unittest import mock
+    import private_store as PS
+    import sites as S
+    with tempfile.TemporaryDirectory() as td:
+        t = Path(td)
+        pub, priv = t / "pub", t / "priv"
+        g = lambda cwd, *a: subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True, encoding="utf-8")
+        for d in (pub, priv):
+            d.mkdir()
+            g(d, "init", "-q")
+            g(d, "config", "user.email", "gate@example.invalid")
+            g(d, "config", "user.name", "gate")
+        (pub / "sites").mkdir()
+        (pub / "articles").mkdir()
+        (pub / "sites" / "own-x.json").write_text(json.dumps({"id": "own-x", "domain": "own.example",
+                                                              "categories": {"ox": "O"}}), encoding="utf-8")
+        g(pub, "add", "-A")
+        g(pub, "commit", "-q", "-m", "init")
+        md = lambda body: f"---\ntitle: t\ncategory: zz-blog\n---\n{body}\n"
+        with mock.patch.dict(os.environ, {"SS_PRIVATE_DIR": str(priv)}), \
+                mock.patch.object(S, "SITES_DIR", pub / "sites"), mock.patch.object(S, "ROOT", pub), \
+                mock.patch.object(PS, "ROOT", pub), mock.patch.object(PS, "_CLIENT_SLUGS", None):
+            PS.write_site({"id": "c0a1b2c3d", "public_id": "c0a1b2c3d", "name": "架空の社", "domain": "zz.example",
+                           "type": "external-md", "categories": {"zz-blog": "Z"}}, pub / "sites")
+            (priv / "articles" / "_merged").mkdir(parents=True)
+            (priv / "articles" / "_held").mkdir()
+            for slug in ("zz-gone", "zz-merged"):
+                (priv / "articles" / f"{slug}.md").write_text(md(f"{slug} の本文"), encoding="utf-8")
+            (priv / "articles" / "_held" / "zz-held.md").write_text(md("しまった下書き"), encoding="utf-8")
+            g(priv, "add", "-A")
+            g(priv, "commit", "-q", "-m", "init")
+            PS.overlay_in()
+            # 回の途中で、別の工程が zz-gone を取り下げ、zz-merged を統合した（この回の pull --rebase で届いた）
+            (priv / "articles" / "zz-gone.md").unlink()
+            (priv / "articles" / "zz-merged.md").rename(priv / "articles" / "_merged" / "zz-merged.md")
+            g(priv, "add", "-A")
+            g(priv, "commit", "-q", "-m", "retire")
+            # この回は新しい記事を1本書き、統合済みの記事の写しを少し直していた
+            (pub / "articles" / "zz-new.md").write_text(md("この回の新しい記事"), encoding="utf-8")
+            (pub / "articles" / "zz-merged.md").write_text(md("zz-merged の本文（リンクの付け替え）"), encoding="utf-8")
+            # しまった下書きを原稿へ戻した（中身は置き場の過去の版と同じだが、消された写しではない）
+            (pub / "articles" / "_held" / "zz-held.md").rename(pub / "articles" / "zz-held.md")
+            PS.overlay_out(unstage=False)
+            check("消した記事・統合した記事は書き戻さず作業場所からも外し、新しい記事は戻す",
+                  ((priv / "articles" / "zz-gone.md").exists(), (priv / "articles" / "zz-merged.md").exists(),
+                   (pub / "articles" / "zz-gone.md").exists(), (pub / "articles" / "zz-merged.md").exists(),
+                   (priv / "articles" / "zz-new.md").exists()), (False, False, False, False, True))
+            check("しまった下書きを原稿へ戻した記事は残す",
+                  ((pub / "articles" / "zz-held.md").exists(), (priv / "articles" / "zz-held.md").exists()), (True, True))
+
+
 def test_scopes_without_work_are_skipped():
     print("\n■ 範囲ごとの回: その範囲の今日の仕事が0件なら AI を起こさない（救済は監査の TODO、週次は記事の本数で数える）")
     import sites as S
