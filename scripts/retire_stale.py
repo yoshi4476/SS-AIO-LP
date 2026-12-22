@@ -103,13 +103,64 @@ def faded(a, url, shown, clicked, today=None):
     return bool(a.get("date")) and a["date"] <= old and url not in shown and url not in clicked
 
 
-def nearest(a, arts, shown_url):
+# 登録の問題で表示ゼロの記事（記録が古い noindex・404・まだ見に来ていない）。中身ではなく登録を直す（reindex が通知する）。
+# 12/04 に noindex を外した後も記録が古いままの記事が、3サイトで24本統合の候補に入っていた（2026-12-23）。
+# 「クロール済み - インデックス未登録」は Google が中身を見て外したものなので、統合してよい
+INDEX_ISSUE = ("noindex", "見つかりませんでした", "Not found", "認識されていません", "unknown to Google",
+               "検出 - インデックス未登録", "Discovered")
+
+
+def index_issue(url, cache):
+    u = url.rstrip("/")
+    st = (cache.get(u + "/") or cache.get(u) or {}).get("state", "")
+    return any(s in st for s in INDEX_ISSUE)
+
+
+def _lead(title):
+    """題の頭の主題（「〇〇の集客方法は？」の「〇〇」）。無ければ空"""
+    m = re.match(r"^([^のは｜|：:？?\s]{2,12})の", title or "")
+    return m.group(1) if m else ""
+
+
+def industry_vocab():
+    """業種の語。業種の見分け（industries.json）と、社の設定の業種（kw_seeds.industries）を合わせる"""
+    import industry_hub as IH
+    import sites as S
+    words = set()
+    try:
+        for ind in IH.load()[0]:
+            words.update(str(w) for w in ind.get("synonyms") or [])
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        for cfg in S.load_all().values():
+            words.update(str(w) for w in (cfg.get("kw_seeds") or {}).get("industries") or [])
+    except Exception:  # noqa: BLE001
+        pass
+    return {w for w in words if len(w) >= 2}
+
+
+def other_subject(a, b, vocab):
+    """主題の違う組か。題の頭の主題が両方にあって違う（どちらの題にも相手の主題が無い）か、
+    業種の語が両方にあって重ならない。業種の見分けに無い業種（家事代行・造園など）で、
+    「歯医者の集客」を「家事代行の集客」へ統合する候補が出ていた（2026-12-23）"""
+    la, lb = _lead(a["title"]), _lead(b["title"])
+    if la and lb and la != lb and la not in b["title"] and lb not in a["title"]:
+        return True
+    wa = {w for w in vocab if w in a["title"] + " " + a["keyword"]}
+    wb = {w for w in vocab if w in b["title"] + " " + b["keyword"]}
+    return bool(wa and wb and not wa & wb)
+
+
+def nearest(a, arts, shown_url, vocab=None):
     """題名と狙う語が最も近い、検索に出ている同じサイトの記事。
     残す側に業種があるときは、同じ業種の記事だけを相手にする（業種を入れ替えただけの同じ型は文が似るが主題が違い、
     「工務店のMEO対策」を「クリニックのMEO対策」へ、一般の「持続化補助金」を「美容室の持続化補助金」へ統合する候補が出ていた。
     業種の記事を業種の無い一般の記事へ寄せるのはよい。2026-11-30）"""
     from cannibal_check import dice
     import industry_hub as IH
+    if vocab is None:
+        vocab = industry_vocab()
     ind_a = IH.detect(a["title"], a["keyword"])
     best, sim = None, 0.0
     for b in arts:
@@ -117,6 +168,8 @@ def nearest(a, arts, shown_url):
             continue
         ind_b = IH.detect(b["title"], b["keyword"])
         if ind_b and ind_a != ind_b:
+            continue
+        if other_subject(a, b, vocab):
             continue
         s = dice(a["title"] + " " + a["keyword"], b["title"] + " " + b["keyword"])
         if s > sim:
@@ -139,6 +192,13 @@ def cached_urls(sid):
 def stale(site_id="", cache=False):
     import sites as S
     out = []
+    vocab = industry_vocab()
+    try:
+        import reindex
+        icache = reindex._cache()
+    except Exception:  # noqa: BLE001  検査の控えが無ければ今までどおり
+        icache = {}
+    skipped = 0
     for sid, cfg in S.load_all().items():
         if site_id and sid != site_id:
             continue
@@ -160,11 +220,16 @@ def stale(site_id="", cache=False):
             url = S.article_url(cfg, a).rstrip("/") + "/"
             if not faded(a, url, shown, clicked):
                 continue
-            best, sim = nearest(a, arts, lambda b: (S.article_url(cfg, b).rstrip("/") + "/") in shown)
+            if index_issue(url, icache):
+                skipped += 1
+                continue
+            best, sim = nearest(a, arts, lambda b: (S.article_url(cfg, b).rstrip("/") + "/") in shown, vocab)
             out.append({"site": sid, "loser": a["slug"], "title": a["title"], "date": a["date"],
                         "survivor": best["slug"] if best and sim >= MIN_SIM else "", "sim": round(sim, 2),
                         "kws": [{"kw": a["keyword"], "imp": 0, "win_pos": 0, "lose_pos": 0}],
                         "imp": 0, "loser_stat": {"pos": 0, "clicks": 0}, "survivor_stat": {"pos": 0}})
+    if skipped:
+        print(f"   登録の問題で表示ゼロの記事 {skipped}本は統合しません（記録が古い・まだ見に来ていない。reindex が通知します）")
     # 近い記事がはっきりあるものから統合する（週の本数が限られるので、迷いの少ない組を先に）
     return sorted(out, key=lambda r: -r["sim"])
 
