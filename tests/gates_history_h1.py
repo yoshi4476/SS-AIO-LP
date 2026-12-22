@@ -119,7 +119,16 @@ def test_kw_guard_unknown_when_gsc_missing():
     check("auto_rewrite: 3は検査が動かなかったと書く",
           ("食い合いの検査が動きませんでした（鍵・通信を確認）" in m3, "既存記事と食い合います" in m3), (True, False))
     merge = (ROOT / "scripts" / "auto_merge.py").read_text(encoding="utf-8")
-    check("auto_merge も同じ書き分けを使う", "AR.guard_message(r.returncode)" in merge, True)
+    check("auto_merge も同じ書き分けを使う", "AR.guard_message(rc)" in merge, True)
+    # 2026-12-21: 統合の前の題でも同じ要差別化なら、統合のせいではないので止めない（guard_ng）
+    import auto_merge as AM
+    asked = []
+    before = lambda v: (lambda: asked.append(v) or v)
+    check("auto_merge: 0は通し、前の題を聞かない", (AM.guard_ng(0, before(1)), asked), ("", []))
+    check("auto_merge: 前から1なら通す", AM.guard_ng(1, before(1)), "")
+    check("auto_merge: 統合で1になったら止める", AM.guard_ng(1, before(0)), m1)
+    check("auto_merge: 2は前を問わず止める", AM.guard_ng(2, before(2)), AR.guard_message(2))
+    check("auto_merge: 3は判定不能として止める", AM.guard_ng(3, before(3)), m3)
     gate = (ROOT / "scripts" / "kw_gate.py").read_text(encoding="utf-8")
     check("kw_gate: 判定不能で語を退避・記事を隔離しない",
           ("level < 2 or level == 3" in gate, "if level == 2:" in gate), (True, True))
