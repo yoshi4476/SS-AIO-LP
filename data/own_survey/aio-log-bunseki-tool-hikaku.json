@@ -1,0 +1,96 @@
+{
+ "v": 2,
+ "slug": "aio-log-bunseki-tool-hikaku",
+ "ok": true,
+ "date": "2026-12-23",
+ "questions": [
+  "aio ログ分析 ツール 比較について教えてください",
+  "aio ログ分析 ツール 比較について、「AIOのログ分析とは？GA4では見えない訪問を数える作業」を教えてください",
+  "aio ログ分析 ツール 比較について、「AIクローラーの訪問記録を数える4つの方法と料金」を教えてください",
+  "aio ログ分析 ツール 比較について、「比べる軸は「誰の訪問を数えるか」と「生ログに触れるか」」を教えてください",
+  "aio ログ分析 ツール 比較について、「ログで最初に確かめる3つの数字」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "AIOのログ分析とは？GA4では見えない訪問を数える作業",
+   "words": [
+    "訪問",
+    "作業"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "AIクローラーの訪問記録を数える4つの方法と料金",
+   "words": [
+    "AIクローラー",
+    "訪問記録"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "比べる軸は「誰の訪問を数えるか」と「生ログに触れるか」",
+   "words": [
+    "生ログ",
+    "訪問"
+   ],
+   "hits": 3,
+   "of": 4
+  },
+  {
+   "topic": "ログで最初に確かめる3つの数字",
+   "words": [
+    "ログ",
+    "数字"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "ログ分析の結果を引用につなげる進め方",
+   "words": [
+    "引用"
+   ],
+   "hits": 4,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai-lab.koukoku.jp": "peer",
+  "ai.7senses.co.jp": "self",
+  "ai.oki.or.jp": "peer",
+  "blog.ai-kansoku.com": "peer",
+  "d1io3yog0oux5.cloudfront.net": "peer",
+  "datadoghq.com": "peer",
+  "demandsphere.com": "peer",
+  "developers.cloudflare.com": "peer",
+  "elastic.co": "peer",
+  "goaccess.io": "peer",
+  "halfdev.com": "peer",
+  "journal.webmarks.co.jp": "peer",
+  "onoff.ne.jp": "peer",
+  "perfbee.com": "peer",
+  "screamingfrog.co.uk": "peer",
+  "seranking.com": "peer",
+  "support.google.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 0,
+  "期間（◯か月・◯日など）": 0,
+  "注意点・失敗・リスク": 0,
+  "進め方の手順": 0,
+  "専門家への相談": 0
+ },
+ "chars": 8489,
+ "claims": [
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。ほかの論点を聞いた答え4件のうち、『訪問』に触れたものは3件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは費用の金額（◯円）は0件、期間（◯か月・◯日など）は0件、注意点・失敗・リスクは0件でした。",
+  "2026年12月に当社が1つのAI（ChatGPT）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは17件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}
