@@ -46,3 +46,23 @@ def test_link_tools_respect_review_cap():
           [n for n, t in (("link_new.py", src["link_new.py"]),
                           ("auto_review.py", (ROOT / "scripts" / "auto_review.py").read_text(encoding="utf-8")))
            if "hash(s)" in t or "hash(p.stem)" in t], [])
+
+
+def test_review_counts_links_without_trailing_slash():
+    """2026-12-23 の週次の要対応。末尾の / が無いリンク（/journal/x）の段落を数えず、別事業のサイトの74本が
+    上限を超えたまま見えていなかった（最大12段落）。足す道具も同じ数え方で上限を見ていたので足し続けた。
+    統合の付け替えが / 付きに直した段落だけが、週次の自動修正の後に見えて要対応に出ていた"""
+    import auto_review as ar
+    print("\n■ 内部リンク: 末尾の / が無いリンクだけの段落も、見直しの上限に数える")
+    body = "\n\n".join(f"近い論点を[記事{i}](/journal/x{i})で扱っています。" for i in range(ar.MAX_LINK_PARA + 1))
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / "noslash.md"
+        text = "本文です。" * 200          # 1回で外してよい量（MAX_DROP_RATIO）に1段落ぶんが収まる長さ
+        p.write_text(f"---\ntitle: t\n---\n## 見出し\n\n{text}\n\n{body}\n\n## まとめ\n\n本文です。\n", encoding="utf-8")
+        check("/ の無い段落も数える", len(ar.scan(p)[2]), ar.MAX_LINK_PARA + 1)
+        check("上限を超えた分を外せる", ar.fix(p, ar.findings([p])[0], write=False)[1], 1)
+    check("/ の無い記事の形のパスも、原稿の無い送り先として見分ける",
+          ar.uncounted_article("近い論点を[記事](/blog/zz-no-such-article)で扱っています。"), True)
+    check("問い合わせ・診断への導線は / が無くても触らない",
+          len(ar.LINK_PARA.findall("無料の相談は[こちら](/contact)からどうぞ。")) == 0
+          or bool(ar.KEEP.search("無料の相談は[こちら](/contact)からどうぞ。")), True)
