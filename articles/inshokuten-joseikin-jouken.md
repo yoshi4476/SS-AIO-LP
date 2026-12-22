@@ -65,7 +65,7 @@ faq:
 | 過去1年に労働関係法令の違反で送検されていないこと | 未払い残業などで送検された |
 | 風俗営業等関係事業主でないこと | 接待をする1号営業の店（次の章で説明） |
 
-出典は<a href="https://www.mhlw.go.jp/content/11600000/001688318.pdf" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
+出典は<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/index_00018.html" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
 
 ![飲食店が助成金を受け取る共通の条件](/images/inshokuten-joseikin-jouken/kyotsu3.png)
 

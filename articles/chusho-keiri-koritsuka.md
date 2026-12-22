@@ -89,7 +89,7 @@ score_breakdown: {originality: 88, extractability: 90, decision: 90}
 
 <figure><img src="/images/chusho-keiri-koritsuka/check3.png" alt="自社の状況を診断する3つのチェックポイント: 属人化の度合い、業務量と繁忙期の波、任せられる予算感" loading="lazy"><figcaption>自社の状況を診断する3つのチェックポイント</figcaption></figure>
 
-ミロク情報サービスが2024年6月に経理担当者362名を対象に実施した調査では、<a href="https://prtimes.jp/main/html/rd/p/000000391.000018493.html" target="_blank" rel="noopener">「業務の属人化」を最大の悩みに挙げた回答者が50.0%</a>にのぼりました。同調査では、従業員99人以下の企業では経理担当者が「1人または2〜3人」という企業が多数を占めることも分かっています。
+ミロク情報サービスが2024年6月に経理担当者362名を対象に実施した調査では、<a href="https://prtimes.com/main/html/rd/p/000000391.000018493.html" target="_blank" rel="noopener">「業務の属人化」を最大の悩みに挙げた回答者が50.0%</a>にのぼりました。同調査では、従業員99人以下の企業では経理担当者が「1人または2〜3人」という企業が多数を占めることも分かっています。
 
 **担当者が1人しかいない企業ほど、属人化のリスクは高くなります。**まずは自社の経理業務が何人で回っているか、業務内容がマニュアル化されているかを確認してください。
 

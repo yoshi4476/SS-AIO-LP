@@ -155,7 +155,7 @@ faq:
 
 <div style="text-align:center;margin:32px 0;"><a href="https://lp.7senses.co.jp/#contact" class="cta-button" target="_blank" rel="noopener">AI導入補助金の無料相談</a></div>
 
-<a href="https://hsad.jp/blog/1720/" target="_blank" rel="noopener">すがた税理士事務所の23次賃上げ要件の解説</a>によると、23次公募からは「1人あたり」の成長率判定に一本化され、給与支給総額の総額そのものでの判定はできなくなりました。<a href="https://so-labo.co.jp/hojyokin/monodukuri/basic/141/" target="_blank" rel="noopener">個人事業主向けの解説記事</a>でも、専従者給与を含めた算定方法が説明されています。制度改正は今後も入る可能性があるため、申請直前には最新の公募要領も確認してください。
+<a href="https://hsad.jp/blog/1720/" target="_blank" rel="noopener">すがた税理士事務所の23次賃上げ要件の解説</a>によると、23次公募からは「1人あたり」の成長率判定に一本化され、給与支給総額の総額そのものでの判定はできなくなりました。個人事業主向けの解説記事でも、専従者給与を含めた算定方法が説明されています。制度改正は今後も入る可能性があるため、申請直前には最新の公募要領も確認してください。
 
 
 申請の要件に自社が当てはまるかは、[3分の適性診断（無料・8問）](/#diagnosis)で見られます。登録は要らず、結果はその場で出ます。

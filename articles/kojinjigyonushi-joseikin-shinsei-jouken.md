@@ -65,7 +65,7 @@ faq:
 | 審査や調査に協力し、書類を整えていること | 出勤簿・賃金台帳・雇用契約書がそろっている |
 | 書類を5年間保存すること | 支給決定の翌日から5年間、写しを残せる |
 
-出典は<a href="https://www.mhlw.go.jp/content/11600000/001688318.pdf" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
+出典は<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/index_00018.html" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
 
 ![個人事業主が助成金を申請できる4つの条件](/images/kojinjigyonushi-joseikin-shinsei-jouken/jouken4.png)
 

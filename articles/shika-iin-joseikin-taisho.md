@@ -65,7 +65,7 @@ faq:
 | 過去1年に労働関係法令の違反で送検などされていないこと | 未払い残業などで送検されていないか |
 | 審査や調査に協力すること | 出勤簿・賃金台帳をすぐ出せるか |
 
-出典は<a href="https://www.mhlw.go.jp/content/11600000/001688318.pdf" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
+出典は<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/index_00018.html" target="_blank" rel="noopener">厚生労働省「雇用関係助成金支給要領 共通要領」</a>です。
 
 ![歯科医院が助成金の対象になる共通の条件](/images/shika-iin-joseikin-taisho/kyotsu.png)
 

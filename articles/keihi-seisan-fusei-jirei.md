@@ -85,7 +85,7 @@ score_breakdown: {originality: 85, extractability: 88, decision: 92}
 
 経費精算の不正は、経理担当者の約7割が不正・不備を見つけたことがあるほど、身近に起きています。
 
-株式会社ChillStackが2024年7月に公表した<a href="https://prtimes.jp/main/html/rd/p/000000037.000046548.html" target="_blank" rel="noopener">調査</a>は、従業員50名以上の企業の経理担当者200人が対象です。**67.5%が経費精算の不正・不備を見つけた経験がある**と答えました。
+株式会社ChillStackが2024年7月に公表した<a href="https://prtimes.com/main/html/rd/p/000000037.000046548.html" target="_blank" rel="noopener">調査</a>は、従業員50名以上の企業の経理担当者200人が対象です。**67.5%が経費精算の不正・不備を見つけた経験がある**と答えました。
 
 見つけた経験のある135人に手口を聞くと、多い順に次のとおりです。
 

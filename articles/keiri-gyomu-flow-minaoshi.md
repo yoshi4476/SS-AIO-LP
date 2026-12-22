@@ -78,7 +78,7 @@ quality_attempts: 3
 
 <figure><img src="/images/keiri-gyomu-flow-minaoshi/genin.png" alt="経理の業務フローが乱れる4つの原因: 手順が未文書化、承認経路が複雑、転記作業が多い、属人的な進め方" loading="lazy"><figcaption>経理の業務フローが乱れる4つの原因</figcaption></figure>
 
-第一に、手順が文書化されていないことです。株式会社ミロク情報サービスのMJS税経システム研究所が、2024年6月に経理担当者362名を対象に調査を実施しました。<a href="https://prtimes.jp/main/html/rd/p/000000391.000018493.html" target="_blank" rel="noopener">「中小企業の経理担当者の働き方＆実務の困りごと実態調査」</a>です。
+第一に、手順が文書化されていないことです。株式会社ミロク情報サービスのMJS税経システム研究所が、2024年6月に経理担当者362名を対象に調査を実施しました。<a href="https://prtimes.com/main/html/rd/p/000000391.000018493.html" target="_blank" rel="noopener">「中小企業の経理担当者の働き方＆実務の困りごと実態調査」</a>です。
 
 **仕事の悩みで最も多かった回答は「業務の属人化」で50.0%**でした。次いで「業務の煩雑さ」が43.1%という結果です。手順が文書化されていないと、この2つの悩みが同時に積み上がっていきます。
 
