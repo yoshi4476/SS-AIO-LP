@@ -18,7 +18,8 @@ growth_guard は「落ちたか」を見る。ここは「増やした割に伸�
 
 要対応にする条件
   - 眠っている記事が40%を超える（公開30日以上の記事が20本以上あるとき）
-  - 今のコホートの1本あたり週表示が、前のコホートより20%以上低い
+  - 今のコホートの1本あたり週表示が、前のコホートより20%以上低い。上位10%（最低1本）を除いた
+    1本あたりでも20%以上低いときだけ（飛び抜けた1本の差で落ちたと読まない。2026-12-23）
     （各コホート10本以上・前のコホートの表示が100回以上のときだけ。足りなければ判定しない）
 どちらも「新しく書くより、既存記事の統合・書き直しに回す」合図。
 期間の単純比較（記事全体の1本あたり・前からある記事の増減）は参考に表示するだけで、判定には使わない。
@@ -50,6 +51,7 @@ MIN_PREV_IMP = 100
 AGE_FROM, AGE_TO = 28, 55       # 公開5〜8週目（公開日を0日目とする）
 COHORT_DAYS = 28
 MIN_COHORT = 10
+TOP_CUT = 0.10                  # 上位10%（最低1本）を除いた1本あたりも落ちていなければ判定しない
 DAILY_TOL = 0.10                # 日別の合計がページ次元の合計とこれ以上ずれたら判定しない（0.1節）
 LIMIT = 25000
 STATE = ROOT / "data" / "yield_state.json"
@@ -116,15 +118,19 @@ def windows(end):
 
 
 def cohort(arts, paths, day, lo, hi):
-    """lo〜hi に公開された記事の、公開5〜8週目の表示。(本数, 表示の合計, 1本あたり週表示)"""
+    """lo〜hi に公開された記事の、公開5〜8週目の表示。
+    (本数, 表示の合計, 1本あたり週表示, 上位TOP_CUTを除いた1本あたり週表示)"""
     own = [a for a in arts if a["date"] and lo.isoformat() <= a["date"] <= hi.isoformat()]
-    tot = 0
+    each = []
     for a in own:
         d0 = date.fromisoformat(a["date"])
         s, e = (d0 + timedelta(days=AGE_FROM)).isoformat(), (d0 + timedelta(days=AGE_TO)).isoformat()
-        tot += sum(v for d, v in day.get(paths[a["slug"]], {}).items() if s <= d <= e)
+        each.append(sum(v for d, v in day.get(paths[a["slug"]], {}).items() if s <= d <= e))
     weeks = (AGE_TO - AGE_FROM + 1) / 7
-    return len(own), tot, (tot / len(own) / weeks if own else 0.0)
+    tot = sum(each)
+    rest = sorted(each)[:len(each) - max(1, int(len(each) * TOP_CUT))] if len(each) > 1 else each
+    return (len(own), tot, (tot / len(own) / weeks if own else 0.0),
+            (sum(rest) / len(rest) / weeks if rest else 0.0))
 
 
 def site_report(sid, cfg, arts, end):
@@ -168,13 +174,22 @@ def cohort_judge(c):
     """コホートの判定。(None=判定しない|True=落ちた|False=落ちていない, 理由)"""
     if not c:
         return None, "コホートを測れませんでした"
-    (_, _, n_c, t_c, w_c), (_, _, n_p, t_p, w_p) = c["cur"], c["prev"]
+    n_c, t_c, w_c = c["cur"][2:5]
+    n_p, t_p, w_p = c["prev"][2:5]
     if n_c < MIN_COHORT or n_p < MIN_COHORT:
         return None, f"コホートの本数が足りません（今{n_c}本・前{n_p}本。各{MIN_COHORT}本以上で判定）"
     if t_p < MIN_PREV_IMP:
         return None, f"前のコホートの表示が{t_p}回で少なすぎます（{MIN_PREV_IMP}回以上で判定）"
     g = w_c / w_p - 1 if w_p else 0.0
-    return g <= -OLD_DROP, f"{g:+.0%}"
+    # 平均は飛び抜けた1本で大きく動く（2026-12-23: 前のコホートの1本が表示の55%で -41%、除くと -8%）。
+    # 上位を除いた1本あたりも落ちたときだけ「落ちた」とみる
+    r_c, r_p = _trim(c["cur"]), _trim(c["prev"])
+    g2 = r_c / r_p - 1 if r_p else 0.0
+    return g <= -OLD_DROP and g2 <= -OLD_DROP, f"{g:+.0%}・上位{TOP_CUT:.0%}を除くと{g2:+.0%}"
+
+
+def _trim(row):
+    return row[5] if len(row) > 5 else row[4]
 
 
 def judge(r):
@@ -184,7 +199,8 @@ def judge(r):
                    f"（{r['zero'] / r['mature']:.0%}）が28日間表示ゼロ。統合・書き直しを優先（週次の統合を4組に増やします）")
     hit, why = cohort_judge(r.get("cohort"))
     if hit:
-        (lc, hc, n_c, _, w_c), (lp, hp, n_p, _, w_p) = r["cohort"]["cur"], r["cohort"]["prev"]
+        lc, hc, n_c, _, w_c = r["cohort"]["cur"][:5]
+        lp, hp, n_p, _, w_p = r["cohort"]["prev"][:5]
         bad.append(f"要対応: {r['name']} — 公開5〜8週目の1本あたり週表示が {w_p:.1f}→{w_c:.1f}回（{why}。"
                    f"{lp}〜{hp}公開の{n_p}本 → {lc}〜{hc}公開の{n_c}本）。同じ年齢の記事で比べても"
                    f"落ちています。新しい記事が既存の表示を置き換えているか、評価が薄まっています（週次の統合を4組に増やします）")
@@ -240,9 +256,11 @@ def main():
                   f" / クリックあり {r['clicked']}本（{r['clicked'] / r['mature']:.0%}）")
         hit, why = cohort_judge(r.get("cohort"))
         if r.get("cohort"):
-            (lc, hc, n_c, t_c, w_c), (lp, hp, n_p, t_p, w_p) = r["cohort"]["cur"], r["cohort"]["prev"]
+            lc, hc, n_c, t_c, w_c = r["cohort"]["cur"][:5]
+            lp, hp, n_p, t_p, w_p = r["cohort"]["prev"][:5]
             print(f"     公開5〜8週目の1本あたり週表示: {lp}〜{hp}公開 {n_p}本 {w_p:.1f}回（計{t_p:,}）"
-                  f" → {lc}〜{hc}公開 {n_c}本 {w_c:.1f}回（計{t_c:,}）")
+                  f" → {lc}〜{hc}公開 {n_c}本 {w_c:.1f}回（計{t_c:,}）"
+                  f" / 上位{TOP_CUT:.0%}を除くと {_trim(r['cohort']['prev']):.1f} → {_trim(r['cohort']['cur']):.1f}回")
         if hit is None:
             print(f"     コホートの判定: 判定しません（{r.get('cohort_why') or why}）")
         b = judge(r)

@@ -24,7 +24,7 @@ def _site(arts, end, scale=1.0):
         d0 = date.fromisoformat(a["date"])
         for i in range(0, (end - d0).days + 1):
             day.setdefault(f"/{a['slug']}/", {})[(d0 + timedelta(days=i)).isoformat()] = \
-                int(_curve(i) * (scale if a.get("late") else 1.0))
+                int(_curve(i) * (scale if a.get("late") else 1.0) * a.get("mult", 1))
     return day
 
 
@@ -51,6 +51,17 @@ def test_content_yield_compares_same_age_cohorts():
     check("同じ年齢で1本あたりが半分なら要対応", CY.cohort_judge(c)[0], True)
     r = {"name": "試験", "mature": 0, "zero": 0, "cohort": c}
     check("要対応の文に公開5〜8週目と書く", "公開5〜8週目" in "".join(CY.judge(r)), True)
+    check("要対応の文に、上位の記事を除いた値も書く", "上位" in "".join(CY.judge(r)), True)
+    # 前のコホートに飛び抜けた1本があるだけなら落ちたと読まない（2026-12-23。AI集客ラボの -41% は
+    # 前のコホートの1本が表示の55%を占めていたためで、その1本を除くと -8%。週次の統合を4組に増やしていた）
+    for a in arts:
+        a["late"] = False
+    arts[0]["mult"] = 60
+    day = _site(arts, end)
+    c = {"cur": [*map(str, cw), *CY.cohort(arts, paths, day, *cw)],
+         "prev": [*map(str, pw), *CY.cohort(arts, paths, day, *pw)]}
+    check("平均は落ちて見える（試験の前提）", c["cur"][4] < c["prev"][4] * 0.8, True)
+    check("飛び抜けた1本だけの差なら落ちたと読まない", CY.cohort_judge(c)[0], False)
     small = {"cur": ["", "", 9, 500, 10.0], "prev": ["", "", 30, 3000, 20.0]}
     check("コホートが10本に満たなければ判定しない（unknown）", CY.cohort_judge(small)[0], None)
     check("コホートを測れなければ判定しない", CY.cohort_judge(None)[0], None)
