@@ -48,3 +48,19 @@ def test_glossary_prefers_the_article_that_explains_the_term():
             fallback = {r["term"]: r for r in G.collect("ai-lab")}["AIO（AI Overview Optimization）"]["slug"]
     check("説明の記事がある用語は、新しい記事があってもその定義を採る", got, "aio-towa")
     check("説明の記事が無い用語は、今までどおり新しい記事の定義を採る", fallback, "aio-mojisuu")
+
+
+def test_glossary_does_not_repeat_toha():
+    print("\n■ 用語集: 枠の外に「とは、」がある定義（<span>用語</span>とは、…）で「用語とは、とは、」と重ねない（2026-12-23 23本）")
+    import glossary as G
+    body = '<div class="definition-box"><span class="term">AIO導入</span>とは、検索の上位表示を土台に、生成AIが引用しやすい構造をサイトに実装することです。</div>'
+    art = ART.replace('<div class="definition-box"><span class="term">AIO（AI Overview Optimization）とは</span>、{d}</div>', body)
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d)
+        (root / "articles").mkdir()
+        (root / "articles" / "aio-donyu.md").write_text(art.format(title="AIO導入", kw="aio 導入", date="2026-09-01", d=""),
+                                                         encoding="utf-8")
+        with mock.patch.object(G, "ROOT", root), mock.patch("sites.find_category_owner", return_value="ai-lab"), \
+                mock.patch("noindex.hidden_fm", return_value=False):
+            rec = {r["term"]: r for r in G.collect("ai-lab")}["AIO導入"]
+    check("定義は「とは、」で始めない（用語集が「用語とは、」を付ける）", rec["definition"][:8], "検索の上位表示を")

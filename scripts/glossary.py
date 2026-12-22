@@ -70,7 +70,9 @@ def collect(site_id, only=None):
         for raw_term, raw_def in BOX.findall(body):
             term = _plain(raw_term)
             term = re.sub(r"(とは|の定義)$", "", term).strip()
-            definition = _plain(raw_def)
+            # 「<span>用語</span>とは、…」の書き方では「とは、」が定義の側に入る。用語集は「用語とは、」を付けて出すので、
+            # そのままだと「用語とは、とは、」になった（2026-12-23 23本の記事）
+            definition = _plain(re.sub(r"^\s*(とは|の定義は)", "", _plain(raw_def)))
             if len(term) < 2 or len(term) > 40 or len(definition) < MIN_DEF:
                 continue
             rec = {"term": term, "id": term_id(term), "definition": definition[:300],
