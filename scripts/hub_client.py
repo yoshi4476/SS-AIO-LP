@@ -201,8 +201,11 @@ def next_kw(site):
     bad = lambda k: dropped(k) or unfit(k)
     buyer_first = _buyer_first(site)
     import kw_intent as KI
+    import kw_reach
+    later_p = kw_reach.later_pattern(site)
+    later = lambda k: bool(later_p and later_p.search(k.lower()))
     if _norm(kw0) in aiq and (not pat or re.search(pat, kw0.lower())) and not bad(kw0) \
-            and (not buyer_first or KI.is_buyer(kw0)):
+            and (not buyer_first or KI.is_buyer(kw0)) and not later(kw0):
         return got
     try:
         rows = all_kw()
@@ -234,6 +237,17 @@ def next_kw(site):
                 kw0 = got["keyword"]
         else:
             print(f"要対応: {site} の未着手に買い手の語がありません（kw_plan で積むまで、ほかの語を書きます）")
+
+    # 後に回す型（kw_later）に当たる語は、ほかの語が尽きるまで書かない（書かない選択はしない）
+    if later_p:
+        rest = [r for r in todo if not later(str(r["keyword"]))]
+        if rest:
+            todo = rest
+            if later(kw0):
+                got = dict(got)
+                got.update({"keyword": str(rest[0]["keyword"]), "aim": rest[0].get("aim", ""),
+                            "category": rest[0].get("category", ""), "picked_by": "後に回す型を飛ばした"})
+                kw0 = got["keyword"]
 
     got, kw0, todo = _rotate(site, got, kw0, todo, rows)
 

@@ -102,6 +102,20 @@ def held_queries(site_id):
                    if (r.get("pos") or 99) <= NEAR_POS and (r.get("imp") or 0) >= NEAR_IMP and r.get("kw")})
 
 
+def later_pattern(site_id):
+    """社ごとの「後に回す語の型」（設定の kw_later。正規表現の並び）。無ければ None。
+    2026-12-23 に別事業のサイトで、大手が上位を占める型の記事が公開30日後も表示ゼロに集中していた。
+    型は社の設定（お客様の社は非公開の置き場）にだけ置く"""
+    try:
+        import sites as S
+        cfg = S.load_all()
+        xs = (cfg.get(S.resolve(site_id)) or cfg.get(site_id) or {}).get("kw_later") or []
+    except Exception:  # noqa: BLE001  読めなければ今までの順
+        return None
+    xs = [str(x) for x in xs if str(x).strip()]
+    return re.compile("|".join(f"(?:{x})" for x in xs), re.I) if xs else None
+
+
 def reach(kw, vol=None, kd=None, held=()):
     """15位以内に入れそうかの点（-2〜+2）"""
     n = len(tokens(kw))

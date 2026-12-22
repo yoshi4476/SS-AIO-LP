@@ -744,7 +744,10 @@ def choose(cands, S, site_id, limit=MAX_PLAN, main=None, ledger=(), owned=None, 
         owned = [o for o in gsc_owned(site_id) if not is_glossary(o["page"])]
     prio = priority_subjects(S)
     held = kw_reach.held_queries(site_id)
-    ranked = sorted(cands.values(), key=lambda c: -score(c, prio, held))
+    # 後に回す型（kw_later）に当たる語は、点に関わらず並びの後ろに置く（枠が余ったときだけ積む）
+    later = kw_reach.later_pattern(site_id)
+    ranked = sorted(cands.values(), key=lambda c: (bool(later and later.search(c["kw"].lower())),
+                                                   -score(c, prio, held)))
     picked, why, per_subject = [], {}, defaultdict(int)
     picked_norms = []
     weak_room = [max(1, int(limit * WEAK_SHARE))]
