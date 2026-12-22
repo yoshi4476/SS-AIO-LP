@@ -42,6 +42,10 @@
 /aio/aio-checker/ /aio/aio-taisaku-muryou-tool/ 301
 /aio/aio-checker /aio/aio-taisaku-muryou-tool/ 301
 
+# 統合（2026-12-23）: fudousan-seo-consulting → aio-taisaku-guide
+/seo/fudousan-seo-consulting/ /aio/aio-taisaku-guide/ 301
+/seo/fudousan-seo-consulting /aio/aio-taisaku-guide/ 301
+
 # 用語集（1語1ページ → 1ページ）。旧URLはまとめたページの該当箇所へ
 /glossary/f7ad398a6b/  /glossary/#f7ad398a6b  301
 /glossary/b1622b608b/  /glossary/#b1622b608b  301
@@ -158,7 +162,6 @@
 /glossary/7ccdd9e19c/  /ai-marketing/reform-shukyaku-hoho/  301
 /glossary/b5061c9864/  /glossary/#b5061c9864  301
 /glossary/5faa588b93/  /seo/fudousan-seo-taisaku/  301
-/glossary/a27c94b203/  /seo/fudousan-seo-consulting/  301
 /glossary/ea7f69e6f2/  /seo/fudousan-seo-kaisha-erabikata/  301
 /glossary/273926f184/  /seo/fudousan-seo-kiji-writer/  301
 /glossary/f645c9785e/  /aio/fudousan-ai-kensaku-taisaku/  301

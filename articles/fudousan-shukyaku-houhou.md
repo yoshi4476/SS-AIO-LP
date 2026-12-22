@@ -59,7 +59,7 @@ faq:
 
 あわせて[BtoBリード獲得の方法とは？](/ai-marketing/btob-lead-kakutoku-hoho/)もご覧ください。
 
-関連する内容として[MEO会社の選び方｜LLMO対応の見極め3基準](/aio/meo-kaisha-llmo-taiou/)、[不動産SEO記事のライター選び方](/seo/fudousan-seo-kiji-writer/)、[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)も公開しています。
+関連する内容として[MEO会社の選び方｜LLMO対応の見極め3基準](/aio/meo-kaisha-llmo-taiou/)、[不動産SEO記事のライター選び方](/seo/fudousan-seo-kiji-writer/)、[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)も公開しています。
 
 <div class="cta-box"><p>自社の集客がどのチャネルに偏っているか、無料で確認しませんか。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談はこちら</a></div>
 

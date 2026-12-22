@@ -48,7 +48,7 @@ quality_attempts: 3
 
 **不動産SEOとは、自社サイトの検索順位を上げ、比較検討中の見込み客に会社ごと見つけてもらう施策です。**
 
-前提となる考え方は[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)で整理しています。
+前提となる考え方は[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)で整理しています。
 
 近い論点を[不動産の集客代行とは？](/ai-marketing/fudousan-shukyaku-daikou/)で扱っています。
 

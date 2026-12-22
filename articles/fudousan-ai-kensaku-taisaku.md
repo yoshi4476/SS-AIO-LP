@@ -48,7 +48,7 @@ diagrams:
 
 **不動産のAI検索対策とは、生成AIが物件相談や会社選びに答える際、自社が紹介・引用される状態をつくる取り組みです。**AIO（AI Overview Optimization）・AI検索対策・LLMOはいずれもほぼ同じ取り組みを指し、呼び方の違いと考えて構いません。
 
-関連する内容として[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)も公開しています。
+関連する内容として[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)も公開しています。
 
 関連する内容は[AI検索対策を代理店に頼んだら何を準備する？](/aio/ai-kensaku-taisaku-dairiten-junbi/)で整理しています。
 

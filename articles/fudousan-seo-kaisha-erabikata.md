@@ -52,7 +52,7 @@ quality_attempts: 3
 
 あわせて[整骨院の集客セミナーは受けるべき？](/ai-marketing/seikotsuin-shukyaku-seminar/)もご覧ください。
 
-費用の目安は[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)でも扱っています。
+費用の目安は[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)でも扱っています。
 
 <div class="definition-box"><span class="term">不動産SEO会社とは</span>、賃貸・売買仲介会社のコラムやエリアガイドの構成設計・執筆・技術面の改善を代行し、検索順位の向上を通じて反響を増やす外注先を指します。==汎用的なSEO施策しか提案できない会社と、不動産業界特有の検索意図を理解した会社では、同じ期間でも成果に差が出ます==。</div>
 

@@ -57,7 +57,7 @@ quality_attempts: 3
 
 <div class="definition-box"><span class="term">不動産業のMEO（Map Engine Optimization）とは</span>、「地名×不動産」「駅名×賃貸」などで検索されたとき、Googleマップの上位（特に目立つ上位3枠）に自社の店舗を表示させるための最適化のことです。物件検索サイトへの掲載とは別物で、あくまで「会社・店舗」の見え方を整える施策を指します。</div>
 
-関連する内容は[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)、[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)、[MEOアルゴリズム攻略](/meo/meo-algorithm-kouryaku/)、[不動産のAI検索対策](/aio/fudousan-ai-kensaku-taisaku/)で扱っています。
+関連する内容は[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)、[不動産のLLMO対策とは？AIに選ばれる5つの条件](/aio/fudousan-llmo-taisaku/)、[MEOアルゴリズム攻略](/meo/meo-algorithm-kouryaku/)、[不動産のAI検索対策](/aio/fudousan-ai-kensaku-taisaku/)で扱っています。
 
 「梅田 不動産屋」「◯◯駅 賃貸」と検索すると、通常の検索結果より上にマップの3枠が表示されます。物件探しはSUUMOやathomeのようなポータルサイトから始まる人が多い一方で、==実際に来店する店舗を決める段階ではGoogleマップで会社の実在感・評判を確認する人が少なくありません==。この「来店直前の最終確認」の枠を取れるかどうかが、反響数を左右します。
 

@@ -1,4 +1,6 @@
 ---
+merged_into: aio-taisaku-guide
+merged_at: 2026-12-23
 title: 不動産SEOコンサルティングとは？外注との違いと費用相場
 description: 不動産SEOコンサルティングとは、SEO会社への外注とは異なり、戦略設計と内製化支援に伴走する専門支援です。良いコンサルタントを見極める5つの基準・費用相場・導入の流れを、累計3,200件の支援実績をもとに解説します。
 slug: fudousan-seo-consulting

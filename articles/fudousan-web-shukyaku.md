@@ -77,7 +77,7 @@ AI検索の扱いは[不動産のAI検索対策の4つの実践ステップ](/ai
 
 関連する内容は、[不動産の集客アイデア9つ](/aio/fudousan-shukyaku-idea/)で解説しています。
 
-近い論点を[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)で扱っています。
+近い論点を[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)で扱っています。
 
 <figure><img src="/images/fudousan-web-shukyaku/koshin.png" alt="基準に届かない記事やどこにでもある記事を足す効かない更新と、査定ページの新設やエリア情報を厚くする効いた更新の比較"></figure>
 

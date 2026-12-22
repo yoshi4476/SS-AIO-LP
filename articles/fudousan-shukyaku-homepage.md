@@ -68,7 +68,7 @@ quality_attempts: 2
 
 AIに不動産会社を探す質問をすると、回答の81.2%が不動産会社の公式サイトを出典に使っていました（当社調べ・2026年10月）。
 
-近い論点を[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)で扱っています。
+近い論点を[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)で扱っています。
 
 当社は2026年10月に、4つのAI（ChatGPT・Gemini・Claude・Perplexity）へ不動産に関する質問を100問聞きました。答えの出典2465件を種類ごとに数えています（<a href="https://ai.7senses.co.jp/research/fudosan-ai-sources/" target="_blank" rel="noopener">当社の業種調査</a>）。
 

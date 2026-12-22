@@ -55,7 +55,7 @@ quality_attempts: 2
 
 関連する内容として[工務店の集客の悩み5つ](/aio/koumuten-shukyaku-nayami/)も公開しています。
 
-あわせて[不動産SEOコンサルティングとは？](/seo/fudousan-seo-consulting/)もご覧ください。
+あわせて[不動産SEOコンサルティングとは？](/aio/aio-taisaku-guide/)もご覧ください。
 
 つまずきやすい点を先に押さえるなら、[不動産の賃貸集客で失敗する3つの落とし穴](/aio/fudousan-chintai-shukyaku/)が参考になります。
 
