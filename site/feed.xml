@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-23T00:00:00+09:00</updated>
+  <updated>2026-12-24T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>不動産の繁忙期集客はいつから？AI検索で出遅れる3つの原因</title>
+    <link href="https://ai.7senses.co.jp/aio/fudousan-hanbouki-shukyaku/"/>
+    <id>https://ai.7senses.co.jp/aio/fudousan-hanbouki-shukyaku/</id>
+    <updated>2026-12-24T00:00:00+09:00</updated>
+    <summary>不動産の繁忙期集客は、3月の山から2〜3か月さかのぼった秋に自社サイトを整えるのが基本です。総務省の統計で3月の移動者数は月平均の約2倍でした。記事が検索に出るまでの日数と、AIが出典にするページの調べから準備の順番を整理します。</summary>
+  </entry>
   <entry>
     <title>税理士の顧問先獲得は面談の前で決まる？契約率を分ける2つの入口</title>
     <link href="https://ai.7senses.co.jp/aio/zeirishi-komonsaki-kakutoku/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-towa/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>AI Overview 計測は、表示をSearch Consoleの生成AIパフォーマンスレポート、訪問をGA4と分けて行います。AIOの意味、Googleが公式に否定した5つの通説、効くと明記された3条件も初めての方向けに整理します。</summary>
-  </entry>
-  <entry>
-    <title>前置きで書き始めると失敗する？AIOのやり方の落とし穴</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-yarikata/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-yarikata/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOのやり方は、クローラー許可・断言型への書き換え・数値ファクト・FAQ整備・計測の5ステップです。自社サイトの実測(2026年8〜9月の29日で表示2,156回・クリック7回)と、FAQの食い違いなど4つの失敗例を基に手順を解説します。</summary>
   </entry>
 </feed>
