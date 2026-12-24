@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-25",
   "sites": {
     "corporate": [
       {
@@ -46,6 +46,16 @@
         "url": "https://corp.7senses.co.jp/blog/theme/system-dev",
         "slug": "system-dev",
         "title": "システム開発の費用・外注"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-kaisha-osaka",
+        "slug": "system-kaihatsu-kaisha-osaka",
+        "title": "システム開発会社は大阪で選ぶべき？近さが効く工程と3つの落とし穴"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/system-kaishu-hiyou-souba",
+        "slug": "system-kaishu-hiyou-souba",
+        "title": "システム改修の費用相場は？作った会社以外に頼むと増える3つの費用"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-ai-hikaku",
@@ -135,7 +145,7 @@
       {
         "url": "https://corp.7senses.co.jp/blog/clinic-keiri-gyomu",
         "slug": "clinic-keiri-gyomu",
-        "title": "クリニックの経理で止まる3つの落とし穴｜毎月の4業務と院内の分担"
+        "title": "クリニックの経理・会計で止まる3つの落とし穴｜毎月の4業務と院内の分担"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/tekikaku-touroku-bangou",
@@ -408,11 +418,6 @@
         "title": "記帳代行を沖縄で頼むなら？離島の会社も迷わない依頼先の決め方"
       },
       {
-        "url": "https://corp.7senses.co.jp/blog/zeirishi-kichodaiko-marunage",
-        "slug": "zeirishi-kichodaiko-marunage",
-        "title": "税理士に記帳代行を丸投げすると月次が遅れる？任せ方3つ"
-      },
-      {
         "url": "https://corp.7senses.co.jp/blog/kichodaiko-ryokinhyo-zeirishi",
         "slug": "kichodaiko-ryokinhyo-zeirishi",
         "title": "記帳代行料金表は税理士事務所でどう読む？見落とす5つの欄"
@@ -460,7 +465,7 @@
       {
         "url": "https://corp.7senses.co.jp/blog/sweeep-seikyusho",
         "slug": "sweeep-seikyusho",
-        "title": "sweeepの請求書は旧資料のまま決めるとNG｜freee統合後の料金"
+        "title": "sweeep 請求書の落とし穴｜自社案件49件中16件が原本と不一致"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/getsuji-nenji-kessan-chigai",
@@ -1307,12 +1312,7 @@
       {
         "url": "https://lp.7senses.co.jp/blog/inshokuten-ai-hojokin-ochiru-riyu/",
         "slug": "inshokuten-ai-hojokin-ochiru-riyu",
-        "title": "飲食店のAI導入補助金で落ちる理由6つと卸売業の違い【2026年】"
-      },
-      {
-        "url": "https://lp.7senses.co.jp/blog/inshokuten-ai-hojokin-shinsei-susumekata/",
-        "slug": "inshokuten-ai-hojokin-shinsei-susumekata",
-        "title": "飲食店のAI導入補助金｜申請の進め方5ステップと準備物【2026年】"
+        "title": "飲食店のAI導入補助金で落ちる理由6つと申請の進め方・卸売業の違い【2026年】"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/inshokuten-ai-hojokin-taisho-youken/",
@@ -1358,11 +1358,6 @@
         "url": "https://lp.7senses.co.jp/blog/chusho-kigyo-joseikin/",
         "slug": "chusho-kigyo-joseikin",
         "title": "中小企業の助成金とは？補助金との違いと探し方4ステップ"
-      },
-      {
-        "url": "https://lp.7senses.co.jp/blog/fukuoka-kensetsugyou-denshishinsei/",
-        "slug": "fukuoka-kensetsugyou-denshishinsei",
-        "title": "建設業のAI導入補助金はいくら？枠別の上限額と自己負担の試算"
       },
       {
         "url": "https://lp.7senses.co.jp/blog/kanagawa-kensetsugyou-denshishinsei/",

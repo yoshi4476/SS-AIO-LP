@@ -392,8 +392,12 @@
 "modified": "2026-11-15"
 },
 "fudousan-hanbouki-shukyaku": {
-"hash": "772a37722e2fcb8eb8afd0d47469bcfd",
+"hash": "8395ad48c069994fc747d93958f6f3f9",
 "modified": "2026-12-24"
+},
+"fudousan-hankyou-fuyasu-houhou": {
+"hash": "8264c3de13ef04d3b63c137266218ee8",
+"modified": "2026-12-25"
 },
 "fudousan-hankyou-konai": {
 "hash": "00297bc8f3676f5f42ac70ba6f9b8ba0",
@@ -556,7 +560,7 @@
 "modified": "2026-12-21"
 },
 "kaitoriten-seo": {
-"hash": "4ce39fa141739c20d087d233115ab697",
+"hash": "70711f257a8cf370f2a74ae779d5cd25",
 "modified": "2026-12-22"
 },
 "kaitoriten-shukyaku": {
@@ -744,7 +748,7 @@
 "modified": "2026-08-22"
 },
 "seikotsuin-seo-taisaku": {
-"hash": "7059ded31cf303601f32a215732f4e7e",
+"hash": "aa09dd31456a9da40ada39a80286964e",
 "modified": "2026-12-05"
 },
 "seikotsuin-shukyaku": {
