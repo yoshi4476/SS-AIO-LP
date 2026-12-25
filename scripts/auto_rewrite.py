@@ -1891,6 +1891,44 @@ def norm_kw(s):
     return re.sub(r"[\s　]+", " ", str(s)).strip().lower()
 
 
+def blocked_lines():
+    """直す前からビルドが止めている行（check の blocked_ok に渡す）。渡さないと、ほかの記事が1本でも止まっている日は
+    どの直しも「ビルドが通りません」で戻り、自己診断も全件が落ちた（2026-12-25: ai-lab の新しい記事1本で corporate の
+    浮いた枠が止まった）"""
+    r = sh([sys.executable, "scripts/build.py"], timeout=1800)
+    return {ln for ln in (r.stdout or "").splitlines() if "BLOCKED" in ln}
+
+
+def new_article_gate(slug, before_text):
+    """まだ公開していない記事に build.py が当てる門（量産の指紋・本文のサイト間リンク）を、直した後の原稿で見る。
+    点の無い記事は build.py が描かないのでこの門が当たらず、公開前の採点の直しで長さが中央値の帯に入った記事が、
+    配信の時に初めて止まった（2026-12-25 ai-lab）。直す前から当たっていた理由は数えない（数字は比べない）"""
+    import cross_links
+    import scaled_guard
+    p = ROOT / "articles" / f"{slug}.md"
+
+    def issues():
+        return {re.sub(r"\d[\d,.]*", "#", i): i for i in scaled_guard.check(slug) + cross_links.check(slug)}
+    now = issues()
+    if not now:
+        return ""
+    import build
+    try:
+        known = build.published_slugs()
+    except SystemExit:               # 台帳が読めない回は、後のビルドが止めて「ビルドが通りません」になる
+        return ""
+    if known is None or slug in known:
+        return ""
+    after = p.read_bytes()
+    try:
+        p.write_text(before_text, encoding="utf-8", newline="")
+        was = issues()
+    finally:
+        p.write_bytes(after)
+    added = [v for k, v in now.items() if k not in was]
+    return f"公開前の記事の門に当たります（{added[0][:80]}）" if added else ""
+
+
 def check(slug, before, before_warns, snap=None, allowed="", terms=(), blocked_ok=None, numbers=True,
           kind="", kw_to=""):
     """直した結果を検算する。通らない理由を返す（空なら合格）。
@@ -1984,6 +2022,9 @@ def check(slug, before, before_warns, snap=None, allowed="", terms=(), blocked_o
     new_legal = [h for h in legal_claims.find(after) if h not in legal_claims.find(b)]
     if new_legal:
         return f"表示の決まりに当たる文が増えました（{new_legal[0][0]}: {new_legal[0][1][:40]}）"
+    ng_new = new_article_gate(slug, b)
+    if ng_new:
+        return ng_new
 
     r = sh([sys.executable, "scripts/build.py"], timeout=1800)
     stopped = [ln for ln in (r.stdout or "").splitlines() if "BLOCKED" in ln and ln not in (blocked_ok or ())]
@@ -2592,6 +2633,9 @@ def selftest():
     slug = ""
     # git status と比べると、先に走った工程の未コミットの記事で全件が落ちる
     snap0 = snapshot()
+    # ほかの記事が先に止まっている行（BLOCKED）は数えない。数えると、新しい記事が1本止まっただけで全件が
+    # 「ビルドが通りません」になり、検算が効くかを試せなかった（2026-12-25）
+    pre = blocked_lines()
     # 直す候補の先頭が全部落ちる週がある（2026-10-16: AI Overview と AIO を同じ語とみなした後、AIO の記事どうしの
     # 食い合いが見えて8本とも落ち、浮いた枠の書き直しが止まった）。診断はどれか1本で検算が効くかを見れば足りるので、
     # 候補が尽きたらほかの記事からも探す（時間をかけすぎないよう、合わせて20本まで）
@@ -2600,7 +2644,7 @@ def selftest():
     for s in names[:20]:
         if not (ROOT / "articles" / f"{s}.md").is_file():
             continue
-        why = check(s, meta(s), warns(s), snap0)
+        why = check(s, meta(s), warns(s), snap0, blocked_ok=pre)
         if not why:
             slug = s
             break
@@ -2647,7 +2691,7 @@ def selftest():
     try:
         for name, broken, terms in stuck_cases:
             p.write_text(broken, encoding="utf-8", newline="")
-            ng = check(slug, before, before_warns, snap, "", terms)
+            ng = check(slug, before, before_warns, snap, "", terms, blocked_ok=pre)
             print(f"  {'OK' if ng else 'NG'}  {name}: "
                   + (f"止めた（{ng[:44]}）" if ng else "素通りしました"))
             ok += bool(ng)
@@ -2657,7 +2701,7 @@ def selftest():
                 print(f"  --  {name}: この記事では試せません")
                 continue
             p.write_text(broken, encoding="utf-8", newline="")
-            ng = check(slug, before, before_warns, snap)
+            ng = check(slug, before, before_warns, snap, blocked_ok=pre)
             print(f"  {'OK' if ng else 'NG'}  {name}: "
                   + (f"止めた（{ng[:44]}）" if ng else "素通りしました"))
             ok += bool(ng)
@@ -2847,6 +2891,10 @@ def main():
     rewrote = []
     started = time.time()
     todo = items[:limit]
+    # 直す前からビルドが止めている行（ほかの記事の BLOCKED）は検算に数えない（公開前の採点の直しと同じ扱い）
+    pre = blocked_lines()
+    for x in todo:
+        x.setdefault("blocked_ok", pre)
     drafts = [None] * len(todo)
     if a.parallel > 1:
         # 下書きと検算の採点を、予算の DRAFT_SHARE までに始めた分だけ同時に済ませる。始めなかった分は、

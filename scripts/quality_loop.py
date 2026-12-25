@@ -601,8 +601,7 @@ def materials(site, slug):
 def blocked_lines():
     """直す前からビルドが止めている行（auto_rewrite.check に渡す。ほかの記事の止まりで直しを全部戻さないため）"""
     import auto_rewrite as A
-    r = A.sh([sys.executable, "scripts/build.py"], timeout=1800)
-    return {ln for ln in (r.stdout or "").splitlines() if "BLOCKED" in ln}
+    return A.blocked_lines()
 
 
 def _improve(slug, sc, blocked):

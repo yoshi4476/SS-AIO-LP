@@ -47,10 +47,13 @@ def test_stale_out_of_scope_videos_are_unlisted():
               "fail-x": {"youtube": "F1"}}
     calls = []
 
-    def fake(vid, status):
+    def fake(vid, status, site=None):
         if vid == "F1":
             raise RuntimeError("通信")
         calls.append((vid, status))
+        sites.append(site)
+    sites = []
+    ledger["keiri-x"]["site"] = "corporate"
     try:
         keep = AV.hide_out_of_scope(ledger, ["aio-x", "keiri-x", "fail-x"], fake)
     finally:
@@ -58,6 +61,10 @@ def test_stale_out_of_scope_videos_are_unlisted():
         AV._CFG.clear()
     check("限定公開: AIO の記事は作り直しに残す", keep, ["aio-x"])
     check("限定公開: 範囲外は通常の動画もショートも限定公開に下げる", calls, [("K1", "unlisted"), ("K2", "unlisted")])
+    check("限定公開: その社のチャンネルの鍵で下げる（site を渡す）", sites, ["corporate", "corporate"])
+    av = (AV.ROOT / "scripts" / "article_videos.py").read_text(encoding="utf-8")
+    check("差し替えの古い版も、上げたのと同じ社の鍵で下げる（当社の鍵でお客様の動画に 403。2026-12-22〜24）",
+          'YT.set_privacy(old["youtube"], "unlisted", site=YT.site_of(r["slug"]))' in av, True)
     check("限定公開: 下げた記録を残し、次からは数字の比較をしない", bool(ledger["keiri-x"].get("hidden")), True)
     check("限定公開: 下げられなかったものは記録せず、翌日また下げる",
           ("hidden" in ledger["fail-x"], "fail-x" in keep), (False, False))

@@ -236,7 +236,7 @@ def hide_out_of_scope(ledger, redo, set_privacy):
         try:
             for vid in [rec.get("youtube"), (rec.get("short") or {}).get("youtube")]:
                 if vid:
-                    set_privacy(vid, "unlisted")
+                    set_privacy(vid, "unlisted", site=rec.get("site"))   # その社のチャンネルの鍵で下げる
             rec["hidden"] = {"date": date.today().isoformat(), "why": "数字が変わった・動画を作る範囲の外"}
             print(f"   限定公開に下げました（範囲外・数字が変わった）: {_shown(slug)}")
         except Exception as e:
@@ -472,8 +472,10 @@ def main():
             if replacing:
                 # 消すと再生数と埋め込みが失われる。限定公開に下げて、新しい動画に差し替える。
                 # 下げるのは新しい版が上がった後（先に下げると、上限で上がらなかった日に動画が無くなる。2026-10-03）
+                # 古い版は上げたのと同じチャンネルの鍵で下げる。site を渡さず当社の鍵で下げにいき、お客様の動画で 403 に
+                # なって新しい版の記録まで捨て、同じ記事の作り直しを毎日くり返して動画が0本の日が続いた（2026-12-22〜24）
                 if token:
-                    YT.set_privacy(old["youtube"], "unlisted")
+                    YT.set_privacy(old["youtube"], "unlisted", site=YT.site_of(r["slug"]))
                 rec["retired"] = old.get("retired", []) + [old["youtube"]]
                 rec["site"] = old.get("site", rec["site"])
             ledger[r["slug"]] = rec
@@ -482,7 +484,10 @@ def main():
                   + (f" → youtu.be/{rec['youtube']}" if token and not _client(r["slug"]) else ""))
         except Exception as e:
             ok = False
-            print(f"   × {_shown(r['slug']):<40} {str(e)[:80]}")
+            # お客様の記事は例外の文を出さない（YouTube の URL に動画の id が入る）。種類と HTTP の番号だけ
+            why = (f"{type(e).__name__} {getattr(getattr(e, 'resp', None), 'status', '')}".strip()
+                   if _client(r["slug"]) else str(e)[:80])
+            print(f"   × {_shown(r['slug']):<40} {why}")
             if "uploadLimitExceeded" in str(e):
                 print("   要対応: YouTube の1日のアップロード上限に達しました。翌日の回で続きを上げます")
                 a.shorts = 0   # 同じ回のショートも上がらない

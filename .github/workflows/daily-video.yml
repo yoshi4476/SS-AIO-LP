@@ -131,6 +131,12 @@ jobs:
           PYTHONUNBUFFERED=1 python scripts/article_videos.py --write --limit 1 --days 7 --shorts 1 --research 1 2>&1 \
             | tee /tmp/video.log | grep --line-buffered '^VIDEO_TIME' || true
           tail -10 /tmp/video.log
+          # 失敗の行（×）は最後の10行に入らず、12/22〜24 の3日間、作れなかった理由がログに残らなかった。
+          # 失敗は「成功」の実行のまま埋もれないよう、実行の注意にも出す（0本の日は outcome_watch も知らせる）
+          grep -E '^ +(× |要対応)' /tmp/video.log | head -20 || true
+          if grep -q '^VIDEOS_OK=no' /tmp/video.log; then
+            echo "::warning::記事動画で作れなかった・上げられなかった動画があります（この手順の「×」の行を確認）"
+          fi
           rm -f youtube-client.json youtube-token.json youtube-token-*.json
       # TikTok は審査前だと自動投稿が非公開になるため、縦型の mp4 を成果物に残して手で上げる（14日保存。公開リポジトリのログと成果物は14日で消える設定）。
       # public のリポジトリの成果物は誰でも落とせるので、自社の記事の分だけ（article_videos が tiktok/ に写す）
