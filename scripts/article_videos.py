@@ -181,18 +181,20 @@ def candidates(days, limit):
 JUDGE_MAX = 5      # 通常の動画の枠のために、1回で判定する記事の数（サジェストは1記事5回まで・無料）
 
 
-def plan_long(cands, need, judge):
+def plan_long(cands, need, judge, taken=lambda r: False):
     """通常の動画は、YouTube で検索されているテーマ（yt_demand.judge が make）だけ need 本まで。
     実測（2026-10-05）で通常の動画は0〜1回しか見られず、ショートは183〜543回だった。
     skip の記事はショートだけにする（その記事の判定は台帳に残す）。空いた枠で別のショートは作らない。
-    unknown（サジェストが取れなかった）は記録せず、翌日また判定する"""
+    unknown（サジェストが取れなかった）は記録せず、翌日また判定する。
+    taken はチャンネルに同じ題の動画がもうある記事（描かずに台帳へ戻すので、枠を使わない）"""
     make, skipped = [], []
     for r in cands:
         if len(make) >= need:
             break
         j = judge(r["slug"])
         if j["decision"] == "make":
-            make.append(dict(r, yt=j))
+            if not taken(dict(r, yt=j)):
+                make.append(dict(r, yt=j))
         elif j["decision"] == "skip":
             skipped.append((r, j))
     return make, skipped
@@ -244,6 +246,28 @@ def hide_out_of_scope(ledger, redo, set_privacy):
     return keep
 
 
+def adopt(ledger, r, got, YT):
+    """チャンネルに同じ題の動画がもうある記事（前の回に上げて、台帳の記録だけが漏れたもの）を、描かずに台帳へ戻す。
+    作り直しなら古い版を下げてから記録する。下げられなければ記録せず、翌日また描かずに下げにいく"""
+    import duo_video as DV
+    import video_make as VM
+    slug = r["slug"]
+    old = ledger.get(slug) or {}
+    rec = {"site": old.get("site") or r["site"], "date": got["date"] or date.today().isoformat(), "sec": got["sec"],
+           "youtube": got["id"], "nums": _nums(VM.from_article(slug)),
+           "format": "duo" if (DV.SCRIPTS / f"{slug}.json").is_file() else "slides", "adopted": True}
+    if r.get("yt"):
+        rec["long"] = r["yt"]
+    prev = old.get("youtube") if r.get("redo") else None
+    if prev and prev != got["id"]:
+        # 新しい版はもうチャンネルにある（got）ので、ここで下げても動画は無くならない
+        YT.set_privacy(prev, "unlisted", site=YT.site_of(slug))
+        rec["retired"] = old.get("retired", []) + [prev]
+    ledger[slug] = rec
+    print(f"   ○ {_shown(slug):<40} 描かずに、チャンネルにある同じ題の動画を台帳に戻しました"
+          + ("" if _client(slug) else f" → youtu.be/{got['id']}"))
+
+
 def research_due(ledger, per_week, today=None):
     """今週まだ調査の動画を上げていなければ、次に動画にする調査（research_promo の出せる業種で、まだ動画の無いもの）。
     調査はそこにしか無い数字なので言及の元になるが、1日の上限は記事動画と共有なので週 per_week 本まで"""
@@ -275,6 +299,14 @@ def make_research(r, ledger, token, public):
         led = RP.load_ledger()
         led.setdefault("video_ng", {})[r["slug"][len(RP.PREFIX):]] = date.today().isoformat()
         RP.LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return False
+    got = YT.already_up(r["slug"]) if token else None
+    if got:
+        # 描く前に同じ題を見る（通常の動画・ショートと同じ。描いてから上げる段で気づくと約10分を捨てる）
+        ledger[r["slug"]] = {"site": "ai-lab", "kind": "research", "date": got["date"] or date.today().isoformat(),
+                             "sec": got["sec"], "format": "duo", "url": r["url"], "youtube": got["id"], "adopted": True}
+        save(ledger)
+        print(f"   ○ {_shown(r['slug']):<40} 描かずに、チャンネルにある同じ題の動画を台帳に戻しました → youtu.be/{got['id']}")
         return False
     out = VM.OUT / f'{r["slug"]}.mp4'
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -327,12 +359,24 @@ def shorts(ledger, limit, token, public):
     pool = [m for m in pool if focus(m) is not None and published(m["slug"], m["score"])]
     pool = [m for m in pool if not YT.is_client(m["site"]) or YT.token_path(m["site"]).is_file()]
     when = lambda k: ledger[k].get("date") or (ledger[k].get("long") or {}).get("date", "")
-    todo = [m["slug"] for m in sorted(pool, key=lambda m: (focus(m), when(m["slug"])), reverse=True)][:limit]
-    made = 0
+    todo = [m["slug"] for m in sorted(pool, key=lambda m: (focus(m), when(m["slug"])), reverse=True)]
+    made = tried = 0
     for slug in todo:
+        if tried >= limit:
+            break
+        tried += 1
         try:
             with VM.timed("short.script"):
                 sc = DS.load_script(slug) or DS.write_script(slug)
+            # 題（台本の題）が決まったところで、描く前に同じ題のショートがチャンネルにあるかを見る。
+            # あれば描かずに台帳へ戻し、枠は次の記事に回す（2026-12-25 は描いてから上げる段で気づいた）
+            got = YT.already_up(slug, short_title=sc.get("title", "")) if sc and token else None
+            if got:
+                ledger[slug]["short"] = {"date": got["date"] or date.today().isoformat(), "sec": got["sec"],
+                                         "title": sc.get("title", ""), "youtube": got["id"], "adopted": True}
+                tried -= 1
+                print(f"   ○ short {_shown(slug):<40} 描かずに、チャンネルにある同じ題のショートを台帳に戻しました")
+                continue
             if not sc:
                 print(f"   × short {_shown(slug)}: 台本が検査に通りませんでした")
                 continue
@@ -401,12 +445,30 @@ def main():
         redo += [k for k, v in ledger.items()
                  if v.get("youtube") and v.get("format") != "duo" and k not in redo
                  and (ROOT / "articles" / f"{k}.md").is_file() and focus(meta(k)) is not None]
-    rows = [{"slug": s, "site": ledger[s].get("site") or "", "title": s, "date": "", "redo": True}
-            for s in redo][:a.limit]
+    # 題が決まったところで（描く前に）チャンネルに同じ題があるかを見る。あれば描かずにその動画を台帳へ戻し、
+    # 1日の枠は次の候補に回す（2026-12-24・25 は描いてから上げる段で気づき、約10分ずつ捨てた）
+    found = []
+
+    def taken(r):
+        if not token:
+            return False
+        old = ledger.get(r["slug"]) or {}
+        got = YT.already_up(r["slug"], title=(r.get("yt") or {}).get("title", ""),
+                            replacing=[old["youtube"]] if r.get("redo") and old.get("youtube") else [])
+        if got:
+            found.append((r, got))
+        return bool(got)
+    rows = []
+    for s in redo:
+        if len(rows) >= a.limit:
+            break
+        r = {"slug": s, "site": ledger[s].get("site") or "", "title": s, "date": "", "redo": True}
+        if not taken(r):
+            rows.append(r)
     skipped = []
     if len(rows) < a.limit:
         import yt_demand as YD
-        made_rows, skipped = plan_long(candidates(a.days, JUDGE_MAX), a.limit - len(rows), YD.judge)
+        made_rows, skipped = plan_long(candidates(a.days, JUDGE_MAX), a.limit - len(rows), YD.judge, taken)
         rows += made_rows
     # 受託のクライアントは、先方のチャンネルを接続した社だけ作る（作っても上げ先が無い。当社のチャンネルには上げない）
     skip = [r["slug"] for r in rows if YT.is_client(r["site"]) and not YT.token_path(r["site"]).is_file()]
@@ -431,9 +493,19 @@ def main():
     for r, j in skipped:
         print(f"   [{_site_shown(r['site']):<9}] 通常の動画なし（ショートだけ） {_shown(r['slug'])}"
               + ("" if _client(r["slug"]) else f": {j['reason']}"))
+    for r, got in found:
+        print(f"   [{_site_shown(r['site']):<9}] 同じ題の動画がチャンネルにあるため描かない {_shown(r['slug'])}"
+              + ("" if _client(r["slug"]) else f" → youtu.be/{got['id']}"))
     if not a.write:
         print(f"YT_TOKEN={'yes' if token else 'missing'}")
         return 0
+    for r, got in found:
+        try:
+            adopt(ledger, r, got, YT)
+        except Exception as e:
+            print(f"   × 同じ題の動画を台帳に戻せませんでした {_shown(r['slug'])}: "
+                  + (type(e).__name__ if _client(r["slug"]) else str(e)[:80]))
+    save(ledger)
     for r, j in skipped:
         # 判定を残す（翌日また同じ記事を判定しない・ショートの対象にする）。top の date/youtube は付けない
         # （付けると video_embed・outcome_watch が動画を上げた記事として数える）

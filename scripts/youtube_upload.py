@@ -386,18 +386,70 @@ def channel_videos(yt):
             break
     out = []
     for i in range(0, len(ids), 50):
-        out += yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute().get("items", [])
+        # contentDetails は描かずに台帳へ戻すときの長さ（already_up）。part を足しても1回1単位のまま
+        out += yt.videos().list(part="snippet,status,contentDetails", id=",".join(ids[i:i + 50])).execute().get("items", [])
     return out
+
+
+def _same_title(videos, title, skip=()):
+    for v in videos:
+        if v["snippet"]["title"].strip() == title.strip() and v["status"]["privacyStatus"] != "private" \
+                and v["id"] not in skip:
+            return v
+    return None
 
 
 def existing(yt, title, skip=()):
     """チャンネルの全部の動画のうち、題が同じで非公開でない動画の id（skip は差し替え中の古い版。上げてから下げるため）。
     直近50本だけを見ていたので、10/10 に上げた動画と同じ題を 12/05 にもう1本上げた（間に50本以上あった。2026-12-14）"""
-    for v in channel_videos(yt):
-        if v["snippet"]["title"].strip() == title.strip() and v["status"]["privacyStatus"] != "private" \
-                and v["id"] not in skip:
-            return v["id"]
-    return None
+    v = _same_title(channel_videos(yt), title, skip)
+    return v["id"] if v else None
+
+
+def final_title(slug, short_title="", title=""):
+    """上げるときの題。upload() と描く前の確かめ（already_up）が同じ題で照らすよう、ここで1か所にまとめる"""
+    t = short_title[:88] + " #Shorts" if short_title else (title or describe(slug)[1])
+    # タイトルは100字まで。超えると API が弾く
+    return (t or slug)[:100]
+
+
+def _seconds(iso):
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    if not m:
+        return 0
+    d, h, mi, s = (int(x or 0) for x in m.groups())
+    return ((d * 24 + h) * 60 + mi) * 60 + s
+
+
+_LISTED = {}    # 1回の実行の中で、社ごとのチャンネルの動画の一覧を読み直さない（候補ごとに全ページ読むと遅い）
+
+
+def already_up(slug, short_title="", title="", replacing=()):
+    """描く前に、上げる先のチャンネルに同じ題の動画（非公開を除く）があるかを確かめる。
+    あれば {"id", "sec", "date"}（date は日本時間の公開日）、無ければ None。
+    upload() だけが確かめていたので、12/24・12/25 は約10分かけて描いた動画を、上げる段で捨てていた（2026-12-26）。
+    鍵が無い・通信できないときは None を返して描く（upload() の確かめが最後に止める）"""
+    from datetime import datetime, timedelta, timezone
+    site = site_of(slug)
+    try:
+        if site not in _LISTED:
+            c = creds(site)
+            if not c:
+                return None
+            from googleapiclient.discovery import build
+            _LISTED[site] = channel_videos(build("youtube", "v3", credentials=c, cache_discovery=False))
+        v = _same_title(_LISTED[site], final_title(slug, short_title, title), set(replacing))
+    except Exception as e:  # noqa: BLE001  確かめられなくても、上げる前の確かめが残っている
+        print(f"  [注意] 描く前に同じ題を確かめられませんでした（{type(e).__name__}）")
+        return None
+    if not v:
+        return None
+    at = v["snippet"].get("publishedAt") or ""
+    try:
+        day = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=9))).date().isoformat()
+    except ValueError:
+        day = ""
+    return {"id": v["id"], "sec": _seconds((v.get("contentDetails") or {}).get("duration")), "date": day}
 
 
 def upload(mp4, slug, public=False, quiet=False, short_title="", replacing=(), title="", lead_long=False):
@@ -418,9 +470,7 @@ def upload(mp4, slug, public=False, quiet=False, short_title="", replacing=(), t
         raise RuntimeError(f"字幕ファイル {Path(mp4).with_suffix('.srt').name} がありません。上げません")
     desc, art_title, tags = full_description(slug, short=bool(short_title), chapters=Path(mp4).with_suffix(".chapters.txt"),
                                              lead_long=lead_long)
-    title = short_title[:88] + " #Shorts" if short_title else (title or art_title)
-    # タイトルは100字まで。超えると API が弾く
-    title = (title or slug)[:100]
+    title = final_title(slug, short_title, title or art_title or slug)
     body = {"snippet": {"title": title, "description": fit_description(desc),
                         "tags": tags[:10], "categoryId": CATEGORY_HOWTO,
                         "defaultLanguage": "ja", "defaultAudioLanguage": "ja"},
