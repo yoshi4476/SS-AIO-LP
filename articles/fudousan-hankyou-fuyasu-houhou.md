@@ -5,7 +5,7 @@ slug: fudousan-hankyou-fuyasu-houhou
 keyword: 不動産会社 反響 増やす 方法
 category: aio
 date: 2026-12-25
-depth: standard
+depth: quick
 eyecatch: /images/fudousan-hankyou-fuyasu-houhou/eyecatch.png
 diagrams:
   - name: keiro
