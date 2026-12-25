@@ -417,7 +417,8 @@ def test_hist_video_urls():
             continue
         desc = _quiet(YU.describe, slug)[0][0]
         want = S.article_url(cfg, {"slug": slug, "category": a["category"]})
-        urls = URL_RE.findall(desc)
+        # 制作・運用の社の一行（youtube_upload.credit）は、わざと置く別のサイトへのリンクなので除いて調べる
+        urls = URL_RE.findall(desc.replace(YU.credit(), "") if YU.credit() else desc)
         n += 1
         if want not in urls:
             bad.append(f"{slug}: 説明欄に記事URL {want} が無い")

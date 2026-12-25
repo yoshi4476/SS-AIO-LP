@@ -283,6 +283,14 @@ def update_descriptions():
     return 0
 
 
+def credit():
+    """自社3サイトの動画の説明欄の末尾に置く、制作・運用の社の一行（2026-12-25 運用者「YouTube で名前を出せる場を自動で」）。
+    社名は公開側に書かない決まりなので、非公開の置き場の brand/youtube_credit.txt から読む。無ければ何も足さない"""
+    import private_store as PS
+    p = PS.base() / "brand" / "youtube_credit.txt"
+    return "\n\n" + p.read_text(encoding="utf-8").strip() if p.is_file() else ""
+
+
 def describe(slug):
     """概要欄。**記事URLを必ず先頭に置く**（指名検索とサイトへの導線）"""
     import social_post as SP
@@ -301,14 +309,16 @@ def describe(slug):
                     f'▼ 集計の元データ（表・グラフ・CSV・構造化データ）\n{url}\n\n'
                     f'母数: {d["n"]:,}{d["n_unit"]}\n対象期間: {d["period"]}\n'
                     f'集計方法: {d["method"]}\n\n'
-                    f'セブンセンシズ株式会社\nhttps://ai.7senses.co.jp/'), d["title"], []
+                    f'セブンセンシズ株式会社\nhttps://ai.7senses.co.jp/{credit()}'), d["title"], []
         return "", slug, []
     sid, cfg = SP.site_of(a["category"])
     import wp_bridge     # WordPress の社はパーマリンク設定が決めたURL（組み立てると説明欄のリンクが404）
     url = wp_bridge.article_url(cfg, {"slug": slug, "category": a["category"]})
     body = "\n".join(f"・{x}" for x in a["leads"][:5])
+    import sites as S
     desc = (f'▼ 記事はこちら\n{url}\n\n{a["desc"]}\n\n'
-            f'{body}\n\n{tools_block(a) if sid == "ai-lab" else ""}セブンセンシズ株式会社\nhttps://{cfg.get("domain", "")}/')
+            f'{body}\n\n{tools_block(a) if sid == "ai-lab" else ""}セブンセンシズ株式会社\nhttps://{cfg.get("domain", "")}/'
+            f'{"" if S.is_client(sid) else credit()}')
     tags = [t for t in (cfg.get("x_tags") or [])]
     return desc, a["title"], tags
 
