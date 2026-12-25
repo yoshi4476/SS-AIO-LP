@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-25T00:00:00+09:00</updated>
+  <updated>2026-12-26T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>那須の不動産会社がSEOで遠方の買い手に選ばれるには？語の型とNG</title>
+    <link href="https://ai.7senses.co.jp/aio/fudousan-seo-nasu/"/>
+    <id>https://ai.7senses.co.jp/aio/fudousan-seo-nasu/</id>
+    <updated>2026-12-26T00:00:00+09:00</updated>
+    <summary>那須の不動産会社のSEOは、地元の住み替えだけでなく、地域の外から別荘や移住先を探す人に向けて語を選ぶのが要です。別荘・移住・地元の3つの読者で語を分け、空き家バンクやポータルと自社サイトの役割を決めます。名古屋の支援で23位から3位に上がった例も示します。</summary>
+  </entry>
   <entry>
     <title>不動産会社の反響を増やす方法は？経路の数え方と外す3つのNG</title>
     <link href="https://ai.7senses.co.jp/aio/fudousan-hankyou-fuyasu-houhou/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>AIOツールは無料のSearch Console・GA4・リッチリザルトテストなど6つで足ります。AIOチェッカーで表示と引用を分けて記録する手順、結果別の次の一手、足りなくなったときの安い有料ツールの価格帯まで解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIOとSEOの違いとは？記事の書き方と評価指標を5つの視点で比較</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-to-seo-no-chigai/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-to-seo-no-chigai/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOとSEOの違いは、記事の書き方・評価される仕組み・KPIの3点に表れます。定義の比較ではなく、執筆と計測で実務上どう変わるかを5つの視点とチェックリストで整理します。SEO記事は検索意図の網羅性を、AIO記事は見出し直下の一文結論と定義ブロックを優先します。</summary>
   </entry>
 </feed>

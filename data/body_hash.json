@@ -439,6 +439,10 @@
 "hash": "accfa904ca350d0f7c9141f00e0e3eda",
 "modified": "2026-08-31"
 },
+"fudousan-seo-nasu": {
+"hash": "ae38893132d6364bd45e0b769deaceb1",
+"modified": "2026-12-26"
+},
 "fudousan-seo-taisaku": {
 "hash": "701c49ecabf13dee37a4cc04bac1a001",
 "modified": "2026-08-29"
@@ -684,7 +688,7 @@
 "modified": "2026-12-05"
 },
 "osaka-meo-aio-kaisha": {
-"hash": "2da0b9bfbad8420cb7d1e327c01140d2",
+"hash": "5536507c9855a4a49f94a9ec16da79ac",
 "modified": "2026-12-05"
 },
 "reform-gaiheki-tosou-llmo": {
@@ -748,7 +752,7 @@
 "modified": "2026-08-22"
 },
 "seikotsuin-seo-taisaku": {
-"hash": "aa09dd31456a9da40ada39a80286964e",
+"hash": "0f17a8a886b2da9e120bed9ee252c8ef",
 "modified": "2026-12-05"
 },
 "seikotsuin-shukyaku": {
