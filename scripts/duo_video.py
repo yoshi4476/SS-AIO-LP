@@ -47,6 +47,15 @@ BRANDS = {
 }
 
 
+# お客様の社の設定の name はサイトの名前（「〇〇の記事」「〇〇のコラム」）。そのまま名乗らせると
+# 「〇〇の記事のナナです」になった（2026-12-26）。名乗りと右上の表示は末尾を外した社名にする
+SITE_SUFFIX = re.compile(r"[\s　]*(?:の)?[\s　]*(?:記事|コラム|ブログ|メディア|マガジン|コーポレートサイト|公式サイト|オウンドメディア)$")
+
+
+def spoken(name):
+    return SITE_SUFFIX.sub("", name or "").strip() or (name or "")
+
+
 def brand(art):
     import sites as S
     sid = S.find_category_owner(art.get("category", "")) or "ai-lab"
@@ -54,19 +63,32 @@ def brand(art):
         return BRANDS[sid]
     # 受託のクライアントは、その社の名前とサイトで名乗る（当社の名前を出さない）
     cfg = S.load(sid)
-    name = cfg.get("brand") or cfg.get("name") or sid
-    return {"name": name, "search": name, "url": cfg.get("domain", "")}
+    site = cfg.get("name") or sid
+    name = cfg.get("brand") or spoken(site)
+    return {"name": name, "search": name, "url": cfg.get("domain", ""), "site": site}
 
 
 def brand_ng(sc, art):
-    """ほかのサイトの名前で名乗っていないか"""
-    b = brand(art)["name"]
+    """ほかのサイトの名前で名乗っていないか・サイトの名前（〇〇の記事）のまま名乗っていないか"""
+    br = brand(art)
+    b = br["name"]
     said = "".join(l.get("text", "") for l in sc.get("lines") or [])
     if art.get("research"):
         # 調査は「セブンセンシズ株式会社（AI集客ラボ）の調査」と出どころを言わせる（言及の元になる社名）
         import research_promo as RP
         said = said.replace(RP.COMPANY, "").replace("セブンセンシズ株式会社", "")
-    return [f"このサイトの名前は「{b}」。「{o}」と言っている" for o in {x["name"] for x in BRANDS.values()} if o != b and o in said]
+    ng = [f"このサイトの名前は「{b}」。「{o}」と言っている" for o in {x["name"] for x in BRANDS.values()} if o != b and o in said]
+    site = br.get("site", b)
+    if site != b and site in said:
+        ng.append(f"「{site}」のまま名乗っている。「{b}のナナです」のように社名で言う")
+    return ng
+
+
+# 記事に無いことを、そのまま口に出すセリフ（「〜の測定値は記事にありません」）。見る人には意味が無く、
+# 材料が足りないことを言い訳しているように聞こえる（2026-12-26 の見本で通っていた）。話題にしないで書き直させる
+META_NG = re.compile(r"(?:記事|調査)(?:の中)?(?:に|には|では|で)は?[^。！？!?]{0,6}?"
+                     r"(?:ありません|ないです|無いです|ない[。！]|無い[。！]|書かれていません|書いていません|載っていません|"
+                     r"触れていません|出ていません|見当たりません|分かりません|わかりません)")
 
 
 BOARD_TYPES = {"cover", "chapter", "points", "number", "compare", "quote", "vs", "step", "end"}
@@ -78,7 +100,7 @@ PROMPT = """あなたはYouTubeの解説動画の構成作家です。下の記�
 - K（聞き手）: この記事の読者と同じ立場の経営者。自分の会社の事情として素朴に聞き、驚き、納得する。
 
 守ること:
-1. 事実・数字・固有名詞は記事に書いてあるものだけ。記事に無い数字は1つも使わない（例え話の数字も不可）。
+1. 事実・数字・固有名詞は記事に書いてあるものだけ。記事に無い数字は1つも使わない（例え話の数字も不可）。記事に無いことは話題にしない（「記事にはありません」「書かれていません」とも言わない）。
 2. 記事の文をそのまま読まない。人が話す言葉に言い換える。見出しを読み上げない。
 3. 1セリフは70字以内。Nは1セリフ2文まで。Kの相づちは毎回違う言い方にする。
 4. 構成: 導入(4〜6セリフ) → 記事の主な見出しごとに章(5〜8章。各章は Kの問い → Nの説明2〜4 → Kの反応) → 今日できる一歩 → 締め。合計36〜56セリフ。
@@ -110,6 +132,7 @@ RESEARCH_PROMPT = (PROMPT.replace("下の記事だけを材料に", "下の調�
                    .replace("この記事の読者と同じ立場の経営者", "この業種の経営者")
                    .replace("記事に書いてあるもの", "調査に書いてあるもの")
                    .replace("記事に無い数字", "調査に無い数字")
+                   .replace("記事に無いことは話題にしない（「記事にはありません」", "調査に無いことは話題にしない（「調査にはありません」")
                    .replace("記事の文をそのまま", "調査の文をそのまま")
                    .replace("記事の主な見出しごとに章(5〜8章", "調査の要点ごとに章(3〜5章")
                    .replace("合計36〜56セリフ", "合計32〜48セリフ")
@@ -224,6 +247,8 @@ def validate(sc, art):
             ng.append(f"{i}: who が N/K でない")
         if not text or len(text) > 90:
             ng.append(f"{i}: セリフが空か長すぎる（{len(text)}字）")
+        if META_NG.search(text):
+            ng.append(f"{i}: 記事に無いことを口に出している（「記事にありません」と言わず、書いてあることだけを話す）")
         shown = {k: v for k, v in (bd or {}).items() if k not in ("no", "show")}
         for n in _nums(text + json.dumps(shown, ensure_ascii=False)):
             if n not in have:
@@ -830,6 +855,15 @@ def selftest():
     ok = ok and all(any("冒頭" in x or "登録" in x for x in validate(s, art)) for s in (hello, first_n, sub)) \
         and not validate(named, art)
     ok = ok and chunks("「断熱等級はいくつ必要？」みたいに、施主さんは聞きますよね。")[0].startswith("「断熱")
+    # 記事に無いことを口に出すセリフは止める。記事への案内（まとめています）は止めない
+    meta = json.loads(json.dumps(good))
+    meta["lines"][5]["text"] = "ただ、工務店自身の測定値は記事にありません。"
+    ok = ok and any("口に出している" in x for x in validate(meta, art)) \
+        and not any(META_NG.search(t) for t in ("詳しくは記事にまとめています。", "記事では三つに分けています。",
+                                                "記事ではなく、現場の声です。"))
+    # サイトの名前（〇〇の記事・〇〇のコラム）は末尾を外した社名で名乗る
+    ok = ok and spoken("ZZ PARTNERS の記事") == "ZZ PARTNERS" and spoken("株式会社ZZのコラム") == "株式会社ZZ" \
+        and spoken("ZZ工務店 コーポレートサイト") == "ZZ工務店" and spoken("AI集客ラボ") == "AI集客ラボ"
     # 調査が元のときも同じ強さで捨てる（調査に無い数字・一律の言い方）
     import research_promo as RP
     inds = RP.industries()
