@@ -260,7 +260,12 @@ def update_descriptions():
     yt = build("youtube", "v3", credentials=c, cache_discovery=False)
     led = AV.load()
     n = 0
+    import social_post as SP
+    import sites as S
     for slug, v in led.items():
+        a = SP.article(slug)
+        if a and S.is_client(SP.site_of(a["category"])[0]):
+            continue  # お客様の社の動画はその社のチャンネルにあり、当社の鍵では書き換えられない（403。2026-12-25）
         for vid, short in ((v.get("youtube"), False), ((v.get("short") or {}).get("youtube"), True)):
             if not vid:
                 continue
