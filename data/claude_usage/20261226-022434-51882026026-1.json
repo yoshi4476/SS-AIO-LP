@@ -1,0 +1,1 @@
+{"at": "2026-12-26T02:24:34+00:00", "job": "記事の枠", "site": "subsidy", "turns": 56, "sessions": 22, "input_tokens": 112, "output_tokens": 55014, "cache_creation_input_tokens": 487389, "cache_read_input_tokens": 1543041, "models": {"claude-sonnet-5-5": {"input_tokens": 112, "output_tokens": 55014, "cache_creation_input_tokens": 487389, "cache_read_input_tokens": 1543041}}}
