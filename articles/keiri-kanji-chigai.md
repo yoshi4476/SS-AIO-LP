@@ -7,7 +7,6 @@ category: keiri-bpo
 date: 2026-10-05
 modified: 2026-12-05
 depth: quick
-score: 90
 eyecatch: /images/keiri-kanji-chigai/eyecatch.png
 diagrams:
   - name: nokoru-bamen
@@ -31,6 +30,9 @@ faq:
     a: 当社が経理代行を担当し、前後の締め日が残る9社の集計では、締めが平均で翌月20日から8日に早まりました。
   - q: 経理を外に出さないほうがよいのはどんな場合ですか？
     a: 取引が少なく、会計ソフトの自動取り込みで締めが月初に終わる会社です。まずは自動取り込みで足ります。
+score: 87
+score_breakdown: {originality: 82, extractability: 88, decision: 90}
+quality_attempts: 3
 ---
 **計理と経理は、辞書の上ではほぼ同じ意味の別表記です。**どちらも「けいり」と読み、お金の出入りを記録して整える仕事を指します。会社の部署名・求人・委託先とのやり取りでは、「経理」と書けば足ります。
 
