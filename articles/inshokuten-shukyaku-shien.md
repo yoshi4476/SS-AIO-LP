@@ -234,7 +234,7 @@ G-ranで運用を始めた1,000店舗の集計では、運用開始から6か月
 
 AIの答えに自店のサイトが載る準備ができているかは、[AIO診断（無料・30秒）](/tools/aio-check/)で確かめられます。自社サイトの手順は[飲食店のSEO対策と自社予約の増やし方](/seo/inshokuten-seo-taisaku/)に、施策全体の地図は[飲食店の集客方法とグルメサイト依存の抜け方](/ai-marketing/inshokuten-shukyaku-hoho/)にまとめています。
 
-契約前に解約後に残るものを確かめるなら、[飲食店の集客サービスの注意点](/aio/inshokuten-shukyaku-service/)をご覧ください。
+契約前に解約後に残るものを確かめるなら、[飲食店の集客サービスの注意点](/aio/inshokuten-shukyaku-service/)をご覧ください。支援を頼む前に店で試せる案は、[飲食店の集客アイデア7案と後回しにする3案](/aio/inshokuten-shukyaku-idea/)にまとめています。
 
 <div class="cta-box"><p>5つの質問のどこから手を付けるか、無料で一緒に整理しませんか。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談はこちら</a></div>
 

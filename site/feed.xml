@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-26T00:00:00+09:00</updated>
+  <updated>2026-12-27T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>飲食店の集客アイデアはどれが効く？AIの答えに載る7案と外れる3案</title>
+    <link href="https://ai.7senses.co.jp/aio/inshokuten-shukyaku-idea/"/>
+    <id>https://ai.7senses.co.jp/aio/inshokuten-shukyaku-idea/</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <summary>飲食店の集客アイデアは、お客様が店を探す・調べる質問に店の事実で答えられる案から選ぶのが近道です。当社が3つのAIに飲食店の質問50問を聞いた調査では、ランチや予約を調べる質問の回答の60.0%が公式サイトを出典にしていました。試す順番と見送る案を解説します。</summary>
+  </entry>
   <entry>
     <title>那須の不動産会社がSEOで遠方の買い手に選ばれるには？語の型とNG</title>
     <link href="https://ai.7senses.co.jp/aio/fudousan-seo-nasu/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>AIO対策の計測方法は、GSCの生成AIパフォーマンスレポートとGA4のAI参照元セッションを組み合わせ、表示・引用・流入を追う仕組みです。見るべき5つの指標、そのまま使えるレポートの雛形、週次と月次の運用手順を解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIO対策の無料ツール6選とAIOチェッカーの使い方｜安い有料ツールの選び方</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOツールは無料のSearch Console・GA4・リッチリザルトテストなど6つで足ります。AIOチェッカーで表示と引用を分けて記録する手順、結果別の次の一手、足りなくなったときの安い有料ツールの価格帯まで解説します。</summary>
   </entry>
 </feed>

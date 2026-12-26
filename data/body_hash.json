@@ -539,12 +539,16 @@
 "hash": "46f4b4e46b1f3825f1134def4780e382",
 "modified": "2026-12-05"
 },
+"inshokuten-shukyaku-idea": {
+"hash": "8efdd77a2376f3a8bae1c6413c7c43ab",
+"modified": "2026-12-27"
+},
 "inshokuten-shukyaku-service": {
 "hash": "13a26214598e64f293f25253f7610fee",
 "modified": "2026-10-21"
 },
 "inshokuten-shukyaku-shien": {
-"hash": "670fdb3ee3f2389359f87d4990da794f",
+"hash": "23596d5911bde44cc23b8a44810ce6a6",
 "modified": "2026-11-07"
 },
 "iryou-koukoku-guideline-web": {
@@ -684,7 +688,7 @@
 "modified": "2026-12-06"
 },
 "online-shinryo-checklist": {
-"hash": "58f75d2215bf4c6830c576fbaa43e88a",
+"hash": "a128eed6f0ee98ab1d053d5e13ac5812",
 "modified": "2026-12-05"
 },
 "osaka-meo-aio-kaisha": {
