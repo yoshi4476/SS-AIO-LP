@@ -8,8 +8,6 @@ date: 2026-09-10
 modified: 2026-12-05
 eyecatch: /images/keiri-koritsuka-hon/eyecatch.png
 depth: standard
-score: 92
-score_breakdown: {design: 19, seo: 19, editorial: 18, expert: 18, persona: 18, aio: 19}
 diagrams:
   - name: booklist
     type: list
@@ -34,6 +32,9 @@ faq:
     a: 本だけでは解決しません。本で補えるのは知識の不足で、人手の不足は手順書と分担づくりや外部委託と組み合わせて考えます。
   - q: 新人の経理担当者に最初に読ませる本はどれですか？
     a: 「会計天国」か「とある会社の経理さんが教える簿記入門」のように、物語や図解で読み進められる入門書から始めると、挫折しにくくなります。
+score: 86
+score_breakdown: {originality: 81, extractability: 87, decision: 91}
+quality_attempts: 3
 ---
 **経理効率化の本は、実務知識を体系的に学べる書籍を指し、資格試験の参考書とは異なります。**「経理 効率化 本」で探す人の多くは、日々の業務改善につながる読み方を知りたいと考えています。本記事では、経営者・管理部門責任者向けにおすすめの本6選と選び方3ステップ、読んでも効率化しない失敗パターンまで解説します。
 
