@@ -155,6 +155,7 @@ def test_finished_drafts_are_applied_even_after_one_failed_past_the_budget():
                          (AR, "run_one", lambda x, w, edited=None: applied.append((x["slug"], edited)) or (True, "直しました: t")),
                          (AR, "note", lambda *a, **k: None), (AR, "hub_rewrite_log", lambda *a, **k: None),
                          (AR, "shown", lambda s: s), (AR, "said", lambda s, w: w),
+                         (AR, "blocked_lines", lambda: set()),
                          (AR, "time", types.SimpleNamespace(time=lambda: next(clock)))):
                 rc, out = out_of(AR.main)
         finally:

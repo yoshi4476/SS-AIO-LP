@@ -63,3 +63,29 @@ def test_selftest_and_runs_ignore_blocked_lines_of_other_articles():
     fake = mock.Mock(stdout="ok\nBLOCKED(公開不可): zz-new: 量産の指紋\nHELD(監修待ち): zz-x\n", returncode=0)
     with mock.patch.object(AR, "sh", lambda *a, **k: fake):
         check("BLOCKED の行だけを集める", AR.blocked_lines(), {"BLOCKED(公開不可): zz-new: 量産の指紋"})
+
+
+def _runs_main_write_without_stub(text):
+    """auto_rewrite の main を --write で回すのに blocked_lines を差し替えていない門か。
+    差し替えないと main の冒頭で本物の build.py が管制塔で走り、同時に流した門が published.json・site/ を書き換える"""
+    import re
+    return (bool(re.search(r'\[\s*"auto_rewrite\.py"[^\]]*"--write"', text)) and "AR.main" in text
+            and "blocked_lines" not in text)
+
+
+def test_gates_running_rewrite_main_stub_the_build():
+    print("\n■ 書き直しの main を --write で回す門は、直す前の BLOCKED の集め（本物の build.py）を差し替える（2026-12-27）")
+    bad = 'sys.argv = ["auto_rewrite.py", "--write"]\nwith patched((AR, "run_one", f)):\n    out_of(AR.main)\n'
+    good = bad.replace('(AR, "run_one", f)', '(AR, "run_one", f), (AR, "blocked_lines", lambda: set())')
+    check("検出器: 差し替えていない門を見つける", _runs_main_write_without_stub(bad), True)
+    other = ('sys.argv = ["auto_rewrite.py", "--limit", "5"]\nout_of(AR.main)\n'
+             'sys.argv = ["auto_merge.py", "--write"]\n')
+    multi = 'sys.argv = ["auto_rewrite.py", "--kind", "spare",\n            "--write"]\nout_of(AR.main)\n'
+    check("検出器: 差し替えた門・--write の無い門・別の道具の --write は見つけない",
+          (_runs_main_write_without_stub(good), _runs_main_write_without_stub(bad.replace(', "--write"', "")),
+           _runs_main_write_without_stub(other)), (False, False, False))
+    check("検出器: 引数の並びが2行に分かれていても見つける", _runs_main_write_without_stub(multi), True)
+    found = sorted(p.name for p in (ROOT / "tests").glob("*.py")
+                   if p.name != Path(__file__).name
+                   and _runs_main_write_without_stub(p.read_text(encoding="utf-8")))
+    check("tests/ に、差し替えずに書き直しの main を --write で回す門が無い", found, [])

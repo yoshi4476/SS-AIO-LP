@@ -248,7 +248,7 @@ def test_spare_candidates_order_and_empty_day():
                         "--limit", "1", "--skip-recent", "28", "--tag", "spare-slot"]
             # 無料の補充（free_spare_items・gates_history_h73）も空の日。本物の調べ（Gemini・取得）を門で呼ばない
             with patched(AR, LOG=log, spare_items=lambda: [], free_spare_items=lambda s, skip=(): [],
-                         emerging_title_items=lambda s, skip=(): [],
+                         emerging_title_items=lambda s, skip=(): [], blocked_lines=lambda: set(),
                          run_one=lambda *a, **k: calls.append(a) or (True, "")):
                 rc, out = _quiet(AR.main)
             check("候補が無い日: 何もしない（書き直しも新しい記事もしない）・実行ログに残す",
@@ -260,6 +260,7 @@ def test_spare_candidates_order_and_empty_day():
                            encoding="utf-8")
             with patched(AR, LOG=log, spare_items=lambda: cands, only_main=lambda items: items,
                          free_spare_items=lambda s, skip=(): [], emerging_title_items=lambda s, skip=(): [],
+                         blocked_lines=lambda: set(),
                          run_one=lambda x, w, edited=None: calls.append(x["slug"]) or (True, "直しました（a… → b…）"),
                          hub_rewrite_log=lambda *a, **k: None):
                 rc, out = _quiet(AR.main)
