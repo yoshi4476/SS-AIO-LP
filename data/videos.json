@@ -1770,5 +1770,38 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/inshoku-ai-sources/",
     "youtube": "8Lcm2wTHOyo"
+  },
+  "fudousan-ai-kensaku-taisaku": {
+    "site": "ai-lab",
+    "date": "2026-12-27",
+    "sec": 334,
+    "mp4": "automation/video/fudousan-ai-kensaku-taisaku.mp4",
+    "nums": [
+      "3,200",
+      "4"
+    ],
+    "format": "duo",
+    "long": {
+      "date": "2026-12-27",
+      "keyword": "不動産 AI検索 対策",
+      "queries": [
+        "不動産 ai検索 対策",
+        "ai検索 対策",
+        "不動産 対策",
+        "不動産 ai検索"
+      ],
+      "decision": "make",
+      "term": "相続税 対策 不動産",
+      "title": "相続税 対策 不動産は何から始める？｜AI Overviewで選ばれる4つの実践ステップ",
+      "reason": "YouTube のサジェストに「相続税 対策 不動産」が出ます"
+    },
+    "youtube": "WrT4uCgItv8",
+    "short": {
+      "date": "2026-12-27",
+      "sec": 38,
+      "title": "AI検索対策、何から始めればいい？",
+      "desc": "lead-long",
+      "youtube": "0cw1_FhRFBQ"
+    }
   }
 }
