@@ -7,8 +7,6 @@ category: hojokin
 date: 2026-09-09
 modified: 2026-10-07
 depth: standard
-score: 97
-score_breakdown: {design: 20, seo: 20, editorial: 18, expert: 18, persona: 20, aio: 20}
 eyecatch: /images/kojinjigyonushi-pc-hojokin-hikaku/eyecatch.png
 diagrams:
   - name: hantei3
@@ -38,6 +36,9 @@ faq:
     a: 開業1年未満は、直近の確定申告書類が揃わず難しいです。書類が揃うまで待つのが現実的です。
   - q: 3制度を比較する前に何を決めておくべきですか？
     a: 対象ソフトを先に決めます。パソコンは単体で申請できず、対象ソフトとの同時導入が条件だからです。
+score: 85
+score_breakdown: {originality: 81, extractability: 85, decision: 89}
+quality_attempts: 6
 ---
 **個人事業主がパソコンを補助金で買う場合、事実上使えるのはIT導入補助金のインボイス枠だけです。**小規模事業者持続化補助金とものづくり補助金は、パソコンを「汎用性が高く目的外使用の恐れがある機器」として原則対象外にしています。3制度を横並びで比較しないまま申請書を書き始めると、対象外の制度に時間をかけてしまいます。本記事では、パソコン購入で使える制度と使えない制度の違い、条件、申請前の準備を2026年9月時点の情報で整理します。
 
