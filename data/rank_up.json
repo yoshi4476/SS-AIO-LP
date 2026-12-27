@@ -884,11 +884,10 @@
   "site": "subsidy"
  },
  "nail-salon-hojokin-hikaku": {
-  "at": "2026-12-21",
-  "pos": 14.9,
-  "imp": 200,
-  "band": "11〜20位",
-  "site": "subsidy"
+  "at": "2026-12-27",
+  "pos": 14.5,
+  "site": "subsidy",
+  "by": "auto_rewrite"
  },
  "aio-taisaku-gutairei": {
   "at": "2026-12-21",
