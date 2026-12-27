@@ -177,6 +177,8 @@ quality_attempts: 3
 
 避けるには、契約の前に保守を誰が担うかを決めてください。ソースコードと設計書を自社で受け取れるかも、同じときに確かめます。当社が比べる期間を3年にしているのは、担い手が変わる前に回収できるかを見るためです。
 
+直す人のほかに、頼む側が決めないことで起きる失敗は、[システム開発の失敗事例と頼む側が原因になる4つの型](/blog/system-kaihatsu-shippai-jirei/)で扱っています。
+
 資料の受け取りを含め、発注した後に社内で持つ役割は[システム開発の外注管理で発注側がすること](/blog/system-kaihatsu-gaichu-kanri/)で整理しています。
 
 <div class="cta-box"><p>開発が要るかどうか、市販のツールで足りるかの見極めからご相談いただけます。</p><a class="cta-button" href="https://corp.7senses.co.jp/contact?s=system-development">システム開発の無料相談</a></div>
