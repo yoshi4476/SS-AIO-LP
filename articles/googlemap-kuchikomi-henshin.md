@@ -8,8 +8,6 @@ date: 2026-09-07
 modified: 2026-12-05
 eyecatch: /images/googlemap-kuchikomi-henshin/eyecatch.png
 depth: standard
-score: 93
-score_breakdown: {design: 18, seo: 19, editorial: 17, expert: 19, persona: 19, aio: 19}
 diagrams:
   - name: elements
     type: list
@@ -34,6 +32,9 @@ faq:
     a: 違反ではありません。ただし個人情報や事実誤認がないか投稿前に必ず確認してください。
   - q: 返信は誰が書くべきですか？
     a: 担当者が書き、★1・★2だけ店長か責任者が確認します。担当者を1人にすると休みや退職で返信が止まるため、2人以上で回します。
+score: 90
+score_breakdown: {originality: 88, extractability: 90, decision: 92}
+quality_attempts: 1
 ---
 **Googleマップの口コミ返信は、感謝・事実確認・今後の姿勢の順で書き、星評価にかかわらず24時間以内に返すのが基本です。**24時間の目安は、投稿当日の返信を期待する消費者が19%、翌日までで32%という米国の消費者調査（BrightLocal 2026年）に基づきます。返信は投稿者だけでなく、来店を検討している読者に向けた発信でもあります。本記事では、星評価別のテンプレート、業種別の返信例文、AIを使った時短プロンプトまでを順番に解説します。
 

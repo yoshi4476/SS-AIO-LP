@@ -8,8 +8,6 @@ date: 2026-09-05
 modified: 2026-12-05
 depth: standard
 eyecatch: /images/koumuten-meo-taisaku/eyecatch.png
-score: 95
-score_breakdown: {design: 19, seo: 19, editorial: 19, expert: 19, persona: 19, aio: 20}
 diagrams:
   - name: steps
     type: flow
@@ -38,6 +36,9 @@ faq:
     a: 当社で12か月追えた800店舗のうち、6か月以内に順位が上がったのは47.1%、12か月以内は53.3%です（業種を問わない集計）。
   - q: 支店やモデルハウスが複数ある場合はどうすればいいですか？
     a: 実際に来場・常駐対応できる拠点ごとに1つずつプロフィールを分けて登録します。
+score: 86
+score_breakdown: {originality: 80, extractability: 88, decision: 89}
+quality_attempts: 3
 ---
 **工務店のMEOが上がらない主因は、ハイブリッド型の判定ミス・サービス地域の未設定・重複プロフィールの3つです。**2020年3月創業・大阪市東成区の当社は、2020年から2026年10月までにMEOの運用を2,000件以上支援しました（AIO・SEO・MEO合計は3,200件以上）。G-ranで2023年10月〜2025年8月に運用を開始し12か月以上運用した800店舗では、47.1%が6か月以内に、53.3%が12か月以内に主要キーワードの順位が上がりました。半数超は半年では動かないため、先に3つの設定を直すことが近道です。落とし穴と基本の5手順を解説します。
 
