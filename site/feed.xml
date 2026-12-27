@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-27T00:00:00+09:00</updated>
+  <updated>2026-12-28T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>飲食店の集客成功事例は真似できる？大阪の1店の記録と見抜く5項目</title>
+    <link href="https://ai.7senses.co.jp/aio/inshokuten-shukyaku-seikou-jirei/"/>
+    <id>https://ai.7senses.co.jp/aio/inshokuten-shukyaku-seikou-jirei/</id>
+    <updated>2026-12-28T00:00:00+09:00</updated>
+    <summary>飲食店の集客成功事例は、店の条件・始める前の数字・打った手・期間・母数の5項目がそろって初めて自店に当てはめられます。地図の運用を12か月追えた800店舗では、順位が上がらなかった店も46.8%ありました。真似る事例と見送る事例の分け方を解説します。</summary>
+  </entry>
   <entry>
     <title>飲食店の集客アイデアはどれが効く？AIの答えに載る7案と外れる3案</title>
     <link href="https://ai.7senses.co.jp/aio/inshokuten-shukyaku-idea/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-shindan-yarikata/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>AIO診断とは、AI検索に引用されやすいかを複数の視点で確認する作業です。無料診断ツールでの採点から、実測データの追加、点数帯ごとの優先対策まで、自分でできる3ステップの手順を解説します。技術設定は一度直せば効果が続きます。</summary>
-  </entry>
-  <entry>
-    <title>AIO対策の計測方法｜5つの指標とレポート雛形・週次運用</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIO対策の計測方法は、GSCの生成AIパフォーマンスレポートとGA4のAI参照元セッションを組み合わせ、表示・引用・流入を追う仕組みです。見るべき5つの指標、そのまま使えるレポートの雛形、週次と月次の運用手順を解説します。</summary>
   </entry>
 </feed>
