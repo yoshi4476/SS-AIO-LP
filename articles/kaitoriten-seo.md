@@ -67,7 +67,7 @@ quality_attempts: 1
 
 検索の上位は、AIの答えの入口にもなります。当社が2026年11月6日にChatGPTとGeminiへ「買取店 集客」の論点5問を聞き、答え10件を得ました。出典サイトは重複を除いて25件で、うち20件は公的機関・メディア・ポータル以外の会社などのサイトでした。
 
-AIの答えに店名を出す取り組みは[買取店のLLMOとは？](/aio/kaitoriten-llmo/)で扱っています。検索とAIの両方の考え方は[AI時代のSEO対策とは？](/seo/ai-jidai-seo-taisaku/)にまとめました。
+AIの答えに店名を出す取り組みは[買取店のLLMOとは？](/aio/kaitoriten-llmo/)で扱っています。検索とAIの両方の考え方は[AI時代のSEO対策とは？](/seo/ai-jidai-seo-taisaku/)にまとめました。AIで型番ページを作るときの線引きは[ブランド買取のAI SEO対策](/aio/brand-kaitori-ai-seo/)で説明しています。
 
 ## 買取店のSEOで狙う語は4つの型に分かれる
 

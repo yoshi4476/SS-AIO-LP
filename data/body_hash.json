@@ -219,6 +219,10 @@
 "hash": "47dcc221180be5bbda2108249036e2ee",
 "modified": "2026-11-08"
 },
+"brand-kaitori-ai-seo": {
+"hash": "986604cba5b1c7668a82887fbdcb3d72",
+"modified": "2026-12-29"
+},
 "btob-aio-taisaku-kaisha": {
 "hash": "4ded75a2f39ba32fda9e16a4f04ea34a",
 "modified": "2026-12-05"
@@ -572,7 +576,7 @@
 "modified": "2026-12-21"
 },
 "kaitoriten-seo": {
-"hash": "70711f257a8cf370f2a74ae779d5cd25",
+"hash": "1e674a1394460f751e39843cf7456630",
 "modified": "2026-12-22"
 },
 "kaitoriten-shukyaku": {
@@ -944,7 +948,7 @@
 "modified": "2026-12-11"
 },
 "souba-kiji-tsukurikata": {
-"hash": "89fbd126ca3a4c569924ceb2e28ee885",
+"hash": "5732ac571556148b0f9053a17d467106",
 "modified": "2026-12-05"
 },
 "tenjikaigo-follow-hoho": {
@@ -952,7 +956,7 @@
 "modified": "2026-12-05"
 },
 "untendaikou-shukyaku": {
-"hash": "1b00cae5fed65c2aa18093dccd1f857d",
+"hash": "ec1a38dce84b355b9bd0d50aead1b999",
 "modified": "2026-12-10"
 },
 "webinar-shukyaku-hoho": {
