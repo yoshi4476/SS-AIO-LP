@@ -2,45 +2,44 @@
  "ai-lab": {
   "quota": 2,
   "signals": [],
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "how": "URL検査",
-  "new": 36,
-  "judged": 36,
+  "new": 30,
+  "judged": 30,
   "not_indexed_rate": 0.0,
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   8773,
-   9484
+   8664,
+   10491
   ],
   "states": {
-   "Submitted and indexed": 36
+   "Submitted and indexed": 30
   }
  },
  "corporate": {
   "quota": 2,
   "signals": [],
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "how": "URL検査",
-  "new": 34,
-  "judged": 34,
+  "new": 29,
+  "judged": 29,
   "not_indexed_rate": 0.03,
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   13027,
-   22643
+   14749,
+   26902
   ],
   "states": {
-   "Submitted and indexed": 31,
-   "Discovered - currently not indexed": 1,
-   "URL is unknown to Google": 2
+   "Submitted and indexed": 28,
+   "Discovered - currently not indexed": 1
   }
  },
  "subsidy": {
   "quota": 2,
   "signals": [],
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "how": "判定なし（新しい記事が少ない）",
   "new": 0,
   "judged": 0,
@@ -48,8 +47,8 @@
   "duplicates": 0,
   "pairs": 0,
   "imp": [
-   4998,
-   5231
+   4971,
+   5749
   ],
   "states": {}
  }

@@ -575,6 +575,34 @@
 "2026-12-19": {
 "imp": 8,
 "clicks": 1
+},
+"2026-12-20": {
+"imp": 18,
+"clicks": 0
+},
+"2026-12-21": {
+"imp": 27,
+"clicks": 0
+},
+"2026-12-22": {
+"imp": 29,
+"clicks": 1
+},
+"2026-12-23": {
+"imp": 14,
+"clicks": 0
+},
+"2026-12-24": {
+"imp": 13,
+"clicks": 1
+},
+"2026-12-25": {
+"imp": 9,
+"clicks": 0
+},
+"2026-12-26": {
+"imp": 3,
+"clicks": 0
 }
 },
 "weeks": {
@@ -4717,9 +4745,243 @@
 "pos": 6
 }
 ]
+},
+"2026-12-25": {
+"queries": [
+{
+"key": "aio対策 具体例",
+"imp": 4,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "施工事例 とは",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "aioチェッカーとは",
+"imp": 2,
+"clicks": 1,
+"pos": 4
+},
+{
+"key": "aioでのクリック率",
+"imp": 2,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "aio対策　具体例",
+"imp": 2,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "ai感ある文章の書き方　注意点",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "seo対策費用 勘定科目",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "x+8月　事例の書き方ok？",
+"imp": 2,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "グラフ　aio",
+"imp": 2,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "歯科医院　ホームページ　治療期間について",
+"imp": 2,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "接骨院 集客 成功例",
+"imp": 1,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "歯科医院 料金表 義務？",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "歯科医院　ホームページ　治療期間について　何と書くべき？",
+"imp": 1,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "aio対策　よくある質問は有効か",
+"imp": 1,
+"clicks": 0,
+"pos": 1
+},
+{
+"key": "meo設定",
+"imp": 1,
+"clicks": 0,
+"pos": 1
+},
+{
+"key": "seo　aio　t",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "ウェビナー 申込者 参加率 平均 調査",
+"imp": 1,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "クリニック サイバー攻撃",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "自己不動産を仲介業者抜きでwebに連載する方法",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "資料請求数を上げる方法",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+}
+],
+"pages": [
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-guide/",
+"imp": 6,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-towa/",
+"imp": 5,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/clinic-denwa-yoyaku-yarikata/",
+"imp": 4,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/shiko-jirei-kakikata/",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-ctr/",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/",
+"imp": 3,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "https://ai.7senses.co.jp/aio/shika-hp-chiryou-setsumei-kakikata/",
+"imp": 2,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/fudousan-kojin-shukyaku/",
+"imp": 2,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/webinar-shukyaku-hoho/",
+"imp": 2,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-erabareru-kiji-kakikata/",
+"imp": 2,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-faq/",
+"imp": 2,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-taisaku-hyouji-sarenai/",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://ai.7senses.co.jp/aio/fudousan-aio-taisaku-yarikata/",
+"imp": 2,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://ai.7senses.co.jp/meo/meo-settei-guide/",
+"imp": 2,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://ai.7senses.co.jp/ai-marketing/seikotsuin-shukyaku-jirei/",
+"imp": 1,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://ai.7senses.co.jp/aio/aio-checker/",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "https://ai.7senses.co.jp/aio/shika-hp-ryokinhyou-kakikata/",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+}
+]
 }
 },
-"updated": "2026-12-21",
+"updated": "2026-12-28",
 "site": "ai-lab",
 "domain": "ai.7senses.co.jp"
 }

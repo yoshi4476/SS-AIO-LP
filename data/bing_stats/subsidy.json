@@ -295,6 +295,34 @@
 "2026-12-19": {
 "imp": 5,
 "clicks": 0
+},
+"2026-12-20": {
+"imp": 31,
+"clicks": 0
+},
+"2026-12-21": {
+"imp": 43,
+"clicks": 2
+},
+"2026-12-22": {
+"imp": 44,
+"clicks": 4
+},
+"2026-12-23": {
+"imp": 33,
+"clicks": 4
+},
+"2026-12-24": {
+"imp": 17,
+"clicks": 0
+},
+"2026-12-25": {
+"imp": 7,
+"clicks": 0
+},
+"2026-12-26": {
+"imp": 3,
+"clicks": 0
 }
 },
 "weeks": {
@@ -2613,9 +2641,255 @@
 "pos": 10
 }
 ]
+},
+"2026-12-25": {
+"queries": [
+{
+"key": "ベンダー登録とは",
+"imp": 6,
+"clicks": 0,
+"pos": 3
+},
+{
+"key": "支援措置 ai チャットボット",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "従業員とは別の個人事業者の分の電子申請",
+"imp": 2,
+"clicks": 1,
+"pos": 7
+},
+{
+"key": "農業　補助金　先進国",
+"imp": 2,
+"clicks": 1,
+"pos": 6
+},
+{
+"key": "ai導入補助金2026　必要な納税証明書の種類",
+"imp": 2,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "新規就農補助金 50 歳以上",
+"imp": 2,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "株式会社セブンセンシズ",
+"imp": 2,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "ai補助金 納税証明",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "ai補助金申請 納税証明書",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "ict農業初期費用何円",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "特定創業支援補助金　３分の２　２００万",
+"imp": 1,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "社会保険 電子申請義務化",
+"imp": 1,
+"clicks": 1,
+"pos": 10
+},
+{
+"key": "農業補助金返済",
+"imp": 1,
+"clicks": 1,
+"pos": 1
+},
+{
+"key": "ciic電子申請　アクセスできない",
+"imp": 1,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "it導入補助金　規約　値下げ",
+"imp": 1,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "ものづくり補助金　上限　対象資産",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "アメリカ 農業 補助金",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "ユニファイドメモリ128gbのpcを購入する場合、東京の個人事業主は補助金などは使えるかどうか",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "相談支援年度末補助金申請名古屋",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "農業 初期費用 農業団地",
+"imp": 1,
+"clicks": 0,
+"pos": 1
+},
+{
+"key": "農業　初期費用が高い",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+},
+{
+"key": "農業を始めるjp　初期費用が高い",
+"imp": 1,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "返還　経営発展支援事業",
+"imp": 1,
+"clicks": 0,
+"pos": 2
+}
+],
+"pages": [
+{
+"key": "https://lp.7senses.co.jp/blog/vendor-touroku-toha/",
+"imp": 11,
+"clicks": 0,
+"pos": 4
+},
+{
+"key": "https://lp.7senses.co.jp/blog/egov-denshishinsei-kojinjigyonushi/",
+"imp": 8,
+"clicks": 1,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/nougyou-hojokin-sekai-hikaku/",
+"imp": 7,
+"clicks": 2,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/ai-hojokin-nozeishomeisho-dore/",
+"imp": 6,
+"clicks": 2,
+"pos": 3
+},
+{
+"key": "https://lp.7senses.co.jp/blog/kensetsugyou-denshishinsei-etsuran/",
+"imp": 4,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://lp.7senses.co.jp/blog/nougyou-shoki-hiyou-hojokin/",
+"imp": 4,
+"clicks": 0,
+"pos": 5
+},
+{
+"key": "https://lp.7senses.co.jp/blog/ai-hojokin-chatbot-donyu/",
+"imp": 3,
+"clicks": 0,
+"pos": 7
+},
+{
+"key": "https://lp.7senses.co.jp/blog/nogyo-hojokin-50sai-ijo/",
+"imp": 3,
+"clicks": 0,
+"pos": 17
+},
+{
+"key": "https://lp.7senses.co.jp/blog/shakaihoken-denshishinsei-gimuka-chusho/",
+"imp": 2,
+"clicks": 2,
+"pos": 8
+},
+{
+"key": "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
+"imp": 2,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://lp.7senses.co.jp/blog/seicho-kasokuka-hojokin-schedule/",
+"imp": 2,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/sogyo-shien-hojokin-kojinjigyonushi/",
+"imp": 1,
+"clicks": 1,
+"pos": 2
+},
+{
+"key": "https://lp.7senses.co.jp/about/",
+"imp": 1,
+"clicks": 0,
+"pos": 8
+},
+{
+"key": "https://lp.7senses.co.jp/blog/chusho-shoryokuka-toshi-hojokin/",
+"imp": 1,
+"clicks": 0,
+"pos": 9
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-chusho-teigi/",
+"imp": 1,
+"clicks": 0,
+"pos": 10
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-kojinjigyonushi-pc/",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+},
+{
+"key": "https://lp.7senses.co.jp/blog/it-hojokin-nagoya/",
+"imp": 1,
+"clicks": 0,
+"pos": 6
+}
+]
 }
 },
-"updated": "2026-12-21",
+"updated": "2026-12-28",
 "site": "subsidy",
 "domain": "lp.7senses.co.jp"
 }
