@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "asked": 0,
   "items": [
     {
       "kw": "it導入補助金 選び方",
-      "imp": 23,
-      "pos": 29.3,
+      "imp": 16,
+      "pos": 24.8,
       "src": "gsc",
       "written": false,
       "ai": null,
-      "score": 6.4
+      "score": 6.2
     },
     {
       "kw": "ai システム開発 補助金 申請 方法",
@@ -31,8 +31,8 @@
     },
     {
       "kw": "ベンダー登録とは",
-      "imp": 236,
-      "pos": 2.7,
+      "imp": 240,
+      "pos": 2.5,
       "src": "gsc",
       "written": true,
       "ai": null,
