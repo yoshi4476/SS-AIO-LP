@@ -1,0 +1,73 @@
+{
+ "v": 2,
+ "slug": "keiri-koritsuka-seminar",
+ "ok": true,
+ "date": "2026-12-28",
+ "questions": [
+  "経理 効率化 セミナーについて教えてください",
+  "経理 効率化 セミナーについて、「経理効率化セミナーとは？」を教えてください",
+  "経理 効率化 セミナーについて、「経理効率化セミナーの主な種類3つ」を教えてください",
+  "経理 効率化 セミナーについて、「参加費用の相場」を教えてください",
+  "経理 効率化 セミナーについて、「セミナーで学べる内容」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "参加費用の相場",
+   "words": [
+    "参加費用"
+   ],
+   "hits": 0,
+   "of": 4
+  },
+  {
+   "topic": "参加後にやるべきこと3ステップ",
+   "words": [
+    "参加後"
+   ],
+   "hits": 0,
+   "of": 5
+  }
+ ],
+ "official": [
+  {
+   "term": "電子帳簿等保存制度",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 0
+  }
+ ],
+ "sources": {
+  "bakuraku.jp": "peer",
+  "bbreak.co.jp": "peer",
+  "bbs.co.jp": "peer",
+  "biz.moneyforward.com": "peer",
+  "bs-offers.konicaminolta.jp": "peer",
+  "corp.7senses.co.jp": "self",
+  "m-staff.com": "peer",
+  "member.iyoirc.jp": "peer",
+  "mufg.squet.ne.jp": "peer",
+  "myevent.tokyo-cci.or.jp": "peer",
+  "nagoya-cci.or.jp": "peer",
+  "opmia.jp": "peer",
+  "qpc.or.jp": "peer",
+  "sankei.smktg.jp": "peer",
+  "tsuyamacci-info.com": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 1,
+  "進め方の手順": 2,
+  "専門家への相談": 1
+ },
+ "chars": 4930,
+ "claims": [
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、国税庁の資料にある「電子帳簿等保存制度」に触れたものは0件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは費用の金額（◯円）は1件、期間（◯か月・◯日など）は1件、注意点・失敗・リスクは1件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは15件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件でした。"
+ ]
+}
