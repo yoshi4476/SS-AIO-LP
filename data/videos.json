@@ -1803,5 +1803,15 @@
       "desc": "lead-long",
       "youtube": "0cw1_FhRFBQ"
     }
+  },
+  "research-jidousha": {
+    "site": "ai-lab",
+    "kind": "research",
+    "date": "2026-12-28",
+    "sec": 196,
+    "mp4": "automation/video/research-jidousha.mp4",
+    "format": "duo",
+    "url": "https://ai.7senses.co.jp/research/jidousha-ai-sources/",
+    "youtube": "zQ12b3oWz_s"
   }
 }
