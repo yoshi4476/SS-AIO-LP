@@ -1,4 +1,6 @@
 ---
+merged_into: fudousan-hp-tesuryo-setsumei
+merged_at: 2026-12-28
 title: 不動産会社ホームページのよくある質問｜NG回答3つと作る順番
 description: 不動産会社ホームページのよくある質問は、電話や店頭で繰り返し聞かれる質問を選び、条件と事実と時点で答えます。答えずに相談へ誘う回答、量だけ増やした質問、根拠の無い言い切りの3つはNGです。先に作るべき会社と後回しでよい会社の分け方も解説します。
 slug: fudousan-hp-yokuaru-shitsumon

@@ -93,7 +93,7 @@ quality_attempts: 2
 
 Googleは<a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=ja" target="_blank" rel="noopener">SEO業者の選び方の案内</a>で、何をするかを明確に説明しない業者に注意するよう書いています。同じ案内は、Googleでの1位は誰にも保証できないとも説明しています。
 
-見積もり全体を複数社で並べる手順は、[SEO対策の費用比較で見落とす落とし穴3つ](/seo/seo-taisaku-hiyou-hikaku/)で6項目に分けています。
+見積もり全体を複数社で並べる手順は、[SEO対策の費用比較で見落とす落とし穴3つ](/seo/homepage-seo-taisaku-hiyou/)で6項目に分けています。
 
 ## 初期費用の点検で見つかる設定の不具合
 

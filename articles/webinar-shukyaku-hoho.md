@@ -264,7 +264,7 @@ BtoB企業が生成AI検索でどう見られているかという基礎知識�
 
 具体的には、開催概要ページに「よくある質問」を3〜5問、中身のある答えで設けておくと、参加を迷っている見込み客の疑問にも、検索・AI経由で流入した人の疑問にも同時に答えられます。**告知ページ自体をBtoB SEO・LLMOの対象コンテンツとして設計しておくこと**が、指名検索されるようになった段階での申込導線を強くします。
 
-SEO面の土台づくりは[BtoB SEOとは？商談前に選ばれる5つの施策](https://ai.7senses.co.jp/seo/btob-seo-taisaku/)、AI回答での引用対策全般は[LLMO対策とは？ChatGPTに引用される7つの方法](https://ai.7senses.co.jp/aio/llmo-taisaku-hoho/)も参考にしてください。
+SEO面の土台づくりは[BtoB SEOとは？商談前に選ばれる5つの施策](https://ai.7senses.co.jp/ai-marketing/btob-cvr-kaizen/)、AI回答での引用対策全般は[LLMO対策とは？ChatGPTに引用される7つの方法](https://ai.7senses.co.jp/aio/llmo-taisaku-hoho/)も参考にしてください。
 
 ## ウェビナー集客でよくある失敗・NG例
 
@@ -291,7 +291,7 @@ AI経由の集客で自社がどこまで準備できているかは、[AIO診�
 1. 次回の目標参加者数を参加率で割り、申込目標を1行で書く（申込目標が決まらないと、どのチャネルまで使うかを決められないため、これを先にします）
 2. 案内カレンダーに、初回告知・締切1〜3日前のリマインド・当日朝の通知の3つの日付を書き込む
 
-ウェビナー集客の仕組みが整った後は、獲得したリードをどう育てるかが次の課題になります。BtoBリード獲得全体の施策比較は[BtoBリード獲得の方法とは？6つの施策と選び方の基準](https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/)、告知ページのAI検索対応は[LLMO対策とは？ChatGPTに引用される7つの方法](https://ai.7senses.co.jp/aio/llmo-taisaku-hoho/)、比較検討層への見え方は[BtoB SEOとは？商談前に選ばれる5つの施策](https://ai.7senses.co.jp/seo/btob-seo-taisaku/)で解説しています。
+ウェビナー集客の仕組みが整った後は、獲得したリードをどう育てるかが次の課題になります。BtoBリード獲得全体の施策比較は[BtoBリード獲得の方法とは？6つの施策と選び方の基準](https://ai.7senses.co.jp/ai-marketing/btob-lead-kakutoku-hoho/)、告知ページのAI検索対応は[LLMO対策とは？ChatGPTに引用される7つの方法](https://ai.7senses.co.jp/aio/llmo-taisaku-hoho/)、比較検討層への見え方は[BtoB SEOとは？商談前に選ばれる5つの施策](https://ai.7senses.co.jp/ai-marketing/btob-cvr-kaizen/)で解説しています。
 
 ## よくある質問
 

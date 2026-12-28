@@ -46,6 +46,18 @@
 /seo/fudousan-seo-consulting/ /aio/aio-taisaku-guide/ 301
 /seo/fudousan-seo-consulting /aio/aio-taisaku-guide/ 301
 
+# 統合（2026-12-28）: seo-taisaku-hiyou-hikaku → homepage-seo-taisaku-hiyou
+/seo/seo-taisaku-hiyou-hikaku/ /seo/homepage-seo-taisaku-hiyou/ 301
+/seo/seo-taisaku-hiyou-hikaku /seo/homepage-seo-taisaku-hiyou/ 301
+
+# 統合（2026-12-28）: btob-seo-taisaku → btob-cvr-kaizen
+/seo/btob-seo-taisaku/ /ai-marketing/btob-cvr-kaizen/ 301
+/seo/btob-seo-taisaku /ai-marketing/btob-cvr-kaizen/ 301
+
+# 統合（2026-12-28）: fudousan-hp-yokuaru-shitsumon → fudousan-hp-tesuryo-setsumei
+/aio/fudousan-hp-yokuaru-shitsumon/ /aio/fudousan-hp-tesuryo-setsumei/ 301
+/aio/fudousan-hp-yokuaru-shitsumon /aio/fudousan-hp-tesuryo-setsumei/ 301
+
 # 用語集（1語1ページ → 1ページ）。旧URLはまとめたページの該当箇所へ
 /glossary/f7ad398a6b/  /glossary/#f7ad398a6b  301
 /glossary/b1622b608b/  /glossary/#b1622b608b  301
@@ -88,7 +100,6 @@
 /glossary/68cf068bed/  /glossary/#68cf068bed  301
 /glossary/fc2016d633/  /ai-marketing/ai-shukyaku-guide/  301
 /glossary/165c653a39/  /aio/btob-llmo-taisaku/  301
-/glossary/2c16c4201a/  /seo/btob-seo-taisaku/  301
 /glossary/eab4e0a2b7/  /ai-marketing/btob-lead-kakutoku-hoho/  301
 /glossary/bd5b9a4b0a/  /glossary/#bd5b9a4b0a  301
 /glossary/5b8f146a21/  /glossary/#5b8f146a21  301
@@ -118,7 +129,6 @@
 /glossary/567d37b1ee/  /glossary/#567d37b1ee  301
 /glossary/0acea0fe24/  /seo/seo-taisaku-shoki-hiyou/  301
 /glossary/cbc4a81709/  /seo/seo-taisaku-gaichuu-hiyou/  301
-/glossary/989a47682c/  /seo/seo-taisaku-hiyou-hikaku/  301
 /glossary/78b49bc554/  /seo/seo-taisaku-hiyou-setsuyaku/  301
 /glossary/503d1daab0/  /seo/seo-taisaku-kaisha-erabikata/  301
 /glossary/82248fd215/  /glossary/#82248fd215  301

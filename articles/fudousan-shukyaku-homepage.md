@@ -140,7 +140,7 @@ AIに不動産会社を探す質問をすると、回答の81.2%が不動産会�
 
 当社は自社サイトで「AIはQ&A形式を拾いやすい」という表面的な情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました。**表示回数は横ばいで、AI検索での紹介・表示にも効果はありませんでした**（2026年2月・AIO対策の初期）。
 
-原因は、答えがどの会社にも書ける一般論だったことです。Googleの<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" target="_blank" rel="noopener">有用なコンテンツの作成に関する説明</a>も、検索順位のためだけに作る内容を避けるよう求めています。避け方は、電話や店頭で実際に聞かれた質問だけを載せることです。書き方は[不動産会社ホームページのよくある質問](/aio/fudousan-hp-yokuaru-shitsumon/)で扱っています。
+原因は、答えがどの会社にも書ける一般論だったことです。Googleの<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" target="_blank" rel="noopener">有用なコンテンツの作成に関する説明</a>も、検索順位のためだけに作る内容を避けるよう求めています。避け方は、電話や店頭で実際に聞かれた質問だけを載せることです。書き方は[不動産会社ホームページのよくある質問](/aio/fudousan-hp-tesuryo-setsumei/)で扱っています。
 
 <div class="cta-box"><p>今のホームページで残すべきページと足すべきページを、無料で点検します。</p><a class="cta-button" href="/lp/">AI検索対策の無料相談はこちら</a></div>
 

@@ -173,6 +173,11 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
    "mentions": [
     {
      "@type": "Thing",
+     "name": "Google AI Overview",
+     "sameAs": "https://support.google.com/websearch/answer/14901683"
+    },
+    {
+     "@type": "Thing",
      "name": "ChatGPT",
      "sameAs": "https://ja.wikipedia.org/wiki/ChatGPT"
     },
@@ -261,6 +266,22 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
       "@type": "Answer",
       "text": "特例で受け取る会社は書いてください。受け取らない会社は、原則の上限で受け取ると書けば、売主の不安が減ります。"
      }
+    },
+    {
+     "@type": "Question",
+     "name": "質問は何問くらい載せればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "数より中身です。電話で月に何度も聞かれる質問から、答えを社内で決めたものだけを10問前後で始めます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "FAQの構造化データは入れたほうがよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "必須ではありません。GoogleはFAQの検索結果での表示を2026年5月7日にやめました。答えの中身が先です。"
+     }
     }
    ]
   }
@@ -328,7 +349,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
   <div class="article-layout">
     <aside class="article-side">
       <div class="side-sticky">
-        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">8項目</span></summary><ol><li><a href="#_1">不動産会社のホームページで手数料を説明するのはなぜ？</a></li><li><a href="#4">手数料の説明ページに書く4つの項目</a></li><li><a href="#_2">売買・賃貸・空き家で手数料の説明を書き分ける</a></li><li><a href="#3ng">手数料の説明で外す3つのNGと避け方</a></li><li><a href="#_3">手数料ページを先に作る会社・後回しにする会社</a></li><li><a href="#_7">手数料の説明を直したあとに確かめること</a></li><li><a href="#_8">よくある質問</a></li><li><a href="#_9">まとめ: 不動産会社の手数料説明は上限と自社の額を分けて書く</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
+        <nav class="toc" aria-label="目次"><details><summary class="toc-title">目次<span class="toc-n">8項目</span></summary><ol><li><a href="#_1">不動産会社のホームページで手数料を説明するのはなぜ？</a></li><li><a href="#4">手数料の説明ページに書く4つの項目</a></li><li><a href="#_4">売買・賃貸・空き家で手数料の説明を書き分ける</a></li><li><a href="#3ng">手数料の説明で外す3つのNGと避け方</a></li><li><a href="#_7">手数料ページを先に作る会社・後回しにする会社</a></li><li><a href="#_12">手数料の説明を直したあとに確かめること</a></li><li><a href="#_13">よくある質問</a></li><li><a href="#_14">まとめ: 不動産会社の手数料説明は上限と自社の額を分けて書く</a></li></ol></details></nav><script>if(matchMedia("(min-width: 1100px)").matches)document.currentScript.previousElementSibling.querySelector("details").open=true</script>
         <div class="side-cta">
           <div class="t">AI検索時代の集客、<br>無料で現状分析します</div>
           <a class="btn btn-primary" href="/lp/fudosan/" data-cta="article_side_lp">無料相談を見てみる</a>
@@ -359,6 +380,8 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>国土交通省は<a href="https://www.mlit.go.jp/totikensangyo/const/1_6_bf_000013.html" target="_blank" rel="noopener">消費者向けの不動産取引のお知らせ</a>で、手数料の額を媒介契約の前に合意しておくよう勧めています。理由は「契約後トラブルの未然防止のため」です。<strong>相談者は、会社に電話する前にこの点を自分で調べています。</strong></p>
 <p>AIも同じ質問に答えます。当社は2026年10月に、4つのAI（ChatGPT・Gemini・Claude・Perplexity）へ不動産に関する質問を100問聞き、答えの出典2465件を種類ごとに数えました。</p>
 <p>不動産会社を探す質問では、出典の39.2%が不動産ポータル・比較サイト、36.5%が不動産会社の公式サイトでした。費用・選び方・手続き・物件探しを調べる質問では、回答の80.5%が不動産会社の公式サイトを1つ以上出典にしていました。</p>
+<p>同じ調べでは、不動産会社を探す質問で、公式サイトを出典にした回答は81.2%でした。不動産ポータル・比較サイトは76.2%でした（出典: <a href="https://ai.7senses.co.jp/research/fudosan-ai-sources/" target="_blank" rel="noopener">業種調査</a>）。</p>
+<p>不動産の下調べは、質問の形で打たれがちです。55,393件の検索を調べた<a href="https://arxiv.org/abs/2605.14021" target="_blank" rel="noopener">2026年の学術調査</a>では、AI Overviewの表示率は全体で13.7%でした。質問形の検索では<strong>64.7%</strong>でした。</p>
 <p><strong>費用の質問では、不動産会社の公式サイトが答えの根拠に選ばれやすいと言えます。</strong>手数料の説明ページは、その根拠になる場所です。</p>
 <h2 id="4">手数料の説明ページに書く4つの項目</h2>
 <p>不動産会社の手数料の説明ページには、法律の上限・自社が受け取る額・含まれない費用・合意の時期の4項目を書きます。</p>
@@ -368,8 +391,82 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>3つ目は<strong>手数料に含まれない費用</strong>です。登記や測量のように、仲介手数料とは別に払う費用の有無を分けて書きます。</p>
 <p>4つ目は<strong>合意の時期</strong>です。媒介契約を結ぶ前に、上限の範囲内で額を合意すると書きます。</p>
 <p>国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" target="_blank" rel="noopener">総額表示の説明</a>では、消費者へ前もって表示する価格は税込の表示が義務です。表示の媒体は問わないとされています。<strong>手数料の額を載せるなら、税込の額を先に書いてください。</strong></p>
+<h3 id="_2">載せる質問は電話と店頭で聞かれた言葉から選ぶ</h3>
+<p>手数料まわりの質問は、想像で作らず、電話と店頭で実際に聞かれたものから選びます。</p>
+<p>AIの答えを、そのまま自社の答えに使うのは避けてください。金額・期間・手順は、自社の答えで書き分けられる部分だからです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">聞かれる質問</th>
+<th style="text-align: left;">答えに要る社内の事実</th>
+<th style="text-align: left;">答えを決める人</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">査定は無料ですか？</td>
+<td style="text-align: left;">無料の範囲と、有料になる条件</td>
+<td style="text-align: left;">売買の責任者</td>
+</tr>
+<tr>
+<td style="text-align: left;">仲介手数料はいくら？</td>
+<td style="text-align: left;">計算方法と、上限の根拠</td>
+<td style="text-align: left;">経営者</td>
+</tr>
+<tr>
+<td style="text-align: left;">売れるまで何か月？</td>
+<td style="text-align: left;">自社で扱った取引の期間の傾向</td>
+<td style="text-align: left;">売買の営業担当</td>
+</tr>
+<tr>
+<td style="text-align: left;">入居まで何日かかる？</td>
+<td style="text-align: left;">申込から鍵渡しまでの段取り</td>
+<td style="text-align: left;">賃貸の営業担当</td>
+</tr>
+<tr>
+<td style="text-align: left;">対応エリアはどこまで？</td>
+<td style="text-align: left;">市区町村名の一覧</td>
+<td style="text-align: left;">経営者</td>
+</tr>
+</tbody>
+</table></div>
+<p>表の真ん中の列が書けない質問は、まだ載せる段階にありません。<strong>答えを社内で決めてから載せてください。</strong></p>
+<p>仲介手数料の上限は、国土交通省の告示<a href="https://www.mlit.go.jp/notice/noticedata/sgml/1970/26197000/26197000.html" target="_blank" rel="noopener">「宅地建物取引業者が宅地又は建物の売買等に関して受けることができる報酬の額」</a>で決まっています。答えには、自社の計算方法と告示の根拠を並べて書きます。</p>
+<p>以前は、FAQの構造化データを入れると検索結果に質問が並びました。<a href="https://developers.google.com/search/docs/appearance/structured-data/faqpage" target="_blank" rel="noopener">Googleの公式文書</a>によると、この表示は2026年5月7日から出なくなりました。</p>
+<p><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">GoogleのAI機能の説明</a>は、AI Overviewに出るための特別な構造化データは無いとしています。効くのはタグではなく、答えの中身です。</p>
+<h3 id="_3">答えは「条件→事実→時点」の順に書く</h3>
+<p>手数料の質問の答えは、条件を先に置き、社内で確かめた事実と時点を添えて2〜3文で書きます。</p>
+<p>条件が先にあると、読者は自分に当てはまるかを判断できます。AIも1組だけを切り出して使えます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">書き方</th>
+<th style="text-align: left;">例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">NG</td>
+<td style="text-align: left;">査定は物件によって異なります。お気軽にご相談ください。</td>
+</tr>
+<tr>
+<td style="text-align: left;">OK</td>
+<td style="text-align: left;">机上査定は無料です。訪問査定も、売却の依頼前なら無料です（2026年10月時点）。</td>
+</tr>
+<tr>
+<td style="text-align: left;">NG</td>
+<td style="text-align: left;">鍵のお渡しは状況によります。</td>
+</tr>
+<tr>
+<td style="text-align: left;">OK</td>
+<td style="text-align: left;">審査に通った後、契約と入金が済めば鍵を渡します。審査の日数は管理会社ごとに違います。</td>
+</tr>
+</tbody>
+</table></div>
+<p>※ 上の表のOKの例は、書き方を示すための例です。自社の実際の条件に置き換えてください。</p>
+<p>答えの中で「これ」「それ」を使わないでください。AIは1組ずつ切り出すので、主語の無い答えは意味を失います。詳しい説明が要る質問は、答えの最後に詳しいページへのリンクを置きます。</p>
 <aside class="scan-box scan-mid" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">不動産のサイトは、AIと検索に読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="ind" value="不動産"><input type="hidden" name="src" value="article_mid"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_mid_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_mid_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
-<h2 id="_2">売買・賃貸・空き家で手数料の説明を書き分ける</h2>
+<h2 id="_4">売買・賃貸・空き家で手数料の説明を書き分ける</h2>
 <p>不動産会社の手数料の上限は、売買か賃貸か、800万円以下の空き家等や長期の空き家等の特例に当たるかで4つに分かれます。</p>
 <p>あわせて<a href="/aio/aio-gaichuu/">AIO外注の丸投げで失敗する4つの判断｜渡すもの一覧</a>もご覧ください。</p>
 <figure><img src="/images/fudousan-hp-tesuryo-setsumei/torihiki.png" loading="lazy" decoding="async" alt="売買の原則・800万円以下の空き家等・賃貸の原則・長期の空き家等の4つの取引ごとに、手数料の上限とページに添えることを比べた表"></figure>
@@ -422,11 +519,18 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <h3 id="ng3-qa">NG3: 薄いQ&amp;Aを数だけ増やす</h3>
 <p>当社は自社サイトで「AIはQ&amp;A形式を拾いやすい」という情報をもとに、内容の薄い「よくある質問と回答」を約30問載せました（2026年2月・AIO対策の初期）。表示回数は横ばいで、AI検索での紹介・表示にも効果はありませんでした。</p>
 <p>当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、進め方の手順に触れたものは0件、専門家への相談は1件でした。母数が小さいため、傾向を見る参考値です。</p>
-<p>原因は、質の低いQ&amp;Aを量だけ増やしたことです。避け方は、電話や店頭で実際に聞かれた手数料の質問だけを、条件つきの答えで書くことです。質問の選び方は<a href="/aio/fudousan-hp-yokuaru-shitsumon/">不動産会社ホームページのよくある質問</a>で扱っています。</p>
+<p>原因は、質の低いQ&amp;Aを量だけ増やしたことです。避け方は、電話や店頭で実際に聞かれた手数料の質問だけを、条件つきの答えで書くことです。質問の選び方は、前の節の表のとおりです。</p>
+<p>当社は、この約30問を載せる前後の表示回数を比べて、量の判断が誤りだったと分かりました。2026年1月に月120回だった検索の表示は、載せた後の2026年3月も月120回で横ばいでした。<span class="txt-red">質の低いQ&amp;Aを量だけ増やしても評価されません。</span></p>
+<h3 id="_5">補足: 「ご相談ください」で答えを終えない</h3>
+<p>手数料の質問に「お気軽にご相談ください」で答えると、読者は答えを得られずにページを離れます。</p>
+<p>原因は、問い合わせに誘いたい気持ちで答えを伏せることです。避け方は、1文目で答えを言い切り、相談の案内は答えの後ろに置くことです。</p>
+<h3 id="_6">補足: 「最安」「必ず」と言い切らない</h3>
+<p>根拠の無い言い切りは、AIの答えにそのまま写って広がるため、事実に言い換えます。</p>
+<p><a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/" target="_blank" rel="noopener">消費者庁の景品表示法の説明</a>は、実際より優良・有利に見せる表示を規制しています。件数や期間など、社内の記録で確かめた事実に言い換えてください。</p>
 <div class="cta-box"><p>自社の手数料の説明がAIの答えでどう使われているか、4つのAIで確かめて無料でお伝えします。</p><a class="cta-button" href="/tools/url-check/" data-cta="article_body_url_check" data-ab="body_scan" data-ab-b="AIと検索に読まれているか無料で調べる">御社のサイトを30秒で無料診断する</a></div>
 
 <p>自社サイトがAI検索にどこまで対応できているかは、<a href="/tools/aio-check/">AIO診断（無料・30秒）</a>で見られます。登録は要らず、結果はその場で出ます。</p>
-<h2 id="_3">手数料ページを先に作る会社・後回しにする会社</h2>
+<h2 id="_7">手数料ページを先に作る会社・後回しにする会社</h2>
 <p>手数料の電話が全体の3割以上なら説明ページを先に作り、3割未満なら査定ページを先に整えます。</p>
 <p>近い論点を<a href="/aio/fudousan-kaisha-shukyaku-houhou/">不動産会社の集客方法</a>で扱っています。</p>
 <div class="table-wrap"><table>
@@ -458,23 +562,36 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p><strong>空き家の売却相談が多い会社なら、特例の説明から作ってください。</strong>売主が最も迷うのが、特例で手数料がいくらになるかだからです。</p>
 <p><strong>紹介と既存の取引先で件数が埋まる会社は、手数料ページを後回しにしてください。</strong>当社の判断では、新しい反響を受ける余力が無いと、ページを作っても相談に応えきれないためです。</p>
 <p>不動産会社の集客の支援で効いたのは、記事の更新とサイトの改善でした。品質の基準に届かない更新と、どこにでもある内容の記事は効きませんでした（2026年10月時点、不動産会社4社の支援を通して）。<strong>上限の式を写しただけのページは、どこにでもある内容に当たります。</strong></p>
-<h3 id="_4">作る費用の目安</h3>
+<h3 id="_8">作る費用の目安</h3>
 <p>手数料の説明ページを作る費用の目安は、2026年10月時点の相場の見立てです。記事作成ツールは月4〜5万円前後で、全体のキーワード設計が無いことがあり、記事の質は低〜中です。</p>
 <p>内製＋有料ツールは月数万〜数十万円です。外部委託は、部分支援が月数十万円〜、キーワード設計から運用まで一括なら月20万円以上です（いずれも相場の見立て）。</p>
 <p>手数料ページの作り方は、ページ数と担当者の空きで内製か外注かを分けます。手数料の1ページと特例の1ページだけなら、営業担当が書く内製で足ります。</p>
 <p>質問ごとにページを増やすなら、キーワード設計から運用まで一括で任せる形が、記事作成ツールとの質の差を抑えられます。担当者が書く時間を毎月取れないときも、外注を選びます。</p>
-<h3 id="_5">自社の電話の記録を当てはめる</h3>
+<h3 id="_9">自社の電話の記録を当てはめる</h3>
 <p>仮に、1か月の電話が30本で、手数料だけを聞く電話が9本なら、全体の3割です。数える母数は「1か月の電話の問い合わせ全体の本数」に揃えてください。</p>
 <p>当社の判断では、手数料の電話が全体の3割を超えるなら、説明ページを先に作ります。3割を目安にしたのは、3本に1本が同じ説明になると、営業担当が毎週くり返す量になると考えるためです。実績の統計ではありません。</p>
 <p>3割に届かないなら、売却相談の入口になる査定ページを先に整えます。手順は、査定の依頼方法、必要な書類、査定後の流れの順に書き、最後に手数料の4項目へのリンクを置くことです。</p>
 <p>賃貸中心で手数料の電話が少ない会社も、借主と貸主の負担を書く1ページだけにとどめて構いません。業種や規模で電話の割合は違うため、3割は自社の記録で見直してください。</p>
 <p>800万円以下の特例を使うかは、売主に事前に説明して合意を取れるか、1件ごとの手間に見合うかで決めます。当社の判断では、合意の説明に時間を割けない会社は、原則の上限で受けると書くほうが誤解を防げます。</p>
 <p>自社が受け取る額は、次の分かれ目で決めてよいです。条件を下げて受ける会社は、下げる条件を書きます。上限で受ける会社は、上限と時期を書けば足ります。消費税の扱いは、免税か課税かが社内で決まっていれば自分で書いてよいです。決まっていなければ、税理士に聞いてから額を載せます。</p>
-<h3 id="_6">今日やること</h3>
+<h3 id="faq">FAQ全体を先に作るかの分かれ道</h3>
+<p>手数料以外の質問も含めてFAQを広げるなら、同じ質問の電話の多さと、物件情報の新しさで順番を決めます。</p>
+<ul>
+<li>同じ質問の電話が月10本以上あるなら、FAQを先に作ってください。繰り返されるのは、答えがサイトに無いからだと当社は判断しています。</li>
+<li>物件情報が古いなら、物件ページを先に直してください。成約済みの物件が残ると、FAQを整えても入口で信頼を失います。</li>
+<li>紹介だけで受注が埋まっているなら、今は見送ってかまいません。</li>
+<li>電話が多くても、答えを決める担当者を置けないなら、質問を10問前後にとどめます。</li>
+</ul>
+<p>月10本という目安は、測った統計ではなく当社の判断です。電話の記録を取っていない会社は、最初の1か月、営業担当が同じ質問の電話を紙1枚に正の字で数えてください。</p>
+<h3 id="_10">公開した答えを見直す担当と時期</h3>
+<p>手数料・査定・対応エリアを変えた月に、その答えを社内で決めた担当者が見直します。</p>
+<p>答えが古いまま残ると、電話で話す内容とサイトの答えが食い違います。見直しの決まりは2つで足ります。答えごとに「2026年10月時点」のように時点を書くことと、条件を変えた月に答えも直すことです。</p>
+<p>担当者を置けないなら、質問を10問前後にとどめてください。直す人のいない答えを増やすより、少ない答えを新しく保つほうが信頼されます。</p>
+<h3 id="_11">今日やること</h3>
 <p>まず「自社の地域名 仲介手数料」をChatGPTとPerplexityに聞いてください。答えの出典に自社のサイトが出るか、日付・AIの名前・質問の文と一緒に記録します。</p>
 <p>次に、自社の手数料の説明に「2024年7月」以降の特例が入っているかを確かめてください。入っていなければ、確認日の行と一緒に書き直します。</p>
 <p>AIの答えの出典に自社のサイトが出たなら、その説明が古くないかを読み直します。出なかったなら、手数料の4項目が1ページにそろっているかを見て、足りない項目を書き足してから、同じ質問で聞き直します。</p>
-<h2 id="_7">手数料の説明を直したあとに確かめること</h2>
+<h2 id="_12">手数料の説明を直したあとに確かめること</h2>
 <p>手数料の説明を直したあとは、手数料の語での検索順位と、手数料を聞く電話の数の2つを月1回確かめます。</p>
 <p>検索順位は、10位以内に入るかで結果が大きく変わります。当社の3サイトで2026年6月23日〜9月20日に計測した表示7,015回の集計では、順位の帯ごとのクリック率は次のとおりでした。</p>
 <figure><img src="/images/fudousan-hp-tesuryo-setsumei/ctr.png" loading="lazy" decoding="async" alt="1〜3位・4〜10位・11〜20位の検索順位の帯ごとのクリック率を比べた棒グラフ"></figure>
@@ -505,8 +622,11 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <p>不動産会社の支援で、ホームページの土台（質の高いよくある質問・質の高い記事の投稿・権威性の表示）を整え、3か月で問い合わせが2件から5件に増えました（2026年10月まで）。この数字は1社の例で、手数料の説明だけの効果ではありません。</p>
 <p>次の2つは、手数料の説明を含む不動産会社のAIO支援全体の成果です。不動産会社の支援では、売却査定の依頼と、物件を買いたい人からの問い合わせがどちらも増えました（2026年10月まで）。不動産会社のAIO支援で行ったのは、査定ページの新設と、物件のエリア情報の充実でした（2026年10月まで）。</p>
 <p>同じ不動産会社のお客様の声（2026-10）では、「査定サイトを作成していただき、AIO対策を行ったことで、サイトからの問い合わせが増えました。」とありました。</p>
+<p>名古屋の不動産会社の支援では、「愛知県 名古屋市」の語での順位が、2026年4月ごろからの約6か月で23位から3位に上がりました。問い合わせはフォームの通知メールで数え、2026年4月の月6件が2026年10月に月12件になりました。</p>
+<p>この2件から5件の例と名古屋の例は、各1社の結果です。FAQ以外の施策の影響を切り分けていません。効果の保証ではなく、見方の参考にしてください。</p>
+<p>問い合わせの中身も見てください。手数料や査定の有無だけを聞く電話が減り、具体的な相談が増えれば効いています。</p>
 <p>手数料の説明は、その土台の1ページです。AIOの運用を任された会社では順位が上がり、早い会社では2か月で問い合わせが入り、成約にもつながりました（2026年10月まで）。AIでの見え方を確かめる手順は<a href="/aio/fudousan-aio-taisaku-yarikata/">不動産会社のAIO対策のやり方</a>にまとめています。</p>
-<section class="topic-box" style="margin:32px 0;padding:18px 20px;border:1px solid #dbe4f0;border-radius:12px"><p style="margin:0 0 8px;font-weight:700">テーマ「ホームページ」の記事（全19本）</p><p>このテーマの全体像は <a href="/ai-marketing/koumuten-hp-shukyaku/"><strong>工務店のホームページ集客とは？反響を増やす必須6要素</strong></a> にまとめています。</p><ul><li><a href="/aio/shika-hp-shoshin-annai/">歯科医院ホームページの初診案内とは？書く6項目と3つのNG</a></li><li><a href="/aio/homepage-shukyaku-daikou/">ホームページ集客代行で成果が出ない3つの原因と任せる前の準備</a></li><li><a href="/seo/homepage-seo-taisaku-hiyou/">ホームページのSEO対策費用｜相場4区分と元が取れる3位の境目</a></li></ul><p style="margin:8px 0 0"><a href="/topics/107cc2af/">テーマの一覧へ →</a></p></section><h2 id="_8">よくある質問</h2>
+<section class="topic-box" style="margin:32px 0;padding:18px 20px;border:1px solid #dbe4f0;border-radius:12px"><p style="margin:0 0 8px;font-weight:700">テーマ「ホームページ」の記事（全18本）</p><p>このテーマの全体像は <a href="/ai-marketing/koumuten-hp-shukyaku/"><strong>工務店のホームページ集客とは？反響を増やす必須6要素</strong></a> にまとめています。</p><ul><li><a href="/aio/shika-hp-shoshin-annai/">歯科医院ホームページの初診案内とは？書く6項目と3つのNG</a></li><li><a href="/aio/homepage-shukyaku-daikou/">ホームページ集客代行で成果が出ない3つの原因と任せる前の準備</a></li><li><a href="/seo/homepage-seo-taisaku-hiyou/">ホームページのSEO対策費用｜相場4区分と元が取れる3位の境目</a></li></ul><p style="margin:8px 0 0"><a href="/topics/107cc2af/">テーマの一覧へ →</a></p></section><h2 id="_13">よくある質問</h2>
 <div class="faq">
 <details><summary>仲介手数料の説明ページは自社だけで作れますか？</summary><p class="faq-a">作れます。上限は国土交通省の説明どおりに書き、自社が受け取る額と時期は社内で決めれば、営業担当が書けます。</p></details>
 <details><summary>手数料の説明ページを外に頼むと何をしてもらえますか？</summary><p class="faq-a">当社では、質問ごとのページ設計、AIの答えでの出典の計測、サイトの土台の改修を支援します。</p></details>
@@ -514,10 +634,12 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 <details><summary>手数料の説明ページを作らなくてよい不動産会社はありますか？</summary><p class="faq-a">紹介と既存の取引先だけで受けられる件数が埋まる会社です。新しい反響を増やす予定が無いなら、今の顧客対応を優先してください。</p></details>
 <details><summary>「仲介手数料は上限の額です」と書くだけでは足りませんか？</summary><p class="faq-a">足りません。上限は受け取れる額の天井です。自社が受け取る額と、いつ合意するかを同じページに書いてください。</p></details>
 <details><summary>800万円以下の空き家等の特例は、ホームページに書いたほうがよいですか？</summary><p class="faq-a">特例で受け取る会社は書いてください。受け取らない会社は、原則の上限で受け取ると書けば、売主の不安が減ります。</p></details>
+<details><summary>質問は何問くらい載せればよいですか？</summary><p class="faq-a">数より中身です。電話で月に何度も聞かれる質問から、答えを社内で決めたものだけを10問前後で始めます。</p></details>
+<details><summary>FAQの構造化データは入れたほうがよいですか？</summary><p class="faq-a">必須ではありません。GoogleはFAQの検索結果での表示を2026年5月7日にやめました。答えの中身が先です。</p></details>
 </div>
 
 <p>ホームページ全体を作り直すか迷っているなら、<a href="/aio/fudousan-shukyaku-homepage/">不動産の集客ホームページで外す4つのNG</a>で点検の順番を確かめてください。</p>
-<h2 id="_9">まとめ: 不動産会社の手数料説明は上限と自社の額を分けて書く</h2>
+<h2 id="_14">まとめ: 不動産会社の手数料説明は上限と自社の額を分けて書く</h2>
 <p>不動産会社のホームページの手数料説明は、法律の上限・自社が受け取る額・含まれない費用・合意の時期の4項目を分けて書きます。</p>
 <p>上限は国土交通省の説明どおりに書き、2024年7月以降の空き家等の特例に直っているかを確かめます。電話で手数料を聞かれることが多い会社ほど、説明ページを先に作ってください。</p>
 <p>今日できる一歩は、「自社の地域名 仲介手数料」をAIに聞き、出典に自社のサイトが出るかを記録することです。</p>
@@ -526,7 +648,7 @@ window.addEventListener('load',function(){setTimeout(function(){var s=document.c
 
       <aside class="scan-box scan-bottom" aria-label="30秒のサイト診断"><p class="sb-kicker">無料・登録不要・30秒</p><p class="sb-head">不動産のサイトは、AIと検索に読まれていますか？</p><p class="sb-sub">URLを入れるだけで、AIのクローラーが入れるか・検索に出る設定か・内容を読み取れるかを14項目で測り、その場で点数と直し方を出します。</p><form class="sb-form" action="/lp/" method="get"><input type="hidden" name="ind" value="不動産"><input type="hidden" name="src" value="article_bottom"><input type="url" name="check" required inputmode="url" placeholder="https://example.co.jp" aria-label="ホームページのURL"><button type="submit" class="btn btn-primary" data-cta="article_bottom_scan">30秒で診断する</button></form><p class="sb-alt">AIに「おすすめは？」と聞いたとき、御社が出てくるかを確かめるなら <a href="/tools/ai-check/" data-cta="article_bottom_ai_check">AI診断（地域と業種を入れるだけ・無料）</a></p></aside>
 
-      <section class="related industry-box"><h2>不動産の集客をまとめて見る</h2><ul><li><a href="/aio/fudousan-seo-nasu/">那須の不動産会社がSEOで遠方の買い手に選ばれるには？語の型とNG</a><span class="tag">AIO・LLMO</span></li><li><a href="/aio/fudousan-hankyou-fuyasu-houhou/">不動産会社の反響を増やす方法は？経路の数え方と外す3つのNG</a><span class="tag">AIO・LLMO</span></li><li><a href="/aio/fudousan-hanbouki-shukyaku/">不動産の繁忙期集客はいつから？AI検索で出遅れる3つの原因</a><span class="tag">AIO・LLMO</span></li></ul><p><a class="more" href="/industry/fudosan/">不動産の記事を全部見る（26本）→</a></p></section><section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/gyoushu-betsu-ctr/">業種別の検索クリック率（表示11,728回の集計）</a>（母数11,728回（表示）・2026-09-27〜2026-12-25）</li><li><a href="/data/jidou-shusei-no-kouka/">記事の自動修正の効き（1051本の前後比較）</a>（母数1,051本（記事）・2026-08-28〜2026-12-25）</li><li><a href="/data/juni-naibu-link/">検索順位ごとの内部リンク本数（558本の集計）</a>（母数558本・2026-09-27〜2026-12-25）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
+      <section class="related industry-box"><h2>不動産の集客をまとめて見る</h2><ul><li><a href="/aio/fudousan-seo-nasu/">那須の不動産会社がSEOで遠方の買い手に選ばれるには？語の型とNG</a><span class="tag">AIO・LLMO</span></li><li><a href="/aio/fudousan-hankyou-fuyasu-houhou/">不動産会社の反響を増やす方法は？経路の数え方と外す3つのNG</a><span class="tag">AIO・LLMO</span></li><li><a href="/aio/fudousan-hanbouki-shukyaku/">不動産の繁忙期集客はいつから？AI検索で出遅れる3つの原因</a><span class="tag">AIO・LLMO</span></li></ul><p><a class="more" href="/industry/fudosan/">不動産の記事を全部見る（25本）→</a></p></section><section class="related datasets"><h2>自社の一次データ</h2><ul><li><a href="/data/gyoushu-betsu-ctr/">業種別の検索クリック率（表示11,728回の集計）</a>（母数11,728回（表示）・2026-09-27〜2026-12-25）</li><li><a href="/data/jidou-shusei-no-kouka/">記事の自動修正の効き（1051本の前後比較）</a>（母数1,051本（記事）・2026-08-28〜2026-12-25）</li><li><a href="/data/juni-naibu-link/">検索順位ごとの内部リンク本数（558本の集計）</a>（母数558本・2026-09-27〜2026-12-25）</li></ul></section><section class="related"><h2>あわせて読みたい関連記事</h2><ul class="post-list">
     <li class="cat-aio"><a href="/aio/ai-kensaku-taiou-settei/"><span class="thumb"><img src="/images/shelf/aisearch-1.webp" alt="AI検索対応とは？公開前に済ませる7つの設定項目のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-09-16">2026.09.16</time><h3>AI検索対応とは？公開前に済ませる7つの設定項目<span class="tag">AIO・LLMO</span></h3></a></li>
     <li class="cat-aio"><a href="/aio/ai-kensaku-taisaku-dairiten-junbi/"><span class="thumb"><img src="/images/shelf/aisearch-2.webp" alt="AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-19">2026.10.19</time><h3>AI検索対策を代理店に頼んだら何を準備する？最初の90日の進み方<span class="tag">AIO・LLMO</span></h3></a></li>
     <li class="cat-aio"><a href="/aio/ai-overview-tenpo-shukyaku/"><span class="thumb"><img src="/images/shelf/marketing-2.webp" alt="AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方のアイキャッチ画像" width="1200" height="675" loading="lazy"></span><time datetime="2026-10-13">2026.10.13</time><h3>AI Overviewで店舗集客はできる？出る検索と出ない検索の見分け方<span class="tag">AIO・LLMO</span></h3></a></li>

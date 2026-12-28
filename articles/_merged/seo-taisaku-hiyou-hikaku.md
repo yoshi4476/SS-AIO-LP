@@ -1,4 +1,6 @@
 ---
+merged_into: homepage-seo-taisaku-hiyou
+merged_at: 2026-12-28
 title: SEO対策の費用比較で見落とす落とし穴3つ｜見積もりは6項目で並べる
 description: SEO対策の費用比較は、作業の範囲・6か月の総額・社内で用意するものをそろえてから行います。相場は記事作成ツールで月4〜5万円前後、一括の外部委託で月20万円以上です。当社が支援して伸びなかった7件のうち、予算が理由は1件でした。
 slug: seo-taisaku-hiyou-hikaku

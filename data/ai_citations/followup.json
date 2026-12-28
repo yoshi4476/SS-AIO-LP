@@ -3447,10 +3447,132 @@
     }
    },
    "cited": true
+  },
+  "clinic-shukyaku-houhou": {
+   "checked": "2026-12-28",
+   "site": "ai-lab",
+   "kw": "クリニック 集客 方法",
+   "published": "2026-11-18",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "digikar.m3.com",
+      "fujifilm.com",
+      "malna.co.jp",
+      "medical-reserve.co.jp",
+      "no-lang.com",
+      "omnidatabank.jp",
+      "pamxy.co.jp",
+      "phchd.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "ai.home-counseling.com",
+      "biz.service.ntt-east.co.jp",
+      "digikar.m3.com",
+      "gmotech.jp",
+      "home-counseling.com",
+      "lany.co.jp",
+      "nexer.co.jp",
+      "rockvil.jp"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "keiri-kichodaiko-kouka-jiki": {
+   "checked": "2026-12-28",
+   "site": "corporate",
+   "kw": "経理記帳代行",
+   "published": "2026-11-18",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "a-agent.co.jp",
+      "abc-tax.co.jp",
+      "biz.moneyforward.com",
+      "coconala.com",
+      "hirose-office.jp",
+      "i-nex.co.jp",
+      "keihi.com",
+      "toremaga.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "all-senmonka.jp",
+      "amiel.or.jp",
+      "ayusawa-partners.jp",
+      "bpo.drwallet.jp",
+      "grove-tf.co.jp",
+      "hnbo-h.com",
+      "kanbei.jp",
+      "kigyolog.com"
+     ]
+    }
+   },
+   "cited": false
+  },
+  "haisha-shukyaku-iriguchi": {
+   "checked": "2026-12-28",
+   "site": "ai-lab",
+   "kw": "歯医者 集客",
+   "published": "2026-11-19",
+   "engines": {
+    "ChatGPT": {
+     "cited": false,
+     "ours": [],
+     "sources": []
+    },
+    "Perplexity": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "dentalpracticeinsider.org",
+      "dentina.ai",
+      "heygen.com",
+      "medianv.com",
+      "relias.com",
+      "thedentalkrewe.com",
+      "theplanetsoft.com",
+      "zocdoc.com"
+     ]
+    },
+    "Claude": {
+     "cited": false,
+     "ours": [],
+     "sources": [
+      "coomil.co.jp",
+      "devo.jp",
+      "nexer.co.jp",
+      "sales-dx.jp"
+     ]
+    }
+   },
+   "cited": false
   }
  },
  "last_run": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "state": "ok",
   "checked": 8,
   "failed": 0,

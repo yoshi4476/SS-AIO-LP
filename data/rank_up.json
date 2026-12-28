@@ -1709,10 +1709,9 @@
  },
  "web-system-kaihatsu-hiyou": {
   "at": "2026-12-28",
-  "pos": 10.1,
-  "imp": 158,
-  "band": "4〜10位",
-  "site": "corporate"
+  "pos": 10.9,
+  "site": "corporate",
+  "by": "auto_rewrite"
  },
  "getsuji-kessan-shisanhyo-chigai": {
   "at": "2026-12-28",

@@ -628,7 +628,7 @@
     }
   },
   "measured": {
-    "date": "2026-12-21",
+    "date": "2026-12-28",
     "engines": [
       "ChatGPT",
       "Gemini",
@@ -637,8 +637,8 @@
     ],
     "sites": {
       "ai-lab": {
-        "queries": 23,
-        "asked": 23,
+        "queries": 24,
+        "asked": 24,
         "cited": 12,
         "items": [
           {
@@ -667,14 +667,11 @@
                 "cited": false,
                 "ours": [],
                 "sources": [
-                  "adrim.co.jp",
-                  "assist-centering.co.jp",
                   "biz.service.ntt-east.co.jp",
-                  "clasic.jp",
+                  "cl-mirai-lab.doctorsfile.jp",
                   "coomil.co.jp",
-                  "digikar.m3.com",
-                  "e-pace.co.jp",
-                  "gmotech.jp"
+                  "gmotech.jp",
+                  "lany.co.jp"
                 ]
               }
             },
@@ -1429,6 +1426,45 @@
             },
             "cited": false,
             "answered": true
+          },
+          {
+            "kw": "aio ツール",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio.as",
+                  "aio.build",
+                  "aio.tech",
+                  "aiotoolkit.com",
+                  "dolphinx.jp",
+                  "geo-llms.com",
+                  "kigyolog.com",
+                  "llmo.buzz"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-search.techsuite.co.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "jinrai.co.jp",
+                  "mediareach.co.jp",
+                  "pascaljp.com",
+                  "seedinc.jp",
+                  "tagiru.co.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
           }
         ]
       },
@@ -1689,12 +1725,12 @@
                 "sources": [
                   "biz.trans-suite.jp",
                   "boutex.jp",
-                  "branding-works.jp",
-                  "gimon-sukkiri.jp",
-                  "jp.indeed.com",
+                  "dictionary.goo.ne.jp",
+                  "jobjob.biz",
+                  "jobrouting.jp",
                   "meaning.jp",
                   "note.com",
-                  "topicks.jp"
+                  "study-z.net"
                 ]
               }
             },
@@ -2188,8 +2224,8 @@
         ]
       },
       "subsidy": {
-        "queries": 21,
-        "asked": 21,
+        "queries": 22,
+        "asked": 22,
         "cited": 8,
         "items": [
           {
@@ -2865,6 +2901,52 @@
                   "issoh.co.jp",
                   "itmedia.co.jp",
                   "l3.j-carnet.co.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 会社",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "connectablue.com",
+                  "feelflow.net",
+                  "koukoku.jp",
+                  "lany.co.jp",
+                  "luminage.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "1st-net.jp",
+                  "aspicjapan.org",
+                  "boxil.jp",
+                  "cinc-j.co.jp",
+                  "decade.jp",
+                  "digi-mado.jp",
+                  "leadcreation.co.jp",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "amanaut.co.jp",
+                  "andmedia.co.jp",
+                  "aspicjapan.org",
+                  "bakuri.co.jp",
+                  "biz.ai-hack.jp",
+                  "cinc-j.co.jp",
+                  "digi-mado.jp",
+                  "media.management-club.jp"
                 ]
               }
             },

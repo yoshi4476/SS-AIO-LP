@@ -381,10 +381,6 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-llmo-taisaku/mistakes.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/btob-llmo-taisaku/methods.png</image:loc></image:image>
   </url>
-  <url><loc>https://ai.7senses.co.jp/seo/btob-seo-taisaku/</loc><lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/btob-seo-taisaku/mistakes.png</image:loc></image:image>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/btob-seo-taisaku/steps.png</image:loc></image:image>
-  </url>
   <url><loc>https://ai.7senses.co.jp/meo/byoin-kuchikomi-henshin-reibun/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/byoin-kuchikomi-henshin-reibun/flow.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/byoin-kuchikomi-henshin-reibun/ng-list.png</image:loc></image:image>
@@ -582,11 +578,6 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-tesuryo-setsumei/torihiki.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-tesuryo-setsumei/hyouki.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-tesuryo-setsumei/ctr.png</image:loc></image:image>
-  </url>
-  <url><loc>https://ai.7senses.co.jp/aio/fudousan-hp-yokuaru-shitsumon/</loc><lastmod>2026-10-23</lastmod>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-yokuaru-shitsumon/ng-ok.png</image:loc></image:image>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-yokuaru-shitsumon/handan.png</image:loc></image:image>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-hp-yokuaru-shitsumon/kakunin.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/aio/fudousan-kaisha-shukyaku-houhou/</loc><lastmod>2026-10-21</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/fudousan-kaisha-shukyaku-houhou/kikan.png</image:loc></image:image>
@@ -1071,11 +1062,6 @@
     <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-google/shiharai-tree.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-google/seo-koukoku-matrix.png</image:loc></image:image>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-google/kyou-flow.png</image:loc></image:image>
-  </url>
-  <url><loc>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-hikaku/</loc><lastmod>2026-11-26</lastmod>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-hikaku/iraisaki-matrix.png</image:loc></image:image>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-hikaku/riyu-bars.png</image:loc></image:image>
-    <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-hikaku/kurabekata-vs.png</image:loc></image:image>
   </url>
   <url><loc>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-kanjoukamoku/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://ai.7senses.co.jp/images/seo-taisaku-hiyou-kanjoukamoku/bunrui.png</image:loc></image:image>

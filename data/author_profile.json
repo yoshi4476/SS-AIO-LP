@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "same_as": [
   "https://www.linkedin.com/in/yu-haraguchi",
   "https://note.com/yu_haraguchi",
@@ -8,18 +8,6 @@
  ],
  "mentions": [],
  "works": [
-  {
-   "kind": "動画",
-   "title": "士業の集客代行で失敗する3つの落とし穴と依頼先の見分け方",
-   "url": "https://www.youtube.com/watch?v=BuzWevdyDBs",
-   "date": "2026-10-23"
-  },
-  {
-   "kind": "動画",
-   "title": "士業のポータルサイト頼みはNG？AIの出典2,343件で見る使い分け",
-   "url": "https://www.youtube.com/watch?v=1my8sWPTZds",
-   "date": "2026-10-24"
-  },
   {
    "kind": "動画",
    "title": "research-ec",
@@ -127,6 +115,18 @@
    "title": "research-inshoku",
    "url": "https://www.youtube.com/watch?v=8Lcm2wTHOyo",
    "date": "2026-12-21"
+  },
+  {
+   "kind": "動画",
+   "title": "不動産のAI検索対策｜AI Overviewで選ばれる4つの実践ステップ",
+   "url": "https://www.youtube.com/watch?v=WrT4uCgItv8",
+   "date": "2026-12-27"
+  },
+  {
+   "kind": "動画",
+   "title": "research-jidousha",
+   "url": "https://www.youtube.com/watch?v=zQ12b3oWz_s",
+   "date": "2026-12-28"
   }
  ],
  "credentials": [],
@@ -257,9 +257,9 @@
   }
  ],
  "counts": {
-  "articles": 271,
+  "articles": 237,
   "datasets": 14,
-  "videos": 31,
+  "videos": 33,
   "research": 31
  }
 }

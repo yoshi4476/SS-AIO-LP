@@ -1334,5 +1334,29 @@
     "rolled_back": false,
     "control_n": 11,
     "kind": "stuck"
+  },
+  "kichodaiko-mokaru@2026-11-23": {
+    "ratio": 2.12,
+    "control": 1.664,
+    "pos_gain": -3.8547728015691405,
+    "rolled_back": false,
+    "control_n": 19,
+    "kind": "title",
+    "measure": "クリック率",
+    "verdict": "判定できない",
+    "clk": [
+      0,
+      1
+    ],
+    "exp_clk": 2.07,
+    "ctr": [
+      0.0,
+      0.62
+    ],
+    "ctrl_ctr": [
+      0.27,
+      1.56
+    ],
+    "unknown": true
   }
 }
