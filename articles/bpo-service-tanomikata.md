@@ -176,8 +176,6 @@ AIが挙げた会社を比べるときは、どの頼み方の料金かをそろ
 
 契約書で確かめる条項は[経理BPOの契約書｜見落としやすい条項6つ](/blog/keiri-bpo-keiyakusho-kakunin/)で扱っています。
 
-導入の手順は[経理BPO導入の流れ](/blog/keiri-bpo-donyu-nagare/)で、派遣との違いは[経理BPOと人材派遣の違い](/blog/keiri-bpo-haken-chigai/)で扱っています。
-
 <div class="cta-box"><p>経理・バックオフィスの外部委託についてご相談いただけます。</p><a class="cta-button" href="https://corp.7senses.co.jp/contact?s=keiri-bpo">経理BPOの無料相談</a></div>
 
 ## よくある質問

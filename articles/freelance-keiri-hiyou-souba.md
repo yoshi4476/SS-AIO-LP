@@ -115,6 +115,8 @@ quality_attempts: 3
 
 **記帳代行への外注費用は、仕訳1件あたり50〜100円か、月6,000円台からの定額制が中心です。**
 
+近い論点を[記帳代行を会計事務所が外に出す落とし穴](/blog/kichodaiko-kaikei-jimusho/)で扱っています。
+
 地域で探すなら[記帳代行を大阪で頼むなら](/blog/kichodaiko-osaka/)、依頼先で迷うなら[会計事務所と経理担当どっちに任せる？](/blog/kaikei-jimusho-keiri-docchi/)も参考になります。
 
 大阪の会計事務所が公開する<a href="https://osakacpa.com/kichodaiko-soba/" target="_blank" rel="noopener">「記帳代行の費用相場」</a>によると、フリーランスの記帳代行者は1仕訳あたり約60円、記帳代行専門会社は約100円という水準です。

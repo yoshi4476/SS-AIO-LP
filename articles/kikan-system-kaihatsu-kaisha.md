@@ -220,8 +220,6 @@ quality_attempts: 3
 
 見送る条件と依頼が向く条件の両方に当てはまるなら、見送る条件を先に解いてください。直す人がいないまま作ると、作った仕組みが使われなくなるためです。
 
-地域や対面の要否で開発会社を比べる観点と、請負・準委任の契約の確かめ方は、[大阪のシステム開発会社の選び方](/blog/system-kaihatsu-kaisha-osaka/)で扱っています。
-
 <div class="cta-box"><p>開発が要るかどうか、市販のツールで足りるかの見極めからご相談いただけます。</p><a class="cta-button" href="https://corp.7senses.co.jp/contact?s=system-development">システム開発の無料相談</a></div>
 
 ## 今日やること：型ごとに候補を1社ずつ選ぶ

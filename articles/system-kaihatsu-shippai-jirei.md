@@ -53,6 +53,8 @@ quality_attempts: 3
 
 **システム開発の失敗事例は、頼む側が原因になるものに絞ると、流れ・形式と権限・直す人・役目の4つの型に分けられます**。4つとも、開発会社を選ぶ前に社内で防げます。
 
+関連する内容として[生産管理システムの開発会社はどう選ぶ？](/blog/seisan-kanri-system-kaihatsu-kaisha/)も公開しています。
+
 <figure><img src="/images/system-kaihatsu-shippai-jirei/kata.png" alt="システム開発の失敗事例を、業務の流れ・入力の形式と権限・直す人・頼む側の役目の4つの型に分けた図" loading="lazy"></figure>
 
 <div class="definition-box"><span class="term">システム開発の失敗とは</span>、決めた期日・費用・使い方のどれかに届かず、作った仕組みが業務で使われないか、途中で止まることです。</div>

@@ -104,8 +104,6 @@ faq:
 
 ミドルオフィスは取引の監視と判断、バックオフィスは取引のあとの処理を担う部門です。
 
-あわせて[月次決算と四半期決算の違いは？](/blog/getsuji-shihanki-kessan-chigai/)もご覧ください。
-
 <div class="definition-box"><span class="term">ミドルオフィスとは</span>、営業部門（フロントオフィス）と事務部門（バックオフィス）の中間に置かれ、取引のリスク管理や承認を担う部門です。もとは銀行や証券会社で使われてきた言葉です。</div>
 
 <a href="https://www.ifinance.ne.jp/glossary/finance/fin200.html" target="_blank" rel="noopener">iFinanceの金融業務用語集</a>では、ミドルオフィスを「金融機関において、金融取引に関わるリスク管理を担当する部門」と説明しています。日々の取引や損益を確かめ、取引の上限を超えていないかを見張るのが仕事です。

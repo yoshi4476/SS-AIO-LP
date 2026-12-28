@@ -54,6 +54,10 @@ quality_attempts: 3
 
 **飲食店のSEO対策とは、自社サイトを検索結果の上位に表示させ、予約と来店に直接つなげる取り組みです。**同じ「検索対策」でも、SEO・MEO・グルメサイトでは戦う場所と費用の性質がまったく違います。
 
+あわせて[不動産会社の反響を増やす方法は？](/aio/fudousan-hankyou-fuyasu-houhou/)もご覧ください。
+
+関連する内容として[飲食店の集客アイデアはどれが効く？](/aio/inshokuten-shukyaku-idea/)も公開しています。
+
 あわせて[飲食店の集客成功事例は真似できる？](/aio/inshokuten-shukyaku-seikou-jirei/)もご覧ください。
 
 <div class="definition-box"><span class="term">飲食店のSEO対策とは</span>、「梅田 焼き鳥」のような地域名と業態の組み合わせで検索した人に、自社サイトを見つけてもらうための施策です。Googleマップ枠の順位を狙うMEOとは対策する場所が異なり、対象は検索結果に並ぶWebページになります。</div>
@@ -196,7 +200,7 @@ AIの答えだけで自店の対策が足りるかも確かめました。当社
 
 **費用は自社対応中心で月1〜5万円、外注では月数十万円〜が目安で、成果は3〜6ヶ月かかります。**着手前に、この期間を関係者と共有しておくと途中でぶれません。
 
-あわせて[コンテンツSEOの外注で薄い記事が届く原因は？](/seo/contents-seo-gaichuu/)もご覧ください。
+関連する内容として[コンテンツSEOの外注で薄い記事が届く原因は？](/seo/contents-seo-gaichuu/)も公開しています。
 
 <a href="https://www.ntttp-dlead.com/homepage-sakusei-blog/web-syuukyaku/seo-taisaku-kiso-chisiki/inshokuten-seo.html" target="_blank" rel="noopener">NTTタウンページの2026年3月時点の調査</a>をもとに、費用と期間の目安をまとめました（外注の月額は2026年10月時点の当社の見立て）。都市部の競合が多い地域では、外注費が上振れする傾向があります。
 

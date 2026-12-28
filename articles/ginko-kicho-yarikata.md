@@ -50,6 +50,8 @@ quality_attempts: 3
 
 銀行口座の記帳は、明細を入手し、入金か出金かを区分し、摘要欄の取引内容を確認する3つの手順から始まります。
 
+近い論点を[SMBCグループの経理自動化事例](/blog/smbc-keiri-jidouka/)で扱っています。
+
 <div class="definition-box"><span class="term">摘要欄とは</span>、通帳やネットバンキング明細に記載される取引相手や取引内容のメモ欄です。==「フリコミ」「フリコミテスウリヨウ」のような表示から、誰との取引で何が動いたかを読み取ります。==</div>
 
 <figure><img src="/images/ginko-kicho-yarikata/kakunin.png" alt="銀行口座の記帳で最初に確認する3つのこと: 明細の入手方法、入金か出金かの区分、摘要欄の取引内容" loading="lazy"><figcaption>銀行口座の記帳で最初に確認する3つのこと</figcaption></figure>
@@ -71,6 +73,10 @@ quality_attempts: 3
 ## 振込入金の記帳のやり方と仕訳例
 
 振込入金の記帳は、入金の相手と内容を確認し、売掛金の回収か前受金かを判断して仕訳します。
+
+あわせて[クリニックの経理・会計で止まる3つの落とし穴](/blog/clinic-keiri-gyomu/)もご覧ください。
+
+あわせて[請求書テンプレート、個人事業主が直す欄は4つ？](/blog/seikyusho-template-kojinjigyonushi/)もご覧ください。
 
 | 場面 | 借方 | 貸方 |
 |:--|:--|:--|

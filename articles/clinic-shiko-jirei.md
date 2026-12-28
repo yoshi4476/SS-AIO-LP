@@ -50,6 +50,10 @@ quality_attempts: 3
 
 **クリニックの施工事例を確認する目的は、内装の美しさではなく、開院後の集患に効く設計になっているかを見極めることです。**
 
+関連する内容を先に押さえるなら、[クリニックM&A後の集患再建](/meo/clinic-ma-shukyaku-jirei/)が参考になります。
+
+あわせて[飲食店の集客アイデアはどれが効く？](/aio/inshokuten-shukyaku-idea/)もご覧ください。
+
 関連する内容として[飲食店の集客成功事例は真似できる？](/aio/inshokuten-shukyaku-seikou-jirei/)も公開しています。
 
 <div class="definition-box"><span class="term">クリニックの施工事例とは</span>、施工会社が過去に手がけたクリニックの内装・外装工事の実例を、写真と工期・坪数などの情報とともにまとめたもので、自院の設計を判断する材料として使います。</div>
