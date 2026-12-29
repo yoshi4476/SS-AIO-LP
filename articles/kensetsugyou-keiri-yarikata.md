@@ -8,7 +8,6 @@ date: 2026-10-19
 modified: 2026-12-06
 depth: quick
 eyecatch: /images/kensetsugyou-keiri-yarikata/eyecatch.png
-score: 90
 diagrams:
   - name: chigai
     type: matrix
@@ -34,6 +33,9 @@ faq:
     a: 工事の数が少なく、社長が全工事の原価を把握できている場合です。自社で記帳するほうが手間も費用も少なく済みます。
   - q: 決算変更届はいつまでに出しますか？
     a: 建設業許可を持つ会社は、事業年度の終了後4か月以内に提出します。許可の無い会社は提出の対象ではありません。
+score: 87
+score_breakdown: {originality: 81, extractability: 90, decision: 89}
+quality_attempts: 3
 ---
 **建設業の経理のやり方は、工事ごとに原価を分けて集めることが軸です**。一般の経理は会社全体で売上と費用を集計しますが、建設業では「どの工事で、いくら使ったか」を工事単位で追います。
 
