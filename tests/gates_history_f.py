@@ -353,9 +353,13 @@ def test_hist_lessons_publish_changed_retries_and_continues():
 
 
 # ── L0076: CI の浅い clone で --since なしに回し、変更3本のつもりが123本を配信（2026-09）──────
+# --videos-days（1〜14日）も範囲を絞る。動画は原稿を変えないので --since では拾えない（2026-12-29）。0 は絞りにならない
+SCOPED = re.compile(r"--since\b|--videos-days (?:[1-9]|1[0-4])(?!\d)")
+
+
 def publish_changed_without_since(text):
     return [ln.strip() for ln in text.splitlines()
-            if "publish_changed.py" in ln and not ln.strip().startswith("#") and "--since" not in ln]
+            if "publish_changed.py" in ln and not ln.strip().startswith("#") and not SCOPED.search(ln)]
 
 
 def test_hist_lessons_ci_publish_changed_uses_since():
@@ -363,11 +367,16 @@ def test_hist_lessons_ci_publish_changed_uses_since():
     check("検出器: --since の無い呼び出しを拾う",
           publish_changed_without_since("  python scripts/publish_changed.py --all --push || true"),
           ["python scripts/publish_changed.py --all --push || true"])
+    wide = ["python scripts/publish_changed.py --all --videos-days 0 --push",
+            "python scripts/publish_changed.py --all --videos-days 365 --push"]
+    check("検出器: 絞りにならない日数（0・365日）は拾う", publish_changed_without_since("\n".join(wide)), wide)
+    check("検出器: 直近7日の動画だけなら通す",
+          publish_changed_without_since("python scripts/publish_changed.py --all --videos-days 7 --push"), [])
     check("検出器: --since つきは通す",
           publish_changed_without_since('python scripts/publish_changed.py --all --since "$BASE_SHA" --push'), [])
     bad = [f"{p.name}: {x}" for p in sorted((ROOT / ".github" / "workflows").glob("*.yml"))
            for x in publish_changed_without_since(p.read_text(encoding="utf-8"))]
-    check("ワークフローの publish_changed がすべて --since つき", bad, [])
+    check("ワークフローの publish_changed がすべて範囲つき（--since か --videos-days 1〜14）", bad, [])
 
 
 # ── L0057: 保存した自記事を kw_guard が「完全一致」と判定し、正当な記事を捨てかけた（2026-09-06 / 09-23）──
