@@ -200,6 +200,11 @@ def record(repo, ref, inputs, now, get=SG.gh_api, put=gh_put):
     return f"記録しました: {', '.join(k for k in new if new.get(k) != remote.get(k))}"
 
 
+def slot_name(cfg, k):
+    """予定の呼び名。予備の回のログの行と、見張りがその行を探すときの両方で使う"""
+    return f"{cfg['label']} {'枠' + str(k[1]) + ' ' + k[2] if k[0] == 'slot' else k[1] + 'Z'}"
+
+
 def check(wf, event, cron, inputs, run_id, now, runs_of):
     """この回を動かすか。(動かすか, 理由)。runs_of(wf) は同じワークフローの実行の一覧（新しい順）"""
     cfg = SB.TARGETS.get(wf)
@@ -215,7 +220,7 @@ def check(wf, event, cron, inputs, run_id, now, runs_of):
     if k is None:
         return True, f"予定の鍵が決まりません（{event}・{cron or '-'}）。そのまま動かします"
     go, first = decide(run_id, k, created, runs, crons_list, slot_mode)
-    what = f"{cfg['label']} {'枠' + str(k[1]) + ' ' + k[2] if k[0] == 'slot' else k[1] + 'Z'}"
+    what = slot_name(cfg, k)
     if go:
         return True, f"{what} はこの回が受け持ちます"
     return False, (f"{what} は run {first.get('id')}（{first.get('event')}・{first.get('conclusion') or first.get('status')}・"
@@ -267,8 +272,37 @@ def last_due(entries, now):
     return best
 
 
-def watch_verdict(state, runs_by_wf, active, table, now):
-    """見張りの判定。(出す行, 状態 yes|no|unset)。runs_by_wf は workflow_dispatch の回の一覧（新しい順）"""
+def gh_text(path):
+    r = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        raise RuntimeError(f"gh api {path[:60]}: {(r.stderr or '').strip()[:120]}")
+    return r.stdout or ""
+
+
+def fallback_saw(repo, wf, k, crons_list, slot_mode, get=SG.gh_api, text=gh_text):
+    """一覧に無い予定を、起動役の回が受け持っていた証拠。予備の定時の回のログの「run N（workflow_dispatch・…）が先に
+    受け持っています」から実行の番号を返す。無い・読めないときは空（見張りは要対応のまま）。
+    2026-12-15 の月次は起動役の回が成功したのに、その実行の記録が後から消え（404）、起動していないと知らせ続けた"""
+    head = f"{slot_name(SB.TARGETS[wf], k)} は run "
+    try:
+        runs = get(f"repos/{repo}/actions/workflows/{wf}/runs?event=schedule&per_page=20").get("workflow_runs") or []
+        for r in runs:
+            if run_key(r, crons_list, slot_mode) != k:
+                continue
+            for j in get(f"repos/{repo}/actions/runs/{r['id']}/jobs").get("jobs") or []:
+                if j.get("conclusion") != "success":
+                    continue
+                m = re.search(re.escape(head) + r"(\d+)（workflow_dispatch・", text(f"repos/{repo}/actions/jobs/{j['id']}/logs"))
+                if m:
+                    return m.group(1)
+    except (RuntimeError, ValueError, KeyError):
+        pass
+    return ""
+
+
+def watch_verdict(state, runs_by_wf, active, table, now, saw=None):
+    """見張りの判定。(出す行, 状態 yes|no|unset)。runs_by_wf は workflow_dispatch の回の一覧（新しい順）。
+    saw(wf, 鍵, crons, 枠か) は、一覧に無い予定を起動役が受け持っていた実行の番号（無ければ空）"""
     lines, bad = [], []
     worker = [r for rs in runs_by_wf.values() for r in rs
               if r.get("event") == "workflow_dispatch" and TITLE_AT.search(str(r.get("display_title") or ""))]
@@ -296,7 +330,13 @@ def watch_verdict(state, runs_by_wf, active, table, now):
                 continue
             slot_mode, crons_list = bool(cfg.get("slot")), [e["cron"] for e in ents]
             k = key(due[0], due[1]["inputs"].get("slot"), slot_mode)
-            if not any(run_key(r, crons_list, slot_mode) == k for r in runs_by_wf.get(wf, [])):
+            if any(run_key(r, crons_list, slot_mode) == k for r in runs_by_wf.get(wf, [])):
+                continue
+            gone = saw(wf, k, crons_list, slot_mode) if saw else ""
+            if gone:
+                lines.append(f"{cfg['label']}: {due[0].astimezone(JST):%m/%d %H:%M} の予定は起動役の run {gone} が受け持ちました"
+                             "（予備の回のログで確認。実行の記録は一覧に残っていません）")
+            else:
                 bad.append(f"要対応: {cfg['label']}（{wf}）の {due[0].astimezone(JST):%m/%d %H:%M} の予定を起動役が起動していません。"
                            "Cloudflare の Workers のログで、その時刻の起動の失敗（4xx/5xx）を確かめる（GitHub の定時が遅れて代わりに動く）")
     exp = norm_expiry(state.get("token_expiry")) or norm_expiry(state.get("token_expiry_manual"))
@@ -329,7 +369,8 @@ def watch(repo, now=None):
         print(f"見張りが動きませんでした（{str(e)[:160]}）。GH_TOKEN と actions: read を確かめる")
         print("SCHEDULER_OK=unknown")
         return 1
-    lines, ok = watch_verdict(load_state(), runs, active, table, now)
+    lines, ok = watch_verdict(load_state(), runs, active, table, now,
+                              lambda *a: fallback_saw(repo, *a))
     print("\n".join(lines))
     print(f"SCHEDULER_OK={ok}")
     return 0

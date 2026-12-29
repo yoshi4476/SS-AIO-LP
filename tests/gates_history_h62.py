@@ -357,6 +357,30 @@ def test_watch_tells_when_worker_stops_or_key_expires():
     check("ワークフローごとに、最後の予定を起動しそびれたら要対応（422 などで1本だけ落ちる）",
           (ok, [x.startswith("要対応: 日次KPI（daily-kpi.yml）の 10/08 10:13 の予定を起動役が起動していません")
                 for x in lines if x.startswith("要対応")]), ("no", [True]))
+    # 実行の記録だけが後から消えた予定（2026-12-15 の月次）。予備の回のログに起動役の回の番号があれば知らせない
+    due = G.last_due([e for e in table["entries"] if e["wf"] == "daily-kpi.yml"], now)
+    crons = [e["cron"] for e in table["entries"] if e["wf"] == "daily-kpi.yml"]
+    fb = {"id": 9, "event": "schedule", "display_title": f"日次KPI（予備の定時） {due[1]['cron']}",
+          "created_at": (due[0] + timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    name = G.slot_name(SB.TARGETS["daily-kpi.yml"], G.key(due[0], None, False))
+    def saw(log, runs=(fb,)):
+        def get(p):
+            return {"jobs": [{"id": 1, "conclusion": "success"}, {"id": 2, "conclusion": "skipped"}]} if p.endswith("/jobs") else {"workflow_runs": list(runs)}
+        def text(p):
+            if log is None:
+                raise RuntimeError("404")
+            return log
+        return lambda *a: G.fallback_saw("o/r", *a, get=get, text=text)
+    def told(s):
+        ls, st = G.watch_verdict(dep, miss, on, table, now, s)
+        return st, sum(x.startswith("要対応") for x in ls)
+    check("記録が消えても、予備の回のログに起動役の回があれば要対応にしない",
+          told(saw(f"Z {name} は run 77（workflow_dispatch・success・x）が先に受け持っています。")), ("yes", 0))
+    check("予備の回が自分で受け持った（起動役は起動していない）なら要対応", told(saw(f"Z {name} はこの回が受け持ちます")), ("no", 1))
+    check("別の予定の行・予備の回どうしの行は証拠にしない",
+          (told(saw("Z 日次KPI 2026-01-01T00:00Z は run 77（workflow_dispatch・success・x）")),
+           told(saw(f"Z {name} は run 77（schedule・success・x）"))), (("no", 1), ("no", 1)))
+    check("予備の回が無い・ログを読めないなら要対応のまま", (told(saw("", ())), told(saw(None))), (("no", 1), ("no", 1)))
     lines, ok = G.watch_verdict(dep, miss, {**on, "daily-kpi.yml": False}, table, now)
     check("止めてあるワークフロー（集中モードの期限後など）は見ない", ok, "yes")
     lines, ok = G.watch_verdict({"deployed_at": "2026-10-08T20:40+09:00"}, {wf: [] for wf in TARGETS}, on, table, now)
