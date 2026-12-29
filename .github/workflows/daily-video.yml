@@ -166,6 +166,20 @@ jobs:
           [ "$pushed" = 1 ] || { echo "::error::動画の台帳を push できませんでした"; exit 1; }
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::デプロイを起動できませんでした（次の push で反映されます）"
 
+      # 上のコミットで動画が反映されるのは AI集客ラボだけ。外の配信先の記事は、次に原稿が変わるまで動画が付かず、
+      # 差し替えた記事には前の動画が残っていた（2026-12-25〜29）。落ちた日の分も次の日に届くよう、直近7日を見る。
+      # 中身の変わらない記事は publish.py が送り出しを省く
+      - name: 動画の付いた記事を配信先へ届ける
+        env:
+          SITE_PUSH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
+          FTP_CREDENTIALS_JSON: ${{ secrets.FTP_CREDENTIALS_JSON }}
+          WP_CREDENTIALS_JSON: ${{ secrets.WP_CREDENTIALS_JSON }}
+        run: |
+          python scripts/publish_changed.py --all --videos-days 7 --push 2>&1 | tee /tmp/publish_videos.txt || true
+          if grep -q '^要対応' /tmp/publish_videos.txt; then
+            echo "::warning::動画の付いた記事を配信先へ届けられませんでした（この手順の「要対応」の行を確認。次の日にもう一度送ります）"
+          fi
+
       # この回に書いた・直したお客様の社の記事・画像・台本・記録を非公開のリポジトリへ残す（公開側の git には入れない。
       # 公開側に commit が無い回も残す。門 gates_history_h77）
       - uses: ./.github/actions/private-data

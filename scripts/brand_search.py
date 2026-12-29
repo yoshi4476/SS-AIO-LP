@@ -111,6 +111,13 @@ def growth(a, b):
     return f"{(b / a - 1) * 100:+.0f}%"
 
 
+DROP = 0.10      # 28日どうしの合計は、何もしなくても数%動く。1割より小さい減りは知らせない（2026-12-28 は -3%）
+
+
+def dropped(prev, cur):
+    return cur < prev * (1 - DROP)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=28)
@@ -161,7 +168,7 @@ def main():
     # 指名検索は「引用でブランドを知った人が社名で検索し直す」動きの代理指標。
     # AI検索での可視性との相関は 0.392 で、被リンク（0.218）の約2倍
     # （Ahrefs・75,000ブランド・2025-12）。減っていれば知らせる対象にする
-    if ti < pi:
+    if dropped(pi, ti):
         print(f"  前の28日より減っています（{pi} → {ti}表示）。"
               "引用が減ったか、外部での言及が止まっている可能性があります")
         print("BRAND_OK=no")

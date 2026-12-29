@@ -529,6 +529,17 @@ def judge(text, rc, pat=None):
     return "動かせず"
 
 
+ACTION = re.compile(r"^\s*要対応[:：]")
+
+
+def shown_details(state, text, pat):
+    """知らせに添える明細。動かせなかった検査でも、直し方（要対応の行）が出ていれば必ず添える。
+    鍵の失効を検査が「作り直してください」と出していたのに、ここで捨てて「動かせず」とだけ12週知らせていた（2026-12-28）"""
+    if state == "要対応":
+        return details(text, pat)
+    return details(text, ACTION) if state == "動かせず" else []
+
+
 def details(text, pat):
     seen, out = set(), []
     for ln in text.splitlines():
@@ -647,7 +658,7 @@ def _main(a):
         if not a.quiet:
             print(for_log(text).rstrip())
         state = judge(text, rc, pat)
-        rows.append((label, state, details(text, pat) if state == "要対応" else []))
+        rows.append((label, state, shown_details(state, text, pat)))
     pool.shutdown(wait=True)
 
     print("\n" + "=" * 60)

@@ -526,7 +526,9 @@ def run_site(cfg, hints=None, today=None):
             add("video_embed", "ng", f"CSP の frame-src が YouTube を止めています（{a['slug']}）")
         elif vids[a["slug"]] not in b:
             # CSP は許している。配った中身に動画が無い（CSP が止めていた頃に配った）か、先方の記事ページが描かないか
-            add("video_embed", "ng", f"動画のある記事に埋め込みが出ていません（{a['slug']}・CSP は YouTube を許している）",
+            old = re.search(r"youtube(?:-nocookie)?\.com/embed/[\w-]{11}", b)
+            add("video_embed", "ng", (f"記事の動画が差し替え前のままです（{a['slug']}・配り直すと新しい動画になる）" if old else
+                                      f"動画のある記事に埋め込みが出ていません（{a['slug']}・CSP は YouTube を許している）"),
                 hint="video_missing")
         else:
             add("video_embed", "ok", a["slug"])

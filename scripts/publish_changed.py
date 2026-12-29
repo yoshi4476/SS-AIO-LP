@@ -22,6 +22,7 @@ import re
 import subprocess
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -77,6 +78,18 @@ def changed_by_git(site_id, since):
     return [s for s in site_articles(site_id) if s in touched]
 
 
+def recent_videos(days, today=None, videos=None):
+    """直近 days 日に動画が付いた（差し替わった）記事。動画は原稿を変えないので、git の差分では拾えない。
+    外の配信先の記事は、動画の工程の後に配り直す所が無く、差し替え前の動画が残っていた（2026-12-25〜29）"""
+    if videos is None:
+        import client_private
+        videos = client_private.load_videos()
+    today = today or datetime.now(timezone(timedelta(hours=9))).date()
+    first, last = (today - timedelta(days=days)).isoformat(), today.isoformat()
+    return {s for s, v in videos.items()
+            if isinstance(v, dict) and v.get("youtube") and first <= str(v.get("date") or "")[:10] <= last}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", default="")
@@ -86,6 +99,7 @@ def main():
     # 記事の枠は「この回に中身の変わった記事」が分かっている。--since も --slugs も無いと公開記事の全部に publish.py を
     # 1本ずつ当て（送り出しは省けても1本約7.6秒）、コーポレートは154本で毎回約20分かかっていた（2026-10-20 実測）
     ap.add_argument("--slugs", default="", help="この記事だけ（カンマ区切り）")
+    ap.add_argument("--videos-days", type=int, default=0, help="直近この日数に動画が付いた記事だけ（毎日の動画の工程が使う）")
     ap.add_argument("--limit", type=int, default=0, help="1回に配信する本数の上限")
     a = ap.parse_args()
 
@@ -93,6 +107,7 @@ def main():
     if not ids:
         ap.error("--site か --all を指定してください")
 
+    with_video = recent_videos(a.videos_days) if a.videos_days else None
     total_ok = total_ng = 0
     failed = []         # 届かなかった記事（社/slug）。打ち切った残りも含める
     # 子の publish.py はコミットまでにして、社ごとに最後の1回だけ push する（呼び出し側が既にまとめているなら送るのはそちら）
@@ -108,6 +123,8 @@ def main():
         if a.slugs:
             want = {x.strip() for x in a.slugs.split(",") if x.strip()}
             targets = [x for x in targets if x in want]
+        if with_video is not None:
+            targets = [x for x in targets if x in with_video]
         if a.limit:
             targets = targets[:a.limit]
         print(f"■ {public_name(sid) if is_client(sid) else cfg['name'] + '（' + (cfg.get('repo') or cfg['type']) + '）'}: 対象 {len(targets)}本")
