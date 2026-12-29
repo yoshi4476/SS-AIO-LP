@@ -84,7 +84,7 @@
 "modified": "2026-12-11"
 },
 "aio-seo-taisaku": {
-"hash": "26c815c80a1516efbe93b904d7f1d5d4",
+"hash": "512a730fdfbb1c918c1628ba7714b0d0",
 "modified": "2026-12-11"
 },
 "aio-service-hikaku": {
@@ -514,6 +514,10 @@
 "homepage-shukyaku-daikou": {
 "hash": "494b90a96b3629a99facb77b559f29cc",
 "modified": "2026-12-06"
+},
+"inaka-biyoushitsu-shukyaku": {
+"hash": "af9fa339e51bc5b9fe8636764a3f27c4",
+"modified": "2026-12-30"
 },
 "inbound-inshokuten-ai-kensaku": {
 "hash": "7bcbdb4fdd2bdc6dfa55dfc2d9a95f99",

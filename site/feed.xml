@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2026-12-29T00:00:00+09:00</updated>
+  <updated>2026-12-30T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>田舎の美容室の集客｜都市の手法をまねて外す3つの落とし穴</title>
+    <link href="https://ai.7senses.co.jp/aio/inaka-biyoushitsu-shukyaku/"/>
+    <id>https://ai.7senses.co.jp/aio/inaka-biyoushitsu-shukyaku/</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <summary>田舎の美容室の集客は、広告を足す前に、公式サイトで来られる範囲と得意な悩みが分かる状態を作ることが近道です。当社がAI3つに美容室の質問50問を聞いた調べでは、料金や悩みを調べる質問の回答の87.5%が公式サイトを出典にしていました。</summary>
+  </entry>
   <entry>
     <title>AI SEO対策でブランド買取店がやりがちなNG3つ｜AIに任せない情報</title>
     <link href="https://ai.7senses.co.jp/aio/brand-kaitori-ai-seo/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/aio-seo-meo-chigai/</id>
     <updated>2026-12-11T00:00:00+09:00</updated>
     <summary>AIOとSEOとMEOの違いは、狙う検索結果の場所にあります。AIの回答・自然検索の順位・地図検索の順位という3つの違いと関係、店舗が優先すべき順番を実務から整理します。AIOはAIの回答文の中、SEOは自然検索の一覧、MEOはGoogleマップとローカル検索の一覧です。</summary>
-  </entry>
-  <entry>
-    <title>AIO SEO対策とは？両方に効く6つの施策と進める順番</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-seo-taisaku/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-seo-taisaku/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIO SEO対策とは、AI検索への引用と自然検索の上位表示を同時に狙う施策です。両方に効く6つの具体策と、実行する4ステップの順番、やってはいけないNG例まで実務から解説します。別々の技術対応ではなく、SEOの土台の上に抽出しやすい構造を足す「足し算」で進めます。</summary>
   </entry>
 </feed>
