@@ -1813,5 +1813,57 @@
     "format": "duo",
     "url": "https://ai.7senses.co.jp/research/jidousha-ai-sources/",
     "youtube": "zQ12b3oWz_s"
+  },
+  "llmo-taisaku-hiyou": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2026-12-30",
+      "keyword": "LLMO対策 費用",
+      "queries": [
+        "llmo対策 費用"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "連帯保証",
+        "連帯保証契約",
+        "連帯保証 行政書士"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "brand-kaitori-ai-seo": {
+    "site": "ai-lab",
+    "date": "2026-12-30",
+    "sec": 297,
+    "mp4": "automation/video/brand-kaitori-ai-seo.mp4",
+    "nums": [
+      "10",
+      "2",
+      "3",
+      "4"
+    ],
+    "format": "duo",
+    "long": {
+      "date": "2026-12-30",
+      "keyword": "ai seo対策 ブランド買取",
+      "queries": [
+        "ai seo対策 ブランド買取",
+        "seo対策 ブランド買取",
+        "ai ブランド買取",
+        "ai seo対策"
+      ],
+      "decision": "make",
+      "term": "ai seo対策",
+      "title": "AI SEO対策は何から始める？｜AIに任せない情報",
+      "reason": "YouTube のサジェストに「ai seo対策」が出ます"
+    },
+    "youtube": "9Q5foZchMME",
+    "short": {
+      "date": "2026-12-30",
+      "sec": 47,
+      "title": "買取店のAI記事、任せてはいけない情報は？",
+      "desc": "lead-long",
+      "youtube": "tAkHZSgVEYQ"
+    }
   }
 }
