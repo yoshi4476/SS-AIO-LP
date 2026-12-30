@@ -1,0 +1,93 @@
+{
+ "v": 2,
+ "slug": "fudousan-agent-shukyaku",
+ "ok": true,
+ "date": "2026-12-31",
+ "questions": [
+  "不動産 エージェント 集客について教えてください",
+  "不動産 エージェント 集客について、「不動産エージェントの集客は会社の集客と何が違うか」を教えてください",
+  "不動産 エージェント 集客について、「不動産エージェントが顧客と出会う5つの経路の比べ方」を教えてください",
+  "不動産 エージェント 集客について、「相談相手を探す人の調べ方と、名前が候補に挙がる条件」を教えてください",
+  "不動産 エージェント 集客について、「名前で探されたときに答えになるプロフィールページの作り方」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT"
+ ],
+ "answers": 5,
+ "topics": [
+  {
+   "topic": "不動産エージェントが顧客と出会う5つの経路の比べ方",
+   "words": [
+    "顧客",
+    "経路"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "相談相手を探す人の調べ方と、名前が候補に挙がる条件",
+   "words": [
+    "相談相手",
+    "名前",
+    "候補",
+    "条件"
+   ],
+   "hits": 4,
+   "of": 4
+  },
+  {
+   "topic": "名前で探されたときに答えになるプロフィールページの作り方",
+   "words": [
+    "プロフィールページ",
+    "名前"
+   ],
+   "hits": 1,
+   "of": 4
+  },
+  {
+   "topic": "名前の発信に時間を使うエージェント・見送るエージェント",
+   "words": [
+    "名前",
+    "発信"
+   ],
+   "hits": 4,
+   "of": 5
+  }
+ ],
+ "official": [],
+ "sources": {
+  "anabuki.ne.jp": "peer",
+  "asantech.co.jp": "peer",
+  "biz.moneyforward.com": "peer",
+  "business.google.com": "peer",
+  "developers.google.com": "peer",
+  "facilo.jp": "peer",
+  "homes.co.jp": "portal",
+  "honnne.com": "portal",
+  "mlit.go.jp": "public",
+  "n-create.co.jp": "peer",
+  "news.ielove.co.jp": "media",
+  "pf.caa.go.jp": "public",
+  "rakuda-f.com": "peer",
+  "sales-dx.jp": "peer",
+  "sfkoutori.or.jp": "public",
+  "shinwa-agency.co.jp": "peer",
+  "sider-story.co.jp": "peer",
+  "support.google.com": "peer",
+  "whitedish.co.jp": "peer",
+  "zentaku.or.jp": "peer"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 2,
+  "進め方の手順": 1,
+  "専門家への相談": 4
+ },
+ "chars": 11042,
+ "claims": [
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『プロフィールページ』に触れたものは1件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は1件、進め方の手順は1件、費用の金額（◯円）は2件でした。",
+  "当社は2026年12月に、1つのAI（ChatGPT）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは20件で、公的機関・学会・業界団体が3件、ニュース・メディア・まとめが1件、ポータル・比較サイトが2件でした。"
+ ]
+}
