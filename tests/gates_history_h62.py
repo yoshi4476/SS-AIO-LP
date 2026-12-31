@@ -381,6 +381,17 @@ def test_watch_tells_when_worker_stops_or_key_expires():
           (told(saw("Z 日次KPI 2026-01-01T00:00Z は run 77（workflow_dispatch・success・x）")),
            told(saw(f"Z {name} は run 77（schedule・success・x）"))), (("no", 1), ("no", 1)))
     check("予備の回が無い・ログを読めないなら要対応のまま", (told(saw("", ())), told(saw(None))), (("no", 1), ("no", 1)))
+    # 起動役の回も予備の回も一覧から消えた予定（11月〜12/16 の記録が丸ごと消え、12/15 の月次を12/31まで知らせ続けた）
+    mdue = G.last_due([e for e in table["entries"] if e["wf"] == "monthly-report.yml"], now)[0]
+    def monthly(days):
+        t = mdue + timedelta(days=days)
+        rs = runs_at(t)
+        rs["monthly-report.yml"] = []
+        ls, st = G.watch_verdict({"deployed_at": "2026-09-20T10:00+09:00"}, rs, on, table, t, lambda *a: "")
+        return st, sum(x.startswith("要対応: 月次") for x in ls), sum("3日を過ぎた" in x for x in ls)
+    check("月2回の予定の起動しそびれは、3日以内なら要対応", (monthly(.1), monthly(2.9)), (("no", 1, 0), ("no", 1, 0)))
+    check("3日を過ぎたら要対応にせず、記録の行だけ残す（確かめる先の Workers のログも3日で消える）",
+          (monthly(3.1), monthly(12)), (("yes", 0, 1), ("yes", 0, 1)))
     lines, ok = G.watch_verdict(dep, miss, {**on, "daily-kpi.yml": False}, table, now)
     check("止めてあるワークフロー（集中モードの期限後など）は見ない", ok, "yes")
     lines, ok = G.watch_verdict({"deployed_at": "2026-10-08T20:40+09:00"}, {wf: [] for wf in TARGETS}, on, table, now)

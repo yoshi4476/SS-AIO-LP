@@ -46,6 +46,9 @@ WATCH_HOURS = 8
 # 予定の時刻からこれだけ過ぎても起動が無ければ「起動しそびれ」（Worker の窓10分＋再試行の待ち）
 GRACE_MINUTES = 30
 EXPIRY_WARN_DAYS = 30
+# 起動しそびれを要対応で出すのは予定からこの日数まで。Workers のログは3日で消えて確かめられず、GitHub の実行の一覧からも
+# 記録が消えることがある（2026-11〜12/16 が0件になり、成功していた 12/15 の月次を次の予定まで毎日知らせた）
+MISS_TELL_DAYS = 3
 AT = r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:?\d{2})"
 TITLE_AT = re.compile(r"(?:^|\s)(?:(?P<slot>\d+)\s+)?(?P<at>" + AT + r")$")
 TITLE_CRON = re.compile(r"（予備の定時） (?P<cron>\S+ \S+ \S+ \S+ \S+)$")
@@ -336,6 +339,9 @@ def watch_verdict(state, runs_by_wf, active, table, now, saw=None):
             if gone:
                 lines.append(f"{cfg['label']}: {due[0].astimezone(JST):%m/%d %H:%M} の予定は起動役の run {gone} が受け持ちました"
                              "（予備の回のログで確認。実行の記録は一覧に残っていません）")
+            elif now - due[0] > timedelta(days=MISS_TELL_DAYS):
+                lines.append(f"{cfg['label']}: {due[0].astimezone(JST):%m/%d %H:%M} の予定の回は一覧にありません（{MISS_TELL_DAYS}日を過ぎた予定なので"
+                             "知らせない。起動しそびれなら当日から知らせ済み・一覧から記録が消えただけのこともある）")
             else:
                 bad.append(f"要対応: {cfg['label']}（{wf}）の {due[0].astimezone(JST):%m/%d %H:%M} の予定を起動役が起動していません。"
                            "Cloudflare の Workers のログで、その時刻の起動の失敗（4xx/5xx）を確かめる（GitHub の定時が遅れて代わりに動く）")
