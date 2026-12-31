@@ -1865,5 +1865,59 @@
       "desc": "lead-long",
       "youtube": "tAkHZSgVEYQ"
     }
+  },
+  "aio-taisaku-dairiten": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2026-12-31",
+      "keyword": "aio対策 代理店",
+      "queries": [
+        "aio対策 代理店"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "auひかり 代理店",
+        "auひかり 営業",
+        "ae 電波",
+        "aws 社員"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "fudousan-agent-shukyaku": {
+    "site": "ai-lab",
+    "date": "2026-12-31",
+    "sec": 267,
+    "mp4": "automation/video/fudousan-agent-shukyaku.mp4",
+    "nums": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "81.2"
+    ],
+    "format": "duo",
+    "long": {
+      "date": "2026-12-31",
+      "keyword": "不動産 エージェント 集客",
+      "queries": [
+        "不動産 エージェント 集客",
+        "エージェント 集客",
+        "不動産 集客",
+        "不動産 エージェント"
+      ],
+      "decision": "make",
+      "term": "不動産エージェント 集客",
+      "title": "不動産エージェント 集客は何から始める？｜AIに名前で選ばれる準備",
+      "reason": "YouTube のサジェストに「不動産エージェント 集客」が出ます"
+    },
+    "youtube": "ANNMBSRLcls",
+    "short": {
+      "date": "2026-12-31",
+      "sec": 41,
+      "title": "名前で検索されたら、私は出ますか？",
+      "desc": "lead-long",
+      "youtube": "3TMAXDhOGiU"
+    }
   }
 }
