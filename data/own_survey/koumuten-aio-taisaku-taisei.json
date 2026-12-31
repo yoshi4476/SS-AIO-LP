@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "slug": "koumuten-aio-taisaku-taisei",
+ "ok": true,
+ "date": "2027-01-01",
+ "questions": [
+  "工務店 AIO対策について教えてください",
+  "工務店 AIO対策について、「AIに選ばれる状態は、誰が毎月保つかで差がつく？」を教えてください",
+  "工務店 AIO対策について、「工務店が毎月回す5つの作業は何か？」を教えてください",
+  "工務店 AIO対策について、「社内でやる作業と外に任せる作業はどう分ける？」を教えてください",
+  "工務店 AIO対策について、「現場の情報を記事の材料に変える段取りは？」を教えてください"
+ ],
+ "engines": [
+  "ChatGPT",
+  "Gemini"
+ ],
+ "answers": 10,
+ "topics": [
+  {
+   "topic": "AIに選ばれる状態は、誰が毎月保つかで差がつく？",
+   "words": [
+    "AI",
+    "状態"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "工務店が毎月回す5つの作業は何か？",
+   "words": [
+    "作業"
+   ],
+   "hits": 4,
+   "of": 8
+  },
+  {
+   "topic": "社内でやる作業と外に任せる作業はどう分ける？",
+   "words": [
+    "社内",
+    "作業",
+    "作業"
+   ],
+   "hits": 6,
+   "of": 8
+  },
+  {
+   "topic": "現場の情報を記事の材料に変える段取りは？",
+   "words": [
+    "現場",
+    "情報",
+    "材料"
+   ],
+   "hits": 8,
+   "of": 8
+  },
+  {
+   "topic": "変化が見えるまでの期間と続けるかの判断は？",
+   "words": [
+    "変化",
+    "期間"
+   ],
+   "hits": 2,
+   "of": 10
+  }
+ ],
+ "official": [],
+ "sources": {
+  "ai.7senses.co.jp": "self",
+  "aisearch.similarweb.com": "peer",
+  "atoz-design.jp": "peer",
+  "construction.acsport.net": "peer",
+  "developers.google.com": "peer",
+  "funaisoken.co.jp": "peer",
+  "gforce-inc.co.jp": "peer",
+  "giginc.co.jp": "media",
+  "gotta-ride.com": "peer",
+  "hiidel.com": "peer",
+  "ideahome.co.jp": "peer",
+  "jline.net": "peer",
+  "kaputeli.com": "peer",
+  "koumuten.marketing": "peer",
+  "nexer.co.jp": "media",
+  "snac-marketing.co.jp": "peer",
+  "sumus-inc.co.jp": "peer",
+  "support.google.com": "peer",
+  "uniideo.com": "peer",
+  "withmo.co.jp": "peer",
+  "you-kenchiku.co.jp": "peer",
+  "youtube.com": "video"
+ },
+ "dims": {
+  "費用の金額（◯円）": 2,
+  "期間（◯か月・◯日など）": 1,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 3,
+  "専門家への相談": 2
+ },
+ "chars": 20282,
+ "claims": [
+  "当社は2027年1月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。ほかの論点を聞いた答え10件のうち、『変化』に触れたものは2件でした。",
+  "当社は2027年1月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えのうち、触れていたのは期間（◯か月・◯日など）は1件、費用の金額（◯円）は2件、専門家への相談は2件でした。",
+  "当社は2027年1月に、2つのAI（ChatGPT・Gemini）へ本記事の論点5問を聞き、答え10件を数えました。10件の答えの出典に挙がったページは22件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが2件、動画・SNS・ブログが1件でした。"
+ ]
+}
