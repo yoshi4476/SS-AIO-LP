@@ -4639,3 +4639,5 @@
 {"at": "2027-01-01 10:18", "run": "53067135420", "site": "corporate", "slug": "full-remote-kichodaiko", "mode": "rescore", "action": "score", "state": "error", "why": "採点の JSON が読めません"}
 {"at": "2027-01-01 11:18", "run": "53073902287", "site": "subsidy", "slug": "nougyou-kikai-hojokin", "mode": "rescore", "action": "score", "state": "error", "why": "採点の JSON が読めません"}
 {"at": "2027-01-01 11:20", "run": "53073902287", "site": "subsidy", "slug": "it-hojokin-unsougyou", "mode": "rescore", "action": "score", "state": "error", "why": "採点の JSON が読めません"}
+{"at": "2027-01-01 19:18", "run": "53123723076", "site": "ai-lab", "slug": "ai-shukyaku-guide", "mode": "rescore", "action": "score", "state": "error", "why": "採点の JSON が読めません"}
+{"at": "2027-01-01 19:25", "run": "53123723076", "site": "ai-lab", "slug": "aio-taisaku-ai-kensaku", "mode": "rescore", "action": "score", "state": "error", "why": "採点の JSON が読めません"}
