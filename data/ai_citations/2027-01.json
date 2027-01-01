@@ -1,0 +1,2727 @@
+{
+  "date": "2027-01-01",
+  "sites": {},
+  "measured": {
+    "date": "2027-01-01",
+    "engines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity",
+      "Claude"
+    ],
+    "sites": {
+      "ai-lab": {
+        "queries": 20,
+        "asked": 20,
+        "cited": 10,
+        "items": [
+          {
+            "kw": "aio ツール",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "btobreviewhub.techro.co.jp",
+                  "jp.linkshare.com",
+                  "mc.oro.com",
+                  "mieru-ca.com",
+                  "nexer.co.jp",
+                  "plan-b.co.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio.as",
+                  "aio.build",
+                  "aio.tech",
+                  "aiotoolkit.com",
+                  "dolphinx.jp",
+                  "geo-llms.com",
+                  "kigyolog.com",
+                  "llmo.buzz"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-search.techsuite.co.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "jinrai.co.jp",
+                  "mediareach.co.jp",
+                  "pascaljp.com",
+                  "seedinc.jp",
+                  "tagiru.co.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio チェッカー",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio-check.ai",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp",
+                  "e-grants.co.jp",
+                  "oventure.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/",
+                  "https://ai.7senses.co.jp/glossary/c2f9a2e53f/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aiopulse.jp",
+                  "devo.jp",
+                  "mediareach.co.jp",
+                  "note.com",
+                  "tv-tokyo.co.jp",
+                  "unomas.jp"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "aio.re-fine.llc",
+                  "aiopulse.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp",
+                  "jinrai.co.jp",
+                  "llmocheki.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "自由診療 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "beauty.clinic-expert.com",
+                  "clinic-shukyaku.com",
+                  "clinic.s-suteki.co.jp",
+                  "dr-c.jp",
+                  "growthtrigger.net",
+                  "leveler.jp",
+                  "m-p-h.jp",
+                  "medibot.biz"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "llmo対策 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "sedesign.co.jp",
+                  "threesix36.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adcal-inc.com",
+                  "aidma-hd.jp",
+                  "atglobal.co.jp",
+                  "axia-company.co.jp",
+                  "blitz-marketing.co.jp",
+                  "bridge-world.jp",
+                  "cocorograph.co",
+                  "coomil.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "brand-up.net",
+                  "cloudcircus.jp",
+                  "corp.fourm.jp",
+                  "encolors.co.jp",
+                  "geo.ascentnet.co.jp",
+                  "media-growth.co.jp",
+                  "pengi-n.co.jp",
+                  "plan-b.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adcal-inc.com",
+                  "ai-search.techsuite.co.jp",
+                  "bell-co.jp",
+                  "bridge-world.jp",
+                  "bring-flower.com",
+                  "ces-up.co.jp",
+                  "cloudcircus.jp",
+                  "note.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio チェック",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bring-flower.com",
+                  "btobmarketing.tmedia.co.jp",
+                  "note.com",
+                  "sitescouter.net",
+                  "ui.userlocal.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aio-check.ai",
+                  "aio.shiokonbu.com",
+                  "allweb-consulting.co.jp",
+                  "cloudflare.domore.co.jp",
+                  "d2flat.com",
+                  "frontier-ag.co.jp",
+                  "officen-jp.com",
+                  "plugdo.jp"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-checker/"
+                ],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "aio-check.ai",
+                  "aiopulse.jp",
+                  "analyzer.aiosoken.com",
+                  "btobmarketing.tmedia.co.jp",
+                  "devo.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio 診断",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "lita.co.jp",
+                  "prtimes.com",
+                  "vertexaisearch.cloud.google.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-hack.co.jp",
+                  "aio.ah-tech.net",
+                  "aio.tkmtdesign.com",
+                  "curumi.co.jp",
+                  "evort.jp",
+                  "hakuhodody-one.co.jp",
+                  "jiji.com",
+                  "kamuitracker.com"
+                ]
+              },
+              "Claude": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-shindan-yarikata/"
+                ],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-and-marketing.jp",
+                  "ai.7senses.co.jp",
+                  "analyzer.aiosoken.com",
+                  "curumi.co.jp",
+                  "frank-pr.jp",
+                  "gmotech.jp",
+                  "lab.llmo-optimization.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "meo会社 llmo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aeoaction.com",
+                  "ai-meo.me",
+                  "allcon.jp",
+                  "attlabo.com",
+                  "gmotech.jp",
+                  "j2a.digital",
+                  "llmo.me",
+                  "progress.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/meo-kaisha-llmo-taiou/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "corp.sai-labs.co.jp",
+                  "fac-tor.tokyo",
+                  "hachinosu-seisaku.co.jp",
+                  "knowledge-hd.co.jp",
+                  "leadcreation.co.jp",
+                  "meo-times.com",
+                  "news.toremaga.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aioとは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aand.co.jp",
+                  "kyodonewsprwire.jp",
+                  "seo-best.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "webanalytics.speee.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aeoradar.com",
+                  "aiofacts.com",
+                  "aol.com",
+                  "detectabli.com",
+                  "en.kocpc.com.tw",
+                  "goworkwize.com",
+                  "joinmassive.com",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio ツール 評判 口コミ",
+            "engines": {
+              "ChatGPT": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-tool-hyouban-kuchikomi/?utm_source=openai"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "boxil.jp",
+                  "itmedia.co.jp",
+                  "nexer.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "365kuchikomi.com",
+                  "adv.tokyo-np.co.jp",
+                  "aspicjapan.org",
+                  "btobmarketing.tmedia.co.jp",
+                  "note.com",
+                  "rebranding.co.jp",
+                  "sungrove.co.jp",
+                  "white-link.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "abin.co.jp",
+                  "boxil.jp",
+                  "g2.com",
+                  "itreview.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio 効果測定 レポート 雛形",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "liskul.com",
+                  "llm-insight.com",
+                  "mieru-ca.com",
+                  "note.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "auto-aio.jp",
+                  "cantik.co.jp",
+                  "llm-insight.com",
+                  "llmo-aio-lab.jp",
+                  "lnx.co.jp",
+                  "one-produce.co.jp",
+                  "zettai.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio コンテキスト 理解 促進",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-context-rikai-sokushin/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "sora-michi.co.jp",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/aio-context-rikai-sokushin/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "consult.nikkeibp.co.jp",
+                  "digital-leadx.com",
+                  "journal.bscre8.com",
+                  "molselect.com",
+                  "note.com",
+                  "sendenkaigi.com",
+                  "sora-michi.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio gemini 引用 載る方法",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "amplerank.ai",
+                  "conmark.jp",
+                  "dt-media.jp",
+                  "fungry.co.jp",
+                  "note.com",
+                  "seedinc.jp",
+                  "simple-alpha.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/gemini-inyou-noru-houhou/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "aios.readthedocs.io",
+                  "aistudio.google.com",
+                  "getlago.com",
+                  "pypi.org",
+                  "uravation.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "llmo 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bravo-web.com",
+                  "coomil.co.jp",
+                  "eques.co.jp",
+                  "flowhunt.io",
+                  "koujitsu.co.jp",
+                  "llmpricing.dev",
+                  "media-growth.co.jp",
+                  "no1s.biz"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "atglobal.co.jp",
+                  "blitz-marketing.co.jp",
+                  "brand-up.net",
+                  "buzzsol.com",
+                  "cloudcircus.jp",
+                  "modelpricewatch.com",
+                  "pengi-n.co.jp",
+                  "plan-b.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "歯科 ai 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aoikai.jp",
+                  "approach-conductor.com",
+                  "kichijoji-i.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "apsteq.com",
+                  "bitebot.io",
+                  "blueinteractiveagency.com",
+                  "convertlens.com",
+                  "dentistrytoday.com",
+                  "dev.to",
+                  "hyperfx.ai",
+                  "kitsapsun.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "不動産 営業 ai 集客",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ascii.jp",
+                  "penguin2.jp",
+                  "salesforce.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bservice.collab-it.net",
+                  "dai-works.com",
+                  "hankyo.mugenkaitaku.com",
+                  "housing.funaisoken.co.jp",
+                  "no-lang.com",
+                  "note.com",
+                  "salesforce.com",
+                  "smallest.ai"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "geminiの回答には引用リンクが出ることがあるけど、あれはどういう基準で選ばれているの?",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aistudio.google.com",
+                  "colab.research.google.com",
+                  "docs.cloud.google.com",
+                  "firebase.google.com",
+                  "note.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/aio/gemini-inyou-noru-houhou/"
+                ],
+                "sources": [
+                  "access-geo.jp",
+                  "ai-hack.co.jp",
+                  "ai-search.techsuite.co.jp",
+                  "ai.7senses.co.jp",
+                  "chot-inc.com",
+                  "developers.google.com",
+                  "geo.tenten.co",
+                  "nito-0210.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "医療機関 meo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "clinichp.nobu-n.co.jp",
+                  "hibiya-central-clinic.com",
+                  "meditex.jp",
+                  "nahls.co.jp",
+                  "youtube.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "four-design.co.jp",
+                  "gyro-n.com",
+                  "medi.nichiigakkan.co.jp",
+                  "umy-game.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://ai.7senses.co.jp/glossary/0c9d0f8970/",
+                  "https://ai.7senses.co.jp/meo/iryou-meo-taisaku/"
+                ],
+                "sources": [
+                  "ai.7senses.co.jp",
+                  "en.meo.pt",
+                  "gomenihongo.com",
+                  "med-pro.jp",
+                  "nihongomaster.com",
+                  "note.com",
+                  "toc-solutions.net"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio geo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "21degreesdigital.com",
+                  "councils.forbes.com",
+                  "en.wikipedia.org",
+                  "hibu.com",
+                  "niftyminds.cz",
+                  "vertexaisearch.cloud.google.com",
+                  "virtina.com",
+                  "yodelmobile.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aiogeoprotocol.com",
+                  "avenueagency.com",
+                  "dev.to",
+                  "en.wikipedia.org",
+                  "npmjs.com",
+                  "salesforce.com",
+                  "searchengineland.com",
+                  "securityboulevard.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 やり方",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aisearch.similarweb.com",
+                  "biz.moneyforward.com",
+                  "ecbeing.net",
+                  "giginc.co.jp",
+                  "llm-insight.com",
+                  "sitest.jp",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aiosoken.com",
+                  "atpress.ne.jp",
+                  "biz.moneyforward.com",
+                  "blitz-marketing.co.jp",
+                  "cm-marketing.jp",
+                  "evort.jp",
+                  "geo.ascentnet.co.jp",
+                  "georank.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "btob cvr 改善",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "about.ceoclone.com",
+                  "extage-marketing.co.jp",
+                  "innova-jp.com",
+                  "leango.co.jp",
+                  "pengi-n.co.jp",
+                  "start-link.jp",
+                  "techro.co.jp",
+                  "web-revival.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      },
+      "corporate": {
+        "queries": 20,
+        "asked": 20,
+        "cited": 5,
+        "items": [
+          {
+            "kw": "経理課",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/keiri-bu-keiri-ka-chigai"
+                ],
+                "sources": [
+                  "corp.7senses.co.jp",
+                  "kotomora.com",
+                  "nakagami.or.jp",
+                  "shigoto-honto.com",
+                  "shigoto.mhlw.go.jp",
+                  "shinmatsudo-hospital.jp",
+                  "skygroup.jp",
+                  "tkgje.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "freee.co.jp",
+                  "mypage.otsuka-shokai.co.jp",
+                  "shigoto.mhlw.go.jp",
+                  "yayoi-kk.co.jp",
+                  "yoganbe.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "コーポレートとは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.trans-suite.jp",
+                  "boutex.jp",
+                  "chewy.jp",
+                  "ejje.weblio.jp",
+                  "imimatome.com",
+                  "jlogos.com",
+                  "jobrouting.jp",
+                  "kotobank.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.trans-suite.jp",
+                  "boutex.jp",
+                  "dictionary.goo.ne.jp",
+                  "jobjob.biz",
+                  "jobrouting.jp",
+                  "meaning.jp",
+                  "note.com",
+                  "study-z.net"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "クリニック 会計",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "2ndlabo.com",
+                  "atsoho.com",
+                  "biz.moneyforward.com",
+                  "deloitte.com",
+                  "fitgap.com",
+                  "fujifilm.com",
+                  "hidaki-kaikei.com",
+                  "japan-practice.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "freee.co.jp",
+                  "fujifilm.com",
+                  "hidaki-kaikei.com",
+                  "japan-practice.jp",
+                  "keiri-walker.com",
+                  "phchd.com",
+                  "tax-miyajima.com",
+                  "tokyo-doctors.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "適格請求書 要件",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "hatakaikei.gr.jp",
+                  "nta.go.jp",
+                  "shinjuku-kanzeikai.jp",
+                  "toyoshima-tax.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "keisan.nta.go.jp",
+                  "nta.go.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "nta.go.jp",
+                  "shinjuku-kanzeikai.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経理 外注 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "iroae.jp",
+                  "keiri.harbors-inc.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "assistant.chatwork.com",
+                  "coconala.com",
+                  "kanri-pro.com",
+                  "keiri.harbors-inc.com",
+                  "noc-net.co.jp",
+                  "persol-bd.co.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "yayoi-kk.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "assistant.chatwork.com",
+                  "backofficelab.com",
+                  "freeway-keiri.com",
+                  "iroae.jp",
+                  "keihi.com",
+                  "leapal.jp",
+                  "ntt-finance.co.jp",
+                  "persol-wsc.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "バックオフィス 事務 違い",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "cammacs.jp",
+                  "help-you.me",
+                  "ma-la.co.jp",
+                  "persol-bd.co.jp",
+                  "towing-women.com",
+                  "workvision.net",
+                  "zcareer.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "bpo.mirai-labo.biz",
+                  "cammacs.jp",
+                  "chigai2.fromation.co.jp",
+                  "kras.co.jp",
+                  "ma-la.co.jp",
+                  "shiiiro.co.jp",
+                  "workvision.net"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経理課とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/keiri-bu-keiri-ka-chigai"
+                ],
+                "sources": [
+                  "corp.7senses.co.jp",
+                  "freee.co.jp",
+                  "haruaki-fulfillinglife.com",
+                  "imsgroup.jp",
+                  "keirinooshigoto.com",
+                  "saitama-central-hospital.com",
+                  "skygroup.jp",
+                  "soico.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "経理補助とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/keiri-jimu-hojo-chigai"
+                ],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "corp.7senses.co.jp",
+                  "everplay.jp",
+                  "haken-woman.com",
+                  "ntvpc.co.jp",
+                  "rstandard.co.jp",
+                  "sanotaku-ad.com",
+                  "staff.jusnet.co.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "career-reboot-lab.com",
+                  "chigai2.fromation.co.jp",
+                  "haken-kachigumi.com",
+                  "jmsc.co.jp",
+                  "staff.jusnet.co.jp",
+                  "word-sharing.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "コーポレート 意味",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "chewy.jp",
+                  "ejje.weblio.jp",
+                  "gimon-sukkiri.jp",
+                  "imimatome.com",
+                  "ja.wiktionary.org",
+                  "jlogos.com",
+                  "kotobank.jp",
+                  "weblio.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 代行",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aiocross.jp",
+                  "h-link-marketing.co.jp",
+                  "syachi9.black"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aspicjapan.org",
+                  "cinc-j.co.jp",
+                  "coomil.co.jp",
+                  "freelance-meikan.com",
+                  "geo-code.co.jp",
+                  "globallinkjapan.com",
+                  "h-link-marketing.co.jp",
+                  "hakuhodody-one.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/services/aio"
+                ],
+                "sources": [
+                  "aiocross.jp",
+                  "corp.7senses.co.jp",
+                  "jiji.com",
+                  "note.com",
+                  "simple-alpha.com",
+                  "sts-d.com",
+                  "syachi9.black",
+                  "uravation.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "請求書 三つ折り",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "backoffice.asahi.com",
+                  "biz.moneyforward.com",
+                  "detail.chiebukuro.yahoo.co.jp",
+                  "news.mynavi.jp",
+                  "tanomail.com",
+                  "yayoi-kk.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "cs2100.rbbn.com",
+                  "go.invoy.jp",
+                  "invox.jp",
+                  "keihi.com",
+                  "media.invoice.ne.jp",
+                  "news.mynavi.jp",
+                  "otas.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経理代行 業務",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "assistant.chatwork.com",
+                  "biz.moneyforward.com",
+                  "bpc-bpo.co.jp",
+                  "freee.co.jp",
+                  "ht-tax.or.jp",
+                  "keihi.com",
+                  "nakamura-tax.net",
+                  "ntt-finance.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "基幹システム 費用",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "catalog.monex.co.jp",
+                  "imitsu.jp",
+                  "recore-pos.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "c3index.co.jp",
+                  "giginc.co.jp",
+                  "hnavi.co.jp",
+                  "ichidokiri.co.jp",
+                  "it-trend.jp",
+                  "kikan-modern.com",
+                  "vertexaisearch.cloud.google.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-hiyou"
+                ],
+                "sources": [
+                  "boxil.jp",
+                  "c3index.co.jp",
+                  "cone-c-slide.com",
+                  "corp.7senses.co.jp",
+                  "hnavi.co.jp",
+                  "kikan-modern.com",
+                  "kyoso-group.co.jp",
+                  "minna-systems.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "bpo 業界",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "4stella.co.jp",
+                  "callcenter-japan.com",
+                  "it.impress.co.jp",
+                  "mic-r.co.jp",
+                  "newscast.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "yano.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "decagon.ai",
+                  "flowpartners.io",
+                  "goodcall.com",
+                  "ibm.com",
+                  "investopedia.com",
+                  "modernzen.co",
+                  "outsourceaccelerator.com",
+                  "scoop.market.us"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "部と課の違い",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "business-textbooks.com",
+                  "city.azumino.nagano.jp",
+                  "contents.jobcatalog.yahoo.co.jp",
+                  "covidvacc.colombo.mc.gov.lk",
+                  "detail.chiebukuro.yahoo.co.jp",
+                  "genspark.ai",
+                  "hammock.jp",
+                  "ja.hinative.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "アプリ開発 費用 相場",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "init-inc.com",
+                  "walker-s.co.jp",
+                  "youtube.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "appli.raku-za.jp",
+                  "biz.ne.jp",
+                  "hnavi.co.jp",
+                  "ichidokiri.co.jp",
+                  "iridge.jp",
+                  "kaopiz.com",
+                  "moduleapps.com",
+                  "probel.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "1st-net.jp",
+                  "app-nocode.com",
+                  "biz.ne.jp",
+                  "init-inc.com",
+                  "iridge.jp",
+                  "moduleapps.com",
+                  "sejuku.net",
+                  "stores.fun"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "請求書 外注",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "baseu.jp",
+                  "biz.moneyforward.com",
+                  "crowdworks.jp",
+                  "freelance.geekjob.jp",
+                  "hmj-blog.com",
+                  "note.com",
+                  "stripe.com",
+                  "the-board.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "assistant.chatwork.com",
+                  "bill-one.com",
+                  "biz.moneyforward.com",
+                  "keihi.com",
+                  "leapal.jp",
+                  "rakus.co.jp",
+                  "robotpayment.co.jp",
+                  "tasukeru.biz"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "業務委託 交通費",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "go.invoy.jp",
+                  "kannaikaikei.jp",
+                  "magazine.sokudan.work",
+                  "mikagecpa.com",
+                  "zeiri4.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "freelance-concierge.jp",
+                  "freelance.levtech.jp",
+                  "itpropartners.com",
+                  "lassic.co.jp",
+                  "money.offers.jp",
+                  "nomaris.laplas.co.jp",
+                  "relax-job.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "enterprise.goworkship.com",
+                  "freelance-concierge.jp",
+                  "gaichubase.com",
+                  "itpropartners.com",
+                  "lassic.co.jp",
+                  "onamae.com",
+                  "zeiri4.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "経費精算システム導入でよくある失敗事例はありますか？",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "alsi.co.jp",
+                  "freedoor.co.jp",
+                  "it-trend.jp",
+                  "jugaad.co.jp",
+                  "keihi-recreate.com",
+                  "keihi-seisan-guide.com",
+                  "ripla.co.jp",
+                  "saas.imitsu.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 会社",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "connectablue.com",
+                  "feelflow.net",
+                  "koukoku.jp",
+                  "lany.co.jp",
+                  "luminage.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aspicjapan.org",
+                  "cinc-j.co.jp",
+                  "crosswish.com",
+                  "freelance-meikan.com",
+                  "geo-code.co.jp",
+                  "hakuhodody-one.co.jp",
+                  "oproduct.ai",
+                  "seedinc.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "1st-net.jp",
+                  "aspicjapan.org",
+                  "boxil.jp",
+                  "cinc-j.co.jp",
+                  "decade.jp",
+                  "digi-mado.jp",
+                  "leadcreation.co.jp",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "amanaut.co.jp",
+                  "andmedia.co.jp",
+                  "aspicjapan.org",
+                  "bakuri.co.jp",
+                  "biz.ai-hack.jp",
+                  "cinc-j.co.jp",
+                  "digi-mado.jp",
+                  "media.management-club.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      },
+      "subsidy": {
+        "queries": 20,
+        "asked": 20,
+        "cited": 9,
+        "items": [
+          {
+            "kw": "農業補助金 返済不要",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/",
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
+                ],
+                "sources": [
+                  "be-farmer.jp",
+                  "grantos.jp",
+                  "hojyokin-portal.jp",
+                  "jfc.go.jp",
+                  "lp.7senses.co.jp",
+                  "maff.go.jp",
+                  "note.com",
+                  "sanchi.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
+                ],
+                "sources": [
+                  "afj.or.jp",
+                  "fujino-gyosei.jp",
+                  "hojyokin-concierge.com",
+                  "hojyokin-portal.jp",
+                  "koyano-cpa.gr.jp",
+                  "lp.7senses.co.jp",
+                  "maff.go.jp",
+                  "mietv.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "agripick.com",
+                  "f11n.com",
+                  "grantos.jp",
+                  "hojokin-hub.ai",
+                  "hojyokin-concierge.com",
+                  "mietv.com",
+                  "no1pac.com",
+                  "ummkt.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "ベンダー登録とは",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/vendor-touroku-toha/"
+                ],
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "beyondprintingjournal.com",
+                  "brandboom.com",
+                  "hojyokin-concierge.com",
+                  "ichidokiri.co.jp",
+                  "ironbird.jp",
+                  "listing-partners.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "hojokin-office.essencimo.co.jp",
+                  "ichidokiri.co.jp",
+                  "ja.helpleft.com",
+                  "job-q.me",
+                  "nozaki-gyousei-office.com",
+                  "planbase.co.jp"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 会社",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "connectablue.com",
+                  "feelflow.net",
+                  "koukoku.jp",
+                  "lany.co.jp",
+                  "luminage.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aspicjapan.org",
+                  "cinc-j.co.jp",
+                  "crosswish.com",
+                  "freelance-meikan.com",
+                  "geo-code.co.jp",
+                  "hakuhodody-one.co.jp",
+                  "oproduct.ai",
+                  "seedinc.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "1st-net.jp",
+                  "aspicjapan.org",
+                  "boxil.jp",
+                  "cinc-j.co.jp",
+                  "decade.jp",
+                  "digi-mado.jp",
+                  "leadcreation.co.jp",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "amanaut.co.jp",
+                  "andmedia.co.jp",
+                  "aspicjapan.org",
+                  "bakuri.co.jp",
+                  "biz.ai-hack.jp",
+                  "cinc-j.co.jp",
+                  "digi-mado.jp",
+                  "media.management-club.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "大阪 meo",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "google.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "chubby.co.jp",
+                  "donmai.osaka",
+                  "grannet.co.jp",
+                  "kc-i.jp",
+                  "leadcreation.co.jp",
+                  "media.meo-taisaku.com",
+                  "omakase-meo.ai",
+                  "realms.co.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "ai導入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "hojokin-joseikin.com",
+                  "it-shien.smrj.go.jp",
+                  "tokyo-kosha.or.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "chusho.meti.go.jp",
+                  "hkd.meti.go.jp",
+                  "jfc.go.jp",
+                  "mirasapo-plus.go.jp",
+                  "seisansei.smrj.go.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "article.ejinzai.jp",
+                  "biz.moneyforward.com",
+                  "digital-ai-hojokin.jp",
+                  "hojokin-dx.com",
+                  "hojyokin-portal.jp",
+                  "issoh.co.jp",
+                  "itmedia.co.jp",
+                  "l3.j-carnet.co.jp"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "エクセル 開発 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "mirasapo-plus.go.jp",
+                  "sangyo-rodo.metro.tokyo.lg.jp",
+                  "sei-info.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ans-net.co.jp",
+                  "corp.tanso-man.com",
+                  "handk-inc.co.jp",
+                  "hnavi.co.jp",
+                  "msystem.m-newsletter.com",
+                  "note.com",
+                  "softcampus.co.jp",
+                  "upgrade.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.fukui-sakai.lg.jp",
+                  "city.matsue.lg.jp",
+                  "info.gbiz.go.jp",
+                  "kyodo.co.jp",
+                  "mext.go.jp",
+                  "minna-systems.co.jp",
+                  "pref.miyagi.jp",
+                  "pref.saitama.lg.jp"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "financeinjapan.com",
+                  "msystm.co.jp",
+                  "probel.jp",
+                  "sucsak.com",
+                  "tomodahinata.com",
+                  "vasemgt.com"
+                ]
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "ものづくり 商業 サービス生産性向上促進補助金 運送業",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "portal.monodukuri-hojo.jp",
+                  "shinjigyou-monodukuri.smrj.go.jp",
+                  "tc-east.or.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "hojokin-office.essencimo.co.jp",
+                  "hojyokin-portal.jp",
+                  "inu-llc.co.jp",
+                  "mi-souken.com",
+                  "mono-support.com",
+                  "tokyo-kst.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "11consul.com",
+                  "app-logi.co.jp",
+                  "core.co.jp",
+                  "hkd.mlit.go.jp",
+                  "ichidokiri.co.jp",
+                  "leon-strategy.com",
+                  "mirasapo-plus.go.jp",
+                  "portal.monodukuri-hojo.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "個人事業主 車代 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "221616.com",
+                  "biz.stayway.jp",
+                  "cev-pc.or.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojyokin-migiude.info",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
+                ],
+                "sources": [
+                  "car1.hk",
+                  "carnews.com",
+                  "hojokin-agent.hatenablog.com",
+                  "lp.7senses.co.jp",
+                  "moea.gov.tw",
+                  "mvdis.gov.tw",
+                  "serv.gcis.nat.gov.tw",
+                  "taichung.gov.tw"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "ベンダー登録",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/vendor-touroku-toha/"
+                ],
+                "sources": [
+                  "docs.uipath.com",
+                  "harborrc.org",
+                  "learn.microsoft.com",
+                  "listing-partners.com",
+                  "lp.7senses.co.jp",
+                  "onamae.com",
+                  "rctc.org",
+                  "support.acua.ai"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "ネイルサロン 開業 助成金",
+            "engines": {
+              "ChatGPT": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/nail-salon-kaigyou-joseikin/?utm_source=openai"
+                ],
+                "sources": [
+                  "city.sakaide.lg.jp",
+                  "lp.7senses.co.jp",
+                  "sunmego.co.jp",
+                  "youtube.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "agaroot.jp",
+                  "assist-all.co.jp",
+                  "biz.relax-job.com",
+                  "fujisakij-law.com",
+                  "inu-llc.co.jp",
+                  "nailtat.com",
+                  "vertexaisearch.cloud.google.com",
+                  "zei777.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "airregi.jp",
+                  "beautyshare.jp",
+                  "camp-fire.jp",
+                  "cin-cia.com",
+                  "kaigyou.more-andf.jp",
+                  "nail-salon.atlas-gyousei.com",
+                  "nailsalonguide.jp",
+                  "note.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "経営開始資金 返還 事例",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "isc.meiji.ac.jp",
+                  "kokkai.ndl.go.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/nogyo-hojokin-hensai-fuyou/"
+                ],
+                "sources": [
+                  "city.matsuyama.ehime.jp",
+                  "hojyokin-portal.jp",
+                  "kuma-farm.jp",
+                  "lp.7senses.co.jp",
+                  "mikatanavi.com",
+                  "sanchi.jp",
+                  "town.gonohe.aomori.jp",
+                  "tsuchimamire.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.higashine.yamagata.jp",
+                  "city.itoman.lg.jp",
+                  "city.nagano.nagano.jp",
+                  "city.okayama.jp",
+                  "city.sunagawa.hokkaido.jp",
+                  "city.tochigi.lg.jp",
+                  "city.tokushima.tokushima.jp",
+                  "reader.turnnewsapp.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "個人事業主 車購入補助金 2026",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "mofcom.gov.cn"
+                ]
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/",
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
+                ],
+                "sources": [
+                  "cev-pc.or.jp",
+                  "city.kobe.lg.jp",
+                  "evdays.tepco.co.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-kaigyo.com",
+                  "ichidokiri.co.jp",
+                  "logiess.com",
+                  "lp.7senses.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "car1.hk",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-dx.com",
+                  "hojokin-zensho.jp",
+                  "keihaisou-labo.com",
+                  "mirai-kanai-media.move-for-people.com",
+                  "pref.aichi.jp",
+                  "roo.cash"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 サービス",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "google.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aspicjapan.org",
+                  "cinc-j.co.jp",
+                  "corp.7senses.co.jp",
+                  "dentsudigital.co.jp",
+                  "geo-code.co.jp",
+                  "globallinkjapan.com",
+                  "hakuhodody-one.co.jp",
+                  "koujitsu.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aspicjapan.org",
+                  "boxil.jp",
+                  "it-trend.jp",
+                  "jiji.com",
+                  "koukoku.jp",
+                  "leadcreation.co.jp",
+                  "netsujo.jp",
+                  "nito-0210.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "it導入補助金 申請代行",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "carearc.co.jp",
+                  "hojokin-shinsei-daikou.jp",
+                  "kga-it.com",
+                  "nextcreative.jp",
+                  "note.com",
+                  "shigyo.co.jp",
+                  "shisei-consult.jp",
+                  "tokyo-legaloffice.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "オンライン診療 it導入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "doctor-compass.jp",
+                  "remomiru.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bizarq.group",
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "iryohokenjyoho.service-now.com",
+                  "medley.jp",
+                  "remomiru.jp",
+                  "yamanashi-med.or.jp",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ajha.or.jp",
+                  "city.hitachi.lg.jp",
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "iryohokenjyoho.service-now.com",
+                  "it-shien.smrj.go.jp",
+                  "leon-strategy.com",
+                  "mirasapo-plus.go.jp",
+                  "phchd.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "hl7 fhir 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "solasto.co.jp",
+                  "www1.g-reiki.net"
+                ]
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/it-hojokin-denkaru-kyoyu-clinic/"
+                ],
+                "sources": [
+                  "gemmed.ghc-j.com",
+                  "hojokin-agent.jp",
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "iryohokenjyoho.service-now.com",
+                  "lp.7senses.co.jp",
+                  "medicaltech-news.com",
+                  "mhlw.go.jp",
+                  "phchd.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "grantedai.com",
+                  "healthit.gov",
+                  "hl7.org",
+                  "sam.gov",
+                  "terminology.hl7.org",
+                  "usaspending.gov"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "レセコン 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "akashi.hyogo.med.or.jp",
+                  "mhlw.go.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "apostro.co.jp",
+                  "bravemedica.co.jp",
+                  "hojokin-navi.co.jp",
+                  "imedic-plus.com",
+                  "iryo-dx.com",
+                  "iryohokenjyoho.service-now.com",
+                  "mhlw.go.jp",
+                  "vertexaisearch.cloud.google.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "digital.go.jp",
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "kouseikyoku.mhlw.go.jp",
+                  "mhlw.go.jp",
+                  "phchd.com",
+                  "pref.chiba.lg.jp",
+                  "pref.gunma.jp"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "個人事業主 車購入補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "city.fukuoka.lg.jp",
+                  "city.nagoya.jp",
+                  "jcb.co.jp"
+                ]
+              },
+              "Gemini": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
+                ],
+                "sources": [
+                  "hj-biz.web-fan.info",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojokin-kaigyo.com",
+                  "lp.7senses.co.jp",
+                  "vertexaisearch.cloud.google.com",
+                  "youtube.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/kojin-jigyonushi-kuruma-kounyu-hojokin/"
+                ],
+                "sources": [
+                  "carview.yahoo.co.jp",
+                  "city.hamamatsu.shizuoka.jp",
+                  "city.hekinan.lg.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-dx.com",
+                  "keihaisou-labo.com",
+                  "levo.or.jp",
+                  "logiess.com"
+                ]
+              },
+              "Claude": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "article.hojokin-times.com",
+                  "carconnect.jp",
+                  "corporate.ai-con.lawyer",
+                  "ev-charge-enechange.jp",
+                  "gion-deliveryservice.co.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojyokin-concierge.com"
+                ]
+              }
+            },
+            "cited": true,
+            "answered": true
+          },
+          {
+            "kw": "ai 補助金",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": []
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "it-shien.smrj.go.jp",
+                  "vertexaisearch.cloud.google.com"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aol.com",
+                  "chusho.meti.go.jp",
+                  "gazette.nat.gov.tw",
+                  "hkd.meti.go.jp",
+                  "mirasapo-plus.go.jp",
+                  "seisansei.smrj.go.jp",
+                  "sme.gov.tw",
+                  "straitstimes.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          },
+          {
+            "kw": "aio対策 大阪",
+            "engines": {
+              "ChatGPT": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "google.com"
+                ]
+              },
+              "Gemini": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "1st-net.jp",
+                  "biz.moneyforward.com",
+                  "btobmarketing.tmedia.co.jp",
+                  "coosy.co.jp",
+                  "expact.jp",
+                  "geo-code.co.jp",
+                  "innovations-i.com",
+                  "leadcreation.co.jp"
+                ]
+              },
+              "Perplexity": {
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-and-marketing.jp",
+                  "ai-search.techsuite.co.jp",
+                  "cbl-ob.co.jp",
+                  "ceeev.co.jp",
+                  "fizjapan.com",
+                  "leadcreation.co.jp",
+                  "nextscale.co.jp",
+                  "nito-0210.com"
+                ]
+              },
+              "Claude": {
+                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+              }
+            },
+            "cited": false,
+            "answered": true
+          }
+        ]
+      }
+    }
+  }
+}
