@@ -4,8 +4,15 @@
   <link href="https://ai.7senses.co.jp/"/>
   <link rel="self" href="https://ai.7senses.co.jp/feed.xml"/>
   <id>https://ai.7senses.co.jp/</id>
-  <updated>2027-01-01T00:00:00+09:00</updated>
+  <updated>2027-01-02T00:00:00+09:00</updated>
   <author><name>セブンセンシズ株式会社</name></author>
+  <entry>
+    <title>SEO対策の費用相場は月額で比べない｜1年の総額と上限の出し方</title>
+    <link href="https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-souba/"/>
+    <id>https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-souba/</id>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <summary>SEO対策の費用相場は、記事作成ツールで月4〜5万円前後、キーワード設計から運用まで一括で任せると月20万円以上です（2026年10月時点の見立て）。金額は任せる範囲・課金の方式・契約期間で変わるため、月額ではなく1年の総額と、表示回数から出す上限で比べます。</summary>
+  </entry>
   <entry>
     <title>不動産エージェントの集客で失敗する3つの型｜AIに名前で選ばれる準備</title>
     <link href="https://ai.7senses.co.jp/aio/fudousan-agent-shukyaku/"/>
@@ -138,12 +145,5 @@
     <id>https://ai.7senses.co.jp/aio/shukyaku-daikou-kojin/</id>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>集客代行を個人（フリーランス）に頼むと、費用と話の早さで有利な一方、止まったときにサイトの権限や記録が残らないことがあります。当社のSEO・AIO運用で伸びずに終わった7件のうち3件は更新の権限が理由でした。頼む前に確かめる4点と分かれ道を解説します。</summary>
-  </entry>
-  <entry>
-    <title>AIOの異常検知アラート設定｜引用と流入の急減を3つの道具で知る</title>
-    <link href="https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/"/>
-    <id>https://ai.7senses.co.jp/aio/aio-ijou-kenchi-alert-settei/</id>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>AIOの異常検知アラートは、GA4のカスタムインサイト・Search Consoleの週次比較・クローラーの到達確認の3つを組み合わせて設定します。急減に気づける仕組みの作り方と、小さなサイトで誤報を出さないしきい値の決め方を、当社の運用から解説します。</summary>
   </entry>
 </feed>

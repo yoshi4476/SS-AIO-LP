@@ -512,7 +512,7 @@
 "modified": "2026-12-19"
 },
 "homepage-seo-taisaku-hiyou": {
-"hash": "6e0f7814f5f0f6c1de12869eddd20101",
+"hash": "10932bdefbc3efbe1c39471009f202d7",
 "modified": "2026-11-21"
 },
 "homepage-shukyaku-daikou": {
@@ -834,6 +834,10 @@
 "seo-taisaku-hiyou-setsuyaku": {
 "hash": "75ece92bbed21c17d6bdd897739e5e03",
 "modified": "2026-12-01"
+},
+"seo-taisaku-hiyou-souba": {
+"hash": "4ff5a315ef3ef216b54c77c69143c8ec",
+"modified": "2027-01-02"
 },
 "seo-taisaku-kaisha-erabikata": {
 "hash": "4638bb62c20975c196c02a21b026910f",

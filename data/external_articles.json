@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-02",
   "sites": {
     "corporate": [
       {
@@ -48,6 +48,36 @@
         "title": "システム開発の費用・外注"
       },
       {
+        "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-muryou",
+        "slug": "app-kaihatsu-muryou",
+        "title": "アプリ開発を無料で済ませる落とし穴3つ｜無料の範囲と頼む分かれ目"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-nagare",
+        "slug": "app-kaihatsu-nagare",
+        "title": "アプリ開発の流れは？発注側が決める6つの工程と止まる落とし穴3つ"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-osusume-ai",
+        "slug": "app-kaihatsu-osusume-ai",
+        "title": "アプリ開発でおすすめのAIは？自作で止まる3つの落とし穴と頼む分かれ目"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-shippai-jirei",
+        "slug": "system-kaihatsu-shippai-jirei",
+        "title": "システム開発の失敗事例は？発注側が原因になる4つの型と見送る条件"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/seisan-kanri-system-kaihatsu-kaisha",
+        "slug": "seisan-kanri-system-kaihatsu-kaisha",
+        "title": "生産管理システムの開発会社はどう選ぶ？頼む前に決める3つの境目"
+      },
+      {
+        "url": "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-kaisha",
+        "slug": "kikan-system-kaihatsu-kaisha",
+        "title": "基幹システムの開発会社はどこに頼む？4つの型と選び間違い3つ"
+      },
+      {
         "url": "https://corp.7senses.co.jp/blog/system-kaihatsu-kaisha-osaka",
         "slug": "system-kaihatsu-kaisha-osaka",
         "title": "システム開発会社は大阪で選ぶべき？近さが効く工程と3つの落とし穴"
@@ -65,7 +95,7 @@
       {
         "url": "https://corp.7senses.co.jp/blog/web-system-kaihatsu-hiyou",
         "slug": "web-system-kaihatsu-hiyou",
-        "title": "Webシステム開発の費用相場は？社外向けで増える3つの費用"
+        "title": "Webシステム開発の費用相場は？Webサービス開発で増える3つの費用"
       },
       {
         "url": "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-hiyou",
