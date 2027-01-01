@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "kichodaiko-kaikei-jimusho",
  "ok": true,
- "date": "2026-11-01",
+ "date": "2027-01-01",
  "questions": [
   "記帳代行 会計事務所について教えてください",
   "記帳代行 会計事務所について、「会計事務所は記帳代行を外部に分担してよいのか？」を教えてください",
@@ -92,37 +92,55 @@
    "words": [
     "顧問先"
    ],
-   "hits": 1,
+   "hits": 0,
    "of": 5
   }
  ],
+ "official": [
+  {
+   "term": "税理士法",
+   "org": "国税庁",
+   "of": 5,
+   "hits": 3
+  },
+  {
+   "term": "個人情報保護法",
+   "org": "公的機関",
+   "of": 5,
+   "hits": 1
+  }
+ ],
  "sources": {
-  "bizfocus.jp": "peer",
+  "all-senmonka.jp": "portal",
+  "atmarkit.itmedia.co.jp": "media",
+  "biz.moneyforward.com": "peer",
+  "coconala.com": "portal",
+  "cpa-takahashi.com": "peer",
   "dontaku.jp": "peer",
-  "grop.co.jp": "peer",
-  "hanshin-keiri.com": "peer",
+  "go.chatwork.com": "peer",
   "kaikeiplus.jp": "portal",
-  "keihi.com": "peer",
-  "keiri-daiko.net": "peer",
-  "keiritojinjiroumu.com": "peer",
+  "kanri-pro.com": "peer",
+  "kowalaw.jp": "peer",
   "myhoumu.jp": "peer",
   "okurudake.jp": "peer",
+  "rising-soft.com": "peer",
   "vertexaisearch.cloud.google.com": "peer",
-  "vws-biz.com": "peer",
+  "y-zeirishi.jp": "peer",
   "yayoi-kk.co.jp": "peer",
-  "zai-me.jp": "peer"
+  "ytakamoto-cpa.com": "peer"
  },
  "dims": {
-  "費用の金額（◯円）": 2,
-  "期間（◯か月・◯日など）": 1,
-  "注意点・失敗・リスク": 5,
-  "進め方の手順": 1,
+  "費用の金額（◯円）": 1,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 4,
+  "進め方の手順": 0,
   "専門家への相談": 5
  },
- "chars": 9779,
+ "chars": 10096,
  "claims": [
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。ほかの論点を聞いた答え5件のうち、『顧問先』に触れたものは1件でした。",
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は1件、進め方の手順は1件、費用の金額（◯円）は2件でした。",
-  "当社調べでは2026年11月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは14件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが0件、ポータル・比較サイトが1件でした。"
+  "当社調べでは2027年1月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、公的機関の資料にある「個人情報保護法」に触れたものは1件でした。",
+  "当社調べでは2027年1月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、国税庁の資料にある「税理士法」に触れたものは3件でした。",
+  "当社調べでは2027年1月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えのうち、触れていたのは進め方の手順は0件、費用の金額（◯円）は1件、期間（◯か月・◯日など）は2件でした。",
+  "当社調べでは2027年1月に、1つのAI（Gemini）へ本記事の論点5問を質問し、答え5件を得ました。5件の答えの出典に挙がったページは17件で、公的機関・学会・業界団体が0件、ニュース・メディア・まとめが1件、ポータル・比較サイトが3件でした。"
  ]
 }
