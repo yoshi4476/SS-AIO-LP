@@ -105,6 +105,13 @@
    "proven": false,
    "src": "rakko"
   },
+  "seo対策費用相場": {
+   "kw": "seo対策費用相場",
+   "month": "2027-01",
+   "priority": "A",
+   "proven": false,
+   "src": "rakko"
+  },
   "seo記事作成代行": {
    "kw": "SEO記事 作成代行",
    "month": "2026-11",
@@ -212,6 +219,13 @@
   }
  },
  "corporate": {
+  "macアプリ開発おすすめ": {
+   "kw": "mac アプリ開発 おすすめ",
+   "month": "2027-01",
+   "priority": "B",
+   "proven": false,
+   "src": "suggest"
+  },
   "アーバン記帳代行": {
    "kw": "アーバン 記帳代行",
    "month": "2026-10",
@@ -254,6 +268,13 @@
    "proven": false,
    "src": "seed"
   },
+  "予約システム外注": {
+   "kw": "予約システム 外注",
+   "month": "2027-01",
+   "priority": "C",
+   "proven": false,
+   "src": "suggest"
+  },
   "人件費請求書": {
    "kw": "人件費 請求書",
    "month": "2026-10",
@@ -282,6 +303,13 @@
    "proven": false,
    "src": "suggest"
   },
+  "基幹システム刷新費用": {
+   "kw": "基幹システム 刷新 費用",
+   "month": "2027-01",
+   "priority": "A",
+   "proven": true,
+   "src": "gsc"
+  },
   "外注費請求書テンプレート無料": {
    "kw": "外注費 請求書 テンプレート 無料",
    "month": "2026-10",
@@ -302,6 +330,13 @@
    "priority": "C",
    "proven": false,
    "src": "rakko"
+  },
+  "生成aiアプリ開発おすすめ": {
+   "kw": "生成ai アプリ開発 おすすめ",
+   "month": "2027-01",
+   "priority": "A",
+   "proven": false,
+   "src": "suggest"
   },
   "税理士記帳代行丸投げ": {
    "kw": "税理士 記帳代行 丸投げ",

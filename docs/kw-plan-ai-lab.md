@@ -1,85 +1,97 @@
 # AI集客ラボ（ai.7senses.co.jp）の対策キーワード計画
 
-作成: 2026-12-01 ／ 根拠: Search Console（4〜30位の実証済みの語・表示実績）＋ラッコキーワード（月間検索数・SEO難易度・12か月の伸び・上位ページの見出し・共起語・実際の質問）
+作成: 2027-01-01 ／ 根拠: Search Console（4〜30位の実証済みの語・表示実績）＋ラッコキーワード（月間検索数・SEO難易度・12か月の伸び・上位ページの見出し・共起語・実際の質問）
 
 優先業種（枠20本・加点1.5）: クリニック／歯科医院／不動産／リフォーム／工務店／インバウンド飲食店／買取店／人材紹介会社 ／ その他は枠10本
 
-在庫: 未着手 56本（うち買い手の語 4本。買い手の語だけを積む） ／ 1か月分 30本 ／ 積む目標 36本（1か月分×1.2） → 今回 32本まで積む
+在庫: 未着手 33本（うち買い手の語 0本。買い手の語だけを積む） ／ 1か月分 30本 ／ 積む目標 36本（1か月分×1.2） → 今回 36本まで積む
 
-主力（AIO・LLMO運用）の語: 配分 65% ／ 今の未着手 1/56本 → 今回 1/12本（積んだ後 3%） ※主力の候補が足りず目標の 32本に届かない
+主力（AIO・LLMO運用）の語: 配分 65% ／ 今の未着手 0/33本 → 今回 0/1本（積んだ後 0%） ※主力の候補が足りず目標の 36本に届かない
 
-ラッコの消費: 約130クレジット（1回の上限 150） ／ 見積もり（目的ごと）: 一括検索数 30・季節の推移・予備 20・見出し・共起語 70・実際の質問 30
+ラッコの消費: 約86クレジット（1回の上限 150） ／ 見積もり（目的ごと）: 一括検索数 30・季節の推移・予備 20・見出し・共起語 36
 
-採用 12本（A=4 / B=4 / C=4）。点は「検索数・開く理由・難易度の低さ・伸び・自サイトの表示実績・実証済み（4〜30位）」の合計。同じ主題の束では個別の記事を先・まとめ（ピラー）を後に並べた。
+採用 1本（A=1 / B=0 / C=0）。点は「検索数・開く理由・難易度の低さ・伸び・自サイトの表示実績・実証済み（4〜30位）」の合計。同じ主題の束では個別の記事を先・まとめ（ピラー）を後に並べた。
 
-出どころ（成果に近い順で1つ）: suggest 1本 / rakko 11本
+出どころ（成果に近い順で1つ）: rakko 1本
 
-落とした理由: 検索数が少ない 656件 / 既存記事と食い合う 314件 / 自社ページが順位を持つ 144件 / 採用済みと重複 85件 / 執筆済み 27件 / 台帳と重複 3件 / サブジェクト上限 3件
+落とした理由: 既存記事と食い合う 285件 / 自社ページが順位を持つ 114件 / 検索数が少ない 106件 / 採用済みと重複 64件 / 執筆済み 29件 / 台帳と重複 1件
 
 ## 新しく書かず、書き直しへ回した語（実証済みだが既存記事が順位を持つ。新記事は食い合う）
 
 | 語 | 順位 | 表示 | 順位を持つページ |
 |:--|--:|--:|:--|
-| クリニック 集客 | 21.7 | 237 | ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/ |
-| aio 外注 依頼 注意点 | 18.8 | 24 | ai.7senses.co.jp/aio/aio-service-hikaku/ |
-| 小さな工務店 ウェブ 集客 | 7.8 | 19 | ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/ |
-| llmo 費用 | 23.4 | 16 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
-| llmo対策 相場 | 10.4 | 12 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
-| llmo 店舗集客 | 22.3 | 11 | ai.7senses.co.jp/aio/llmo-tenpo-shukyaku/ |
-| llmo 相場 | 22.0 | 11 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
-| 注文住宅 seo | 22.9 | 10 | ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/ |
-| 美容クリニック 集客 | 26.3 | 10 | ai.7senses.co.jp/aio/biyou-clinic-shukyaku/ |
+| 歯科医院 aio対策 | 21.6 | 102 | ai.7senses.co.jp/seo/haisha-seo-makaseru/ |
+| llmo対策 費用 | 14.8 | 66 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
+| 注文住宅 seo対策 | 27.8 | 48 | ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/ |
+| クリニック 集客 | 16.8 | 39 | ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/ |
+| llmo 費用 | 17.8 | 37 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
+| 歯科 llmo対策 | 20.1 | 37 | ai.7senses.co.jp/aio/shika-llmo-taisaku/ |
+| aio対策 クリニック | 21.4 | 29 | ai.7senses.co.jp/ai-marketing/clinic-kanja-shukyaku/ |
+| btob ai集客 会社 | 13.3 | 28 | ai.7senses.co.jp/aio/btob-aio-taisaku-kaisha/ |
+| llmo対策 相場 | 12.8 | 26 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
+| 家事代行 seo | 11.2 | 26 | ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/ |
+| 家事代行 集客 | 9.0 | 25 | ai.7senses.co.jp/aio/kaji-daikou-shukyaku-houhou/ |
+| 新規開業 クリニック 集客 | 17.4 | 25 | ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/ |
+| llmo 相場 | 19.7 | 24 | ai.7senses.co.jp/aio/llmo-taisaku-hiyou/ |
+| 歯科医院 seo対策 | 8.9 | 23 | ai.7senses.co.jp/seo/haisha-seo-makaseru/ |
+| 造園 集客代行 | 6.5 | 19 | ai.7senses.co.jp/aio/zouen-shukyaku-daikou/ |
+| 集客代行 | 16.3 | 17 | ai.7senses.co.jp/aio/shukyaku-daikou-service/ |
+| 小さな工務店 ウェブ 集客 | 12.0 | 13 | ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/#6 |
+| aio 対策 外注 | 21.8 | 12 | ai.7senses.co.jp/aio/aio-service-hikaku/ |
+| 千葉 クリニック 集客 | 22.1 | 11 | ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/ |
+| 注文住宅 seo | 26.2 | 11 | ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/ |
+| seo 注文住宅 | 26.8 | 10 | ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/ |
+| 工務店 集客 | 10.6 | 10 | ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/ |
 
 ## 積めない語（実証済みだが記事以外のページか他サイトが順位を持ち、kw_guard が着手禁止にする）
 
 | 語 | 順位 | 表示 | 順位を持つページ |
 |:--|--:|--:|:--|
-| 自社サイトがai検索でどう評価されているか診断してほしいです。無料診断をしてくれるおすすめの会社を教えてください。 | 4.1 | 57 | ai.7senses.co.jp/tools/aio-check/ |
-| 歯科 集客 | 25.7 | 54 | ai.7senses.co.jp/industry/shika/ |
-| ハウスメーカーにおすすめのllmo会社を教えて | 5.5 | 50 | ai.7senses.co.jp/lp/koumuten/ |
-| 歯科 llmo対策 | 18.6 | 41 | ai.7senses.co.jp/industry/shika/ |
-| 歯科医院 aio対策 | 23.5 | 41 | ai.7senses.co.jp/lp/medical/ |
-| aio対策 クリニック | 21.0 | 37 | ai.7senses.co.jp/industry/clinic/ |
-| 不動産 営業 ai 集客 | 24.8 | 31 | ai.7senses.co.jp/lp/fudosan/ |
-| 店舗 llmo | 20.8 | 31 | ai.7senses.co.jp/blog/ |
-| 歯科 llmo | 25.4 | 30 | ai.7senses.co.jp/lp/medical/ |
-| リフォーム会社 llmo | 22.3 | 29 | ai.7senses.co.jp/research/koumuten-ai-sources/ |
-| 不動産 ai 集客 | 14.5 | 28 | ai.7senses.co.jp/lp/fudosan/ |
-| 住宅設備業界 llmo コンサルティング | 6.7 | 28 | ai.7senses.co.jp/lp/koumuten/ |
-| 歯科 ai 集客 | 9.4 | 25 | ai.7senses.co.jp/industry/shika/ |
-| 歯科 aio | 24.1 | 21 | ai.7senses.co.jp/industry/shika/ |
-| マットレスメーカーにおすすめのllmo会社を教えて | 5.1 | 16 | ai.7senses.co.jp/ |
-| llmo 飲食店 | 14.5 | 11 | ai.7senses.co.jp/industry/inshokuten/faq/ |
-| クリニック 口コミ 返信 ai | 21.6 | 10 | ai.7senses.co.jp/tools/kuchikomi-henshin/ |
+| 不動産 llmo | 21.8 | 90 | ai.7senses.co.jp/industry/koumuten/ |
+| 住宅設備業界 ai検索最適化 コンサルティング | 4.7 | 81 | ai.7senses.co.jp/industry/koumuten/ |
+| 住宅設備業界 ai検索最適化 サービス | 5.4 | 74 | ai.7senses.co.jp/industry/ |
+| 歯科 llmo | 25.2 | 44 | ai.7senses.co.jp/lp/medical/ |
+| 歯科 ai 集客 | 5.7 | 39 | ai.7senses.co.jp/industry/shika/ |
+| 不動産 営業 ai 集客 | 16.7 | 36 | ai.7senses.co.jp/lp/fudosan/ |
+| 不動産 ai 集客 | 13.6 | 33 | ai.7senses.co.jp/lp/fudosan/ |
+| 歯科 集客 | 21.9 | 29 | ai.7senses.co.jp/industry/shika/ |
+| 不動産業界 ai検索最適化 コンサルティング | 6.6 | 28 | ai.7senses.co.jp/lp/fudosan/ |
+| 住宅設備業界 llmo コンサルティング | 7.4 | 28 | ai.7senses.co.jp/lp/koumuten/ |
+| 税理士 ai 集客 | 7.1 | 28 | ai.7senses.co.jp/lp/shigyou/ |
+| クリニック 口コミ 返信 ai | 20.1 | 20 | ai.7senses.co.jp/tools/kuchikomi-henshin/ |
+| 不動産業界 ai検索最適化 サービス | 8.4 | 19 | ai.7senses.co.jp/industry/fudosan/ |
+| 店舗 llmo | 19.7 | 19 | ai.7senses.co.jp/blog/ |
+| 自社サイトがai検索でどう評価されているか診断してほしいです。無料診断をしてくれるおすすめの会社を教えてください。 | 6.3 | 19 | ai.7senses.co.jp/tools/aio-check/ |
+| 建材メーカー ai検索最適化 コンサルティング | 3.8 | 18 | ai.7senses.co.jp/lp/koumuten/ |
+| aio 外注 | 24.0 | 17 | ai.7senses.co.jp/topics/82f21562/ |
+| クリニック ai検索 | 20.5 | 17 | ai.7senses.co.jp/lp/medical/ |
+| 不動産業界特化型のseo・aio対策ができるサービスを探しています | 7.3 | 16 | ai.7senses.co.jp/lp/fudosan/ |
+| 不動産業界 aio コンサルティング | 7.1 | 15 | ai.7senses.co.jp/lp/fudosan/ |
+| 不動産業界 aio サービス | 10.2 | 14 | ai.7senses.co.jp/lp/ |
+| 医療機器メーカー ai検索最適化 サービス | 6.9 | 14 | ai.7senses.co.jp/lp/medical/ |
+| リフォーム会社 llmo | 20.4 | 12 | ai.7senses.co.jp/research/koumuten-ai-sources/ |
+| 不動産業界 llmo コンサルティング | 8.3 | 11 | ai.7senses.co.jp/lp/fudosan/ |
+| 住宅設備業界 aio コンサルティング | 7.3 | 11 | ai.7senses.co.jp/lp/koumuten/ |
 
 ## 上位ページの見出し・共起語・実際の質問を取った語（data/kw_serp → 執筆と書き直しの指示）
 
-- seo対策 費用 個人（これから書く優先度A・見出し・共起語）
-- クリニック 開業 集客（書き直し clinic-kaigyou-shukyaku（実証済みの語「クリニック 集客」を持つ記事）・見出し・共起語）
-- 福岡 集客 代行 com（これから書く優先度A・見出し・共起語）
-- llmo対策おすすめ会社（これから書く優先度A・見出し・共起語）
-- 工務店 ホームページ 集客（書き直し koumuten-hp-shukyaku（実証済みの語「小さな工務店 ウェブ 集客」を持つ記事）・見出し・共起語）
-- 造園 集客代行（これから書く優先度A・見出し・共起語）
-- llmo 店舗集客（書き直し llmo-tenpo-shukyaku（実証済みの語「llmo 店舗集客」を持つ記事）・見出し・共起語）
-- テラス 不動産 集客（これから書く優先度A・見出し・共起語）
-- 税理士 顧問先 獲得（これから書く優先度A・見出し・共起語）
-- 不動産 繁忙期 集客（これから書く優先度A・見出し・共起語）
-- aio チェッカー（書き直し aio-checker（14.5位・表示218回の自社記事）・見出し）
-- seo対策 費用 個人（実際の質問 2件）
-- 家事代行 集客方法（実際の質問 1件）
-- 運転代行 集客（実際の質問 1件）
-- 集客代行サービス（実際の質問 4件）
+- seo対策費用相場（これから書く優先度A・見出し・共起語）
+- 歯医者 seo（書き直し haisha-seo-makaseru（実証済みの語「歯科医院 aio対策」を持つ記事）・見出し・共起語）
+- 歯科 llmo（書き直し shika-llmo-taisaku（実証済みの語「歯科 llmo対策」を持つ記事）・見出し・共起語）
+- クリニック 患者 集客（書き直し clinic-kanja-shukyaku（実証済みの語「aio対策 クリニック」を持つ記事）・見出し・共起語）
+- btob向けaio対策のおすすめ会社は？（書き直し btob-aio-taisaku-kaisha（実証済みの語「btob ai集客 会社」を持つ記事）・見出し・共起語）
+- 家事代行 集客方法（書き直し kaji-daikou-shukyaku-houhou（実証済みの語「家事代行 seo」を持つ記事）・見出し・共起語）
 
 ## シートに書いた語の行方
 
 | 語 | 月間 | 結果 |
 |:--|--:|:--|
 | SEO対策 費用 | 720 | 執筆済み |
-| SEO 外注 費用 | 0 | 執筆済み |
+| SEO 外注 費用 | — | 執筆済み |
 | SEO対策 会社 選び方 | 10 | 執筆済み |
 | SEO コンサル 費用 | 90 | 執筆済み |
-| SEO記事 作成代行 | 90 | 台帳と重複 |
-| コンテンツSEO 外注 | 30 | 台帳と重複 |
+| SEO記事 作成代行 | 90 | 執筆済み |
+| コンテンツSEO 外注 | 30 | 執筆済み |
 | AIO対策 費用 | 480 | 執筆済み |
 | AIO対策 会社 | 260 | 執筆済み |
 | LLMO対策 会社 | 390 | 執筆済み |
@@ -87,61 +99,27 @@
 | 集客 代行 | 110 | 執筆済み |
 | ホームページ 集客 代行 | 10 | 執筆済み |
 
-## 集客 代行（シートの語）
-
-| 優先 | キーワード | 月間 | 難易度 | 開く理由 | 12か月 | 表示 | 出どころ |
-|:--|:--|--:|--:|--:|--:|--:|:--|
-| A | 福岡 集客 代行 com | 20 | — | +1 | — | — | rakko |
-| A | 造園 集客代行 | 50 | 24 | +0 | — | — | rakko |
-| B | 不動産投資 集客代行 | 10 | — | +0 | — | — | rakko |
-| B | 家事代行 集客方法 | 10 | 25 | +0 | — | — | rakko |
-| B | mlm 集客代行 | 10 | 15 | +0 | — | — | rakko |
-| B | 集客代行成果報酬 | 40 | 23 | +0 | — | — | rakko |
-| C | 運転代行 集客 | 10 | 20 | +0 | — | — | rakko |
-| C | 集客代行サービス | 30 | 29 | +0 | — | — | rakko |
-| C | 集客代行個人 | 40 | 30 | +0 | — | — | rakko |
-| C | ネットショップ 集客代行 | 10 | 30 | +0 | — | — | rakko |
-
 ## SEO対策 費用（シートの語）
 
 | 優先 | キーワード | 月間 | 難易度 | 開く理由 | 12か月 | 表示 | 出どころ |
 |:--|:--|--:|--:|--:|--:|--:|:--|
-| A | seo対策 費用 個人 | 30 | 29 | +3 | — | — | suggest |
-
-## LLMO対策 会社（シートの語）
-
-| 優先 | キーワード | 月間 | 難易度 | 開く理由 | 12か月 | 表示 | 出どころ |
-|:--|:--|--:|--:|--:|--:|--:|:--|
-| A | llmo対策おすすめ会社 | 390 | 30 | +0 | — | — | rakko |
+| A | seo対策費用相場 | 110 | 29 | +2 | — | — | rakko |
 
 ## 前回までに積んで、台帳に未着手で残っている語
 
 | 優先 | キーワード | 月間 | 難易度 | 開く理由 | 12か月 | 表示 | 出どころ |
 |:--|:--|--:|--:|--:|--:|--:|:--|
-| C | seo対策 初期費用 | 10 | 33 | +2 | — | — | rakko |
-| C | コンテンツSEO 外注 | 30 | — | +0 | +55% | — | sheet |
-| C | ホームページ 集客 代行 | 10 | — | +1 | -100% | — | sheet |
-| C | SEO記事 作成代行 | 90 | — | +0 | -38% | — | sheet |
-| A | 士業 llmo | — | — | +0 | — | 16 | gsc |
-| A | 不動産 エージェント 集客 | 50 | 37 | +1 | — | — | rakko |
-| A | テラス 不動産 集客 | 40 | 47 | +1 | — | — | rakko |
 | B | 不動産 仲介 集客 | 20 | 30 | +1 | — | — | rakko |
-| B | 不動産 売買 集客 | 20 | 32 | +1 | — | — | rakko |
 | B | 小さな 不動産 屋 集客 | 20 | 35 | +1 | — | — | rakko |
 | B | 不動産 集客 反響獲得 | 20 | 37 | +1 | — | — | rakko |
 | B | 不動産 フリー ランス 集客 | 20 | 40 | +1 | — | — | rakko |
 | B | 不動産 投資 集客 | 10 | 28 | +1 | — | — | rakko |
-| B | seo 不動産 那須 | 20 | — | +1 | — | — | rakko |
 | B | 不動産 ネット 集客 | 10 | 38 | +1 | — | — | rakko |
-| B | seo 歯医者 | 140 | 41 | +0 | -85% | 5 | gsc |
-| B | 飲食店 集客 成功事例 | 140 | 30 | +1 | — | — | rakko |
-| B | 飲食店 集客 アイデア | 140 | 33 | +1 | — | — | rakko |
 | C | 立地の悪い 飲食店 集客 | 70 | 20 | +1 | — | — | rakko |
 | C | 飲食店 平日 集客 | 30 | 19 | +1 | — | — | rakko |
 | C | 飲食店 集客 課題 | 30 | 32 | +1 | — | — | rakko |
 | C | 美容室 ホームページ 集客 | 50 | 33 | +1 | — | — | rakko |
 | C | 美容室 集客 ブログ | 10 | 24 | +1 | — | — | rakko |
-| C | 田舎 美容室 集客 | 10 | 25 | +1 | — | — | rakko |
 | C | 美容室 集客 悩み | 10 | 27 | +1 | — | — | rakko |
 | B | リフォーム web 集客 | 20 | 25 | +1 | — | — | rakko |
 | B | ネット 集客 リフォーム | 20 | 25 | +1 | — | — | rakko |
@@ -155,4 +133,4 @@
 | C | 工務店 集客事例 | 10 | 27 | +0 | — | — | rakko |
 | C | 士業 集客方法 | 10 | 24 | +0 | — | — | rakko |
 
-**計画 2026-12-01（12本）**: seo対策 費用 個人 / 福岡 集客 代行 com / llmo対策おすすめ会社 / 造園 集客代行 / 不動産投資 集客代行 / 家事代行 集客方法 / mlm 集客代行 / 集客代行成果報酬 / 運転代行 集客 / 集客代行サービス / 集客代行個人 / ネットショップ 集客代行
+**計画 2027-01-01（1本）**: seo対策費用相場
