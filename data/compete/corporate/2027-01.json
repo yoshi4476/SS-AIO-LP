@@ -1,0 +1,1656 @@
+{
+ "site": "corporate",
+ "ym": "2027-01",
+ "measured": "2027-01-01",
+ "mode": "live",
+ "status": "partial",
+ "cached_kws": 5,
+ "gsc_window": "2026-11-30〜2026-12-28",
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "Gemini",
+  "Perplexity"
+ ],
+ "summary": {
+  "kw_n": 20,
+  "ai": {
+   "answered_n": 19,
+   "ours_n": 6,
+   "share": 0.316
+  },
+  "search": {
+   "ranked_n": 15,
+   "top10_n": 3,
+   "top10_rate": 0.2
+  },
+  "competitors": [
+   {
+    "domain": "probel.jp",
+    "type": "peer",
+    "ai_n": 8,
+    "ai_share": 0.421,
+    "top10_rate": null
+   },
+   {
+    "domain": "app-nocode.com",
+    "type": "peer",
+    "ai_n": 4,
+    "ai_share": 0.211,
+    "top10_rate": null
+   },
+   {
+    "domain": "biz.moneyforward.com",
+    "type": "peer",
+    "ai_n": 4,
+    "ai_share": 0.211,
+    "top10_rate": null
+   },
+   {
+    "domain": "jitsuzo.jp",
+    "type": "peer",
+    "ai_n": 4,
+    "ai_share": 0.211,
+    "top10_rate": null
+   },
+   {
+    "domain": "ripla.co.jp",
+    "type": "peer",
+    "ai_n": 4,
+    "ai_share": 0.211,
+    "top10_rate": null
+   }
+  ],
+  "other_types": {
+   "media": [
+    "beekle.jp",
+    "bizee.jp",
+    "c3reve.co.jp",
+    "catalog.monex.co.jp",
+    "dym.asia",
+    "fixit.co.jp",
+    "funbrew.tech",
+    "gelatocms.com"
+   ],
+   "portal": [
+    "1st-net.jp",
+    "biz.ne.jp",
+    "bizitora.jp",
+    "boxil.jp",
+    "crowdworks.jp",
+    "imitsu.jp",
+    "it-trend.jp",
+    "itreview.jp"
+   ],
+   "video": [
+    "note.com",
+    "youtube.com"
+   ],
+   "public": [
+    "aspicjapan.org",
+    "nta.go.jp"
+   ]
+  },
+  "engines": {
+   "ChatGPT": {
+    "answered": 9,
+    "ours": 1
+   },
+   "Gemini": {
+    "answered": 13,
+    "ours": 1
+   },
+   "Perplexity": {
+    "answered": 15,
+    "ours": 4
+   },
+   "Claude": {
+    "answered": 4,
+    "ours": 0
+   }
+  },
+  "search_note": "競合の検索順位は取得していません（SERPを課金APIで取らないため）。自社の順位は Search Console の実測です"
+ },
+ "items": [
+  {
+   "kw": "基幹システム 費用",
+   "pos": 15,
+   "imp": 71,
+   "url": "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-hiyou",
+   "slug": "kikan-system-kaihatsu-hiyou",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "catalog.monex.co.jp",
+      "recore-pos.com",
+      "imitsu.jp"
+     ],
+     "urls": [
+      "https://catalog.monex.co.jp/article/?p=49262&utm_source=openai",
+      "https://recore-pos.com/column_post/coresystem-cost-guide/?utm_source=openai",
+      "https://imitsu.jp/cost/web-system/?utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.moneyforward.com",
+      "ichidokiri.co.jp",
+      "kikan-modern.com",
+      "giginc.co.jp",
+      "c3index.co.jp",
+      "hnavi.co.jp",
+      "it-trend.jp"
+     ],
+     "urls": [
+      "https://biz.moneyforward.com/accounting/basic/84270/",
+      "https://ichidokiri.co.jp/column/system-development-cost/",
+      "https://www.kikan-modern.com/basic-knowledge/cost.html",
+      "https://giginc.co.jp/blog/giglab/coresystem-cost",
+      "https://www.c3index.co.jp/blog/blog_1636/",
+      "https://hnavi.co.jp/knowledge/blog/enterprise-system-cost/",
+      "https://it-trend.jp/erp/article/price"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "kyoso-group.co.jp",
+      "c3index.co.jp",
+      "boxil.jp",
+      "minna-systems.co.jp",
+      "hnavi.co.jp",
+      "kikan-modern.com",
+      "cone-c-slide.com",
+      "onamae.com",
+      "pasona.co.jp"
+     ],
+     "urls": [
+      "https://kyoso-group.co.jp/blog/core-system-cost/",
+      "https://www.c3index.co.jp/blog/blog_3141/",
+      "https://boxil.jp/mag/a8308/",
+      "https://minna-systems.co.jp/column/kikan-system-cost-guide/",
+      "https://hnavi.co.jp/knowledge/blog/enterprise-system-cost/",
+      "https://www.kikan-modern.com/basic-knowledge/cost.html",
+      "https://cone-c-slide.com/liblog/kikan-system-development/",
+      "https://www.onamae.com/business/article/28680/",
+      "https://www.pasona.co.jp/clients/service/xtech/column/column178/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "catalog.monex.co.jp": 1,
+    "recore-pos.com": 1,
+    "imitsu.jp": 1,
+    "biz.moneyforward.com": 1,
+    "ichidokiri.co.jp": 1,
+    "kikan-modern.com": 2,
+    "giginc.co.jp": 1,
+    "c3index.co.jp": 2,
+    "hnavi.co.jp": 2,
+    "it-trend.jp": 1,
+    "kyoso-group.co.jp": 1,
+    "boxil.jp": 1,
+    "minna-systems.co.jp": 1,
+    "cone-c-slide.com": 1,
+    "onamae.com": 1,
+    "pasona.co.jp": 1
+   }
+  },
+  {
+   "kw": "アプリ開発 費用 相場",
+   "pos": 15.0,
+   "imp": 65,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "init-inc.com",
+      "walker-s.co.jp",
+      "youtube.com"
+     ],
+     "urls": [
+      "https://www.init-inc.com/column/245?utm_source=openai",
+      "https://walker-s.co.jp/app-dev-cost/basics/app-development-cost/?utm_source=openai",
+      "https://www.youtube.com/watch?v=A2aRCvdNUGQ&utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "iridge.jp",
+      "moduleapps.com",
+      "ichidokiri.co.jp",
+      "biz.ne.jp",
+      "youtube.com",
+      "appli.raku-za.jp",
+      "stores.fun",
+      "hnavi.co.jp",
+      "probel.jp",
+      "kaopiz.com"
+     ],
+     "urls": [
+      "https://iridge.jp/blog/202408/33355/",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://ichidokiri.co.jp/column/app-development-cost/",
+      "https://www.biz.ne.jp/simulator/app/",
+      "https://www.youtube.com/watch?v=uDVMhtMC8co",
+      "https://appli.raku-za.jp/information/first_development/220517/",
+      "https://stores.fun/magazine/articles/app-production-tool",
+      "https://hnavi.co.jp/knowledge/blog/application-development/",
+      "https://www.youtube.com/watch?v=AyamDJvmdLM",
+      "https://probel.jp/promaga/b/1337/",
+      "https://kaopiz.com/ja-news-application-development-cost-with-offshore-kaopiz/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.ne.jp",
+      "app-nocode.com",
+      "stores.fun",
+      "moduleapps.com",
+      "iridge.jp",
+      "init-inc.com",
+      "sejuku.net",
+      "ysinc.co.jp",
+      "1st-net.jp"
+     ],
+     "urls": [
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://app-nocode.com/2026/11/09/app-development-cost/",
+      "https://stores.fun/magazine/articles/app-production-tool",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://iridge.jp/blog/202408/33355/",
+      "https://www.init-inc.com/column/245",
+      "https://www.sejuku.net/blog/114789",
+      "https://ysinc.co.jp/blog/app-development-cost-guide/",
+      "https://ysinc.co.jp/blog/app-cost-guide/",
+      "https://www.1st-net.jp/blog/app-development-estimate/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "init-inc.com": 2,
+    "walker-s.co.jp": 1,
+    "youtube.com": 2,
+    "iridge.jp": 2,
+    "moduleapps.com": 2,
+    "ichidokiri.co.jp": 1,
+    "biz.ne.jp": 2,
+    "appli.raku-za.jp": 1,
+    "stores.fun": 2,
+    "hnavi.co.jp": 1,
+    "probel.jp": 1,
+    "kaopiz.com": 1,
+    "app-nocode.com": 1,
+    "sejuku.net": 1,
+    "ysinc.co.jp": 1,
+    "1st-net.jp": 1
+   }
+  },
+  {
+   "kw": "アプリ開発 見積もり",
+   "pos": 16.2,
+   "imp": 52,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "1st-net.jp",
+      "init-inc.com",
+      "fixit.co.jp",
+      "biz.ne.jp",
+      "moduleapps.com",
+      "if-tech.co.jp",
+      "app-nocode.com",
+      "sucsak.com",
+      "tenpoapp.com"
+     ],
+     "urls": [
+      "https://www.1st-net.jp/blog/app-development-estimate/",
+      "https://www.init-inc.com/column/245",
+      "https://fixit.co.jp/insights/app-dev-cost-guide/",
+      "https://www.biz.ne.jp/servicelp/lp04/app2/",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://if-tech.co.jp/app-simulation",
+      "https://app-nocode.com/2026/11/09/app-development-estimate/",
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://sucsak.com/contents/app-development",
+      "https://tenpoapp.com/tips/tips-2216/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "1st-net.jp": 1,
+    "init-inc.com": 1,
+    "fixit.co.jp": 1,
+    "biz.ne.jp": 1,
+    "moduleapps.com": 1,
+    "if-tech.co.jp": 1,
+    "app-nocode.com": 1,
+    "sucsak.com": 1,
+    "tenpoapp.com": 1
+   }
+  },
+  {
+   "kw": "基幹システム 費用 目安",
+   "pos": 12.9,
+   "imp": 45,
+   "url": "https://corp.7senses.co.jp/blog/kikan-system-kaihatsu-hiyou",
+   "slug": "kikan-system-kaihatsu-hiyou",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "minna-systems.co.jp",
+      "recore-pos.com",
+      "catalog.monex.co.jp"
+     ],
+     "urls": [
+      "https://minna-systems.co.jp/column/kikan-system-tekisei-kakaku-miwameru/?utm_source=openai",
+      "https://minna-systems.co.jp/column/kikan-system-cost-guide/?utm_source=openai",
+      "https://recore-pos.com/column_post/coresystem-cost-guide/?utm_source=openai",
+      "https://catalog.monex.co.jp/article/?p=86278&utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "probel.jp",
+      "ichidokiri.co.jp",
+      "jcc-ltd.com",
+      "hnavi.co.jp",
+      "onamae.com",
+      "harmonic-society.co.jp",
+      "giginc.co.jp",
+      "biz.moneyforward.com",
+      "imitsu.jp",
+      "c3index.co.jp",
+      "relation2012.com"
+     ],
+     "urls": [
+      "https://probel.jp/promaga/b/940/",
+      "https://ichidokiri.co.jp/column/system-development-cost/",
+      "https://www.jcc-ltd.com/column/column240504syssb/",
+      "https://hnavi.co.jp/knowledge/blog/enterprise-system-cost/",
+      "https://www.onamae.com/business/article/28680/",
+      "https://harmonic-society.co.jp/summary-of-business-system-development-costs-and-fees/",
+      "https://giginc.co.jp/blog/giglab/coresystem-cost",
+      "https://biz.moneyforward.com/accounting/basic/84270/",
+      "https://imitsu.jp/cost/web-system/",
+      "https://www.c3index.co.jp/blog/blog_1636/",
+      "https://www.relation2012.com/blog/system/1972/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "kyoso-group.co.jp",
+      "c3index.co.jp",
+      "minna-systems.co.jp",
+      "boxil.jp",
+      "recore-pos.com",
+      "quanz.co.jp",
+      "note.com",
+      "hnavi.co.jp",
+      "onamae.com"
+     ],
+     "urls": [
+      "https://kyoso-group.co.jp/blog/core-system-cost/",
+      "https://www.c3index.co.jp/blog/blog_3141/",
+      "https://minna-systems.co.jp/column/kikan-system-cost-guide/",
+      "https://boxil.jp/mag/a8308/",
+      "https://recore-pos.com/column_post/coresystem-cost-guide/",
+      "https://quanz.co.jp/blog/modernization/3816/",
+      "https://note.com/ripla_business/n/nb09433801e91",
+      "https://hnavi.co.jp/knowledge/blog/enterprise-system-cost/",
+      "https://www.onamae.com/business/article/28680/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "minna-systems.co.jp": 2,
+    "recore-pos.com": 2,
+    "catalog.monex.co.jp": 1,
+    "probel.jp": 1,
+    "ichidokiri.co.jp": 1,
+    "jcc-ltd.com": 1,
+    "hnavi.co.jp": 2,
+    "onamae.com": 2,
+    "harmonic-society.co.jp": 1,
+    "giginc.co.jp": 1,
+    "biz.moneyforward.com": 1,
+    "imitsu.jp": 1,
+    "c3index.co.jp": 2,
+    "relation2012.com": 1,
+    "kyoso-group.co.jp": 1,
+    "boxil.jp": 1,
+    "quanz.co.jp": 1,
+    "note.com": 1
+   }
+  },
+  {
+   "kw": "webシステム開発 費用",
+   "pos": 8.8,
+   "imp": 41,
+   "url": "https://corp.7senses.co.jp/blog/web-system-kaihatsu-hiyou",
+   "slug": "web-system-kaihatsu-hiyou",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "catalog.monex.co.jp",
+      "solvia.brexa.com",
+      "youtube.com"
+     ],
+     "urls": [
+      "https://catalog.monex.co.jp/article/?p=97937&utm_source=openai",
+      "https://solvia.brexa.com/service/client/column/45-web-system-development/?utm_source=openai",
+      "https://www.youtube.com/watch?v=6-HD8n3RyJI&utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "overx.co.jp",
+      "zealz.co.jp",
+      "web-wing.com",
+      "hnavi.co.jp",
+      "fixit.co.jp",
+      "beekle.jp",
+      "nichicoma.co.jp",
+      "sophiate.co.jp",
+      "ripla.co.jp"
+     ],
+     "urls": [
+      "https://overx.co.jp/media/web-system-cost/",
+      "https://www.zealz.co.jp/knowledge/web-system-development-cost-2026/",
+      "https://web-wing.com/blog/websystem.html",
+      "https://hnavi.co.jp/knowledge/blog/web-system-cost/",
+      "https://fixit.co.jp/insights/web-system-development-cost-and-timeline/",
+      "https://beekle.jp/column/web-system-cost-by-scale",
+      "https://nichicoma.co.jp/blog/web-system-development-cost",
+      "https://sophiate.co.jp/web%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%96%8B%E7%99%BA%E8%B2%BB%E7%94%A8%E3%81%AE%E7%9B%B8%E5%A0%B4%E3%81%A8%E6%90%8D%E3%81%97%E3%81%AA%E3%81%84%E7%99%BA%E6%B3%A8%E8%A1%93/",
+      "https://www.ripla.co.jp/blog/system/web-system-cost/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "catalog.monex.co.jp": 1,
+    "solvia.brexa.com": 1,
+    "youtube.com": 1,
+    "overx.co.jp": 1,
+    "zealz.co.jp": 1,
+    "web-wing.com": 1,
+    "hnavi.co.jp": 1,
+    "fixit.co.jp": 1,
+    "beekle.jp": 1,
+    "nichicoma.co.jp": 1,
+    "sophiate.co.jp": 1,
+    "ripla.co.jp": 1
+   }
+  },
+  {
+   "kw": "アプリ開発 相場",
+   "pos": 17.9,
+   "imp": 34,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "b-pos.jp",
+      "walker-s.co.jp",
+      "biz.ne.jp"
+     ],
+     "urls": [
+      "https://b-pos.jp/r005/?utm_source=openai",
+      "https://walker-s.co.jp/app-dev-cost/basics/app-development-cost/?utm_source=openai",
+      "https://www.biz.ne.jp/matome/2004001/?utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "imitsu.jp",
+      "youtube.com",
+      "kaopiz.com"
+     ],
+     "urls": [
+      "https://imitsu.jp/cost/app-developer/",
+      "https://www.youtube.com/watch?v=AyamDJvmdLM",
+      "https://kaopiz.com/ja-news-application-development-cost-with-offshore-kaopiz/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.ne.jp",
+      "app-nocode.com",
+      "stores.fun",
+      "jitsuzo.jp",
+      "livewit.jp",
+      "moduleapps.com",
+      "fixit.co.jp",
+      "shiftb.dev",
+      "sophiate.co.jp",
+      "hnavi.co.jp"
+     ],
+     "urls": [
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://app-nocode.com/2026/11/09/app-development-cost/",
+      "https://stores.fun/magazine/articles/app-production-tool",
+      "https://jitsuzo.jp/categories/system-kaihatsu/articles/app-kaihatsu-hiyo-souba/",
+      "https://livewit.jp/column/app-kaihatsu-hiyou",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://fixit.co.jp/insights/app-dev-cost-guide/",
+      "https://shiftb.dev/articles/app-development-cost-individual",
+      "https://sophiate.co.jp/%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E8%B2%BB%E7%94%A8%E3%81%AE%E7%9B%B8%E5%A0%B4%E3%81%A8%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E6%9F%BB%E5%AE%9A%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4/",
+      "https://hnavi.co.jp/knowledge/blog/application-development/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "b-pos.jp": 1,
+    "walker-s.co.jp": 1,
+    "biz.ne.jp": 2,
+    "imitsu.jp": 1,
+    "youtube.com": 1,
+    "kaopiz.com": 1,
+    "app-nocode.com": 1,
+    "stores.fun": 1,
+    "jitsuzo.jp": 1,
+    "livewit.jp": 1,
+    "moduleapps.com": 1,
+    "fixit.co.jp": 1,
+    "shiftb.dev": 1,
+    "sophiate.co.jp": 1,
+    "hnavi.co.jp": 1
+   }
+  },
+  {
+   "kw": "システム開発 比較",
+   "pos": 19.1,
+   "imp": 29,
+   "url": "https://corp.7senses.co.jp/compare/system-dev",
+   "slug": "",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "magicpod.com",
+      "liginc.co.jp",
+      "cone-c-slide.com",
+      "probel.jp"
+     ],
+     "urls": [
+      "https://magicpod.com/blog/system-development-methods-comparison/",
+      "https://liginc.co.jp/blog/system/543411",
+      "https://cone-c-slide.com/liblog/system-development/",
+      "https://probel.jp/promaga/b/910/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "zooster.info",
+      "mitsu-karu.jp",
+      "dym.asia",
+      "kaopiz.com",
+      "cone-c-slide.com",
+      "nascimento.co.jp",
+      "bizitora.jp",
+      "c3reve.co.jp"
+     ],
+     "urls": [
+      "https://zooster.info/backoffice/system-development/ranking",
+      "https://zooster.info/backoffice/system-development",
+      "https://mitsu-karu.jp/categories/imitsu-system-dev",
+      "https://zooster.info/backoffice/system-development/new",
+      "https://dym.asia/biznavi/articles/system-development-y1fd0t/",
+      "https://kaopiz.com/ja-news-system-development-companies/",
+      "http://cone-c-slide.com/liblog/system-development/",
+      "https://nascimento.co.jp/insights/system-dev-companies-2026/",
+      "https://bizitora.jp/topics/dev-system/",
+      "https://www.c3reve.co.jp/post/system-development-companies"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "magicpod.com": 1,
+    "liginc.co.jp": 1,
+    "cone-c-slide.com": 2,
+    "probel.jp": 1,
+    "zooster.info": 1,
+    "mitsu-karu.jp": 1,
+    "dym.asia": 1,
+    "kaopiz.com": 1,
+    "nascimento.co.jp": 1,
+    "bizitora.jp": 1,
+    "c3reve.co.jp": 1
+   }
+  },
+  {
+   "kw": "システム開発 外注 費用",
+   "pos": 16.2,
+   "imp": 26,
+   "url": "https://corp.7senses.co.jp/blog/theme/system-dev",
+   "slug": "",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "levtech.jp",
+      "ap-databank.co.jp"
+     ],
+     "urls": [
+      "https://levtech.jp/partner/guide/article/detail/386/?utm_source=openai",
+      "https://www.ap-databank.co.jp/news/20230915?utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "lastscene.co.jp",
+      "jitsuzo.jp",
+      "tokyo-scaler.com",
+      "shiftb.dev",
+      "levtech.jp",
+      "oshi-job.com",
+      "directoryjapan.jp",
+      "gelatocms.com",
+      "human-mode.com",
+      "pasture.work"
+     ],
+     "urls": [
+      "https://lastscene.co.jp/column/system-development/system-development-outsourcing-cost",
+      "https://jitsuzo.jp/categories/system-kaihatsu/articles/system-kaihatsu-hiyo-souba/",
+      "https://tokyo-scaler.com/blog/system-development-outsourcing/",
+      "https://shiftb.dev/articles/system-development-outsourcing-vs-insourcing",
+      "https://levtech.jp/partner/guide/article/detail/386/",
+      "https://oshi-job.com/articles/system-kaihatsu-gaichu",
+      "https://directoryjapan.jp/knowledge-system-development-outsource-estimate-guide-2026/",
+      "https://gelatocms.com/blog/websystem-outsourcing/",
+      "https://human-mode.com/dev/blog/kaihatsu-hiyou-souba",
+      "https://www.pasture.work/news/system-development/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "levtech.jp": 2,
+    "ap-databank.co.jp": 1,
+    "lastscene.co.jp": 1,
+    "jitsuzo.jp": 1,
+    "tokyo-scaler.com": 1,
+    "shiftb.dev": 1,
+    "oshi-job.com": 1,
+    "directoryjapan.jp": 1,
+    "gelatocms.com": 1,
+    "human-mode.com": 1,
+    "pasture.work": 1
+   }
+  },
+  {
+   "kw": "アプリ開発 見積",
+   "pos": 15.7,
+   "imp": 21,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "1st-net.jp",
+      "init-inc.com",
+      "fixit.co.jp",
+      "biz.ne.jp",
+      "optisource.co.jp",
+      "moduleapps.com",
+      "clinks.jp",
+      "funbrew.tech",
+      "surecraft.jp",
+      "service.customedia.co.jp"
+     ],
+     "urls": [
+      "https://www.1st-net.jp/blog/app-development-estimate/",
+      "https://www.init-inc.com/column/245",
+      "https://fixit.co.jp/insights/app-dev-cost-guide/",
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://optisource.co.jp/app-development-cost/",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://www.clinks.jp/column/appdev/4960/",
+      "https://funbrew.tech/blog/app-development-cost-breakdown",
+      "https://surecraft.jp/app-hiyou/",
+      "https://service.customedia.co.jp/marketing/app_development_cost_breakdown/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "1st-net.jp": 1,
+    "init-inc.com": 1,
+    "fixit.co.jp": 1,
+    "biz.ne.jp": 1,
+    "optisource.co.jp": 1,
+    "moduleapps.com": 1,
+    "clinks.jp": 1,
+    "funbrew.tech": 1,
+    "surecraft.jp": 1,
+    "service.customedia.co.jp": 1
+   }
+  },
+  {
+   "kw": "システム 受託開発 費用",
+   "pos": 14.8,
+   "imp": 21,
+   "url": "https://corp.7senses.co.jp/blog/theme/system-dev",
+   "slug": "",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "axflow.co.jp",
+      "catalog.monex.co.jp"
+     ],
+     "urls": [
+      "https://axflow.co.jp/column/system-development-cost/?utm_source=openai",
+      "https://catalog.monex.co.jp/article/?p=98203&utm_source=openai",
+      "https://catalog.monex.co.jp/article/?p=96047&utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "siainc.jp",
+      "system-kaihatu.com",
+      "giginc.co.jp",
+      "rabiloo.co.jp",
+      "syusodo.co.jp",
+      "hnavi.co.jp",
+      "ichidokiri.co.jp",
+      "probel.jp",
+      "ynet-inc.com"
+     ],
+     "urls": [
+      "https://www.siainc.jp/topic/outsourced-development-cost-factors-2025",
+      "https://system-kaihatu.com/team/price",
+      "https://giginc.co.jp/blog/giglab/systemdev-cost",
+      "https://rabiloo.co.jp/blog/one-man-month",
+      "https://syusodo.co.jp/blog/articles/system-development-cost-guide",
+      "https://hnavi.co.jp/knowledge/blog/entrusted-development-cost/",
+      "https://ichidokiri.co.jp/column/system-development-cost/",
+      "https://hnavi.co.jp/knowledge/blog/person-month-unit-price_sales/",
+      "https://probel.jp/promaga/b/940/",
+      "https://ynet-inc.com/guide/cost/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "conflux-partners.jp",
+      "siainc.jp",
+      "hnavi.co.jp",
+      "consultingsystemhi.com",
+      "it-trend.jp",
+      "sophiate.co.jp",
+      "csplan.jp",
+      "tokyo-scaler.com",
+      "ripla.co.jp",
+      "jitsuzo.jp"
+     ],
+     "urls": [
+      "https://conflux-partners.jp/journal/system-jutaku-kaihatsu-souba",
+      "https://www.siainc.jp/topic/outsourced-development-cost-factors-2025",
+      "https://hnavi.co.jp/knowledge/blog/entrusted-development-cost/",
+      "https://consultingsystemhi.com/zyutakuhiyo/",
+      "https://it-trend.jp/column/article/644-5504",
+      "https://sophiate.co.jp/%E5%8F%97%E8%A8%97%E9%96%8B%E7%99%BA%E3%81%AE%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%81%A8%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%88%A4%E6%96%AD%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89/",
+      "https://www.csplan.jp/blog/system-development-cost/",
+      "https://tokyo-scaler.com/blog/system-development-outsourcing/",
+      "https://www.ripla.co.jp/blog/system/contract-development-costs/",
+      "https://jitsuzo.jp/categories/system-kaihatsu/articles/jutaku-kaihatsu-osusume/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "axflow.co.jp": 1,
+    "catalog.monex.co.jp": 1,
+    "siainc.jp": 2,
+    "system-kaihatu.com": 1,
+    "giginc.co.jp": 1,
+    "rabiloo.co.jp": 1,
+    "syusodo.co.jp": 1,
+    "hnavi.co.jp": 2,
+    "ichidokiri.co.jp": 1,
+    "probel.jp": 1,
+    "ynet-inc.com": 1,
+    "conflux-partners.jp": 1,
+    "consultingsystemhi.com": 1,
+    "it-trend.jp": 1,
+    "sophiate.co.jp": 1,
+    "csplan.jp": 1,
+    "tokyo-scaler.com": 1,
+    "ripla.co.jp": 1,
+    "jitsuzo.jp": 1
+   }
+  },
+  {
+   "kw": "アプリ開発 費用 企業",
+   "pos": 12.1,
+   "imp": 20,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "emberpoint.com",
+      "biz.ne.jp",
+      "youtube.com"
+     ],
+     "urls": [
+      "https://emberpoint.com/blog/column/221005-001.html?utm_source=openai",
+      "https://www.biz.ne.jp/matome/2004001/?utm_source=openai",
+      "https://www.youtube.com/watch?v=A2aRCvdNUGQ&utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "moduleapps.com",
+      "ichidokiri.co.jp",
+      "probel.jp",
+      "kaopiz.com",
+      "iridge.jp",
+      "monstar-lab.com"
+     ],
+     "urls": [
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://ichidokiri.co.jp/column/app-development-cost/",
+      "https://probel.jp/promaga/b/1337/",
+      "https://kaopiz.com/ja-news-application-development-cost-with-offshore-kaopiz/",
+      "https://iridge.jp/blog/202408/33355/",
+      "https://monstar-lab.com/dx/solution/app-develop-money/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.ne.jp",
+      "surecraft.jp",
+      "iridge.jp",
+      "docodoor.co.jp",
+      "lucris.jp",
+      "lassic.co.jp",
+      "crowdworks.jp",
+      "stores.fun",
+      "koromo.io",
+      "ysinc.co.jp"
+     ],
+     "urls": [
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://surecraft.jp/app-hiyou/",
+      "https://iridge.jp/blog/202408/33355/",
+      "https://docodoor.co.jp/staffblog/app-cost/",
+      "https://lucris.jp/2026/08/13/2153/",
+      "https://lassic.co.jp/media/column/mobile-app-development-cost/",
+      "https://crowdworks.jp/times/know-how/13373/",
+      "https://stores.fun/magazine/articles/app-production-tool",
+      "https://koromo.io/blog/development-cost-guide-2026/",
+      "https://ysinc.co.jp/blog/app-cost-guide/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "emberpoint.com": 1,
+    "biz.ne.jp": 2,
+    "youtube.com": 1,
+    "moduleapps.com": 1,
+    "ichidokiri.co.jp": 1,
+    "probel.jp": 1,
+    "kaopiz.com": 1,
+    "iridge.jp": 2,
+    "monstar-lab.com": 1,
+    "surecraft.jp": 1,
+    "docodoor.co.jp": 1,
+    "lucris.jp": 1,
+    "lassic.co.jp": 1,
+    "crowdworks.jp": 1,
+    "stores.fun": 1,
+    "koromo.io": 1,
+    "ysinc.co.jp": 1
+   }
+  },
+  {
+   "kw": "アプリ開発業 原価管理 料金",
+   "pos": 9.5,
+   "imp": 20,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "catalog.monex.co.jp",
+      "unigain.co.jp",
+      "issoh.co.jp",
+      "minna-systems.co.jp",
+      "aichi-keiri.jp"
+     ],
+     "urls": [
+      "https://catalog.monex.co.jp/article/?p=73222&utm_source=openai",
+      "https://unigain.co.jp/resources/gyomu-app-kaihatsu-soba?utm_source=openai",
+      "https://www.issoh.co.jp/service/business_system/cost-management/?utm_source=openai",
+      "https://minna-systems.co.jp/column/cost-management-system/?utm_source=openai",
+      "https://aichi-keiri.jp/industry/app-development.html?utm_source=openai"
+     ]
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "pepacomi.com",
+      "bizee.jp",
+      "aspicjapan.org",
+      "saas.imitsu.jp",
+      "ichidokiri.co.jp",
+      "probel.jp",
+      "kagoya.jp",
+      "iridge.jp"
+     ],
+     "urls": [
+      "https://pepacomi.com/media/construction/construction-ledger-management/cost-management/cost-management-system/",
+      "https://bizee.jp/business-service/cost-management-system-fee/",
+      "https://www.aspicjapan.org/asu/article/cost-management/",
+      "https://saas.imitsu.jp/cate-cost-management/serviceList",
+      "https://ichidokiri.co.jp/column/app-development-cost/",
+      "https://probel.jp/promaga/b/1337/",
+      "https://www.kagoya.jp/howto/engineer/casestudy/appdevelopment_costs/",
+      "https://iridge.jp/blog/202408/33355/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "catalog.monex.co.jp",
+      "unigain.co.jp",
+      "food.evoquest.jp",
+      "aspicjapan.org",
+      "note.com",
+      "ripla.co.jp",
+      "consultingsystemhi.com",
+      "adicoder.com"
+     ],
+     "urls": [
+      "https://catalog.monex.co.jp/article/?p=73222",
+      "https://unigain.co.jp/resources/gyomu-app-kaihatsu-soba",
+      "https://catalog.monex.co.jp/article/?p=73261",
+      "https://food.evoquest.jp/",
+      "https://www.aspicjapan.org/asu/service/teamspirit-cost-management/",
+      "https://catalog.monex.co.jp/article/?p=76241",
+      "https://note.com/ripla_business/n/n9ade6dedc861",
+      "https://www.ripla.co.jp/blog/system/cost-management-system-complete-guide/",
+      "https://consultingsystemhi.com/estimate/",
+      "https://www.adicoder.com/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "catalog.monex.co.jp": 2,
+    "unigain.co.jp": 2,
+    "issoh.co.jp": 1,
+    "minna-systems.co.jp": 1,
+    "aichi-keiri.jp": 1,
+    "pepacomi.com": 1,
+    "bizee.jp": 1,
+    "aspicjapan.org": 2,
+    "saas.imitsu.jp": 1,
+    "ichidokiri.co.jp": 1,
+    "probel.jp": 1,
+    "kagoya.jp": 1,
+    "iridge.jp": 1,
+    "food.evoquest.jp": 1,
+    "note.com": 1,
+    "ripla.co.jp": 1,
+    "consultingsystemhi.com": 1,
+    "adicoder.com": 1
+   }
+  },
+  {
+   "kw": "システム改修",
+   "pos": 19.8,
+   "imp": 19,
+   "url": "https://corp.7senses.co.jp/blog/system-kaishu-hiyou-souba",
+   "slug": "system-kaishu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "hnavi.co.jp",
+      "knoow.jp",
+      "ripla.co.jp",
+      "fullstar.cloudcircus.jp",
+      "kaopiz.com",
+      "genee.jp",
+      "lassic.co.jp",
+      "ysinc.co.jp",
+      "hblab.co.jp",
+      "it-kyujin.jp"
+     ],
+     "urls": [
+      "https://hnavi.co.jp/knowledge/blog/system_revamp/",
+      "https://knoow.jp/system-modification-complete-guide/",
+      "https://www.ripla.co.jp/blog/dx-consulting/system-revamp-overview/",
+      "https://fullstar.cloudcircus.jp/media/dx-column/system-new",
+      "https://kaopiz.com/ja-news-moving-away-from-legacy-systems/",
+      "https://genee.jp/contents/what-is-system-modification/",
+      "https://lassic.co.jp/media/column/system-modification-cost/",
+      "https://ysinc.co.jp/blog/system-reform-guide/",
+      "https://hblab.co.jp/blog/system-refurbishment/",
+      "https://it-kyujin.jp/article/detail/1007/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "hnavi.co.jp": 1,
+    "knoow.jp": 1,
+    "ripla.co.jp": 1,
+    "fullstar.cloudcircus.jp": 1,
+    "kaopiz.com": 1,
+    "genee.jp": 1,
+    "lassic.co.jp": 1,
+    "ysinc.co.jp": 1,
+    "hblab.co.jp": 1,
+    "it-kyujin.jp": 1
+   }
+  },
+  {
+   "kw": "スマホアプリ 開発費用",
+   "pos": 10.9,
+   "imp": 19,
+   "url": "https://corp.7senses.co.jp/blog/app-kaihatsu-hiyou-souba",
+   "slug": "app-kaihatsu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "moduleapps.com",
+      "probel.jp",
+      "crowdworks.jp",
+      "stores.fun",
+      "imitsu.jp",
+      "yapp.li",
+      "hnavi.co.jp"
+     ],
+     "urls": [
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://probel.jp/promaga/b/1337/",
+      "https://crowdworks.jp/times/know-how/13373/",
+      "https://stores.fun/magazine/articles/app-production-tool",
+      "https://imitsu.jp/cost/app-developer/",
+      "https://yapp.li/magazine/3099/",
+      "https://hnavi.co.jp/knowledge/blog/application-development/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "livewit.jp",
+      "init-inc.com",
+      "moduleapps.com",
+      "sun-asterisk.com",
+      "biz.ne.jp",
+      "jitsuzo.jp",
+      "app-nocode.com",
+      "nearshore.or.jp",
+      "fixit.co.jp",
+      "iridge.jp"
+     ],
+     "urls": [
+      "https://livewit.jp/column/app-kaihatsu-hiyou",
+      "https://www.init-inc.com/column/245",
+      "https://moduleapps.com/mobile-marketing/app-dev-cost/",
+      "https://sun-asterisk.com/service/development/topics/app-dev/4959/",
+      "https://www.biz.ne.jp/matome/2004001/",
+      "https://jitsuzo.jp/categories/system-kaihatsu/articles/app-kaihatsu-hiyo-souba/",
+      "https://app-nocode.com/2026/11/09/app-development-cost/",
+      "https://www.nearshore.or.jp/column/smartphone-app-cost/",
+      "https://fixit.co.jp/insights/smartphone-app-development-quote/",
+      "https://iridge.jp/blog/202408/33355/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "moduleapps.com": 2,
+    "probel.jp": 1,
+    "crowdworks.jp": 1,
+    "stores.fun": 1,
+    "imitsu.jp": 1,
+    "yapp.li": 1,
+    "hnavi.co.jp": 1,
+    "livewit.jp": 1,
+    "init-inc.com": 1,
+    "sun-asterisk.com": 1,
+    "biz.ne.jp": 1,
+    "jitsuzo.jp": 1,
+    "app-nocode.com": 1,
+    "nearshore.or.jp": 1,
+    "fixit.co.jp": 1,
+    "iridge.jp": 1
+   }
+  },
+  {
+   "kw": "システム改修 費用",
+   "pos": 5.8,
+   "imp": 17,
+   "url": "https://corp.7senses.co.jp/blog/system-kaishu-hiyou-souba",
+   "slug": "system-kaishu-hiyou-souba",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "hnavi.co.jp",
+      "siainc.jp",
+      "probel.jp",
+      "sophiate.co.jp",
+      "techtouch.jp"
+     ],
+     "urls": [
+      "https://hnavi.co.jp/knowledge/blog/person-month-unit-price_sales/",
+      "https://www.siainc.jp/topic/outsourced-development-cost-factors-2025",
+      "https://hnavi.co.jp/knowledge/blog/system-refurbishment-cost/",
+      "https://probel.jp/promaga/b/940/",
+      "https://sophiate.co.jp/reduce-the-cost-of-ordering-development/",
+      "https://techtouch.jp/media/development/reduce-the-cost-of-system-upgrades/"
+     ]
+    },
+    "Perplexity": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "nichicoma.co.jp",
+      "overx.co.jp",
+      "system-kanji.com",
+      "minna-systems.co.jp",
+      "skillbridge.co.jp",
+      "hnavi.co.jp",
+      "genee.jp",
+      "kaopiz.com",
+      "alegbit.co.jp"
+     ],
+     "urls": [
+      "https://nichicoma.co.jp/blog/system-renovation-cost-guide",
+      "https://overx.co.jp/media/system-modification-cost/",
+      "https://system-kanji.com/posts/system-renovation-cost",
+      "https://minna-systems.co.jp/column/system-modification-cost/",
+      "https://skillbridge.co.jp/ai-kaihatsu-teigaku/kaishu/",
+      "https://hnavi.co.jp/knowledge/blog/system-refurbishment-cost/",
+      "https://genee.jp/contents/what-is-system-modification/",
+      "https://kaopiz.com/ja-news-moving-away-from-legacy-systems/",
+      "https://alegbit.co.jp/system_renovation/"
+     ]
+    },
+    "Claude": {
+     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "hnavi.co.jp": 2,
+    "siainc.jp": 1,
+    "probel.jp": 1,
+    "sophiate.co.jp": 1,
+    "techtouch.jp": 1,
+    "nichicoma.co.jp": 1,
+    "overx.co.jp": 1,
+    "system-kanji.com": 1,
+    "minna-systems.co.jp": 1,
+    "skillbridge.co.jp": 1,
+    "genee.jp": 1,
+    "kaopiz.com": 1,
+    "alegbit.co.jp": 1
+   }
+  },
+  {
+   "kw": "請求書封筒書き方",
+   "pos": null,
+   "imp": 0,
+   "url": "",
+   "slug": "seikyusho-fuutou-kakikata",
+   "ai": {},
+   "ai_answered": false,
+   "ai_ours": false,
+   "ai_domains": {}
+  },
+  {
+   "kw": "請求書の作り方",
+   "pos": null,
+   "imp": 0,
+   "url": "",
+   "slug": "seikyusho-tsukurikata",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Claude": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.moneyforward.com",
+      "go.invoy.jp",
+      "concur.co.jp",
+      "adobe.com",
+      "keihi.com"
+     ],
+     "urls": [
+      "https://biz.moneyforward.com/invoice/basic/48317/",
+      "https://go.invoy.jp/how-to-invoice/%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%80%81%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E8%A7%A3%E8%AA%AC%EF%BD%9C%E8%A8%98%E8%BC%89%E4%BA%8B%E9%A0%85%E3%81%A8%E6%B3%A8%E6%84%8F/",
+      "https://www.concur.co.jp/blog/article/how-to-write-an-invoice",
+      "https://www.adobe.com/jp/acrobat/roc/blog/how-to-write-invoice.html",
+      "https://www.keihi.com/column/21726/"
+     ]
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "biz.moneyforward.com": 1,
+    "go.invoy.jp": 1,
+    "concur.co.jp": 1,
+    "adobe.com": 1,
+    "keihi.com": 1
+   }
+  },
+  {
+   "kw": "適格 請求書 要件",
+   "pos": null,
+   "imp": 0,
+   "url": "",
+   "slug": "tekikaku-seikyusho-youken",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "media.invoice.ne.jp",
+      "in.jobcan.ne.jp",
+      "nta.go.jp",
+      "shinjuku-kanzeikai.jp",
+      "go.invoy.jp",
+      "freee.co.jp",
+      "templatebank.com"
+     ],
+     "urls": [
+      "https://media.invoice.ne.jp/column/invoices/invoice-bill.html",
+      "https://in.jobcan.ne.jp/knowledge/23533/",
+      "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf",
+      "https://shinjuku-kanzeikai.jp/tax-qa/invoice/how-to-write.html",
+      "https://go.invoy.jp/how-to-invoice/%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E6%9B%B8%E3%81%8D%E6%96%B9%E3%82%84%E7%94%B3%E8%AB%8B%E6%96%B9/",
+      "https://www.freee.co.jp/kb/kb-invoice/how-to-write-invoice/",
+      "https://www.templatebank.com/invoice/articles/invoice-requirements"
+     ]
+    },
+    "Claude": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "nta.go.jp"
+     ],
+     "urls": [
+      "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm",
+      "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/54.pdf",
+      "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0022009-090.pdf"
+     ]
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "media.invoice.ne.jp": 1,
+    "in.jobcan.ne.jp": 1,
+    "nta.go.jp": 2,
+    "shinjuku-kanzeikai.jp": 1,
+    "go.invoy.jp": 1,
+    "freee.co.jp": 1,
+    "templatebank.com": 1
+   }
+  },
+  {
+   "kw": "請求書 テンプレ 無料",
+   "pos": null,
+   "imp": 0,
+   "url": "",
+   "slug": "seikyusho-template-muryou",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "yayoi-kk.co.jp",
+      "biz.moneyforward.com",
+      "freee.co.jp",
+      "template.the-board.jp",
+      "makeleaps.com"
+     ],
+     "urls": [
+      "https://www.yayoi-kk.co.jp/seikyusho/template/invoice/",
+      "https://biz.moneyforward.com/invoice/templates/invoice-sole-proprietorship/",
+      "https://www.freee.co.jp/kb/template/invoice/template-1/",
+      "https://template.the-board.jp/tags/1/%E3%82%BF%E3%83%86%E5%9E%8B/",
+      "https://www.makeleaps.com/resources/templates/excel-templates-invoice/"
+     ]
+    },
+    "Claude": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "template.the-board.jp",
+      "biztemplatelab.com",
+      "inv24.jp",
+      "aippearnet.com",
+      "seikyuu-pippa.jp",
+      "makeleaps.com",
+      "templates-navi.com"
+     ],
+     "urls": [
+      "https://template.the-board.jp/invoice_templates/",
+      "https://biztemplatelab.com/template/seikyuu/",
+      "https://www.inv24.jp/jp/tpl/",
+      "https://aippearnet.com/column/document/template-invoice/",
+      "https://seikyuu-pippa.jp/invoice-template/",
+      "https://seikyuu-pippa.jp/single-master-bill-template/",
+      "https://www.makeleaps.com/resources/templates/excel-templates-invoice/",
+      "https://templates-navi.com/category/business/seikyusho"
+     ]
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": false,
+   "ai_domains": {
+    "yayoi-kk.co.jp": 1,
+    "biz.moneyforward.com": 1,
+    "freee.co.jp": 1,
+    "template.the-board.jp": 2,
+    "makeleaps.com": 2,
+    "biztemplatelab.com": 1,
+    "inv24.jp": 1,
+    "aippearnet.com": 1,
+    "seikyuu-pippa.jp": 1,
+    "templates-navi.com": 1
+   }
+  },
+  {
+   "kw": "sweeep 請求書",
+   "pos": null,
+   "imp": 0,
+   "url": "",
+   "slug": "sweeep-seikyusho",
+   "ai": {
+    "ChatGPT": {
+     "answered": false,
+     "ours": false,
+     "domains": [],
+     "urls": []
+    },
+    "Gemini": {
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "invox.jp",
+      "ms-rpa.jp",
+      "itreview.jp",
+      "freee.co.jp",
+      "onamae.com",
+      "kigyolog.com"
+     ],
+     "urls": [
+      "https://invox.jp/sweeep",
+      "https://ms-rpa.jp/tips/sweeep/",
+      "https://www.itreview.jp/products/sweeep/profile",
+      "https://www.freee.co.jp/invoice-receipt/",
+      "https://www.onamae.com/business/product/25011/",
+      "https://kigyolog.com/tool.php?id=1934"
+     ]
+    },
+    "Claude": {
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "kigyolog.com",
+      "itreview.jp",
+      "rpahack.com",
+      "note.com",
+      "prtimes.jp",
+      "ms-rpa.jp",
+      "marketers-store.com",
+      "818shiki.com",
+      "sheepdog.co.jp"
+     ],
+     "urls": [
+      "https://kigyolog.com/tool.php?id=1934",
+      "https://www.itreview.jp/products/sweeep/profile",
+      "https://rpahack.com/sweeep-2",
+      "https://note.com/sonosaki_2_as/n/n7ccb278565db",
+      "https://prtimes.jp/main/html/rd/p/000000056.000040079.html",
+      "https://ms-rpa.jp/tips/sweeep/",
+      "https://marketers-store.com/solutions/1326",
+      "https://818shiki.com/sweeep/",
+      "https://sheepdog.co.jp/seikyukanri/sweeep/"
+     ]
+    }
+   },
+   "ai_answered": true,
+   "ai_ours": true,
+   "ai_domains": {
+    "invox.jp": 1,
+    "ms-rpa.jp": 2,
+    "itreview.jp": 2,
+    "freee.co.jp": 1,
+    "onamae.com": 1,
+    "kigyolog.com": 2,
+    "rpahack.com": 1,
+    "note.com": 1,
+    "prtimes.jp": 1,
+    "marketers-store.com": 1,
+    "818shiki.com": 1,
+    "sheepdog.co.jp": 1
+   }
+  }
+ ]
+}
