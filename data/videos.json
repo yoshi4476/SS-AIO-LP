@@ -1919,5 +1919,103 @@
       "desc": "lead-long",
       "youtube": "3TMAXDhOGiU"
     }
+  },
+  "gemini-inyou-noru-houhou": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-01",
+      "keyword": "aio gemini 引用 載る方法",
+      "queries": [
+        "aio gemini 引用 載る方法",
+        "gemini 引用 載る方法",
+        "aio 引用 載る方法",
+        "aio gemini 載る方法",
+        "aio gemini 引用"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "アカウントにデバイスが追加されました",
+        "airtag アンドロイドで使う",
+        "airtag 初期化",
+        "airtag 解除方法",
+        "gemini 攻略",
+        "通信制限解除 裏ワザ",
+        "通信制限",
+        "airtag アンドロイド",
+        "airtag ケース",
+        "ai 警告"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "aio-taisaku-keyword-sentei": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-01",
+      "keyword": "aio対策 キーワード選定",
+      "queries": [
+        "aio対策 キーワード選定"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "ラッコキーワード キーワード選定"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "fudousan-seo-nasu": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-01",
+      "keyword": "seo 不動産 那須",
+      "queries": [
+        "seo 不動産 那須",
+        "不動産 那須",
+        "seo 那須",
+        "seo 不動産"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "那須高原 別荘",
+        "那須 別荘",
+        "那須 別荘地",
+        "那須 不動産",
+        "那須 物件",
+        "那須 別荘 後悔",
+        "seoチャンネル",
+        "seo 平",
+        "seo 初心者",
+        "seo 最新"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "fudousan-hankyou-fuyasu-houhou": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-01",
+      "keyword": "不動産会社 反響 増やす 方法",
+      "queries": [
+        "不動産会社 反響 増やす 方法",
+        "反響 増やす 方法",
+        "不動産会社 増やす 方法",
+        "不動産会社 反響 方法",
+        "不動産会社 反響 増やす"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "地方 アパート経営",
+        "投資物件 探し方",
+        "不動産仲介業者",
+        "アパート経営 儲からない",
+        "反響 対策",
+        "周波数を上げる方法",
+        "賃貸アパート経営",
+        "物件 条件",
+        "物件探し 注意点",
+        "物件 審査"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
   }
 }
