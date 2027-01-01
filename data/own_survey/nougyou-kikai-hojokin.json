@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "nougyou-kikai-hojokin",
  "ok": true,
- "date": "2026-12-04",
+ "date": "2027-01-01",
  "questions": [
   "農業機械補助金について教えてください",
   "農業機械補助金について、「農業機械補助金とは｜中小企業向け補助金との違い」を教えてください",
@@ -30,7 +30,7 @@
     "新規就農者",
     "機械導入"
    ],
-   "hits": 2,
+   "hits": 3,
    "of": 4
   },
   {
@@ -55,9 +55,9 @@
    "of": 4
   },
   {
-   "topic": "なぜIT導入補助金・ものづくり補助金は農業機械を除外するのか",
+   "topic": "なぜものづくり補助金・事業再構築系は農業機械を除外するのか",
    "words": [
-    "IT導入補助金",
+    "事業再構築系",
     "農業機械",
     "補助金"
    ],
@@ -84,55 +84,47 @@
  ],
  "official": [],
  "sources": {
-  "agrijob.jp": "peer",
-  "ai-keiei.shift-ai.co.jp": "peer",
-  "bcompany.co.jp": "peer",
+  "agri.mynavi.jp": "media",
   "be-farmer.jp": "peer",
-  "city.ibusuki.lg.jp": "public",
   "city.matsuyama.ehime.jp": "public",
+  "city.okayama.jp": "public",
   "city.sapporo.jp": "public",
+  "env.go.jp": "public",
   "food-hojo.jp": "peer",
-  "hojokin-chizu.com": "peer",
-  "hojokin-kensaku.jp": "peer",
+  "hojokin-agent.jp": "peer",
+  "hojokin.funaisoken.co.jp": "peer",
+  "hojokinmap.jp": "peer",
   "hojyokin-portal.jp": "media",
-  "hojyokin.gsss.pro": "peer",
   "ka-nosinkyo.org": "peer",
+  "krk-system.com": "peer",
+  "leadlink.cc": "peer",
   "maff.go.jp": "public",
-  "megaderu.net": "peer",
+  "minorasu.newgreen.inc:443": "peer",
+  "mirasapo.jp": "peer",
+  "note.com": "video",
   "noukaweb.com": "peer",
-  "noukigu-honpo.com": "peer",
   "noukinavi.com": "peer",
-  "nouking.com": "peer",
-  "office-akasaki.com": "peer",
-  "pref.fukushima.lg.jp": "public",
-  "pref.ibaraki.jp": "public",
-  "pref.miyazaki.lg.jp": "public",
+  "pref.gunma.jp": "public",
   "pref.tokushima.lg.jp": "public",
   "rigid-consulting.com": "peer",
   "sanchi.jp": "peer",
   "seimitsu-nougyo.com": "peer",
-  "shizuoka-nk.or.jp": "peer",
-  "shoei-world.com": "peer",
   "smart-agri-navi.jp": "peer",
-  "smart-hojokin.jp": "peer",
   "smartagri-jp.com": "peer",
-  "so-labo.co.jp": "peer",
-  "town.kunimi.fukushima.jp": "peer",
-  "v-spirits.com": "peer",
-  "vertexaisearch.cloud.google.com": "peer",
-  "yamato-nogyo.com": "peer"
+  "tax.noukaweb.com": "peer",
+  "vertexaisearch.cloud.google.com": "peer"
  },
  "dims": {
-  "費用の金額（◯円）": 4,
-  "期間（◯か月・◯日など）": 1,
-  "注意点・失敗・リスク": 3,
-  "進め方の手順": 1,
-  "専門家への相談": 2
+  "費用の金額（◯円）": 3,
+  "期間（◯か月・◯日など）": 2,
+  "注意点・失敗・リスク": 2,
+  "進め方の手順": 4,
+  "専門家への相談": 1
  },
- "chars": 9614,
+ "chars": 9845,
  "claims": [
-  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『スマート農業機械』に触れたものは1件でした。",
-  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは期間（◯か月・◯日など）は1件、進め方の手順は1件、専門家への相談は2件でした。",
-  "当社は2026年12月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは37件で、公的機関・学会・業界団体が8件、ニュース・メディア・まとめが1件でした。"
+  "当社は2027年1月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。ほかの論点を聞いた答え4件のうち、『スマート農業機械』に触れたものは1件でした。",
+  "当社は2027年1月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えのうち、触れていたのは専門家への相談は1件、期間（◯か月・◯日など）は2件、注意点・失敗・リスクは2件でした。",
+  "当社は2027年1月に、1つのAI（Gemini）へ本記事の論点5問を聞き、答え5件を数えました。5件の答えの出典に挙がったページは29件で、公的機関・学会・業界団体が7件、ニュース・メディア・まとめが2件、動画・SNS・ブログが1件でした。"
  ]
 }

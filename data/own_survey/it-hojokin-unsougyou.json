@@ -2,7 +2,7 @@
  "v": 2,
  "slug": "it-hojokin-unsougyou",
  "ok": true,
- "date": "2026-12-04",
+ "date": "2027-01-01",
  "questions": [
   "it導入補助金 運送業について教えてください",
   "it導入補助金 運送業について、「物流の2024年問題にどう効くのか」を教えてください",
@@ -20,7 +20,7 @@
    "words": [
     "物流"
    ],
-   "hits": 2,
+   "hits": 3,
    "of": 4
   },
   {
@@ -29,7 +29,7 @@
     "運行管理システム",
     "配車システム"
    ],
-   "hits": 3,
+   "hits": 2,
    "of": 4
   },
   {
@@ -39,7 +39,7 @@
     "荷主",
     "対応"
    ],
-   "hits": 3,
+   "hits": 4,
    "of": 4
   },
   {
@@ -59,7 +59,7 @@
     "上限額",
     "台数"
    ],
-   "hits": 2,
+   "hits": 3,
    "of": 5
   },
   {
@@ -125,55 +125,53 @@
    "term": "AI導入補助金",
    "org": "中小企業庁",
    "of": 5,
-   "hits": 2
+   "hits": 4
   }
  ],
  "sources": {
   "anestsystem.jp": "peer",
-  "bizle.jp": "peer",
+  "bestplanner.co.jp": "peer",
   "carearc.co.jp": "peer",
-  "core.co.jp": "peer",
+  "denso-solution.com": "peer",
   "digital-ai-hojokin.jp": "peer",
-  "env.go.jp": "public",
-  "envix.co.jp": "peer",
+  "driveboss.automotive.panasonic.com": "peer",
   "g1info.jp": "peer",
-  "genai-ai.co.jp": "peer",
   "hacobumirai.com": "peer",
   "hojokin-dx.com": "video",
+  "hojokin-navi.co.jp": "peer",
   "hojokin-otaku.com": "peer",
-  "hojyokin-portal.jp": "media",
   "ichidokiri.co.jp": "media",
   "isle-unso.com": "peer",
-  "isz.co.jp": "peer",
-  "it-seibishi.or.jp": "peer",
-  "kakeru-corp.com": "peer",
+  "it-shien.smrj.go.jp": "public",
+  "it-trend.jp": "portal",
+  "jpsys.co.jp": "peer",
+  "jta.or.jp": "public",
   "kuryugroup.co.jp": "media",
-  "listing-partners.com": "peer",
-  "logi-deve.com": "peer",
+  "leon-strategy.com": "peer",
+  "logicompass.com": "peer",
+  "lpfo.tokai-denshi.co.jp": "peer",
+  "micks.co.jp": "peer",
   "mlit.go.jp": "public",
-  "nipponexpress.com": "peer",
-  "note.com": "video",
-  "nttlogisco.com": "peer",
-  "onamae.com": "peer",
-  "prtimes.jp": "media",
+  "moraen.jp": "peer",
+  "result-hojyokin.com": "peer",
+  "syslife.co.jp": "peer",
+  "systemgearcloud.com": "peer",
   "telcom-net.co.jp": "peer",
   "tiger-inc.co.jp": "peer",
   "transtron.com": "peer",
-  "tsuzuki.jp": "peer",
-  "vertexaisearch.cloud.google.com": "peer",
-  "wskvsc.com": "peer"
+  "vertexaisearch.cloud.google.com": "peer"
  },
  "dims": {
-  "費用の金額（◯円）": 2,
+  "費用の金額（◯円）": 1,
   "期間（◯か月・◯日など）": 4,
-  "注意点・失敗・リスク": 5,
+  "注意点・失敗・リスク": 3,
   "進め方の手順": 0,
   "専門家への相談": 0
  },
- "chars": 9663,
+ "chars": 9854,
  "claims": [
-  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、中小企業庁の資料にある「AI導入補助金」に触れたものは2件でした。",
-  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は0件、費用の金額（◯円）は2件でした。",
-  "2026年12月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは33件で、公的機関・学会・業界団体が2件、ニュース・メディア・まとめが4件、動画・SNS・ブログが2件でした。"
+  "2027年1月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、中小企業庁の資料にある「AI導入補助金」に触れたものは4件でした。",
+  "2027年1月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えのうち、触れていたのは進め方の手順は0件、専門家への相談は0件、費用の金額（◯円）は1件でした。",
+  "2027年1月に当社が1つのAI（Gemini）に本記事の論点5問を聞き、5件の答えを集めました。5件の答えの出典に挙がったページは31件で、公的機関・学会・業界団体が3件、ニュース・メディア・まとめが2件、ポータル・比較サイトが1件、動画・SNS・ブログが1件でした。"
  ]
 }
