@@ -72,6 +72,7 @@ jobs:
       - name: AIに聞く記事を選ぶ
         env:
           GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # 選ぶだけなら使わない。スクリプトが読む鍵は渡しておく（門 gates_history_d）
         run: |
           trap 'rm -f indexing-service-account.json' EXIT
           printf '%s' "$GCP_SERVICE_ACCOUNT_JSON" > indexing-service-account.json
