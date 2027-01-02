@@ -1,170 +1,133 @@
 {
  "total": {
-  "review": 5,
-  "clinic": 1730,
-  "portal": 440,
-  "public": 224,
-  "maker": 106,
-  "other": 21,
-  "media": 54,
-  "video": 14,
-  "wiki": 4
+  "clinic": 640,
+  "portal": 188,
+  "public": 179,
+  "maker": 29,
+  "other": 6,
+  "media": 18,
+  "video": 2
  },
  "by_engine": {
   "ChatGPT": {
-   "review": 5,
-   "clinic": 120,
-   "portal": 9,
-   "media": 3,
-   "public": 123,
-   "maker": 2,
-   "video": 1
-  },
-  "Gemini": {
-   "clinic": 363,
-   "portal": 90,
-   "maker": 16,
-   "other": 11,
-   "video": 2,
-   "public": 9,
-   "media": 2
-  },
-  "Perplexity": {
-   "portal": 185,
-   "public": 43,
-   "clinic": 519,
-   "maker": 46,
-   "media": 26,
-   "video": 10,
-   "other": 8,
-   "wiki": 4
+   "clinic": 128,
+   "public": 167,
+   "portal": 18,
+   "maker": 3,
+   "media": 3
   },
   "Claude": {
-   "portal": 156,
-   "clinic": 728,
-   "public": 49,
-   "media": 23,
-   "maker": 42,
-   "other": 2,
-   "video": 1
+   "portal": 170,
+   "clinic": 512,
+   "maker": 26,
+   "other": 6,
+   "media": 15,
+   "public": 12,
+   "video": 2
   }
  },
  "by_group": {
   "地域で探す": {
-   "review": 5,
-   "clinic": 83,
-   "portal": 285,
-   "public": 5,
-   "maker": 3,
-   "other": 9
-  },
-  "費用": {
-   "clinic": 699,
-   "media": 18,
-   "video": 3,
-   "portal": 55,
-   "maker": 64,
-   "other": 3,
-   "public": 22
-  },
-  "治療の選び方": {
-   "public": 59,
-   "clinic": 327,
-   "media": 5,
-   "portal": 18,
-   "maker": 20,
-   "video": 1,
-   "wiki": 2
-  },
-  "症状": {
-   "public": 63,
-   "clinic": 410,
-   "portal": 36,
-   "maker": 16,
-   "media": 16,
-   "wiki": 2,
-   "video": 3,
+   "clinic": 44,
+   "portal": 121,
+   "public": 4,
+   "maker": 5,
    "other": 1
   },
-  "受診のしかた": {
-   "public": 75,
-   "portal": 46,
-   "clinic": 211,
-   "video": 7,
-   "media": 15,
-   "other": 8,
+  "費用": {
+   "public": 35,
+   "clinic": 253,
+   "portal": 19,
+   "maker": 17,
+   "media": 9,
+   "other": 3
+  },
+  "治療の選び方": {
+   "public": 43,
+   "portal": 8,
+   "clinic": 105,
+   "maker": 3,
+   "media": 1
+  },
+  "症状": {
+   "public": 57,
+   "clinic": 144,
+   "portal": 22,
+   "video": 1,
+   "media": 3,
    "maker": 3
+  },
+  "受診のしかた": {
+   "public": 40,
+   "clinic": 94,
+   "portal": 18,
+   "media": 5,
+   "other": 2,
+   "video": 1,
+   "maker": 1
   }
  },
  "answered": {
   "ChatGPT": 100,
-  "Gemini": 68,
-  "Perplexity": 100,
   "Claude": 100
  },
  "has_clinic": {
-  "Gemini": 62,
-  "ChatGPT": 54,
-  "Claude": 78,
-  "Perplexity": 78
+  "ChatGPT": 51,
+  "Claude": 83
  },
  "sources": {
-  "ChatGPT": 263,
-  "Gemini": 493,
-  "Perplexity": 841,
-  "Claude": 1001
+  "ChatGPT": 319,
+  "Claude": 743
  },
  "portal_top": [
   [
    "medicaldoc.jp",
-   58
-  ],
-  [
-   "jidv.org",
-   44
-  ],
-  [
-   "haisha-yoyaku.jp",
-   41
+   23
   ],
   [
    "caloo.jp",
-   30
-  ],
-  [
-   "clinic.mynavi.jp",
-   19
+   20
   ],
   [
    "haisha-doc.com",
-   18
+   16
+  ],
+  [
+   "haisha-yoyaku.jp",
+   15
+  ],
+  [
+   "jidv.org",
+   10
   ],
   [
    "bc-dental.ekiten.jp",
-   17
+   9
   ],
   [
-   "fdoc.jp",
-   14
+   "haishasan.net",
+   7
   ],
   [
-   "teech.jp",
-   13
+   "dental-microscope.jp",
+   7
   ],
   [
-   "epark.jp",
-   12
+   "shika-pro.jp",
+   6
+  ],
+  [
+   "nagoya-dental-guide.jp",
+   6
   ]
  ],
  "industry": "dental",
  "name": "歯科",
- "date": "2026-10-02",
+ "date": "2027-01-02",
  "questions": 100,
  "engines": [
   "ChatGPT",
-  "Claude",
-  "Gemini",
-  "Perplexity"
+  "Claude"
  ],
  "groups": {
   "地域で探す": 20,
@@ -175,66 +138,58 @@
  },
  "per_answer": {
   "全体": {
-   "answers": 368,
-   "review": 5,
-   "portal": 163,
-   "clinic": 272,
-   "public": 105,
-   "maker": 60,
-   "other": 19,
-   "media": 44,
-   "video": 14,
-   "wiki": 4
+   "answers": 200,
+   "clinic": 134,
+   "portal": 79,
+   "public": 78,
+   "maker": 23,
+   "other": 6,
+   "media": 15,
+   "video": 2
   },
   "地域で探す": {
-   "answers": 78,
-   "review": 5,
-   "portal": 61,
-   "clinic": 30,
-   "public": 5,
-   "maker": 3,
-   "other": 9
-  },
-  "費用": {
-   "answers": 118,
-   "clinic": 111,
-   "media": 14,
-   "video": 3,
-   "portal": 39,
-   "maker": 30,
-   "other": 3,
-   "public": 15
-  },
-  "治療の選び方": {
-   "answers": 53,
-   "public": 32,
-   "portal": 16,
-   "clinic": 40,
-   "media": 5,
-   "maker": 14,
-   "video": 1,
-   "wiki": 2
-  },
-  "症状": {
-   "answers": 69,
-   "public": 28,
-   "portal": 23,
-   "clinic": 57,
-   "maker": 11,
-   "media": 13,
-   "wiki": 2,
-   "video": 3,
+   "answers": 40,
+   "clinic": 14,
+   "portal": 30,
+   "public": 3,
+   "maker": 5,
    "other": 1
   },
-  "受診のしかた": {
-   "answers": 50,
-   "public": 25,
-   "video": 7,
-   "portal": 24,
-   "clinic": 34,
-   "media": 12,
-   "other": 6,
+  "費用": {
+   "answers": 60,
+   "clinic": 51,
+   "public": 21,
+   "portal": 15,
+   "maker": 12,
+   "media": 7,
+   "other": 3
+  },
+  "治療の選び方": {
+   "answers": 30,
+   "public": 16,
+   "clinic": 18,
+   "portal": 6,
+   "maker": 3,
+   "media": 1
+  },
+  "症状": {
+   "answers": 40,
+   "public": 23,
+   "clinic": 29,
+   "portal": 16,
+   "video": 1,
+   "media": 3,
    "maker": 2
+  },
+  "受診のしかた": {
+   "answers": 30,
+   "public": 15,
+   "clinic": 22,
+   "portal": 12,
+   "media": 4,
+   "other": 2,
+   "video": 1,
+   "maker": 1
   }
  }
 }
