@@ -276,10 +276,8 @@ def last_due(entries, now):
 
 
 def gh_text(path):
-    r = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8", errors="replace")
-    if r.returncode:
-        raise RuntimeError(f"gh api {path[:60]}: {(r.stderr or '').strip()[:120]}")
-    return r.stdout or ""
+    import ci_rerun
+    return ci_rerun.gh(path)       # 実行のログは取り方に決まりがある（色の記号）ので1か所にまとめる
 
 
 def fallback_saw(repo, wf, k, crons_list, slot_mode, get=SG.gh_api, text=gh_text):

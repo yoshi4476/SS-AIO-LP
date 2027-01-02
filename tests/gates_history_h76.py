@@ -419,6 +419,36 @@ def test_moved_client_data_still_reads():
     check("キーワードの計画がシートの狙う語を読む（brief.json の keyword）", bool(main), True)
 
 
+# 自社の検索語の一覧（機械が検索の候補から作る）。自社の事業の語がお客様の狙う語と同じになることがある
+# （「業務システム 開発 費用」など。2027-01-01 に四半期の調査をここで止めた）。お客様の語をここへ写す道は無く、社も特定できない
+OWN_KW_DOC = re.compile(r"docs/(?:ai-kw|kw-(?:plan|strong|priority))-([\w-]+)\.md")
+
+
+def _search_words(sid):
+    """お客様の社の検索語だけ（売り物・料金・事例・会社情報は入れない）"""
+    import ci_mask as M
+    import private_store as PS
+    kw = (PS.read_json(sid, "brief.json", {}) or {}).get("keyword") or {}
+    sp = PS.site_private(sid)
+    out = list(kw.get("main") or []) + list(kw.get("sub") or []) + list(kw.get("exclude") or [])
+    return {w.strip() for w in out + list(M._leaves({k: sp.get(k) for k in ("ng_terms", "kw_off", "kw_needs")}))
+            if isinstance(w, str)}
+
+
+def secret_hits(files, words, search, own, read):
+    """files に出た守秘の語 [(ファイル, 字数)]。自社の検索語の一覧では、検索語と同じ綴りだけを数えない"""
+    hits = []
+    for f in files:
+        try:
+            t = read(f)
+        except (OSError, UnicodeDecodeError):
+            continue
+        m = OWN_KW_DOC.fullmatch(f)
+        skip = search if m and m.group(1) in own else set()
+        hits += [(f, len(w)) for w in words if w not in skip and w in t]
+    return hits
+
+
 def _sensitive_words(sid):
     """お客様の社の強い守秘の語（狙う語・狙わない語・売り物と料金・競合・事例・声・一次情報・まだ公開していない
     会社情報・除外語・読者・テーマ・計測の ID）。非公開の置き場から読む"""
@@ -442,11 +472,19 @@ def test_public_code_has_no_client_secrets():
     print("\n■ 守秘義務: 公開側のコード・門・指示・文書に、お客様の狙う語・料金・一次情報・会社情報が無い")
     import sites as S
     import private_store as PS
+    own = {s for s in S.load_all() if not S.is_client(s)}
+    texts = {"docs/kw-plan-corporate.md": "業務の道具 開発 費用", "docs/kw-plan-client-zz.md": "業務の道具 開発 費用",
+             "scripts/x.py": "# 業務の道具 開発 費用", "docs/kw-plan-ai-lab.md": "初期費用は架空の金額です"}
+    check("検出器: 自社の検索語の一覧にある同じ検索語は数えず、ほかの場所・お客様の一覧・検索語でない守秘の語は拾う",
+          sorted({f for f, _ in secret_hits(list(texts), ["業務の道具 開発 費用", "初期費用は架空の金額"],
+                                            {"業務の道具 開発 費用"}, {"corporate", "ai-lab"}, texts.get)}),
+          ["docs/kw-plan-ai-lab.md", "docs/kw-plan-client-zz.md", "scripts/x.py"])
     ready = [s for s in S.load_all() if S.is_client(s) and (PS.client_dir(s) / "brief.json").is_file()]
     if not ready:
         print("  WARN  非公開のデータ（private/）が無いため飛ばします")
         return
-    files = _tracked()
+    files = [f for f in _tracked() if f.startswith(("scripts/", "tests/", "automation/", "docs/", ".github/", "articles/"))
+             or f in ("CLAUDE.md", "PROJECT.md", "site.config.json")]
     # 先方のサイトに公開済みの記事（articles/）に出ている語と、英数1語・一般の語は数えない
     # お客様の社の原稿は非公開のリポジトリへ移した（h77）。先方のサイトに出ている語なので、そちらも数えない
     pub = "\n".join([(ROOT / f).read_text(encoding="utf-8", errors="ignore") for f in files
@@ -458,13 +496,7 @@ def test_public_code_has_no_client_secrets():
         ws = [w for w in _sensitive_words(sid)
               if not (w.isascii() and " " not in w and "@" not in w)
               and re.sub(r"[ 　]+", "", w).lower() not in pub_ns]
-        for f in files:
-            if not (f.startswith(("scripts/", "tests/", "automation/", "docs/", ".github/"))
-                    or f in ("CLAUDE.md", "PROJECT.md", "site.config.json")):
-                continue
-            try:
-                t = (ROOT / f).read_text(encoding="utf-8")
-            except (OSError, UnicodeDecodeError):
-                continue
-            hits += [f"{f}: {sid} の守秘の語（{len(w)}字）" for w in ws if w in t]
+        hits += [f"{f}: {sid} の守秘の語（{n}字）"
+                 for f, n in secret_hits([f for f in files if not f.startswith("articles/")], ws, _search_words(sid), own,
+                                         lambda f: (ROOT / f).read_text(encoding="utf-8"))]
     check("公開側のコード・門・指示・文書にお客様の守秘の語が無い（非公開の門は private/tests/）", hits, [])

@@ -23,6 +23,7 @@ import argparse
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import date, timedelta
@@ -469,6 +470,52 @@ def measure_site(sid, cfg, cache_only=False, dry=False, ym=None, eng=None, usage
     return rec
 
 
+def fill_missing(rec, eng, mine, operator, declared=(), until=None):
+    """答えが取れなかった組だけを聞き直し、取れた分を記録に入れて集計し直す。(聞き直した数, 取れた数)。
+    月の回数は、失敗した回も測ったときに数えてあるので足さない"""
+    asked = got = 0
+    for it in rec.get("items") or []:
+        for name in [n for n, r in (it.get("ai") or {}).items() if "error" in r and n in eng]:
+            if until and time.time() > until:
+                break
+            asked += 1
+            r = ask(it["kw"], {name: eng[name]}, mine, operator).get(name)
+            if r is None or "error" in r:
+                continue
+            got += 1
+            it["ai"][name] = r
+        doms = {}
+        for r in (it.get("ai") or {}).values():
+            for d in r.get("domains") or []:
+                doms[d] = doms.get(d, 0) + 1
+        it.update(ai_answered=any(r.get("answered") for r in it["ai"].values()),
+                  ai_ours=any(r.get("ours") for r in it["ai"].values()), ai_domains=doms)
+    if got:
+        rec["summary"] = summarize(rec["items"], mine, operator, declared)
+    return asked, got
+
+
+def refill(sids, minutes=15):
+    """今月の記録のうち、答えが取れなかった組だけを聞き直す（記録が手元に無い社は飛ばす）"""
+    import sites as S
+    ym, until = f"{date.today():%Y-%m}", time.time() + minutes * 60
+    print("■ 競合比較: 答えが取れなかった組の聞き直し")
+    for sid in sids:
+        rec, cfg = load_month(sid, ym), S.load(sid)
+        if not rec or not any("error" in r for it in rec.get("items") or [] for r in (it.get("ai") or {}).values()):
+            continue
+        mine, operator = site_domains(sid, cfg)
+        asked, got = fill_missing(rec, engines(False, site=sid), mine, operator, declared_rivals(cfg), until)
+        if got:
+            prev = load_month(sid, prev_month(ym))
+            if prev:
+                rec["diff"] = diff(prev, rec)
+            (OUT / sid / f"{ym}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1),
+                                                  encoding="utf-8", newline="\n")
+        print(f"   {S.public_id(sid) if S.is_client(sid) else cfg['name']}: 聞き直し {asked}組・答えが取れた {got}組")
+    return 0
+
+
 def diff(prev, cur):
     """先月から: 指標の差（割合はポイント、母数が足りなければ件数）と、AIの出典から外れた語"""
     p = {x["kw"]: x for x in prev.get("items", [])}
@@ -828,6 +875,7 @@ def main():
     ap.add_argument("--measure", action="store_true")
     ap.add_argument("--gaps", action="store_true")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--missing", action="store_true", help="今月の記録で答えが取れなかった組だけを聞き直す")
     ap.add_argument("--site", default="")
     ap.add_argument("--cache-only", action="store_true", help="AIを呼ばずにキャッシュの答えだけで出す（課金なし）")
     ap.add_argument("--dry-run", action="store_true", help="何回聞くことになるかだけを出す（課金なし）")
@@ -836,6 +884,8 @@ def main():
     sids = [x for x in S.load_all() if not a.site or x == a.site]
     if a.check:
         return check(sids)
+    if a.missing:
+        return refill(sids)
     if a.measure:
         print("■ 競合比較の測定" + ("（キャッシュだけ）" if a.cache_only else "（予定だけ）" if a.dry_run else ""))
         if not engines(a.cache_only) and not a.cache_only:

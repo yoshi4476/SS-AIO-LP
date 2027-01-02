@@ -903,7 +903,6 @@
      "answered": true,
      "ours": false,
      "domains": [
-      "conflux-partners.jp",
       "siainc.jp",
       "hnavi.co.jp",
       "consultingsystemhi.com",
@@ -915,7 +914,6 @@
       "jitsuzo.jp"
      ],
      "urls": [
-      "https://conflux-partners.jp/journal/system-jutaku-kaihatsu-souba",
       "https://www.siainc.jp/topic/outsourced-development-cost-factors-2025",
       "https://hnavi.co.jp/knowledge/blog/entrusted-development-cost/",
       "https://consultingsystemhi.com/zyutakuhiyo/",
@@ -945,7 +943,6 @@
     "ichidokiri.co.jp": 1,
     "probel.jp": 1,
     "ynet-inc.com": 1,
-    "conflux-partners.jp": 1,
     "consultingsystemhi.com": 1,
     "it-trend.jp": 1,
     "sophiate.co.jp": 1,

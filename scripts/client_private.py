@@ -24,6 +24,7 @@ data/ranks が無い社を飛ばす）・競合比較の自社順位が、お客
   python scripts/client_private.py --mark-before / --mark-after   # キャッシュを戻す前と後（戻した中身を覚える）
   python scripts/client_private.py --stash / --unstash             # 残す前にこのジョブの分を退避し、最新に重ねて戻す
   python scripts/client_private.py --list                     # 置き場にあるもの
+  python scripts/client_private.py --scrub     # 公開側の AI の答えの控えと記録から、お客様の社を外す
 """
 import json
 import re
@@ -394,6 +395,115 @@ def redact(text):
     return text
 
 
+# ── 自社の質問への AI の答えに、お客様の社のサイトが出典として出たとき ─────────────
+# 自社の語（システム開発の費用など）を聞いた Perplexity の答えに、お客様の社の記事の URL が出典として入り、答えの控えと
+# 競合比較の記録が公開側に push された。守秘の門がそれを見つけて止め、四半期の調査（有料）の結果が保存されずに消えた
+# （2027-01-01）。公開側に書く前に外し、外した答えはその社の置き場に残す（その社の引用の実測は置き場を先に読む）
+_IDENTITY = {"key": None, "names": [], "arts": [], "doms": {}}
+
+
+def _identity():
+    """{names: 社の名前・ドメイン, arts: 記事の題と slug（どちらも小文字）, doms: {ドメイン: 社}}。門 gates_history_h77 と同じ語"""
+    key = (S.load_all, S.is_client)     # 社の設定は1回だけ読む（文字列ごとに読み直すと控えの掃除が何分もかかる）
+    if _IDENTITY["key"] != key:
+        cfgs = S.load_all()
+        mine = [sid for sid in cfgs if S.is_client(sid)]
+        doms = {str(cfgs[sid].get("domain") or "").lower().replace("www.", ""): sid for sid in mine if cfgs[sid].get("domain")}
+        names, arts = set(doms), set()
+        if mine:
+            import ci_mask
+            for ns, ar, _dom in ci_mask.identity_terms().values():
+                names |= {w.lower() for w in ns if len(w) >= 4}
+                arts |= {w.lower() for w in ar if len(w) >= 4}
+        _IDENTITY.update(key=key, names=sorted(names, key=len, reverse=True), arts=sorted(arts, key=len, reverse=True), doms=doms)
+    return _IDENTITY
+
+
+def _named(text):
+    """文に出ているお客様の語 (名前・ドメイン, 記事の題と slug)。先頭4文字が文にある語だけを照らす（控えは3,000件ある）"""
+    d = _identity()
+    if not d["names"]:
+        return [], []
+    low = text.lower()
+    grams = {low[i:i + 4] for i in range(len(low) - 3)}
+    return tuple([w for w in d[k] if w[:4] in grams and w in low] for k in ("names", "arts"))
+
+
+def hide_clients(text):
+    """文の中のお客様の社の URL（道の部分も）・名前・記事の題と slug を「お客様のサイト」に置き換える"""
+    names, arts = _named(text or "")
+    if names:
+        url = "|".join(re.escape(w) for w in names if w in _identity()["doms"])
+        rx = ([r"https?://(?:[\w-]+\.)*(?:" + url + r")[^\s)>\]\"']*"] if url else []) + [re.escape(w) for w in names]
+        text = re.sub("|".join(rx), "お客様のサイト", text, flags=re.I)
+    if arts:
+        # 他社の URL に同じ綴りの道があることがある（調査の生データ）。URL の中は触らない。語の境目は門・ログの見張りと同じ部品
+        import log_leak_check
+        rx = re.compile("|".join(log_leak_check.word_rx(w) for w in arts), re.I)
+        text = "".join(part if i % 2 else rx.sub("お客様のサイト", part)
+                       for i, part in enumerate(re.split(r"(https?://[^\s)>\]\"']+)", text)))
+    return text
+
+
+def client_of(url_or_domain):
+    """URL かドメインの持ち主がお客様の社ならその id（サブドメインも）。違えば None"""
+    d = re.sub(r"^https?://", "", str(url_or_domain or "").strip().lower()).split("/")[0].replace("www.", "")
+    for dom, sid in _identity()["doms"].items():
+        if d == dom or d.endswith("." + dom):
+            return sid
+    return None
+
+
+def public_answer(urls, text=""):
+    """AI の答え（出典と本文）を公開側に置ける形にする。(出典, 本文, 出典に出たお客様の社の id)"""
+    cited = sorted({c for c in map(client_of, urls or []) if c})
+    return [u for u in urls or [] if not client_of(u)], hide_clients(text), cited
+
+
+def scrub(o):
+    """記録（JSON）からお客様の社を外す。その社のドメイン・URL の項目と、domain がその社の行は落とし、文の中は伏せる"""
+    if isinstance(o, dict):
+        return {k: scrub(v) for k, v in o.items() if not client_of(k)}
+    if isinstance(o, list):
+        return [scrub(v) for v in o
+                if not (isinstance(v, str) and client_of(v))
+                and not (isinstance(v, dict) and client_of(v.get("domain") or v.get("url")))]
+    return hide_clients(o) if isinstance(o, str) else o
+
+
+SCRUB = ("data/ai_cache", "data/compete", "data/ai_citations", "data/research")
+
+
+def scrub_public(rels=SCRUB):
+    """公開側の AI の答えの控えと記録から、お客様の社を外して書き直す。直したファイルの数。
+    CI のキャッシュから戻した控えには、外す前の古い写しが入っていることがある"""
+    if not _identity()["names"]:
+        return 0
+    private = {ROOT / "data" / "compete" / sid for sid in clients()}
+    n = 0
+    for rel in rels:
+        for p in sorted((ROOT / rel).rglob("*.json")):
+            if private & set(p.parents):
+                continue
+            try:
+                t = p.read_text(encoding="utf-8")
+                if not any(_named(t)):
+                    continue
+                old = json.loads(t)
+                d = scrub(old)
+            except (OSError, ValueError):
+                continue
+            if d == old:
+                continue
+            indent = 1 if t.lstrip()[:2] in ("{\n", "[\n") else None
+            if indent and t.lstrip()[2:4] == "  ":
+                indent = 2
+            p.write_text(json.dumps(d, ensure_ascii=False, indent=indent) + ("\n" if t.endswith("\n") else ""),
+                         encoding="utf-8", newline="\n")
+            n += 1
+    return n
+
+
 def citation_months():
     """data/ai_citations の月の記録（YYYY-MM.json）の名前を古い順に。
     *.json で拾うと followup.json が最後に来て「最新の月」と取り違える（AIOの推定が空になっていた）"""
@@ -534,7 +644,8 @@ def unstash():
 def main():
     a = sys.argv[1:]
     for flag, fn, label in (("--mark-before", mark_before, "MARKED"), ("--mark-after", mark_after, "BASE"),
-                            ("--stash", stash, "STASHED"), ("--unstash", unstash, "UNSTASHED")):
+                            ("--stash", stash, "STASHED"), ("--unstash", unstash, "UNSTASHED"),
+                            ("--scrub", scrub_public, "SCRUBBED")):
         if flag in a:
             print(f"CLIENT_PRIVATE_{label}={fn()}")
             return 0

@@ -15,6 +15,7 @@ ai_citation_check.py は GSC の CTR の歪みから「取られている疑い�
 
   python scripts/ai_cite_check.py                 # 全サイト・各20語
   python scripts/ai_cite_check.py --site ai-lab --limit 1
+  python scripts/ai_cite_check.py --missing       # 今月、上限や混雑で答えが取れなかった組だけを聞き直す
 結果: data/ai_citations/YYYY-MM.json の "measured" に足す。AI_CITED=<引用数>/<語数> を出す。
 """
 import argparse
@@ -124,13 +125,42 @@ def limit_until(engine):
     from datetime import datetime
     try:
         t = datetime.fromisoformat(json.loads(LIMITS.read_text(encoding="utf-8"))[engine])
+        t = t.astimezone().replace(tzinfo=None) if t.tzinfo else t
         return t if t > datetime.now() else None
     except Exception:
         return None
 
 
+def _claude_reset(text, now):
+    """「resets 8am (Asia/Tokyo)」「resets Jan 5, 8:30am (UTC)」の時刻（この機械の時刻で）。読めなければ None"""
+    from datetime import timedelta
+    from zoneinfo import ZoneInfo
+    m = re.search(r"resets\s+(?:at\s+)?(?:([A-Z][a-z]{2})[a-z]*\s+(\d{1,2}),?\s+(?:at\s+)?)?(\d{1,2})(?::(\d{2}))?\s*(am|pm)"
+                  r"(?:\s*\(([\w/+-]+)\))?", text or "", re.I)
+    if not m:
+        return None
+    try:
+        tz = ZoneInfo(m.group(6)) if m.group(6) else None
+    except Exception:
+        tz = None
+    here = now.astimezone(tz)
+    t = here.replace(hour=int(m.group(3)) % 12 + (12 if m.group(5).lower() == "pm" else 0),
+                     minute=int(m.group(4) or 0), second=0, microsecond=0)
+    if m.group(1):
+        names = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+        if m.group(1).lower() not in names:
+            return None
+        t = t.replace(month=names.index(m.group(1).lower()) + 1, day=int(m.group(2)))
+        if t < here - timedelta(days=1):
+            t = t.replace(year=t.year + 1)
+    elif t <= here:
+        t += timedelta(days=1)
+    return t.astimezone().replace(tzinfo=None)
+
+
 def _note_limit(engine, text):
-    """「try again at 2:53 AM」から再開時刻を読み、記録する。読めなければ1時間後とする
+    """「try again at 2:53 AM」（ChatGPT）・「resets 8am (Asia/Tokyo)」（Claude）から再開時刻を読み、記録する。
+    読めなければ1時間後とする
     （2026-10-03: 上限に気づかず50問ずつ失敗し続け、17業種の ChatGPT の回答が0件のまま完了扱いになった）"""
     from datetime import datetime, timedelta
     now = datetime.now()
@@ -141,13 +171,14 @@ def _note_limit(engine, text):
         until = now.replace(hour=h, minute=int(m.group(2)), second=0, microsecond=0)
         if until <= now:
             until += timedelta(days=1)
+    until = _claude_reset(text, now) or until
     until += timedelta(minutes=5)
     with _LIMITS_LOCK:
         try:
             d = json.loads(LIMITS.read_text(encoding="utf-8")) if LIMITS.is_file() else {}
         except Exception:
             d = {}
-        d[engine] = until.isoformat(timespec="minutes")
+        d[engine] = until.astimezone().isoformat(timespec="minutes")     # 工程によって機械の時間帯が違う
         LIMITS.parent.mkdir(parents=True, exist_ok=True)
         LIMITS.write_text(json.dumps(d), encoding="utf-8")
     return until
@@ -320,6 +351,9 @@ def ask_claude_cli(q):
     exe = shutil.which("claude") or shutil.which("claude.cmd")
     if not exe or (os.environ.get("GITHUB_ACTIONS") and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN")):
         return None
+    until = limit_until("Claude")
+    if until:
+        raise UsageLimit("Claude", until)
     prompt = (f"次の質問に、Web検索をして日本語で答えてください。\n質問: {q}\n\n"
               "答えの最後に、検索で見て根拠にしたページのURLを全部、1行に1つずつ "
               "`SOURCE: <URL>` の形で書いてください。")
@@ -329,6 +363,12 @@ def ask_claude_cli(q):
                                                             "--model", _env("CLAUDE_CITE_MODEL") or "claude-sonnet-5-5"]),
                            input=prompt, cwd=tmp, capture_output=True, text=True, encoding="utf-8",
                            errors="replace", timeout=300, env=__import__("agent_guard").child_env())
+    # 週の上限に当たると、答えの代わりに上限の知らせ1行を返す。ふつうの失敗として数え、残りの全問を1問ずつ
+    # 失敗させていた（2027-01-01 の月初は自社の60語のうち41語で Claude の答えが欠けた）
+    import claude_usage
+    hit = claude_usage.limit_hit((r.stdout or "")[:400] if r.returncode == 0 else f"{r.stdout}\n{r.stderr}")
+    if hit:
+        raise UsageLimit("Claude", _note_limit("Claude", hit))
     if r.returncode != 0:
         raise RuntimeError(f"claude -p が失敗しました: {(r.stderr or r.stdout)[:120]}")
     TEXT[("ask_claude_cli", q)] = r.stdout or ""
@@ -399,8 +439,27 @@ def cached(name, q, days=CACHE_DAYS, site=None):
             continue
         if days is not None and _t.time() - d.get("at", 0) >= days * 86400:
             continue
-        return d.get("urls") or []
+        return _for_site(d.get("urls") or [], "", site)[0]
     return None
+
+
+def _for_site(urls, text, site):
+    """site に渡してよい形の (出典, 本文)。自社の質問なら、お客様の社のサイトを外す（公開側の記録に載るため）"""
+    import client_private as CP
+    return (urls, text) if CP.is_private(site) else CP.public_answer(urls, text)[:2]
+
+
+def _keep(name, q, rec, site):
+    """答えを控える。自社の質問は公開側に置くのでお客様の社を外し、外した答えの元の形はその社の置き場に残す
+    （その社の引用の実測は置き場を先に読むので、引用された事実が消えない）"""
+    import client_private as CP
+    out = [(cache_file(name, q, site), rec)]
+    if not CP.is_private(site):
+        urls, text, cited = CP.public_answer(rec["urls"], rec["text"])
+        out = [(cache_file(name, q, site), dict(rec, urls=urls, text=text))] + [(cache_file(name, q, c), rec) for c in cited]
+    for p, r in out:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
 
 
 def _cached(name, fn, site=None):
@@ -417,9 +476,10 @@ def _cached(name, fn, site=None):
             try:
                 d = json.loads(p.read_text(encoding="utf-8"))
                 if _t.time() - d.get("at", 0) < CACHE_DAYS * 86400 and (d.get("text") or not NEED_TEXT):
-                    if d.get("text"):
-                        TEXT[(fn.__name__, q)] = d["text"]
-                    return d.get("urls") or []
+                    urls, text = _for_site(d.get("urls") or [], d.get("text") or "", site)
+                    if text:
+                        TEXT[(fn.__name__, q)] = text
+                    return urls
             except Exception:
                 pass
         urls = fn(q)
@@ -430,10 +490,10 @@ def _cached(name, fn, site=None):
             print(f"  {name}: 答えに資格の形があったため使いません", file=sys.stderr)
             return []
         if urls is not None:
-            p = cache_file(name, q, site)
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps({"q": q, "at": _t.time(), "urls": urls, "text": answer_text(fn, q)},
-                                    ensure_ascii=False), encoding="utf-8")
+            _keep(name, q, {"q": q, "at": _t.time(), "urls": urls, "text": answer_text(fn, q)}, site)
+            urls, text = _for_site(urls, answer_text(fn, q), site)
+            if text:
+                TEXT[(fn.__name__, q)] = text
         return urls
     wrap.__name__ = fn.__name__
     return wrap
@@ -529,6 +589,63 @@ def measure_site(qs, site_engines, dom, quiet=False):
     return rec
 
 
+def unanswered(rec):
+    """聞いたのに答えが取れなかった組 [(行, AIの名前)]。鍵や予算が無くて聞いていない組（答えなし）は数えない"""
+    return [(r, n) for r in (rec or {}).get("items") or [] for n, e in (r.get("engines") or {}).items()
+            if e.get("error") and e["error"] != "答えなし"]
+
+
+def fill_missing(rec, site_engines, dom, until=None):
+    """答えが取れなかった組だけを聞き直し、取れた分を同じ行に入れる。(聞き直した数, 取れた数)。
+    週の上限に当たった回の欠けが、次の月まで残っていた（2027-01-01）"""
+    asked = got = 0
+    for row, name in unanswered(rec):
+        fn = site_engines.get(name)
+        if not fn:
+            continue
+        if until and _now() > until:       # 週次の時間を食い切らない。残りは次の回
+            break
+        asked += 1
+        one = measure_site([row["kw"]], {name: fn}, dom, quiet=True)["items"][0]["engines"][name]
+        if one.get("error"):
+            row["engines"][name] = one
+            continue
+        got += 1
+        row["engines"][name] = one
+        row["answered"] = True
+        row["cited"] = any(e.get("cited") for e in row["engines"].values())
+    if got:
+        rec.update({k: v for k, v in merge_month(rec, {"items": []}).items() if k != "items"})
+        rec.pop("note", None)
+    return asked, got
+
+
+def _now():
+    import time
+    return time.time()
+
+
+def refill(minutes=12):
+    """今月の記録のうち、答えが取れなかった組だけを全社で聞き直す"""
+    until = _now() + minutes * 60
+    import client_private as CP
+    import sites as S
+    name = f"{date.today():%Y-%m}.json"
+    d = CP.load_citations(name)
+    recs = (d.get("measured") or {}).get("sites") or {}
+    asked = got = left = 0
+    for sid, cfg in S.load_all().items():
+        if not unanswered(recs.get(sid)):
+            continue
+        a, g = fill_missing(recs[sid], engines_available(site=sid), cfg["domain"].lower().replace("www.", ""), until)
+        asked, got, left = asked + a, got + g, left + len(unanswered(recs[sid]))
+        print(f"   {S.public_id(sid) if S.is_client(sid) else cfg['name']}: 聞き直し {a}組・答えが取れた {g}組")
+    if got:
+        CP.save_citations(name, d)
+    print(f"AI_CITE_REFILL={got}/{asked}（残り {left}組）")
+    return 0
+
+
 def merge_month(prev, rec):
     """同じ月に測った分を語ごとに合わせる。週次の5語が月初の20語を丸ごと置き換え、有料で測った結果が消えていた
     （2026-12-07）。同じ語は新しい方。新しい方で答えが取れなかった語は前の答えを残す"""
@@ -546,7 +663,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", default="")
     ap.add_argument("--limit", type=int, default=MAX_QUERIES)
+    ap.add_argument("--missing", action="store_true", help="今月の記録で答えが取れなかった組だけを聞き直す")
+    ap.add_argument("--minutes", type=int, default=12, help="--missing にかける時間の上限")
     a = ap.parse_args()
+    if a.missing:
+        return refill(a.minutes)
     engines = engines_available()
     if not engines:
         print("AI_CITE=skipped（APIキーが無い: " + " / ".join(ENGINE_KEYS.values()) + " のどれか）")

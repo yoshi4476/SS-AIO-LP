@@ -9,15 +9,49 @@ Gemini は無料枠、Claude はサブスク。見積もりが RESEARCH_USD_CAP�
 出典のドメインの種類は data/research/source_class.json（手で確かめた直しを含む）を使い、
 新しく出たドメインだけ claude が分ける。新しいドメインは人が確かめるよう「要対応」で知らせる。
 提案書（デスクトップの PDF）は手元でしか作れないため、作り直しを「要対応」で知らせる。
+
+定時の回（--scheduled）は、その四半期に払った記録（data/research/refresh_state.json）があれば調べない。2027-01-01 は
+Claude が週の上限で全問を落としたまま有料の2つに払い、結果は公開前の門で止まって保存されずに消えた。Claude が上限の日は
+始めずに翌日の回へ回し、門で止まった結果は工程が控えて翌日の回が公開する（research.yml）。
 """
 import json
 import os
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+STATE = ROOT / "data" / "research" / "refresh_state.json"
+MONTHS = (1, 4, 7, 10)     # 調べ直す月
+LAST_RETRY = 6             # 定時のやり直しは6日まで（research.yml の予定）
+
+
+def quarter(d):
+    return f"{d.year}-Q{(d.month - 1) // 3 + 1}"
+
+
+def paid():
+    """最後に払って調べた四半期"""
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8")).get("paid", "")
+    except (OSError, ValueError):
+        return ""
+
+
+def claude_limited(ask=None):
+    """Claude（契約の枠）が利用上限ならその知らせ。1問だけ聞いて確かめる。聞けない・別の失敗なら空"""
+    import ai_cite_check as AC
+    if ask is None and not AC._claude_cli_ready():
+        return ""
+    try:
+        (ask or AC.ask_claude_cli)("歯科医院の予約の取り方を1文で")
+    except AC.UsageLimit as e:
+        return str(e)
+    except Exception:
+        return ""
+    return ""
 
 
 def estimate():
@@ -38,6 +72,17 @@ def main():
     if usd > cap:
         print(f"要対応: 調査の見積もり {usd:.1f}ドルが上限 {cap:.0f}ドルを超えたため、調べ直しを止めました")
         return 0
+    today = date.today()
+    if "--scheduled" in sys.argv and (today.month not in MONTHS or paid() == quarter(today)):
+        print("RESEARCH_OK=already（この四半期は調べ済みか、調べる月ではありません）")
+        return 0
+    lim = claude_limited()
+    if lim:
+        # 4つのうち1つが全滅した数字に払わない
+        last = today.day >= LAST_RETRY or "--scheduled" not in sys.argv
+        print(f"{'要対応: ' if last else ''}調査を始めませんでした（{lim}）。"
+              + ("上限が明けたら research.yml を full で動かしてください" if last else "明日の回でもう一度試します"))
+        return 0
     before = set(json.loads(IAS.CLASS_FILE.read_text(encoding="utf-8"))) if IAS.CLASS_FILE.is_file() else set()
     failed = []
     for ind in QP.INDS:
@@ -49,6 +94,8 @@ def main():
             print(f"  {ind}: 失敗 {r.stderr[-300:]}")
     if failed:
         print(f"要対応: 調査の調べ直しに失敗した業種があります: {', '.join(failed)}（前回の数字のまま）")
+    if len(failed) < len(QP.INDS):
+        STATE.write_text(json.dumps({"paid": quarter(today), "date": today.isoformat()}), encoding="utf-8", newline="\n")
     for ind in QP.INDS:
         if ind not in failed:
             QP.build_data(ind)

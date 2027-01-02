@@ -1120,6 +1120,8 @@ jobs:
           python scripts/brand_spelling.py --fix 2>&1 | tee -a /tmp/measure.txt | tail -4 || true
           # 未登録ページの検査は最後の「再通知」工程（reindex）が行う。ここで index_status を
           # 回すと同じURL検査を2回することになり、週次が上限に当たる原因になっていた
+          # 月初に Claude の週の上限や混雑で答えが取れなかった組だけを、先に聞き直す（12分まで。残りは次の週）
+          python scripts/ai_cite_check.py --missing 2>&1 | tail -6 || true
           python scripts/ai_cite_check.py --limit 5 2>&1 | tee -a /tmp/measure.txt | tail -4 || true
           # 公開28〜40日の新記事の狙う語を、同じAI・同じキャッシュで1回だけ確かめる（引用0は情報。全件失敗だけ要対応）
           python scripts/ai_followup.py --limit 8 2>&1 | tail -6 || true
@@ -1189,6 +1191,33 @@ jobs:
             !data/compete/_usage.json
           key: compete-${{ github.run_id }}
           restore-keys: compete-
+
+      # 月初の競合比較で、上限や混雑のため答えが取れなかった組だけを聞き直す（15分まで。残りは次の週）
+      - name: 競合比較で聞けなかった分を聞き直す
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+          CLAUDE_CITE_API_KEY: ${{ secrets.CLAUDE_CITE_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          HUB_URL: ${{ secrets.HUB_URL }}
+          HUB_SECRET: ${{ secrets.HUB_SECRET }}
+        run: python scripts/compete.py --missing 2>&1 | tail -8
+
+      # 自社だけ: 自社3サイトの分はコミットするので、キャッシュに残すのはお客様の分だけ
+      - name: 聞き直した競合比較（お客様の分）を残す
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            data/compete/*
+            !data/compete/ai-lab
+            !data/compete/corporate
+            !data/compete/subsidy
+            !data/compete/_usage.json
+          key: compete-${{ github.run_id }}-weekly
 
       # 質問形・説明文・鮮度などの書き直しと、表示ゼロの統合も中から AI を呼ぶ。上の書き直し・統合と同じく、作業場から
       # 鍵を外してから動かし、全権の合言葉の代わりに通行証を渡す（2026-10-20 の点検）。多言語の要約（i18n）は AI に

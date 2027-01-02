@@ -6,6 +6,7 @@
 社名が書かれる機会になる。Gemini は無料枠（超えると 429 で止まり、課金されない）。5業種で約100回。
 
     python scripts/ai_ranking.py            # 今月分を調べて data/research/ranking/<年-月>.json に残す
+    python scripts/ai_ranking.py --missing  # 今月分が残っていないときだけ調べる（混雑で止まった日の翌日から）
     python scripts/ai_ranking.py --show     # いま残っている月の一覧
 
 ページは build.py が JSON から作る。調べきれなかった業種がある月は残さない（途中の数字を公開しない）。
@@ -160,6 +161,9 @@ def chart_spec(cur=None):
 def main():
     if "--show" in sys.argv:
         print("\n".join(months()) or "まだありません")
+        return 0
+    if "--missing" in sys.argv and datetime.now(JST).strftime("%Y-%m") in months():
+        print("RANKING_OK=already（今月分は残っています）")
         return 0
     run()
     return 0

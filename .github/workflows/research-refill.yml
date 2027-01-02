@@ -51,6 +51,10 @@ jobs:
           key: ai-cache-${{ github.run_id }}
           restore-keys: ai-cache-
 
+      # 持ち越した控えには、お客様の社のサイトを外す前の古い写しが入っていることがある
+      - name: 持ち越した答えからお客様の社を外す
+        run: python scripts/client_private.py --scrub
+
       - name: Codex にログインする
         id: login
         env:

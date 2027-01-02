@@ -453,6 +453,8 @@ body:not(.home) .lx-hbar .track { background: var(--paper-2); border-radius: 0; 
 body:not(.home) .lx-hbar .fill { background: var(--chart-2); border-radius: 0; }
 body:not(.home) .lx-hbar.hl .fill { background: var(--ink); }
 body:not(.home) .lx-hbar .val { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+/* 長い棒の右に置く数字が、文字の幅が広い端末で枠と画面の外に出ていた（375px で最大385px。2027-01-02） */
+@media (max-width: 480px) { body:not(.home) .lx-hbar .track { margin-right: 2.2rem; } }
 
 /* ---- 業種別LP・調査の本文（industry_lp.STYLE の部品） ---- */
 body:not(.home) .ilp { gap: var(--s7); }

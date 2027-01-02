@@ -106,11 +106,22 @@ def watch_lists(text=None):
     return out
 
 
+ESCAPE_FLAG = "--allow-escape-sequences"
+ESCAPE_RX = re.compile(r"\x1b\[[0-9;?]*[ -/]*[@-~]")
+
+
 def gh(*args):
-    r = subprocess.run(["gh", "api", *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    """gh api の答え。新しい版の gh は、色の記号（端末の制御文字）が入った答え＝実行のログを渡さずに失敗する
+    （2027-01-01 から、落ちた回の理由が読めず再実行も判定できなかった）。その理由のときだけ許可をつけて取り直し、
+    記号は取り除いて返す。古い版はこの許可を知らないので、最初からは付けない"""
+    def run(*extra):
+        return subprocess.run(["gh", "api", *extra, *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    r = run()
+    if r.returncode and ESCAPE_FLAG in (r.stderr or ""):
+        r = run(ESCAPE_FLAG)
     if r.returncode:
         raise RuntimeError(gh_error(args[0], r.stderr))
-    return r.stdout
+    return ESCAPE_RX.sub("", r.stdout or "")
 
 
 def gh_error(path, stderr):

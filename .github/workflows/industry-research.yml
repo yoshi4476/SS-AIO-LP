@@ -41,9 +41,12 @@ jobs:
         run: |
           python -m pip install --quiet -r requirements.txt
           npm i -g @openai/codex@0.163.0 @anthropic-ai/claude-code@2.1.302 >/dev/null 2>&1
+          # 公開の前の門が図を作る。日本語フォントが無いと make_diagram が止まり、調べた結果が公開されない（2027-01-02）
+          bash scripts/ci_apt.sh fonts-noto-cjk > /tmp/apt.log 2>&1 || { cat /tmp/apt.log; exit 1; }
 
+      # 保存は後の工程で必ず行う（actions/cache の後片付けは成功時しか保存せず、門で止まった回の答えが消える）
       - name: AIの答えを前回から持ち越す
-        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
         with:
           path: data/ai_cache
           key: ai-cache-${{ github.run_id }}
@@ -59,6 +62,10 @@ jobs:
           chmod 600 ~/.codex/auth.json
           sha256sum ~/.codex/auth.json | cut -c1-64 > /tmp/auth.before
           codex login status || true
+
+      # 持ち越した控えには、お客様の社のサイトを外す前の古い写しが入っていることがある
+      - name: 持ち越した答えからお客様の社を外す
+        run: python scripts/client_private.py --scrub
 
       - name: 調べる（未完了・ChatGPT が足りない業種だけ）
         env:
@@ -90,6 +97,13 @@ jobs:
       - name: 片付け
         if: always()
         run: rm -f ~/.codex/auth.json /tmp/auth.before
+
+      - name: AIの答えを次の回へ残す
+        if: always()
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: data/ai_cache
+          key: ai-cache-${{ github.run_id }}
 
       - name: サイトに反映して公開
         env:
