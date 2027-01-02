@@ -11,8 +11,11 @@
 
 ページは build.py が JSON から作る。調べきれなかった業種がある月は残さない（途中の数字を公開しない）。
 """
+import http.client
 import json
 import sys
+import time
+import urllib.error
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -22,6 +25,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 OUT = ROOT / "data" / "research" / "ranking"
 GROUP = "地域で探す"
 MIN_ANSWERED = 15          # 20問のうち、出典つきの答えがこれ未満の業種がある月は残さない
+WAITS = (15, 45)           # 混雑のときに聞き直すまでの秒
+MAX_BUSY = 3               # 聞き直しても通らない質問がこれだけ続いたら、その日はやめる
+LAST_RETRY_DAY = 6         # research.yml のやり直しの回（毎月2〜6日）の最後の日
 JST = timezone(timedelta(hours=9))
 
 
@@ -34,7 +40,27 @@ def load(ym):
     return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else None
 
 
+def transient(e):
+    """待てば通る失敗か（応答待ち切れ・切断・5xx）。429 の枠切れと 4xx は待っても通らない"""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code in (500, 502, 503, 504)
+    return isinstance(e, (OSError, http.client.HTTPException))
+
+
+def ask(q):
+    """出典のサイトを返す。1回の混雑で約100問を捨てないよう、間を空けて聞き直す（2027-01-02 は1問の応答待ち切れで全部消えた）"""
+    import ai_recheck as AR
+    for wait in (*WAITS, None):
+        try:
+            return AR.ask(q)[1]
+        except Exception as e:
+            if wait is None or not transient(e):
+                raise
+            time.sleep(wait)
+
+
 def run():
+    import ai_cite_check as AC
     import ai_recheck as AR
     import industry_ai_sources as IAS
     import question_pages as QP
@@ -43,16 +69,23 @@ def run():
     ym = now.strftime("%Y-%m")
     out = {"ym": ym, "date": now.strftime("%Y-%m-%d"), "engine": "Gemini（Google検索つき）", "group": GROUP, "industries": {}}
     new_domains = set()
+    busy = 0
     for ind in QP.INDS:
         qs = [q for g, q in IAS.questions(ind) if g == GROUP]
         cnt, answered = Counter(), 0
         for q in qs:
             try:
-                _, hosts = AR.ask(q)
+                hosts = ask(q)
+                busy = 0
             except Exception as e:
-                print(f"  {ind}: Gemini が止まりました（{str(e)[:60]}）。今月分は残しません")
-                print("RANKING_OK=no")
-                return None
+                # 混雑と空の答えは「答えなかった1問」に数える。続けて止まる・枠切れ・鍵の誤りは、聞き続けても取れない
+                empty = isinstance(e, AR.NoAnswer) and AC.gemini_budget_ok()
+                busy = 0 if empty else busy + 1
+                if not (empty or transient(e)) or busy >= MAX_BUSY:
+                    print(f"  {ind}: Gemini が止まりました（{str(e)[:60]}）。今月分は残しません")
+                    print("RANKING_OK=no")
+                    return None
+                hosts = []
             if hosts:
                 answered += 1
             for h in set(hosts):
@@ -165,7 +198,8 @@ def main():
     if "--missing" in sys.argv and datetime.now(JST).strftime("%Y-%m") in months():
         print("RANKING_OK=already（今月分は残っています）")
         return 0
-    run()
+    if run() is None and datetime.now(JST).day >= LAST_RETRY_DAY:
+        print("要対応: 今月の出典ランキングが、やり直しの最後の日まで取れていません（前月のページのまま）")
     return 0
 
 

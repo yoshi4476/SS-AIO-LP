@@ -256,3 +256,58 @@ def test_ci_logs_are_readable_with_new_gh():
         except RuntimeError as e:
             got = str(e)
     check("ほかの失敗では取り直さず、理由をそのまま出す", ("HTTP 404" in got, calls), (True, [False]))
+
+
+def test_ranking_survives_one_busy_answer():
+    print("\n■ 月次ランキング: 1問の混雑や空の答えで約100問を捨てない。枠切れと続けての停止ではやめる（2027-01-02）")
+    import urllib.error
+    import ai_cite_check as AC
+    import ai_ranking as K
+    import ai_recheck as AR
+    import industry_ai_sources as IAS
+    import question_pages as QP
+    waits, calls = [], []
+
+    def go(answer, budget=True):
+        waits.clear()
+        calls.clear()
+
+        def ask(q):
+            calls.append(q)
+            r = answer(q, calls.count(q))
+            if isinstance(r, Exception):
+                raise r
+            return "本文", r
+        with tempfile.TemporaryDirectory() as tmp:
+            with patched((K, "OUT", Path(tmp)), (K.time, "sleep", waits.append), (AR, "ask", ask),
+                         (AC, "gemini_budget_ok", lambda: budget), (QP, "INDS", ["dental"]),
+                         (IAS, "questions", lambda ind: [(K.GROUP, f"q{i}") for i in range(20)])), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                got = K.run()
+            return got and got["industries"]["dental"]["answered"], len(list(Path(tmp).glob("*.json")))
+    ok = ["r.example"]
+
+    def http(code):
+        return urllib.error.HTTPError("u", code, "x", {}, None)
+    check("応答待ち切れの1問は聞き直して取る",
+          (go(lambda q, n: TimeoutError("timed out") if q == "q3" and n == 1 else ok), waits), ((20, 1), [K.WAITS[0]]))
+    check("聞き直しても通らない1問と、空の答えの1問は、答えなかった数に入れて続ける",
+          go(lambda q, n: http(503) if q == "q3" else AR.NoAnswer(q) if q == "q9" else ok), (18, 1))
+    check("枠切れ（429）は聞き直さずにやめ、途中の数字を残さない",
+          (go(lambda q, n: http(429) if q == "q3" else ok), len(calls), waits), ((None, 0), 4, []))
+    check("月の検索回数を使い切ったらやめる", (go(lambda q, n: AR.NoAnswer(q), budget=False), len(calls)), ((None, 0), 1))
+    check("続けて止まる日は、上限の問数でやめる",
+          (go(lambda q, n: http(503)), len(set(calls))), ((None, 0), K.MAX_BUSY))
+    check("答えが足りない業種があれば残さない", go(lambda q, n: [] if int(q[1:]) < 6 else ok), (None, 0))
+
+    class Late(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2027, 1, K.LAST_RETRY_DAY, 11, tzinfo=tz)
+    buf = io.StringIO()
+    with patched((K, "run", lambda: None), (K, "months", lambda: []), (K, "datetime", Late), (sys, "argv", ["x", "--missing"])), \
+            contextlib.redirect_stdout(buf):
+        K.main()
+    check("やり直しの最後の日まで取れなければ知らせる", buf.getvalue().startswith("要対応"), True)
+    wf = (ROOT / ".github" / "workflows" / "research.yml").read_text(encoding="utf-8")
+    check("最後の日は工程の予定と同じ", f'"0 2 2-{K.LAST_RETRY_DAY} * *"' in wf, True)
