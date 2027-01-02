@@ -1988,6 +1988,12 @@
         "seo 最新"
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    },
+    "short": {
+      "date": "2027-01-02",
+      "sec": 46,
+      "title": "空き家バンクに載せれば、自社サイトは不要？",
+      "youtube": "hjJZ__hCSjo"
     }
   },
   "fudousan-hankyou-fuyasu-houhou": {
@@ -2017,5 +2023,67 @@
       ],
       "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
     }
+  },
+  "aio-muryou-soudan": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-02",
+      "keyword": "aio 無料相談",
+      "queries": [
+        "aio 無料相談"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "ai 法律",
+        "弁護士 無料相談"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "aio-taisaku-keisoku-houhou": {
+    "site": "ai-lab",
+    "long": {
+      "date": "2027-01-02",
+      "keyword": "aio対策 計測方法",
+      "queries": [
+        "aio対策 計測方法"
+      ],
+      "decision": "skip",
+      "suggestions": [
+        "対地静電容量とは",
+        "対地静電容量",
+        "超音波距離センサー"
+      ],
+      "reason": "YouTube のサジェストに、狙う語と業種に近い検索語が出ませんでした（ショートだけにする）"
+    }
+  },
+  "inaka-biyoushitsu-shukyaku": {
+    "site": "ai-lab",
+    "date": "2027-01-02",
+    "sec": 279,
+    "mp4": "automation/video/inaka-biyoushitsu-shukyaku.mp4",
+    "nums": [
+      "1",
+      "3",
+      "4",
+      "50",
+      "87.5"
+    ],
+    "format": "duo",
+    "long": {
+      "date": "2027-01-02",
+      "keyword": "田舎 美容室 集客",
+      "queries": [
+        "田舎 美容室 集客",
+        "美容室 集客",
+        "田舎 集客",
+        "田舎 美容室"
+      ],
+      "decision": "make",
+      "term": "美容室 集客",
+      "title": "美容室 集客は何から始める？｜都市の手法をまねて外す3つの落とし穴",
+      "reason": "YouTube のサジェストに「美容室 集客」が出ます"
+    },
+    "youtube": "U17z1eus7jE"
   }
 }
