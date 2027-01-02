@@ -189,7 +189,7 @@ def test_research_uses_only_subscriptions():
         return lambda q: asked.append(name) or ["https://a.example/"]
     free = {e: eng(e) for e in RESEARCH}
     with patched((AC, "subscription_engines", lambda site=None: free), (AC, "engines_available", lambda site=None: {"Gemini": eng("Gemini"), "Perplexity": eng("Perplexity")}),
-                 (AC, "gemini_budget_ok", lambda: True), (AC, "_env", lambda k: "x"),
+                 (AC, "gemini_budget_ok", lambda: True), (AC, "_env", lambda k: "x"), (AC, "NEED_TEXT", False),     # survey が True にする
                  (IAS, "questions", lambda ind: [("地域で探す", "a"), ("費用", "b")])), contextlib.redirect_stdout(io.StringIO()):
         raw = IAS.ask_all("dental", sub=True)
         check("業種別の調査が聞くAI", (raw["engines"], sorted(set(asked))), (list(RESEARCH), list(RESEARCH)))
