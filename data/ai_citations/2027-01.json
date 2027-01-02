@@ -777,7 +777,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adrim.co.jp",
+                  "ai-agent-marketing.site",
+                  "colet-lab.jp",
+                  "goldenhour.jp",
+                  "koujitsu.co.jp",
+                  "lismotech.co.jp",
+                  "ooaks.co.jp",
+                  "webcan.jp"
+                ]
               }
             },
             "cited": false,
@@ -984,7 +995,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "0120.co.jp",
+                  "abin.co.jp",
+                  "adcal-inc.com",
+                  "ai-search.techsuite.co.jp",
+                  "aidma-hd.jp",
+                  "andmedia.co.jp",
+                  "bakuri.co.jp",
+                  "fyve.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -1024,7 +1046,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "amanaut.co.jp",
+                  "ant2.net",
+                  "bluemonkey.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "centered.co.jp",
+                  "cocorograph.co",
+                  "en.wikipedia.org",
+                  "expact.jp"
+                ]
               }
             },
             "cited": false,
@@ -1070,7 +1103,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "aiotaisaku.com",
+                  "aipicks.jp",
+                  "amour-inc.jp",
+                  "freelance-meikan.com",
+                  "hiidel.com",
+                  "it-trend.jp",
+                  "itreview.jp",
+                  "jinrai.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -1111,7 +1155,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ai-hack.co.jp",
+                  "aio-desk.works",
+                  "cantik.co.jp",
+                  "erevista.co.jp",
+                  "github.com",
+                  "inhouse-plus.jp",
+                  "llmo-aio-lab.jp",
+                  "vicme.jp"
+                ]
               }
             },
             "cited": true,
@@ -1153,7 +1208,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz4.jp",
+                  "btobmarketing.tmedia.co.jp",
+                  "centered.co.jp",
+                  "cinc-j.co.jp",
+                  "focus.septeni.co.jp",
+                  "jp.linkshare.com",
+                  "mc-com.com",
+                  "seo-best.jp"
+                ]
               }
             },
             "cited": true,
@@ -1196,7 +1262,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "0120.co.jp",
+                  "citevantage.com",
+                  "georank.jp",
+                  "geotoolbox.ai",
+                  "haide.digital",
+                  "mentionmore.com",
+                  "mesut.co.jp",
+                  "nexer.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -1239,7 +1316,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adcal-inc.com",
+                  "ai-search.techsuite.co.jp",
+                  "bell-co.jp",
+                  "bridge-world.jp",
+                  "bring-flower.com",
+                  "freelance-meikan.com",
+                  "kenkyo.ai",
+                  "mediareach.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -1277,7 +1365,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "adcal-inc.com",
+                  "atoz-design.jp",
+                  "campnet.co.jp",
+                  "dental-branding.jp",
+                  "digital-reclame.co.jp",
+                  "ds-b.jp",
+                  "grill.co.jp",
+                  "nomoca.net"
+                ]
               }
             },
             "cited": false,
@@ -1316,7 +1415,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "az-mark.jp",
+                  "classlab.co.jp",
+                  "dgloss.co.jp",
+                  "m-i-p.co.jp",
+                  "note.com",
+                  "obot-ai.com",
+                  "property-force.jp",
+                  "sei-san-sei.com"
+                ]
               }
             },
             "cited": false,
@@ -1358,7 +1468,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "a-o-n.net",
+                  "access-geo.jp",
+                  "ai-hack.co.jp",
+                  "citevantage.com",
+                  "cloud.google.com",
+                  "colet-lab.jp",
+                  "docs.aiclicks.io",
+                  "hachinosu-seisaku.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -1405,7 +1526,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-agent-marketing.site",
+                  "cdhub.co.jp",
+                  "creative-pocket.co.jp",
+                  "grill.co.jp",
+                  "local-mp.co.jp",
+                  "mychoice.co.jp",
+                  "toc-solutions.net"
+                ]
               }
             },
             "cited": true,
@@ -1448,7 +1580,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "0120.co.jp",
+                  "ai-search.techsuite.co.jp",
+                  "aimoneylabjuliangoldie.com",
+                  "aio-geo.com",
+                  "bakuri.co.jp",
+                  "coosy.co.jp",
+                  "developers.google.com",
+                  "eagrowthsolutions.com"
+                ]
               }
             },
             "cited": false,
@@ -1490,7 +1633,16 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "frank-pr.jp",
+                  "hiidel.com",
+                  "nexer.co.jp",
+                  "sego.jp",
+                  "swaaab.co.jp",
+                  "uravation.com"
+                ]
               }
             },
             "cited": false,
@@ -1524,7 +1676,16 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "about.ceoclone.com",
+                  "creative-drive.jp",
+                  "innova-jp.com",
+                  "lany.co.jp",
+                  "pengi-n.co.jp",
+                  "sairu.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -1535,7 +1696,7 @@
       "corporate": {
         "queries": 20,
         "asked": 20,
-        "cited": 5,
+        "cited": 6,
         "items": [
           {
             "kw": "経理課",
@@ -1752,10 +1913,19 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": true,
+                "ours": [
+                  "https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba"
+                ],
+                "sources": [
+                  "coconala.com",
+                  "corp.7senses.co.jp",
+                  "keihi.com",
+                  "leapal.jp"
+                ]
               }
             },
-            "cited": false,
+            "cited": true,
             "answered": true
           },
           {
@@ -1833,7 +2003,13 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "shigoto.mhlw.go.jp",
+                  "yayoi-kk.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -1912,7 +2088,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.trans-suite.jp",
+                  "boutex.jp",
+                  "branding-works.jp",
+                  "dictionary.goo.ne.jp",
+                  "gimon-sukkiri.jp",
+                  "jobjob.biz",
+                  "note.com",
+                  "study-z.net"
+                ]
               }
             },
             "cited": false,
@@ -1961,7 +2148,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bakuri.co.jp",
+                  "ceeev.co.jp",
+                  "llmo-navi.com",
+                  "nexer.co.jp",
+                  "owned.co.jp",
+                  "seedinc.jp",
+                  "stockvalue.co.jp",
+                  "tagiru.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -2002,7 +2200,16 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bisicare-receipt.com",
+                  "del-f.co.jp",
+                  "futo-tatujin.com",
+                  "onamae.com",
+                  "seiq.resw.jp",
+                  "yayoi-kk.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -2036,7 +2243,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "4649.ai",
+                  "cone-c-slide.com",
+                  "content.step-base.jp",
+                  "freee.co.jp",
+                  "go.taxita.com",
+                  "grove-tf.co.jp",
+                  "help-you.me",
+                  "noc-net.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -2085,7 +2303,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.ne.jp",
+                  "blog.ripla.co.jp",
+                  "boxil.jp",
+                  "c3index.co.jp",
+                  "catalog.monex.co.jp",
+                  "kyoso-group.co.jp",
+                  "note.com",
+                  "ripla.co.jp"
+                ]
               }
             },
             "cited": true,
@@ -2127,7 +2356,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "bpo-ma-center.jp",
+                  "constep.jp",
+                  "crex-data.com",
+                  "gii.co.jp",
+                  "hke.jp",
+                  "kotora.jp",
+                  "mfloow.com",
+                  "nexaflow.io"
+                ]
               }
             },
             "cited": false,
@@ -2161,7 +2401,14 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "business-textbooks.com",
+                  "cr-cres.jp",
+                  "service.alue.co.jp",
+                  "souken.shikigaku.jp"
+                ]
               }
             },
             "cited": false,
@@ -2208,7 +2455,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.ne.jp",
+                  "c3reve.co.jp",
+                  "imitsu.jp",
+                  "iridge.jp",
+                  "pentagon.tokyo",
+                  "probel.jp",
+                  "rabiloo.co.jp",
+                  "sucsak.com"
+                ]
               }
             },
             "cited": false,
@@ -2251,7 +2509,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.moneyforward.com",
+                  "catalog.monex.co.jp",
+                  "freee.co.jp",
+                  "go.invoy.jp",
+                  "media.invoice.ne.jp",
+                  "onamae.com",
+                  "seikyuu-pippa.jp",
+                  "yayoi-kk.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -2336,7 +2605,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "alsi.co.jp",
+                  "emeao.jp",
+                  "jugaad.co.jp",
+                  "keihi-seisan-guide.com",
+                  "keiridenshi.com",
+                  "note.com",
+                  "ripla.co.jp",
+                  "saas.imitsu.jp"
+                ]
               }
             },
             "cited": false,
@@ -2407,7 +2687,7 @@
       "subsidy": {
         "queries": 20,
         "asked": 20,
-        "cited": 9,
+        "cited": 10,
         "items": [
           {
             "kw": "農業補助金 返済不要",
@@ -2605,7 +2885,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "assist-all.co.jp",
+                  "freelance-meikan.com",
+                  "gelatocms.com",
+                  "grannet.co.jp",
+                  "howcrazy.co.jp",
+                  "realms.co.jp",
+                  "rebranding.co.jp",
+                  "shopowner-support.net"
+                ]
               }
             },
             "cited": false,
@@ -2755,10 +3046,22 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": true,
+                "ours": [
+                  "https://lp.7senses.co.jp/blog/monozukuri-hojokin-unsougyou/"
+                ],
+                "sources": [
+                  "ichidokiri.co.jp",
+                  "innovales.jp",
+                  "j-net21.smrj.go.jp",
+                  "lp.7senses.co.jp",
+                  "portal.monodukuri-hojo.jp",
+                  "rad-st.jp",
+                  "reskilling-navi.com"
+                ]
               }
             },
-            "cited": false,
+            "cited": true,
             "answered": true
           },
           {
@@ -2799,7 +3102,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "carconnect.jp",
+                  "crowdloan.jp",
+                  "ev-charge-enechange.jp",
+                  "gion-deliveryservice.co.jp",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp",
+                  "hojokin-alert.jp",
+                  "hojokin-otaku.com"
+                ]
               }
             },
             "cited": true,
@@ -2835,7 +3149,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "ardent.jp",
+                  "bcompany.co.jp",
+                  "crenlylaw.com",
+                  "gyosei-fujiwara.com",
+                  "hojokin-office.essencimo.co.jp",
+                  "ichidokiri.co.jp",
+                  "japan-finance.jp",
+                  "listing-partners.com"
+                ]
               }
             },
             "cited": true,
@@ -2885,7 +3210,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "beautyshare.jp",
+                  "blog.salon-village.com",
+                  "camp-fire.jp",
+                  "cin-cia.com",
+                  "ewalu-co.jp",
+                  "kaigyou.more-andf.jp",
+                  "salowin.jp",
+                  "tokyo-nailschool.jp"
+                ]
               }
             },
             "cited": true,
@@ -2933,7 +3269,17 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "agri-ja.net",
+                  "agripick.com",
+                  "maff.go.jp",
+                  "minorasu.basf.co.jp",
+                  "pref.hiroshima.lg.jp",
+                  "shoei-world.com",
+                  "town.gonohe.aomori.jp"
+                ]
               }
             },
             "cited": true,
@@ -2981,7 +3327,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "blade-note.com",
+                  "carconnect.jp",
+                  "cev-pc.or.jp",
+                  "ev-charge-enechange.jp",
+                  "ev-hojokin-navi.com",
+                  "financeinjapan.com",
+                  "hojokin-agent.hatenablog.com",
+                  "hojokin-agent.jp"
+                ]
               }
             },
             "cited": true,
@@ -3026,7 +3383,17 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "btobmarketing.tmedia.co.jp",
+                  "gmg.cloudcircus.jp",
+                  "i-cept.jp",
+                  "it-trend.jp",
+                  "seedinc.jp",
+                  "ui.userlocal.jp",
+                  "white-link.com"
+                ]
               }
             },
             "cited": false,
@@ -3060,7 +3427,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "advertisingplanet.co.jp",
+                  "ai-devlab.co.jp",
+                  "ai-kidou.jp",
+                  "ai-revolution.co.jp",
+                  "b-top.co.jp",
+                  "dstmp.shachihata.co.jp",
+                  "faclog.jp",
+                  "fm-suishinkyogikai.jp"
+                ]
               }
             },
             "cited": false,
@@ -3105,7 +3483,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "c-reserve.jp",
+                  "clius.jp",
+                  "digital-ai-hojokin.jp",
+                  "gxo.co.jp",
+                  "hojokin-navi.co.jp",
+                  "hojokin-otaku.com",
+                  "iryo-dx.com",
+                  "med-pro.jp"
+                ]
               }
             },
             "cited": false,
@@ -3152,7 +3541,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "biz.stayway.jp",
+                  "digikar.m3.com",
+                  "gemmed.ghc-j.com",
+                  "hojokin-kensaku.jp",
+                  "hokeniryo.metro.tokyo.lg.jp",
+                  "medimo.ai",
+                  "medit.tech",
+                  "mhlw-grants.niph.go.jp"
+                ]
               }
             },
             "cited": true,
@@ -3197,7 +3597,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "carearc.co.jp",
+                  "clius.jp",
+                  "digikar.m3.com",
+                  "digital-ai-hojokin.jp",
+                  "dm-rg.net",
+                  "e-medicationhistory.net",
+                  "financeinjapan.com",
+                  "fujitsu.com"
+                ]
               }
             },
             "cited": false,
@@ -3295,7 +3706,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "01p.co.jp",
+                  "ai-soumu.com",
+                  "boostmktg.co.jp",
+                  "digital-gorilla.co.jp",
+                  "hojokin-joseikin.com",
+                  "hojyokin-portal.jp",
+                  "ichidokiri.co.jp",
+                  "l3.j-carnet.co.jp"
+                ]
               }
             },
             "cited": false,
@@ -3340,7 +3762,18 @@
                 ]
               },
               "Claude": {
-                "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+                "cited": false,
+                "ours": [],
+                "sources": [
+                  "cbl-ob.co.jp",
+                  "fivegate.jp",
+                  "mesut.co.jp",
+                  "nextscale.co.jp",
+                  "orangesoftware.co.jp",
+                  "snac-marketing.co.jp",
+                  "souki-inc.co.jp",
+                  "tsa-sp.co.jp"
+                ]
               }
             },
             "cited": false,

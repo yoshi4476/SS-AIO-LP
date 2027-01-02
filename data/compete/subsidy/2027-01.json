@@ -16,8 +16,8 @@
   "kw_n": 20,
   "ai": {
    "answered_n": 20,
-   "ours_n": 8,
-   "share": 0.4
+   "ours_n": 9,
+   "share": 0.45
   },
   "search": {
    "ranked_n": 15,
@@ -26,10 +26,24 @@
   },
   "competitors": [
    {
+    "domain": "digital-ai-hojokin.jp",
+    "type": "peer",
+    "ai_n": 5,
+    "ai_share": 0.25,
+    "top10_rate": null
+   },
+   {
     "domain": "phchd.com",
     "type": "peer",
     "ai_n": 5,
     "ai_share": 0.25,
+    "top10_rate": null
+   },
+   {
+    "domain": "leon-strategy.com",
+    "type": "peer",
+    "ai_n": 4,
+    "ai_share": 0.2,
     "top10_rate": null
    },
    {
@@ -45,27 +59,16 @@
     "ai_n": 3,
     "ai_share": 0.15,
     "top10_rate": null
-   },
-   {
-    "domain": "be-farmer.jp",
-    "type": "peer",
-    "ai_n": 2,
-    "ai_share": 0.1,
-    "top10_rate": null
-   },
-   {
-    "domain": "car1.hk",
-    "type": "peer",
-    "ai_n": 2,
-    "ai_share": 0.1,
-    "top10_rate": null
    }
   ],
   "other_types": {
    "video": [
+    "blade-note.com",
     "hojokin-dx.com",
     "iryo-dx.com",
+    "keikamotsu-note.com",
     "note.com",
+    "x.com",
     "youtube.com"
    ],
    "public": [
@@ -90,7 +93,10 @@
    ],
    "portal": [
     "beautyshare.jp",
-    "global-saponet.mgl.mynavi.jp"
+    "ev-charge-enechange.jp",
+    "global-saponet.mgl.mynavi.jp",
+    "med-pro.jp",
+    "rad-st.jp"
    ]
   },
   "engines": {
@@ -107,8 +113,8 @@
     "ours": 5
    },
    "Claude": {
-    "answered": 6,
-    "ours": 0
+    "answered": 20,
+    "ours": 1
    }
   },
   "search_note": "競合の検索順位は取得していません（SERPを課金APIで取らないため）。自社の順位は Search Console の実測です"
@@ -382,7 +388,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "gxo.co.jp",
+      "wiseman.co.jp",
+      "hojokinnavi.jp",
+      "iryo-dx.com",
+      "sokuraku-doctor.com",
+      "carearc.co.jp",
+      "financeinjapan.com",
+      "digital-ai-hojokin.jp",
+      "yuyama.co.jp",
+      "digikar.m3.com",
+      "webkarte.iryojoho.jp",
+      "payments.centralmedience.com",
+      "yamanashi-med.or.jp",
+      "iryohokenjyoho.service-now.com",
+      "mhlw.go.jp"
+     ],
+     "urls": [
+      "https://gxo.co.jp/column/medical-dx-suishin-kasan-2026-it-subsidy-clinic-guide",
+      "https://gxo.co.jp/column/it-subsidy-medical-clinic-guide",
+      "https://www.wiseman.co.jp/column/welfare/31324/",
+      "https://www.hojokinnavi.jp/article/iryo-shika-hojo",
+      "https://iryo-dx.com/articles/it-hojokin-clinic",
+      "https://www.sokuraku-doctor.com/post/iryo-dx-hojokin",
+      "https://carearc.co.jp/blog/4011/",
+      "https://financeinjapan.com/knowledge/1Aqdptygy4zKipXrrRMwiM",
+      "https://digital-ai-hojokin.jp/articles/iryo-clinic-ai-hojokin/",
+      "https://www.yuyama.co.jp/column/medicalrecord/electronic-health-record/",
+      "https://digikar.m3.com/articles/how-to-choice-emr/article59",
+      "https://webkarte.iryojoho.jp/column/emr-mandatory-102334/"
+     ]
     }
    },
    "ai_answered": true,
@@ -390,14 +428,24 @@
    "ai_domains": {
     "hokeniryo.metro.tokyo.lg.jp": 3,
     "prod-phchd-sc104-wjp-rp.phchd.com": 1,
-    "yamanashi-med.or.jp": 1,
+    "yamanashi-med.or.jp": 2,
     "megtar.jp": 1,
-    "digikar.m3.com": 1,
-    "yuyama.co.jp": 1,
-    "iryohokenjyoho.service-now.com": 1,
+    "digikar.m3.com": 2,
+    "yuyama.co.jp": 2,
+    "iryohokenjyoho.service-now.com": 2,
     "twostone-s.com": 1,
-    "mhlw.go.jp": 2,
-    "phchd.com": 1
+    "mhlw.go.jp": 3,
+    "phchd.com": 1,
+    "gxo.co.jp": 1,
+    "wiseman.co.jp": 1,
+    "hojokinnavi.jp": 1,
+    "iryo-dx.com": 1,
+    "sokuraku-doctor.com": 1,
+    "carearc.co.jp": 1,
+    "financeinjapan.com": 1,
+    "digital-ai-hojokin.jp": 1,
+    "webkarte.iryojoho.jp": 1,
+    "payments.centralmedience.com": 1
    }
   },
   {
@@ -463,21 +511,63 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "yuyama.co.jp",
+      "clius.jp",
+      "wiseman.co.jp",
+      "hojokinnavi.jp",
+      "k-smo.com",
+      "iryo-dx.com",
+      "digital-ai-hojokin.jp",
+      "financeinjapan.com",
+      "hojokin-dx.com",
+      "mhlw.go.jp",
+      "hokeniryo.metro.tokyo.lg.jp",
+      "digikar.m3.com",
+      "dm-rg.net",
+      "r-subsidy.reload.co.jp",
+      "yamanashi-med.or.jp"
+     ],
+     "urls": [
+      "https://www.yuyama.co.jp/column/medicalrecord/electronicmedicalrecord-subsidy-2026/",
+      "https://clius.jp/mag/2026/03/06/2026-clinic-itsubsidy/",
+      "https://www.wiseman.co.jp/column/welfare/31324/",
+      "https://www.hojokinnavi.jp/article/iryo-shika-hojo",
+      "https://k-smo.com/r8-dejitaruka-aidounyuhojyokinn/",
+      "https://iryo-dx.com/articles/it-hojokin-clinic",
+      "https://digital-ai-hojokin.jp/articles/iryo-clinic-ai-hojokin/",
+      "https://financeinjapan.com/knowledge/1Aqdptygy4zKipXrrRMwiM",
+      "https://hojokin-dx.com/articles/clinic-ehr-digital-ai-subsidy-guide-2026/",
+      "https://www.yuyama.co.jp/column/medicalrecord/electronic-health-record/",
+      "https://www.mhlw.go.jp/content/001746455.pdf",
+      "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/dx_zinzai"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "g1info.jp": 1,
-    "mhlw.go.jp": 3,
-    "yuyama.co.jp": 1,
-    "yamanashi-med.or.jp": 1,
-    "digikar.m3.com": 2,
-    "hokeniryo.metro.tokyo.lg.jp": 2,
+    "mhlw.go.jp": 4,
+    "yuyama.co.jp": 2,
+    "yamanashi-med.or.jp": 2,
+    "digikar.m3.com": 3,
+    "hokeniryo.metro.tokyo.lg.jp": 3,
     "clipla.jp": 1,
     "hojokinmap.jp": 1,
-    "phchd.com": 1
+    "phchd.com": 1,
+    "clius.jp": 1,
+    "wiseman.co.jp": 1,
+    "hojokinnavi.jp": 1,
+    "k-smo.com": 1,
+    "iryo-dx.com": 1,
+    "digital-ai-hojokin.jp": 1,
+    "financeinjapan.com": 1,
+    "hojokin-dx.com": 1,
+    "dm-rg.net": 1,
+    "r-subsidy.reload.co.jp": 1
    }
   },
   {
@@ -794,7 +884,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "biz.moneyforward.com",
+      "freee.co.jp",
+      "smilevisa.jp",
+      "fmsnet.co.jp",
+      "guidablejobs.jp",
+      "career.kedomo.com",
+      "gaikokujin-press.com",
+      "zairyu-shikaku.com",
+      "hojokin-dx.com",
+      "ghrlab.com",
+      "supple.co.jp",
+      "corp-japanjobschool.com",
+      "growthassist.jp",
+      "gaisai-portal.techro.co.jp",
+      "nippon-smes-project.com"
+     ],
+     "urls": [
+      "https://biz.moneyforward.com/payroll/basic/86919/",
+      "https://www.freee.co.jp/kb/kb-payroll/subsidies-for-hiring-foreign-personnel/",
+      "https://www.smilevisa.jp/owned-media/foreigner_foundation/",
+      "https://www.fmsnet.co.jp/global-resource/resources/column/employment-support/003/",
+      "https://guidablejobs.jp/contents/law/4587/",
+      "https://career.kedomo.com/column/foreign-worker-subsidies/",
+      "https://www.gaikokujin-press.com/archives/3365",
+      "https://zairyu-shikaku.com/column/1074/",
+      "https://hojokin-dx.com/articles/gaikokujin-koyou-joseikin-matome-2026/",
+      "https://ghrlab.com/article/subsidy-for-employment-of-foreigners",
+      "https://supple.co.jp/resources/%E3%80%90%E6%9C%80%E6%96%B0%E3%80%91%E5%A4%96%E5%9B%BD%E4%BA%BA%E9%9B%87%E7%94%A8%E5%8A%A9%E6%88%90%E9%87%91%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%83%BB%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8/",
+      "https://corp-japanjobschool.com/divership/foreigner-jyoseikin"
+     ]
     }
    },
    "ai_answered": true,
@@ -807,9 +929,9 @@
     "pm-lawyer.com": 1,
     "global-saponet.mgl.mynavi.jp": 1,
     "smart-hojokin.jp": 1,
-    "career.kedomo.com": 1,
+    "career.kedomo.com": 2,
     "chiaki-office.com": 1,
-    "biz.moneyforward.com": 2,
+    "biz.moneyforward.com": 3,
     "mhlw.go.jp": 1,
     "gagr.co.jp": 1,
     "hojyokin-portal.jp": 1,
@@ -817,12 +939,24 @@
     "legal.iceberg-law.com": 1,
     "jinkei-journal.jp": 1,
     "komon-lawyer.jp": 1,
-    "gaisai-portal.techro.co.jp": 1,
+    "gaisai-portal.techro.co.jp": 2,
     "saiyo-kakaricho.com": 1,
     "hojomiru.jp": 1,
     "gyoseishoshi.work": 1,
     "gaikokusaiyo.com": 1,
-    "pref.tottori.lg.jp": 1
+    "pref.tottori.lg.jp": 1,
+    "freee.co.jp": 1,
+    "smilevisa.jp": 1,
+    "fmsnet.co.jp": 1,
+    "guidablejobs.jp": 1,
+    "gaikokujin-press.com": 1,
+    "zairyu-shikaku.com": 1,
+    "hojokin-dx.com": 1,
+    "ghrlab.com": 1,
+    "supple.co.jp": 1,
+    "corp-japanjobschool.com": 1,
+    "growthassist.jp": 1,
+    "nippon-smes-project.com": 1
    }
   },
   {
@@ -895,15 +1029,35 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": true,
+     "domains": [
+      "portal.monodukuri-hojo.jp",
+      "j-net21.smrj.go.jp",
+      "ichidokiri.co.jp",
+      "rad-st.jp",
+      "reskilling-navi.com",
+      "innovales.jp"
+     ],
+     "urls": [
+      "https://portal.monodukuri-hojo.jp/common/bunsho/ippan/19th/%E5%85%AC%E5%8B%9F%E8%A6%81%E9%A0%98_19%E6%AC%A1%E7%B7%A0%E5%88%87_20250407.pdf",
+      "https://portal.monodukuri-hojo.jp/common/bunsho/ippan/20th/%E5%85%AC%E5%8B%9F%E8%A6%81%E9%A0%98_20%E6%AC%A1%E7%B7%A0%E5%88%87_20250516.pdf",
+      "https://portal.monodukuri-hojo.jp/common/bunsho/ippan/22th/%E5%85%AC%E5%8B%9F%E8%A6%81%E9%A0%98_22%E6%AC%A1%E7%B7%A0%E5%88%87_20251225.pdf",
+      "https://j-net21.smrj.go.jp/news/ti8cm40000009656.html",
+      "https://ichidokiri.co.jp/column/transport-monodukuri-subsidy/",
+      "https://rad-st.jp/?p=4667",
+      "https://reskilling-navi.com/column/monodukuri-hojokin-2026-schedule-change",
+      "https://innovales.jp/%EF%BD%8Dono22/",
+      "https://portal.monodukuri-hojo.jp/"
+     ]
     }
    },
    "ai_answered": true,
-   "ai_ours": false,
+   "ai_ours": true,
    "ai_domains": {
     "shinjigyou-monodukuri.smrj.go.jp": 1,
     "tc-east.or.jp": 1,
-    "portal.monodukuri-hojo.jp": 2,
+    "portal.monodukuri-hojo.jp": 3,
     "inu-llc.co.jp": 1,
     "hojokin-office.essencimo.co.jp": 1,
     "tokyo-kst.jp": 1,
@@ -911,13 +1065,17 @@
     "mi-souken.com": 1,
     "hojyokin-portal.jp": 1,
     "mirasapo-plus.go.jp": 1,
-    "ichidokiri.co.jp": 1,
+    "ichidokiri.co.jp": 2,
     "app-logi.co.jp": 1,
     "hkd.mlit.go.jp": 1,
     "11consul.com": 1,
     "leon-strategy.com": 1,
     "core.co.jp": 1,
-    "pref.aomori.lg.jp": 1
+    "pref.aomori.lg.jp": 1,
+    "j-net21.smrj.go.jp": 1,
+    "rad-st.jp": 1,
+    "reskilling-navi.com": 1,
+    "innovales.jp": 1
    }
   },
   {
@@ -981,14 +1139,45 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "hojyokin-portal.jp",
+      "crowdloan.jp",
+      "ev-charge-enechange.jp",
+      "x.com",
+      "hojokin-agent.hatenablog.com",
+      "hojyokin-concierge.com",
+      "carconnect.jp",
+      "hojokin-agent.jp",
+      "hojokin-alert.jp",
+      "jizokuka-hojokin-navi.jp",
+      "gion-deliveryservice.co.jp",
+      "hojokin-otaku.com",
+      "wgconsulting.net",
+      "leon-strategy.com"
+     ],
+     "urls": [
+      "https://hojyokin-portal.jp/columns/zevauto_tokyo",
+      "https://crowdloan.jp/guide/mycarloan040/",
+      "https://ev-charge-enechange.jp/articles/070/",
+      "https://x.com/isyokenmei/status/2098319325715366096",
+      "https://hojokin-agent.hatenablog.com/entry/2026/04/21/150332",
+      "https://hojyokin-concierge.com/media/2025/12/08/syouenehojokin-kuruma",
+      "https://carconnect.jp/column/ev/ev-subsidy/",
+      "https://hojokin-agent.jp/audience/sole-proprietor/vehicle",
+      "https://hojokin-agent.jp/purpose/vehicle/shizuoka",
+      "https://hojokin-alert.jp/articles/kitchencar",
+      "https://jizokuka-hojokin-navi.jp/articles/jizokuka-hojokin-taishogai-keihi/",
+      "https://www.gion-deliveryservice.co.jp/keikamotsu/business-improvement-grant/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
-    "hojokin-agent.jp": 1,
-    "hojokin-agent.hatenablog.com": 2,
+    "hojokin-agent.jp": 2,
+    "hojokin-agent.hatenablog.com": 3,
     "youtube.com": 1,
     "221616.com": 1,
     "biz.stayway.jp": 1,
@@ -1000,7 +1189,19 @@
     "carnews.com": 1,
     "moea.gov.tw": 1,
     "taichung.gov.tw": 1,
-    "serv.gcis.nat.gov.tw": 1
+    "serv.gcis.nat.gov.tw": 1,
+    "hojyokin-portal.jp": 1,
+    "crowdloan.jp": 1,
+    "ev-charge-enechange.jp": 1,
+    "x.com": 1,
+    "hojyokin-concierge.com": 1,
+    "carconnect.jp": 1,
+    "hojokin-alert.jp": 1,
+    "jizokuka-hojokin-navi.jp": 1,
+    "gion-deliveryservice.co.jp": 1,
+    "hojokin-otaku.com": 1,
+    "wgconsulting.net": 1,
+    "leon-strategy.com": 1
    }
   },
   {
@@ -1048,7 +1249,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "planbase.co.jp",
+      "crenlylaw.com",
+      "ardent.jp",
+      "bcompany.co.jp",
+      "ichidokiri.co.jp",
+      "listing-partners.com",
+      "gyosei-fujiwara.com",
+      "japan-finance.jp",
+      "hojokin-office.essencimo.co.jp"
+     ],
+     "urls": [
+      "https://planbase.co.jp/column/285/",
+      "https://www.crenlylaw.com/blog/subsidize20250506",
+      "https://ardent.jp/rentoffice-consultation-center/news/jyoseikin-hojyokin/itdounyuhojyokin-touroku/",
+      "https://bcompany.co.jp/service/b-top/column/grants/itdounyu-vender/",
+      "https://ichidokiri.co.jp/column/it-hojokin-vendor-touroku/",
+      "https://listing-partners.com/gbiz/gbiz_column/it-shien-vendor-registration/",
+      "https://gyosei-fujiwara.com/%E8%A3%9C%E5%8A%A9%E9%87%91/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%8C%96%E3%83%BBai%E5%B0%8E%E5%85%A5%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AEit%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E7%99%BB%E9%8C%B2%E3%82%92%E8%A1%8C%E6%94%BF/",
+      "https://japan-finance.jp/subsidy/120/",
+      "https://hojokin-office.essencimo.co.jp/column/it%E5%B0%8E%E5%85%A5%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AE%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E7%99%BB%E9%8C%B2%E3%81%A8%E3%81%AF%EF%BC%9F%E5%BD%B9%E5%89%B2%E3%82%84%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88/"
+     ]
     }
    },
    "ai_answered": true,
@@ -1057,11 +1281,19 @@
     "support.acua.ai": 1,
     "docs.uipath.com": 1,
     "learn.microsoft.com": 1,
-    "listing-partners.com": 1,
+    "listing-partners.com": 2,
     "rctc.org": 1,
     "tax.ny.gov": 1,
     "onamae.com": 1,
-    "harborrc.org": 1
+    "harborrc.org": 1,
+    "planbase.co.jp": 1,
+    "crenlylaw.com": 1,
+    "ardent.jp": 1,
+    "bcompany.co.jp": 1,
+    "ichidokiri.co.jp": 1,
+    "gyosei-fujiwara.com": 1,
+    "japan-finance.jp": 1,
+    "hojokin-office.essencimo.co.jp": 1
    }
   },
   {
@@ -1136,7 +1368,28 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "beautyshare.jp",
+      "salowin.jp",
+      "camp-fire.jp",
+      "tokyo-nailschool.jp",
+      "ewalu-co.jp",
+      "cin-cia.com",
+      "blog.salon-village.com",
+      "kaigyou.more-andf.jp"
+     ],
+     "urls": [
+      "https://beautyshare.jp/column/post-1599/",
+      "https://salowin.jp/note/archives/6103",
+      "https://camp-fire.jp/challengelab/articles/nail-salon-kaigyo",
+      "https://tokyo-nailschool.jp/nailsalon-kaigyou-jyoseikin/",
+      "https://ewalu-co.jp/2024/09/18/nailsalon-kaigyo-zyoseikin/",
+      "https://cin-cia.com/nailsalon-jyoseikin/",
+      "https://blog.salon-village.com/nailist/nail-salon-sogyo-hojokin/",
+      "https://kaigyou.more-andf.jp/subsidy-guide/nail-salon"
+     ]
     }
    },
    "ai_answered": true,
@@ -1152,16 +1405,20 @@
     "zei777.com": 1,
     "biz.relax-job.com": 1,
     "inu-llc.co.jp": 1,
-    "beautyshare.jp": 1,
+    "beautyshare.jp": 2,
     "note.com": 1,
     "rigid-consulting.com": 1,
-    "cin-cia.com": 1,
-    "kaigyou.more-andf.jp": 1,
-    "camp-fire.jp": 1,
+    "cin-cia.com": 2,
+    "kaigyou.more-andf.jp": 2,
+    "camp-fire.jp": 2,
     "nail-salon.atlas-gyousei.com": 1,
     "nailsalonguide.jp": 1,
     "airregi.jp": 1,
-    "taxnap.com": 1
+    "taxnap.com": 1,
+    "salowin.jp": 1,
+    "tokyo-nailschool.jp": 1,
+    "ewalu-co.jp": 1,
+    "blog.salon-village.com": 1
    }
   },
   {
@@ -1239,7 +1496,36 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "x.com",
+      "ev-charge-enechange.jp",
+      "hojokin-agent.hatenablog.com",
+      "hojyokin-concierge.com",
+      "ev-hojokin-navi.com",
+      "carconnect.jp",
+      "hojokin-agent.jp",
+      "financeinjapan.com",
+      "cev-pc.or.jp",
+      "truck-five.com",
+      "blade-note.com",
+      "keikamotsu-note.com"
+     ],
+     "urls": [
+      "https://x.com/isyokenmei/status/2098319325715366096",
+      "https://ev-charge-enechange.jp/articles/070/",
+      "https://hojokin-agent.hatenablog.com/entry/2026/04/21/150332",
+      "https://hojyokin-concierge.com/media/2026/08/07/jisedaijidoshashinkoucenter-hojokin",
+      "https://ev-hojokin-navi.com/articles/cev-hojokin/",
+      "https://carconnect.jp/column/ev/ev-subsidy/",
+      "https://hojokin-agent.jp/audience/sole-proprietor/vehicle",
+      "https://hojokin-agent.jp/purpose/vehicle/shizuoka",
+      "https://financeinjapan.com/finance/5a05085f-7abb-4ca9-bd66-d19b0cd4464c",
+      "https://www.cev-pc.or.jp/local_supports/",
+      "https://www.truck-five.com/tfbiz/archives/10130",
+      "https://hojyokin-concierge.com/media/2025/01/09/shoukibojigyousha_jizokukahojyokin_sharyo_kounyu"
+     ]
     }
    },
    "ai_answered": true,
@@ -1247,12 +1533,12 @@
    "ai_domains": {
     "mofcom.gov.cn": 1,
     "hojokin-kaigyo.com": 1,
-    "hojokin-agent.hatenablog.com": 2,
+    "hojokin-agent.hatenablog.com": 3,
     "www2.panasonic.biz": 1,
     "ncsol.co.jp": 1,
     "suzuki.co.jp": 1,
     "evdays.tepco.co.jp": 1,
-    "cev-pc.or.jp": 1,
+    "cev-pc.or.jp": 2,
     "logiess.com": 1,
     "city.kobe.lg.jp": 1,
     "ichidokiri.co.jp": 1,
@@ -1264,7 +1550,17 @@
     "pref.aichi.jp": 1,
     "car1.hk": 1,
     "toyota.com.tw": 1,
-    "roo.cash": 1
+    "roo.cash": 1,
+    "x.com": 1,
+    "ev-charge-enechange.jp": 1,
+    "hojyokin-concierge.com": 1,
+    "ev-hojokin-navi.com": 1,
+    "carconnect.jp": 1,
+    "hojokin-agent.jp": 1,
+    "financeinjapan.com": 1,
+    "truck-five.com": 1,
+    "blade-note.com": 1,
+    "keikamotsu-note.com": 1
    }
   },
   {
@@ -1335,7 +1631,38 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "yuyama.co.jp",
+      "gxo.co.jp",
+      "wiseman.co.jp",
+      "hojokin-otaku.com",
+      "regional-collaboration.enishia-inc.co.jp",
+      "hojokin-navi.co.jp",
+      "iryo-dx.com",
+      "digital-ai-hojokin.jp",
+      "clius.jp",
+      "med-pro.jp",
+      "c-reserve.jp",
+      "medsync.co.jp",
+      "v-spirits.com",
+      "yobouiryou.or.jp"
+     ],
+     "urls": [
+      "https://www.yuyama.co.jp/column/medicalrecord/electronicmedicalrecord-subsidy-2026/",
+      "https://gxo.co.jp/column/medical-dx-suishin-kasan-2026-it-subsidy-clinic-guide",
+      "https://www.wiseman.co.jp/column/welfare/31324/",
+      "https://hojokin-otaku.com/articles/digital-ai-hojokin-iryo-kaigo/",
+      "https://gxo.co.jp/column/it-subsidy-medical-clinic-guide",
+      "https://regional-collaboration.enishia-inc.co.jp/articles/digital-ai-subsidy-2026/",
+      "https://hojokin-navi.co.jp/clinic-shika-hojokin-2026/",
+      "https://iryo-dx.com/articles/it-hojokin-clinic",
+      "https://digital-ai-hojokin.jp/articles/iryo-clinic-ai-hojokin/",
+      "https://clius.jp/mag/2026/07/27/clinic-2026-subsidy/",
+      "https://med-pro.jp/kaigyolab/column/clinic-hojokin-digital-ai-2026/",
+      "https://c-reserve.jp/hojokin.html"
+     ]
     }
    },
    "ai_answered": true,
@@ -1354,7 +1681,21 @@
     "leon-strategy.com": 1,
     "city.hitachi.lg.jp": 1,
     "it-shien.smrj.go.jp": 1,
-    "ajha.or.jp": 1
+    "ajha.or.jp": 1,
+    "yuyama.co.jp": 1,
+    "gxo.co.jp": 1,
+    "wiseman.co.jp": 1,
+    "hojokin-otaku.com": 1,
+    "regional-collaboration.enishia-inc.co.jp": 1,
+    "hojokin-navi.co.jp": 1,
+    "iryo-dx.com": 1,
+    "digital-ai-hojokin.jp": 1,
+    "clius.jp": 1,
+    "med-pro.jp": 1,
+    "c-reserve.jp": 1,
+    "medsync.co.jp": 1,
+    "v-spirits.com": 1,
+    "yobouiryou.or.jp": 1
    }
   },
   {
@@ -1430,21 +1771,46 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "mhlw.go.jp",
+      "hokeniryo.metro.tokyo.lg.jp",
+      "biz.stayway.jp",
+      "digikar.m3.com",
+      "medimo.ai",
+      "hojokin-kensaku.jp",
+      "gemmed.ghc-j.com",
+      "medit.tech",
+      "phchd.com",
+      "mhlw-grants.niph.go.jp"
+     ],
+     "urls": [
+      "https://www.mhlw.go.jp/content/001746454.pdf",
+      "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/digital_dounyu",
+      "https://biz.stayway.jp/hojyo_detail/44595/",
+      "https://digikar.m3.com/articles/how-to-choice-emr/article59",
+      "https://medimo.ai/column/emrinfomationsharingservice",
+      "https://hojokin-kensaku.jp/subsidy/tokyo-iryo-dx-hojo-Se8048cf0de",
+      "https://gemmed.ghc-j.com/?p=45464",
+      "https://medit.tech/mhlw-meeting-20220107-about-emr-fhir/",
+      "https://www.phchd.com/jp/medicom/park/idea/management-hl7-fhir",
+      "https://mhlw-grants.niph.go.jp/system/files/report_pdf/%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%B2%A1%E7%94%B0%E7%BE%8E%E4%BF%9D%E5%AD%90%EF%BC%89_%E5%88%A5%E7%B4%993.pdf"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
-    "hokeniryo.metro.tokyo.lg.jp": 2,
+    "hokeniryo.metro.tokyo.lg.jp": 3,
     "www1.g-reiki.net": 1,
     "solasto.co.jp": 1,
-    "phchd.com": 1,
+    "phchd.com": 2,
     "twostone-s.com": 1,
     "medicaltech-news.com": 1,
     "iryohokenjyoho.service-now.com": 1,
-    "gemmed.ghc-j.com": 1,
-    "mhlw.go.jp": 1,
+    "gemmed.ghc-j.com": 2,
+    "mhlw.go.jp": 2,
     "yamanashi-med.or.jp": 1,
     "hojokin-agent.jp": 1,
     "healthit.gov": 1,
@@ -1452,7 +1818,13 @@
     "terminology.hl7.org": 1,
     "sam.gov": 1,
     "hl7.org": 1,
-    "grantedai.com": 1
+    "grantedai.com": 1,
+    "biz.stayway.jp": 1,
+    "digikar.m3.com": 1,
+    "medimo.ai": 1,
+    "hojokin-kensaku.jp": 1,
+    "medit.tech": 1,
+    "mhlw-grants.niph.go.jp": 1
    }
   },
   {
@@ -1522,7 +1894,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "clius.jp",
+      "digikar.m3.com",
+      "fujitsu.com",
+      "hojokinnavi.jp",
+      "hojokinmatch.jp",
+      "k-smo.com",
+      "mitoru.info",
+      "iryo-dx.com",
+      "e-medicationhistory.net",
+      "dm-rg.net",
+      "webkarte.iryojoho.jp",
+      "hojokin-navi.co.jp",
+      "carearc.co.jp",
+      "digital-ai-hojokin.jp",
+      "financeinjapan.com"
+     ],
+     "urls": [
+      "https://clius.jp/mag/2026/03/06/2026-clinic-itsubsidy/",
+      "https://digikar.m3.com/articles/how-to-choice-emr/article59",
+      "https://www.fujitsu.com/jp/solutions/industry/healthcare/iryo-dx-reiwa-vision2030/column/20251225-01.html",
+      "https://www.hojokinnavi.jp/article/iryo-shika-hojo",
+      "https://www.hojokinmatch.jp/column/hospital-clinic-subsidies",
+      "https://k-smo.com/r8-dejitaruka-aidounyuhojyokinn/",
+      "https://mitoru.info/backoffice/medical-corp-hojokin-ichiran-2026/",
+      "https://iryo-dx.com/articles/it-hojokin-clinic",
+      "https://www.e-medicationhistory.net/knowledge/grant.html",
+      "https://dm-rg.net/contents/emr_mdx/5abb1e67-a990-4814-b13c-8d0ad92f6e8f",
+      "https://webkarte.iryojoho.jp/column/emr-mandatory-102334/",
+      "https://hojokin-navi.co.jp/clinic-shika-hojokin-2026/"
+     ]
     }
    },
    "ai_answered": true,
@@ -1530,8 +1934,8 @@
    "ai_domains": {
     "akashi.hyogo.med.or.jp": 1,
     "mhlw.go.jp": 3,
-    "hojokin-navi.co.jp": 1,
-    "iryo-dx.com": 1,
+    "hojokin-navi.co.jp": 2,
+    "iryo-dx.com": 2,
     "apostro.co.jp": 1,
     "bravemedica.co.jp": 1,
     "iryohokenjyoho.service-now.com": 1,
@@ -1541,7 +1945,20 @@
     "hokeniryo.metro.tokyo.lg.jp": 1,
     "phchd.com": 1,
     "pref.gunma.jp": 1,
-    "kouseikyoku.mhlw.go.jp": 1
+    "kouseikyoku.mhlw.go.jp": 1,
+    "clius.jp": 1,
+    "digikar.m3.com": 1,
+    "fujitsu.com": 1,
+    "hojokinnavi.jp": 1,
+    "hojokinmatch.jp": 1,
+    "k-smo.com": 1,
+    "mitoru.info": 1,
+    "e-medicationhistory.net": 1,
+    "dm-rg.net": 1,
+    "webkarte.iryojoho.jp": 1,
+    "carearc.co.jp": 1,
+    "digital-ai-hojokin.jp": 1,
+    "financeinjapan.com": 1
    }
   },
   {
@@ -1610,25 +2027,48 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "oecd.org",
+      "maff.go.jp",
+      "seikatsuclub.coop",
+      "detail.chiebukuro.yahoo.co.jp",
+      "nomad-journal.jp",
+      "note.com"
+     ],
+     "urls": [
+      "https://www.oecd.org/en/publications/2026/11/agricultural-policy-monitoring-and-evaluation-2026_5e15be68/full-report/developments-in-agricultural-policies-and-support-by-country_235f5bc5.html",
+      "https://www.oecd.org/en/publications/2026/11/agricultural-policy-monitoring-and-evaluation-2026_5e15be68/full-report/public-support-for-farmers-and-consumers_54c902c5.html",
+      "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2025_a80ac398-en/full-report/overview-of-agricultural-policies-and-support_68470b91.html",
+      "https://www.oecd.org/en/publications/2025/10/agricultural-policy-monitoring-and-evaluation-2025_354e7040/full-report/developments-in-agricultural-policies-and-support-by-country_411a0245.html",
+      "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2024_74da57ed-en/full-report/component-6.html",
+      "https://www.maff.go.jp/j/kokusai/kokusei/kaigai_nogyo/k_syokuryo/attach/pdf/itaku29-3.pdf",
+      "https://seikatsuclub.coop/news/detail.html?NTC=1000000384",
+      "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10314889120",
+      "https://nomad-journal.jp/archives/1926",
+      "https://note.com/humble_borage402/n/ndef4fef16f94",
+      "https://note.com/shinshinohara/n/n7f4bb6a00afe"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "maff.go.jp": 1,
-    "note.com": 1,
+    "maff.go.jp": 2,
+    "note.com": 2,
     "globalnote.jp": 1,
-    "detail.chiebukuro.yahoo.co.jp": 1,
+    "detail.chiebukuro.yahoo.co.jp": 2,
     "wedge.ismedia.jp": 1,
     "greenoffshore.jp": 1,
     "nochuri.co.jp": 1,
-    "seikatsuclub.coop": 1,
-    "oecd.org": 1,
+    "seikatsuclub.coop": 2,
+    "oecd.org": 2,
     "imf.org": 1,
     "europarl.europa.eu": 1,
     "oecd-ilibrary.org": 1,
-    "stats.oecd.org": 1
+    "stats.oecd.org": 1,
+    "nomad-journal.jp": 1
    }
   },
   {
@@ -1690,14 +2130,27 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "pref.shizuoka.jp",
+      "pref.kanagawa.jp",
+      "sangyo-rodo.metro.tokyo.lg.jp",
+      "hojyokin-portal.jp"
+     ],
+     "urls": [
+      "https://www.pref.shizuoka.jp/sangyoshigoto/nogyo/1053721/1027089.html",
+      "http://www.pref.kanagawa.jp/docs/f6k/cnt/f420464/index.html",
+      "https://www.sangyo-rodo.metro.tokyo.lg.jp/nourin/nougyou/shuunou/jisedai",
+      "https://hojyokin-portal.jp/columns/syuno_jyunbi_shikin"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "be-farmer.jp": 1,
-    "sangyo-rodo.metro.tokyo.lg.jp": 2,
+    "sangyo-rodo.metro.tokyo.lg.jp": 3,
     "hojonavi.org": 1,
     "taff.or.jp": 1,
     "maff.go.jp": 2,
@@ -1706,7 +2159,10 @@
     "m.moa.gov.tw": 1,
     "city.niigata.lg.jp": 1,
     "grandstone.com.tw": 1,
-    "startup.sme.gov.tw": 1
+    "startup.sme.gov.tw": 1,
+    "pref.shizuoka.jp": 1,
+    "pref.kanagawa.jp": 1,
+    "hojyokin-portal.jp": 1
    }
   },
   {
@@ -1785,13 +2241,36 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "hojyokin-portal.jp",
+      "shoryokuka.smrj.go.jp",
+      "sogyotecho.jp",
+      "keieisha-connect.com",
+      "hojonavi.breakthru.co.jp",
+      "merge-partners.jp",
+      "hojokin.or.jp",
+      "fd-work.com",
+      "leon-strategy.com"
+     ],
+     "urls": [
+      "https://hojyokin-portal.jp/columns/shoryokuka-toushi-hojokin",
+      "https://shoryokuka.smrj.go.jp/",
+      "https://sogyotecho.jp/shouryokukahojyokin/",
+      "https://keieisha-connect.com/articles/2027-hojokin-ichiran/",
+      "https://hojonavi.breakthru.co.jp/guides/shoryokuka-hojokin",
+      "https://merge-partners.jp/grant-info/shoryokuka-general/",
+      "https://hojokin.or.jp/hojokin/shoryokuka/",
+      "https://fd-work.com/subsidy-db-shoryokuka-ippan/",
+      "https://leon-strategy.com/koubo/shoryokuka"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "shoryokuka.smrj.go.jp": 3,
+    "shoryokuka.smrj.go.jp": 4,
     "mirasapo-plus.go.jp": 2,
     "youtube.com": 1,
     "j-support.jp": 1,
@@ -1805,7 +2284,15 @@
     "kankobusiness.com": 1,
     "seisansei.smrj.go.jp": 1,
     "hkd.meti.go.jp": 1,
-    "chusho.meti.go.jp": 1
+    "chusho.meti.go.jp": 1,
+    "hojyokin-portal.jp": 1,
+    "sogyotecho.jp": 1,
+    "keieisha-connect.com": 1,
+    "hojonavi.breakthru.co.jp": 1,
+    "merge-partners.jp": 1,
+    "hojokin.or.jp": 1,
+    "fd-work.com": 1,
+    "leon-strategy.com": 1
    }
   },
   {

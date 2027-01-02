@@ -26,38 +26,38 @@
   },
   "competitors": [
    {
+    "domain": "ai-search.techsuite.co.jp",
+    "type": "peer",
+    "ai_n": 9,
+    "ai_share": 0.243,
+    "top10_rate": null
+   },
+   {
     "domain": "adcal-inc.com",
     "type": "peer",
-    "ai_n": 6,
-    "ai_share": 0.162,
-    "top10_rate": null
-   },
-   {
-    "domain": "no-lang.com",
-    "type": "peer",
-    "ai_n": 6,
-    "ai_share": 0.162,
-    "top10_rate": null
-   },
-   {
-    "domain": "cloudcircus.jp",
-    "type": "peer",
-    "ai_n": 5,
-    "ai_share": 0.135,
+    "ai_n": 8,
+    "ai_share": 0.216,
     "top10_rate": null
    },
    {
     "domain": "coomil.co.jp",
     "type": "peer",
-    "ai_n": 5,
-    "ai_share": 0.135,
+    "ai_n": 8,
+    "ai_share": 0.216,
     "top10_rate": null
    },
    {
-    "domain": "ai-search.techsuite.co.jp",
+    "domain": "grill.co.jp",
     "type": "peer",
-    "ai_n": 4,
-    "ai_share": 0.108,
+    "ai_n": 7,
+    "ai_share": 0.189,
+    "top10_rate": null
+   },
+   {
+    "domain": "no-lang.com",
+    "type": "peer",
+    "ai_n": 7,
+    "ai_share": 0.189,
     "top10_rate": null
    }
   ],
@@ -75,10 +75,10 @@
     "ascii.jp",
     "atpress.ne.jp",
     "bardofficial.com",
+    "corp.sai-labs.co.jp",
     "digikar.m3.com",
-    "dym.asia",
-    "giginc.co.jp",
-    "jiji.com"
+    "digital-reclame.co.jp",
+    "dym.asia"
    ],
    "portal": [
     "biz.ne.jp",
@@ -106,7 +106,7 @@
     "ours": 9
    },
    "Claude": {
-    "answered": 6,
+    "answered": 37,
     "ours": 1
    }
   },
@@ -170,21 +170,37 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "ameblo.jp",
+      "f-innovations.co.jp",
+      "seo-innovations.net",
+      "seoinnovation.xyz"
+     ],
+     "urls": [
+      "https://ameblo.jp/f-innovations/entry-12712189596.html",
+      "https://www.f-innovations.co.jp/webdictionary/%E3%83%AF%E3%83%B3%E3%82%B3%E3%82%A4%E3%83%B3seo/",
+      "https://www.f-innovations.co.jp/%E6%A0%BC%E5%AE%89%E3%83%AF%E3%83%B3%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AEseo%E5%AF%BE%E7%AD%96%E3%80%8Cseo%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%8D/",
+      "https://seo-innovations.net/",
+      "https://seo-innovations.net/%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seoinnovation.xyz/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "seo-innovations.net": 2,
-    "ameblo.jp": 2,
-    "f-innovations.co.jp": 2,
+    "seo-innovations.net": 3,
+    "ameblo.jp": 3,
+    "f-innovations.co.jp": 3,
     "atpress.ne.jp": 1,
     "onecoin-seo.jp": 1,
     "ia.am": 1,
     "saguru.dsystemsen.com": 1,
     "jiji.com": 1,
-    "aiseo-llmo.com": 1
+    "aiseo-llmo.com": 1,
+    "seoinnovation.xyz": 1
    }
   },
   {
@@ -388,13 +404,29 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "seo-innovations.net"
+     ],
+     "urls": [
+      "https://seo-innovations.net/%E9%95%B7%E5%B4%8E%E7%9C%8C%E5%8D%97%E5%B3%B6%E5%8E%9F%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E5%A5%88%E8%89%AF%E7%9C%8C%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%A0%BC%E5%AE%89SEO%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%A0%BC%E5%AE%89SEO%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A0%BC%E5%AE%89SEO%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E9%AB%98%E8%90%A9%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E5%B1%B1%E5%8F%A3%E7%9C%8C%E9%95%B7%E9%96%80%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-innovations.net/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E4%BA%95%E5%8E%9F%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "seo-innovations.net": 2,
+    "seo-innovations.net": 3,
     "f-innovations.co.jp": 2,
     "ameblo.jp": 2,
     "seo-pro.co.jp": 1,
@@ -470,7 +502,37 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "tufecompany.co.jp",
+      "llmo-navi.com",
+      "llmocheki.com",
+      "assist-all.co.jp",
+      "kenkyo.ai",
+      "adcal-inc.com",
+      "tokikane.biz",
+      "radineer.asia",
+      "note.com",
+      "iimon.co.jp",
+      "aikoukoku.jp",
+      "connectablue.com",
+      "media.meo-taisaku.com"
+     ],
+     "urls": [
+      "https://tufecompany.co.jp/industries/real-estate-llmo",
+      "https://www.llmo-navi.com/articles/llmo-study/real-estate-llmo-strategy-guide-7fje",
+      "https://llmocheki.com/blog/llmo/real-estate-llmo",
+      "https://assist-all.co.jp/note/llmo-ai-real-estate-roadmap/",
+      "https://kenkyo.ai/llmo-fudosan/",
+      "https://www.adcal-inc.com/column/llmo_seo_meo/estate-llmo/",
+      "https://tokikane.biz/llmo-seo/llmo-real-estate/",
+      "https://www.adcal-inc.com/column/estate-llmo/",
+      "https://radineer.asia/media/guides/llmo-realestate",
+      "https://note.com/cio_seo_/n/nd155604781a8",
+      "https://iimon.co.jp/column/real-estate-llmo-aio",
+      "https://aikoukoku.jp/llmo/jissen-fudousan/"
+     ]
     }
    },
    "ai_answered": true,
@@ -478,21 +540,30 @@
    "ai_domains": {
     "xn--llmo-jz9hl58p.com": 1,
     "lany.co.jp": 1,
-    "adcal-inc.com": 1,
+    "adcal-inc.com": 2,
     "leadcreation.co.jp": 1,
     "trilia.co.jp": 1,
-    "iimon.co.jp": 1,
+    "iimon.co.jp": 2,
     "adv.tokyo-np.co.jp": 1,
     "youtube.com": 1,
     "property-force.jp": 1,
     "shinwa-agency.co.jp": 1,
-    "tufecompany.co.jp": 1,
+    "tufecompany.co.jp": 2,
     "sumai-data.com": 1,
     "digitalidentity.co.jp": 1,
     "smacieai.com": 1,
-    "llmocheki.com": 1,
+    "llmocheki.com": 2,
     "counter-digital.jp": 1,
-    "lightdoor.jp": 1
+    "lightdoor.jp": 1,
+    "llmo-navi.com": 1,
+    "assist-all.co.jp": 1,
+    "kenkyo.ai": 1,
+    "tokikane.biz": 1,
+    "radineer.asia": 1,
+    "note.com": 1,
+    "aikoukoku.jp": 1,
+    "connectablue.com": 1,
+    "media.meo-taisaku.com": 1
    }
   },
   {
@@ -561,7 +632,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "stellagent.ai",
+      "souki-inc.co.jp",
+      "protea-inc.co.jp",
+      "atoz-design.jp",
+      "switchitmaker2.com",
+      "zeromedical.tv",
+      "uravation.com",
+      "hiidel.com",
+      "trump-okinawa.com"
+     ],
+     "urls": [
+      "https://stellagent.ai/ja/ai-search-dock/blog/dental-clinic-llmo",
+      "https://www.souki-inc.co.jp/blog/dental-aio/",
+      "https://www.protea-inc.co.jp/sub-media/dentist-aio/",
+      "https://atoz-design.jp/column/llmo-dental-clinic/",
+      "https://www.switchitmaker2.com/llmo/denteist-llmo/",
+      "https://zeromedical.tv/zeromedical-web/blog/llmo-for-dental-clinics/",
+      "https://uravation.com/llmo/shika-clinic-llmo-taisaku/",
+      "https://hiidel.com/column/shika-llmo/",
+      "https://trump-okinawa.com/archives/1101"
+     ]
     }
    },
    "ai_answered": true,
@@ -583,7 +677,16 @@
     "grantaire.net": 1,
     "shikastock.com": 1,
     "akibare-shika.jp": 1,
-    "titanwebagency.com": 1
+    "titanwebagency.com": 1,
+    "stellagent.ai": 1,
+    "souki-inc.co.jp": 1,
+    "protea-inc.co.jp": 1,
+    "atoz-design.jp": 1,
+    "switchitmaker2.com": 1,
+    "zeromedical.tv": 1,
+    "uravation.com": 1,
+    "hiidel.com": 1,
+    "trump-okinawa.com": 1
    }
   },
   {
@@ -633,7 +736,38 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "ds-b.jp",
+      "no-lang.com",
+      "makehouse.co.jp",
+      "mirai-style.net",
+      "genji-group.com",
+      "drama.co.jp",
+      "jinrai.co.jp",
+      "rush-up.co.jp",
+      "abin.co.jp",
+      "grill.co.jp",
+      "unomas.jp",
+      "mobinc.jp",
+      "souki-inc.co.jp",
+      "niigata-seo.com"
+     ],
+     "urls": [
+      "https://ds-b.jp/dsmagazine/web-marketing-construction-business/",
+      "https://no-lang.com/learn/home-builder-marketing-guide",
+      "https://makehouse.co.jp/labo/knowhow-attracting-customers/construction-company-attracting-customers/",
+      "https://mirai-style.net/column/42765/",
+      "https://genji-group.com/blog0010/",
+      "https://drama.co.jp/news/meo/3696/",
+      "https://jinrai.co.jp/blog/2026/04/14/koumuten-homepage-shukyaku/",
+      "https://rush-up.co.jp/blog/20251003-1745/",
+      "https://abin.co.jp/know-how/koumuten-homepage-jirei/",
+      "https://grill.co.jp/marketing-log/4009/",
+      "https://unomas.jp/koumuten-web-marketing/",
+      "https://mobinc.jp/column/2026/03/05/successful-web-marketing-cases-and-strategies-for-construction-companies"
+     ]
     }
    },
    "ai_answered": true,
@@ -647,7 +781,21 @@
     "rivermee.com": 1,
     "gotta-ride.com": 1,
     "note.com": 1,
-    "kenchiku-senmon.com": 1
+    "kenchiku-senmon.com": 1,
+    "ds-b.jp": 1,
+    "no-lang.com": 1,
+    "makehouse.co.jp": 1,
+    "mirai-style.net": 1,
+    "genji-group.com": 1,
+    "drama.co.jp": 1,
+    "jinrai.co.jp": 1,
+    "rush-up.co.jp": 1,
+    "abin.co.jp": 1,
+    "grill.co.jp": 1,
+    "unomas.jp": 1,
+    "mobinc.jp": 1,
+    "souki-inc.co.jp": 1,
+    "niigata-seo.com": 1
    }
   },
   {
@@ -695,7 +843,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "lany.co.jp",
+      "nexer.co.jp",
+      "stock-sun.com",
+      "shopowner-support.net",
+      "windom-kk.co.jp",
+      "yori-ai.com",
+      "ai.media-labo.com",
+      "tsunagaru-nara.com",
+      "seo-assist.jp"
+     ],
+     "urls": [
+      "https://www.lany.co.jp/blog/custom-home-seo",
+      "https://nexer.co.jp/blog/chumon-jutaku-seo",
+      "https://stock-sun.com/column/custom-home-seo/",
+      "https://www.shopowner-support.net/attracting_customers/construction/builders/seo/",
+      "https://windom-kk.co.jp/marketing/archives/3806",
+      "https://yori-ai.com/blog/custom-home-seo/",
+      "https://ai.media-labo.com/blog/seo-homebuilder/",
+      "https://tsunagaru-nara.com/seo/home-builder-seo/",
+      "https://seo-assist.jp/media/20250509-436/"
+     ]
     }
    },
    "ai_answered": true,
@@ -708,7 +879,15 @@
     "seo-nagoya.net": 1,
     "amanaut.co.jp": 1,
     "webfx.com": 1,
-    "lany.co.jp": 1
+    "lany.co.jp": 2,
+    "nexer.co.jp": 1,
+    "stock-sun.com": 1,
+    "shopowner-support.net": 1,
+    "windom-kk.co.jp": 1,
+    "yori-ai.com": 1,
+    "ai.media-labo.com": 1,
+    "tsunagaru-nara.com": 1,
+    "seo-assist.jp": 1
    }
   },
   {
@@ -784,7 +963,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "bridge-world.jp",
+      "three-dots.co.jp",
+      "mediareach.co.jp",
+      "bring-flower.com",
+      "freelance-meikan.com",
+      "bell-co.jp",
+      "ai-search.techsuite.co.jp",
+      "kenkyo.ai",
+      "adcal-inc.com"
+     ],
+     "urls": [
+      "https://www.bridge-world.jp/seo/column/llmo-cost/",
+      "https://three-dots.co.jp/llmo-cost/",
+      "https://mediareach.co.jp/blog/llmo-geo-aio--price-japan",
+      "https://www.bring-flower.com/blog/llmo-cost/",
+      "https://freelance-meikan.com/freelance/3186/blog/1661",
+      "https://bell-co.jp/media/llmo-cost-pricing-guide",
+      "https://ai-search.techsuite.co.jp/3916/",
+      "https://kenkyo.ai/llmo-hiyou-soba/",
+      "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/"
+     ]
     }
    },
    "ai_answered": true,
@@ -810,7 +1012,16 @@
     "buzzsol.com": 1,
     "blitz-marketing.co.jp": 1,
     "atglobal.co.jp": 1,
-    "pengi-n.co.jp": 1
+    "pengi-n.co.jp": 1,
+    "bridge-world.jp": 1,
+    "three-dots.co.jp": 1,
+    "mediareach.co.jp": 1,
+    "bring-flower.com": 1,
+    "freelance-meikan.com": 1,
+    "bell-co.jp": 1,
+    "ai-search.techsuite.co.jp": 1,
+    "kenkyo.ai": 1,
+    "adcal-inc.com": 1
    }
   },
   {
@@ -868,7 +1079,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "atoz-design.jp",
+      "protea-inc.co.jp",
+      "saisia.co.jp",
+      "grill.co.jp",
+      "wakudori.co.jp",
+      "unomas.jp",
+      "adcal-inc.com",
+      "digital-reclame.co.jp",
+      "campnet.co.jp",
+      "ds-b.jp",
+      "rush-up.co.jp",
+      "uravation.com",
+      "dental-branding.jp",
+      "nomoca.net",
+      "umy-game.com"
+     ],
+     "urls": [
+      "https://atoz-design.jp/column/llmo-dental-clinic/",
+      "https://www.protea-inc.co.jp/sub-media/dentist-aio/",
+      "https://saisia.co.jp/services/marketing/seo-llmo/dental/",
+      "https://grill.co.jp/marketing-log/12652/",
+      "https://wakudori.co.jp/knowledge-blog/method-dental-clinic/",
+      "https://unomas.jp/dental-web-marketing/",
+      "https://unomas.jp/lp-dental/",
+      "https://www.adcal-inc.com/column/llmo_seo_meo/dental-llmo-5tips/",
+      "https://www.digital-reclame.co.jp/blog/chatgpt-dentist-seo-meo-geo/",
+      "https://campnet.co.jp/blog/dental-ai-usecase.html",
+      "https://ds-b.jp/dsmagazine/recommended-for-dental-clinics/",
+      "https://rush-up.co.jp/blog/20251031-2324/"
+     ]
     }
    },
    "ai_answered": true,
@@ -885,7 +1128,22 @@
     "blueinteractiveagency.com": 1,
     "dentistrytoday.com": 1,
     "convertlens.com": 1,
-    "dev.to": 1
+    "dev.to": 1,
+    "atoz-design.jp": 1,
+    "protea-inc.co.jp": 1,
+    "saisia.co.jp": 1,
+    "grill.co.jp": 1,
+    "wakudori.co.jp": 1,
+    "unomas.jp": 1,
+    "adcal-inc.com": 1,
+    "digital-reclame.co.jp": 1,
+    "campnet.co.jp": 1,
+    "ds-b.jp": 1,
+    "rush-up.co.jp": 1,
+    "uravation.com": 1,
+    "dental-branding.jp": 1,
+    "nomoca.net": 1,
+    "umy-game.com": 1
    }
   },
   {
@@ -945,7 +1203,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "classlab.co.jp",
+      "note.com",
+      "az-mark.jp",
+      "dgloss.co.jp",
+      "obot-ai.com",
+      "property-force.jp",
+      "m-i-p.co.jp",
+      "sei-san-sei.com",
+      "sfacrm-realestate.com"
+     ],
+     "urls": [
+      "https://classlab.co.jp/anachro/ai-column/fudosan-eigyo-ai-2026",
+      "https://note.com/tsuuka_kun8/n/ne775d8e21f09",
+      "https://az-mark.jp/contents/real-estate-ai-utilization/",
+      "https://dgloss.co.jp/column/ai-estate-sales/",
+      "https://obot-ai.com/column/14473/",
+      "https://property-force.jp/column/real-estate-utilize-ai/",
+      "https://www.m-i-p.co.jp/blog/real-estate-ai-marketing-automation/",
+      "https://www.sei-san-sei.com/blog/blog-0060.html",
+      "https://sfacrm-realestate.com/blog/generative-ai-realestate-implementation/"
+     ]
     }
    },
    "ai_answered": true,
@@ -959,10 +1240,18 @@
     "hankyo.mugenkaitaku.com": 1,
     "bservice.collab-it.net": 1,
     "smallest.ai": 1,
-    "note.com": 1,
+    "note.com": 2,
     "takkenai.jp": 1,
     "housing.funaisoken.co.jp": 1,
-    "no-lang.com": 1
+    "no-lang.com": 1,
+    "classlab.co.jp": 1,
+    "az-mark.jp": 1,
+    "dgloss.co.jp": 1,
+    "obot-ai.com": 1,
+    "property-force.jp": 1,
+    "m-i-p.co.jp": 1,
+    "sei-san-sei.com": 1,
+    "sfacrm-realestate.com": 1
    }
   },
   {
@@ -1018,20 +1307,37 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "ameblo.jp",
+      "f-innovations.co.jp",
+      "seo-innovations.net",
+      "seo-assist.jp"
+     ],
+     "urls": [
+      "https://ameblo.jp/f-innovations/entry-12760534473.html",
+      "https://ameblo.jp/f-innovations/entry-12712189596.html",
+      "https://www.f-innovations.co.jp/%E6%A0%BC%E5%AE%89%E3%83%AF%E3%83%B3%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AEseo%E5%AF%BE%E7%AD%96%E3%80%8Cseo%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%8D/",
+      "https://www.f-innovations.co.jp/webdictionary/%E3%83%AF%E3%83%B3%E3%82%B3%E3%82%A4%E3%83%B3seo/",
+      "https://seo-innovations.net/",
+      "https://seo-innovations.net/%E6%84%9B%E5%AA%9B%E7%9C%8C%E4%BC%8A%E4%BA%88%E5%B8%82%E6%A0%BC%E5%AE%89seo%E5%AF%BE%E7%AD%96/",
+      "https://seo-assist.jp/media/20250731-743/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "seo-innovations.net": 2,
-    "ameblo.jp": 2,
+    "seo-innovations.net": 3,
+    "ameblo.jp": 3,
     "akuru-inc.com": 1,
     "onecoin-seo.jp": 1,
-    "f-innovations.co.jp": 1,
+    "f-innovations.co.jp": 2,
     "ia.am": 1,
     "onecoin-meo.jp": 1,
-    "biz.ne.jp": 1
+    "biz.ne.jp": 1,
+    "seo-assist.jp": 1
    }
   },
   {
@@ -1098,7 +1404,32 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "bridge-world.jp",
+      "three-dots.co.jp",
+      "grill.co.jp",
+      "uravation.com",
+      "trump-okinawa.com",
+      "threesix36.com",
+      "llmocheki.com",
+      "ai-search.techsuite.co.jp",
+      "gmg.cloudcircus.jp",
+      "stellagent.ai"
+     ],
+     "urls": [
+      "https://www.bridge-world.jp/seo/column/llmo_dentalguide/",
+      "https://three-dots.co.jp/llmo-dental-clinic/",
+      "https://grill.co.jp/marketing-log/12652/",
+      "https://uravation.com/llmo/shika-clinic-llmo-taisaku/",
+      "https://trump-okinawa.com/archives/1101",
+      "https://www.threesix36.com/column/dental-clinic-llmo-five-preparations",
+      "https://llmocheki.com/blog/llmo/dental-llmo",
+      "https://ai-search.techsuite.co.jp/11438/",
+      "https://gmg.cloudcircus.jp/dental-aio-meo.html",
+      "https://stellagent.ai/ja/ai-search-dock/blog/dental-clinic-llmo"
+     ]
     }
    },
    "ai_answered": true,
@@ -1114,13 +1445,20 @@
     "shika.web-consultants.jp": 1,
     "lassomd.com": 1,
     "no-ve.co.jp": 1,
-    "llmocheki.com": 1,
+    "llmocheki.com": 2,
     "okipro.co.jp": 1,
     "erabareru-ai.com": 1,
     "mysocialpractice.com": 1,
-    "threesix36.com": 1,
-    "stellagent.ai": 1,
-    "tufecompany.co.jp": 1
+    "threesix36.com": 2,
+    "stellagent.ai": 2,
+    "tufecompany.co.jp": 1,
+    "bridge-world.jp": 1,
+    "three-dots.co.jp": 1,
+    "grill.co.jp": 1,
+    "uravation.com": 1,
+    "trump-okinawa.com": 1,
+    "ai-search.techsuite.co.jp": 1,
+    "gmg.cloudcircus.jp": 1
    }
   },
   {
@@ -1168,7 +1506,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "akarumi.jp",
+      "n-works.link",
+      "search-engine-pirates.co.jp",
+      "snac-marketing.co.jp",
+      "uravation.com",
+      "connectablue.com",
+      "llmo-navi.com",
+      "penguin2.jp",
+      "ai-search.techsuite.co.jp",
+      "jinrai.co.jp",
+      "saiten-kun.com",
+      "aikoukoku.jp",
+      "llmocheki.com",
+      "creative-drive.jp",
+      "assist-all.co.jp"
+     ],
+     "urls": [
+      "https://akarumi.jp/knowledge/real-estate-llmo/",
+      "https://n-works.link/llmo-realestate",
+      "https://search-engine-pirates.co.jp/column/ai-optimization/real-estate-llmo/",
+      "https://snac-marketing.co.jp/fudosan-aio-taisaku-company/4808/",
+      "https://uravation.com/llmo/fudosan-aio-taisaku/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-realestate-service/",
+      "https://www.llmo-navi.com/articles/llmo-study/real-estate-llmo-strategy-guide-7fje",
+      "https://penguin2.jp/column/llmo-aio/",
+      "https://ai-search.techsuite.co.jp/14113/",
+      "https://jinrai.co.jp/blog/2026/03/24/fudousan-geo/",
+      "https://jinrai.co.jp/blog/2026/05/20/real-estate-aio-optimization-strategy/",
+      "https://saiten-kun.com/checklist/real-estate/ai-search"
+     ]
     }
    },
    "ai_answered": true,
@@ -1181,7 +1551,22 @@
     "cbre.com": 1,
     "rise-g.co.jp": 1,
     "housingwire.com": 1,
-    "pdien.co.jp": 1
+    "pdien.co.jp": 1,
+    "akarumi.jp": 1,
+    "n-works.link": 1,
+    "search-engine-pirates.co.jp": 1,
+    "snac-marketing.co.jp": 1,
+    "uravation.com": 1,
+    "connectablue.com": 1,
+    "llmo-navi.com": 1,
+    "penguin2.jp": 1,
+    "ai-search.techsuite.co.jp": 1,
+    "jinrai.co.jp": 1,
+    "saiten-kun.com": 1,
+    "aikoukoku.jp": 1,
+    "llmocheki.com": 1,
+    "creative-drive.jp": 1,
+    "assist-all.co.jp": 1
    }
   },
   {
@@ -1252,7 +1637,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "connectablue.com",
+      "iimon.co.jp",
+      "akarumi.jp",
+      "dejavulabo.co.jp",
+      "atoz-design.jp",
+      "hiidel.com"
+     ],
+     "urls": [
+      "https://connectablue.com/consulting/lp3/customerdevelopment-housing/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-housing/",
+      "https://connectablue.com/consulting/lp4/aio-ai-housing/",
+      "https://connectablue.com/consulting/lp4/aio-geo-housing/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-aio-housing/",
+      "https://connectablue.com/consulting/lp4/aio-ai-consulting-housing-2610/",
+      "https://connectablue.com/consulting/lp4/aio-ai-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-aio-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-geo-housing-service/",
+      "https://iimon.co.jp/column/construction-company-ai",
+      "https://akarumi.jp/knowledge/reform-company-llmo/"
+     ]
     }
    },
    "ai_answered": true,
@@ -1260,7 +1668,7 @@
    "ai_domains": {
     "cinc-j.co.jp": 1,
     "mieru-ca.com": 1,
-    "atoz-design.jp": 1,
+    "atoz-design.jp": 2,
     "lightdoor.jp": 1,
     "tactweb.co.jp": 1,
     "withmo.co.jp": 1,
@@ -1270,10 +1678,14 @@
     "counter-digital.jp": 1,
     "ai-search.techsuite.co.jp": 1,
     "smacieai.com": 1,
-    "connectablue.com": 1,
+    "connectablue.com": 2,
     "open-insight.net": 1,
     "sakurasaku-marketing.co.jp": 1,
-    "gforce-inc.co.jp": 1
+    "gforce-inc.co.jp": 1,
+    "iimon.co.jp": 1,
+    "akarumi.jp": 1,
+    "dejavulabo.co.jp": 1,
+    "hiidel.com": 1
    }
   },
   {
@@ -1324,7 +1736,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "dental.funaisoken.co.jp",
+      "devo.jp",
+      "stock-sun.com",
+      "sub-cast.jp",
+      "licre-web.co.jp",
+      "wakudori.co.jp",
+      "connected-one.world",
+      "grill.co.jp",
+      "bell-co.jp"
+     ],
+     "urls": [
+      "https://dental.funaisoken.co.jp/blogs/column/shika-syukan",
+      "https://devo.jp/seolaboratory/104086/",
+      "https://stock-sun.com/column/attracting-customers-dentistry/",
+      "https://sub-cast.jp/column/clinic-shukyaku/",
+      "https://licre-web.co.jp/dental-cognition/",
+      "https://wakudori.co.jp/knowledge-blog/method-dental-clinic/",
+      "https://connected-one.world/blog/dental-clinic-marketing",
+      "https://grill.co.jp/marketing-log/2585/",
+      "https://bell-co.jp/media/dental-clinic-marketing-steps"
+     ]
     }
    },
    "ai_answered": true,
@@ -1339,7 +1774,16 @@
     "mouthwatch.com": 1,
     "mangogrow.com": 1,
     "orthomarketing.com": 1,
-    "relias.com": 1
+    "relias.com": 1,
+    "dental.funaisoken.co.jp": 1,
+    "devo.jp": 1,
+    "stock-sun.com": 1,
+    "sub-cast.jp": 1,
+    "licre-web.co.jp": 1,
+    "wakudori.co.jp": 1,
+    "connected-one.world": 1,
+    "grill.co.jp": 1,
+    "bell-co.jp": 1
    }
   },
   {
@@ -1418,13 +1862,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "connectablue.com",
+      "valueagent.co.jp",
+      "seo-best.jp",
+      "dolphinx.jp",
+      "uravation.com",
+      "hiidel.com",
+      "stockvalue.co.jp",
+      "assist-all.co.jp",
+      "h-link-marketing.co.jp"
+     ],
+     "urls": [
+      "https://connectablue.com/consulting/lp3/customerdevelopment-housing/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-housing/",
+      "https://connectablue.com/consulting/lp4/aio-ai-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-aio-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-ai-housing/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-geo-housing-service/",
+      "https://connectablue.com/consulting/lp4/aio-ai-consulting-housing-2610/",
+      "https://connectablue.com/consulting/lp4/aio-geo-housing/",
+      "https://valueagent.co.jp/blog/44191",
+      "https://seo-best.jp/media/case/success_ai/chatgpt-mizumawari-reform/",
+      "https://dolphinx.jp/aio/industries/renovation"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "connectablue.com": 2,
+    "connectablue.com": 3,
     "prtimes.jp": 1,
     "prtimes.com": 1,
     "aisearch.similarweb.com": 1,
@@ -1441,7 +1911,15 @@
     "sho-san.co.jp": 1,
     "open-insight.net": 1,
     "lire.co.jp": 1,
-    "sender.works": 1
+    "sender.works": 1,
+    "valueagent.co.jp": 1,
+    "seo-best.jp": 1,
+    "dolphinx.jp": 1,
+    "uravation.com": 1,
+    "hiidel.com": 1,
+    "stockvalue.co.jp": 1,
+    "assist-all.co.jp": 1,
+    "h-link-marketing.co.jp": 1
    }
   },
   {
@@ -1489,7 +1967,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "blog.jarea.jp",
+      "designlab.asapri.co.jp",
+      "e-pace.co.jp",
+      "souki-inc.co.jp",
+      "mirai-style.net",
+      "genji-group.com",
+      "re-v.co.jp",
+      "asset-inc.jp",
+      "mobinc.jp"
+     ],
+     "urls": [
+      "https://blog.jarea.jp/real-estate/web-lead-construction-company",
+      "https://designlab.asapri.co.jp/koumuten-websyukyaku/",
+      "https://e-pace.co.jp/column/home-builder-marketing/",
+      "https://www.souki-inc.co.jp/blog/builder-web-guide/",
+      "https://mirai-style.net/column/42846/",
+      "https://genji-group.com/blog0001/",
+      "https://re-v.co.jp/column/3332/",
+      "https://asset-inc.jp/column/detail/20250515142709/",
+      "https://mobinc.jp/column/2026/03/05/successful-web-marketing-cases-and-strategies-for-construction-companies"
+     ]
     }
    },
    "ai_answered": true,
@@ -1500,8 +2001,16 @@
     "sinmido.com": 1,
     "growthtrigger.net": 1,
     "akibare-hp.jp": 1,
-    "mirai-style.net": 1,
-    "no-lang.com": 1
+    "mirai-style.net": 2,
+    "no-lang.com": 1,
+    "blog.jarea.jp": 1,
+    "designlab.asapri.co.jp": 1,
+    "e-pace.co.jp": 1,
+    "souki-inc.co.jp": 1,
+    "genji-group.com": 1,
+    "re-v.co.jp": 1,
+    "asset-inc.jp": 1,
+    "mobinc.jp": 1
    }
   },
   {
@@ -1652,7 +2161,33 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "coomil.co.jp",
+      "switchitmaker2.com",
+      "connectablue.com",
+      "ai-search.techsuite.co.jp",
+      "5wpr.com",
+      "bcg.com",
+      "pearcommerce.com",
+      "fishbat.com",
+      "zozimus.com",
+      "paxcom.ai"
+     ],
+     "urls": [
+      "https://coomil.co.jp/service/llmo/",
+      "https://www.switchitmaker2.com/service/llmo-consulting/",
+      "https://connectablue.com/consulting/lp4/aio-llmo-consulting-goods-2610/",
+      "https://ai-search.techsuite.co.jp/1926/",
+      "https://www.5wpr.com/practice/cpg-digital-marketing-agency.cfm",
+      "https://www.bcg.com/assets/2026/state-of-ai-for-cpg.pdf",
+      "https://www.pearcommerce.com/visibility-in-ai-search",
+      "https://www.bcg.com/publications/2026/how-cpg-companies-win-agentic-commerce",
+      "https://fishbat.com/a-geo-based-solution-for-cpg-industry-growth-in-ai-search/",
+      "https://zozimus.com/optimizing-aeo-search-for-cpg-brands-how-to-drive-brand-awareness-and-sales-in-the-age-of-ai/",
+      "https://paxcom.ai/blog/ai-recommendations-in-cpg/"
+     ]
     }
    },
    "ai_answered": true,
@@ -1667,8 +2202,17 @@
     "hakuhodody-one.co.jp": 1,
     "webanalytics.speee.jp": 1,
     "aspicjapan.org": 1,
-    "connectablue.com": 1,
-    "open-insight.net": 1
+    "connectablue.com": 2,
+    "open-insight.net": 1,
+    "coomil.co.jp": 1,
+    "switchitmaker2.com": 1,
+    "ai-search.techsuite.co.jp": 1,
+    "5wpr.com": 1,
+    "bcg.com": 1,
+    "pearcommerce.com": 1,
+    "fishbat.com": 1,
+    "zozimus.com": 1,
+    "paxcom.ai": 1
    }
   },
   {
@@ -1746,14 +2290,33 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "bridge-world.jp",
+      "mediareach.co.jp",
+      "three-dots.co.jp",
+      "ces-up.co.jp",
+      "sender.works",
+      "bell-co.jp",
+      "adcal-inc.com"
+     ],
+     "urls": [
+      "https://www.bridge-world.jp/seo/column/llmo-cost/",
+      "https://mediareach.co.jp/blog/llmo-geo-aio--price-japan",
+      "https://three-dots.co.jp/llmo-cost/",
+      "https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/",
+      "https://sender.works/blog/llmo-cost/",
+      "https://bell-co.jp/media/llmo-cost-pricing-guide",
+      "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "koujitsu.co.jp": 1,
-    "adcal-inc.com": 1,
+    "adcal-inc.com": 2,
     "note.com": 2,
     "coomil.co.jp": 1,
     "aidma-hd.jp": 1,
@@ -1773,7 +2336,13 @@
     "aiseo-guide.com": 1,
     "buzzsol.com": 1,
     "corp.fourm.jp": 1,
-    "brand-up.net": 1
+    "brand-up.net": 1,
+    "bridge-world.jp": 1,
+    "mediareach.co.jp": 1,
+    "three-dots.co.jp": 1,
+    "ces-up.co.jp": 1,
+    "sender.works": 1,
+    "bell-co.jp": 1
    }
   },
   {
@@ -1834,25 +2403,55 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "guardian.jpn.com",
+      "lpco.jp",
+      "sooon-web.com",
+      "migoeito.com",
+      "rearcs.net",
+      "branding-works.jp",
+      "sungrove.co.jp",
+      "devo.jp",
+      "grandioso-sys.com"
+     ],
+     "urls": [
+      "https://guardian.jpn.com/web-strategy-labo/industry-specific-web-strategies/housekeeper-homepage-strategy/",
+      "https://guardian.jpn.com/web-strategy-labo/industry-specific-web-strategies/housekeeping-service/",
+      "https://www.lpco.jp/lpco-seo/kajidaiko-seo.html",
+      "https://sooon-web.com/media/meo/meo-measures-for-housekeeping-services/",
+      "https://migoeito.com/2026/11/10/housekeeping-service-marketing/",
+      "https://rearcs.net/kajidaikou-ads-strategy/",
+      "https://www.branding-works.jp/service/seo/seo-housekeeping-service/",
+      "https://www.sungrove.co.jp/kajidaikou-web/",
+      "https://devo.jp/seolaboratory/104093/",
+      "https://grandioso-sys.com/blog/cleaning-google-meo-marketing"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
-    "devo.jp": 2,
+    "devo.jp": 3,
     "f-innovations.co.jp": 1,
     "shopowner-support.net": 1,
-    "sungrove.co.jp": 1,
+    "sungrove.co.jp": 2,
     "white-link.com": 1,
-    "lpco.jp": 1,
+    "lpco.jp": 2,
     "kototsuki.com": 1,
     "seo-nagoya.net": 1,
     "biziq.com": 1,
     "callrail.com": 1,
     "kamonohashiko.com": 1,
     "a2zdevcenter.com": 1,
-    "vdigitalservices.com": 1
+    "vdigitalservices.com": 1,
+    "guardian.jpn.com": 1,
+    "sooon-web.com": 1,
+    "migoeito.com": 1,
+    "rearcs.net": 1,
+    "branding-works.jp": 1,
+    "grandioso-sys.com": 1
    }
   },
   {
@@ -1902,7 +2501,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "funaisoken.co.jp",
+      "sakufuri.jp",
+      "biz.relax-job.com",
+      "note.com",
+      "shwat.jp",
+      "big-oasis.com",
+      "piftee.co.jp",
+      "tenpo-marketing.co.jp",
+      "seo-assist.jp",
+      "funai-healthcare.funaisoken.co.jp",
+      "kbcompany.jp",
+      "grill.co.jp",
+      "white-link.com",
+      "adfactoryhearts.com",
+      "acsport.net"
+     ],
+     "urls": [
+      "https://www.funaisoken.co.jp/solution/chiropractic-seo_606",
+      "https://sakufuri.jp/marketing/seo-osteopathic-clinic/",
+      "https://biz.relax-job.com/osteopathy-seo-strategy",
+      "https://note.com/pikoz/n/na4c4a363a77c",
+      "https://shwat.jp/ultra/osteopathic-clinic-seo/",
+      "https://big-oasis.com/blog/seo/seo-listing-differences/",
+      "https://piftee.co.jp/blog/seikotsu-seo-aio/",
+      "https://tenpo-marketing.co.jp/media/seo/chiryo-seo-manual/",
+      "https://seo-assist.jp/media/20250404-339/",
+      "https://funai-healthcare.funaisoken.co.jp/blogs/column/column046",
+      "https://kbcompany.jp/blog/seo-meo/130/",
+      "https://grill.co.jp/marketing-log/4507/"
+     ]
     }
    },
    "ai_answered": true,
@@ -1913,10 +2544,24 @@
     "leadcreation.co.jp": 1,
     "y-m-c.jp": 1,
     "devo.jp": 1,
-    "shwat.jp": 1,
+    "shwat.jp": 2,
     "sekkotsuin-shukyaku.com": 1,
     "leosophia.co.jp": 1,
-    "keywordseo.com.tw": 1
+    "keywordseo.com.tw": 1,
+    "funaisoken.co.jp": 1,
+    "sakufuri.jp": 1,
+    "biz.relax-job.com": 1,
+    "note.com": 1,
+    "big-oasis.com": 1,
+    "piftee.co.jp": 1,
+    "tenpo-marketing.co.jp": 1,
+    "seo-assist.jp": 1,
+    "funai-healthcare.funaisoken.co.jp": 1,
+    "kbcompany.jp": 1,
+    "grill.co.jp": 1,
+    "white-link.com": 1,
+    "adfactoryhearts.com": 1,
+    "acsport.net": 1
    }
   },
   {
@@ -1972,25 +2617,54 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "leadplus.co.jp",
+      "islandbrain.co.jp",
+      "l-c-style.co.jp",
+      "local-mp.co.jp",
+      "doc-lead.jp",
+      "migoeito.com",
+      "townlife-cr.jp",
+      "f-innovations.co.jp",
+      "ena-ble.com"
+     ],
+     "urls": [
+      "https://www.leadplus.co.jp/blog/success-of-housekeeping-services",
+      "https://www.islandbrain.co.jp/start-business/kajidaikou-kigyo/",
+      "https://l-c-style.co.jp/startup-academy/column/column-22621",
+      "https://local-mp.co.jp/media/columns/btoc-housecleaning-opening-guide/",
+      "https://doc-lead.jp/blog/detail/housekeeping-service-marketing",
+      "https://migoeito.com/2026/11/10/housekeeping-service-marketing/",
+      "https://townlife-cr.jp/blog/2026/05/06/8256/",
+      "https://www.f-innovations.co.jp/media/%E5%AE%B6%E4%BA%8B%E4%BB%A3%E8%A1%8C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E9%9B%86%E5%AE%A2%E5%8A%9Bup%EF%BC%81seo%E5%BC%B7%E5%8C%96%E3%81%A8sns%E5%BA%83%E5%91%8A%E3%81%A7%E4%BF%A1%E9%A0%BC/",
+      "https://ena-ble.com/blog/1842"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
     "tonari-sitter.com": 1,
-    "doc-lead.jp": 1,
+    "doc-lead.jp": 2,
     "rearcs.net": 1,
     "cortismarketing.com": 1,
-    "ena-ble.com": 1,
+    "ena-ble.com": 2,
     "story-lp.vercel.app": 1,
     "oritonaoko.com": 1,
-    "local-mp.co.jp": 1,
+    "local-mp.co.jp": 2,
     "univ.curama.jp": 1,
     "grandioso-sys.com": 1,
     "kakeru-gouriki.com": 1,
     "dailink.net": 1,
-    "howpro.jp": 1
+    "howpro.jp": 1,
+    "leadplus.co.jp": 1,
+    "islandbrain.co.jp": 1,
+    "l-c-style.co.jp": 1,
+    "migoeito.com": 1,
+    "townlife-cr.jp": 1,
+    "f-innovations.co.jp": 1
    }
   },
   {
@@ -2041,7 +2715,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "clasic.jp",
+      "okusuai.co.jp",
+      "rockvil.jp",
+      "e-pace.co.jp",
+      "yamanishiya.co.jp",
+      "iizii.co.jp",
+      "tenpoapp.com",
+      "medicalcenterjp.com",
+      "techpicks.co"
+     ],
+     "urls": [
+      "https://www.clasic.jp/journal/labcoat-choice/3238",
+      "https://www.okusuai.co.jp/basic/b88/",
+      "https://rockvil.jp/blog/clinic-marketing/",
+      "https://e-pace.co.jp/column/clinic-marketing-2/",
+      "https://yamanishiya.co.jp/blog/new-store-clinic-marketing/",
+      "https://iizii.co.jp/medical/column/clinic-patient-acquisition/",
+      "https://tenpoapp.com/tips/tips-2201/",
+      "https://medicalcenterjp.com/columns/columns-12045/",
+      "https://techpicks.co/post-29504/"
+     ]
     }
    },
    "ai_answered": true,
@@ -2056,7 +2753,15 @@
     "leosophia.co.jp": 1,
     "newclinic-partner.com": 1,
     "malna.co.jp": 1,
-    "okusuai.co.jp": 1
+    "okusuai.co.jp": 2,
+    "clasic.jp": 1,
+    "rockvil.jp": 1,
+    "e-pace.co.jp": 1,
+    "yamanishiya.co.jp": 1,
+    "iizii.co.jp": 1,
+    "tenpoapp.com": 1,
+    "medicalcenterjp.com": 1,
+    "techpicks.co": 1
    }
   },
   {
@@ -2128,15 +2833,38 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "bridge-world.jp",
+      "prtimes.jp",
+      "note.com",
+      "three-dots.co.jp",
+      "ai-and-marketing.jp",
+      "geo.ascentnet.co.jp",
+      "wakudori.co.jp",
+      "bell-co.jp",
+      "adcal-inc.com"
+     ],
+     "urls": [
+      "https://www.bridge-world.jp/seo/column/llmo-cost/",
+      "https://prtimes.jp/main/html/rd/p/000000201.000149156.html",
+      "https://note.com/cio_seo_/n/n0fb7083cfc43",
+      "https://three-dots.co.jp/llmo-cost/",
+      "https://ai-and-marketing.jp/blog-llmo-cost.html",
+      "https://geo.ascentnet.co.jp/lab/llmo-cost/",
+      "https://wakudori.co.jp/knowledge-blog/choice-for-llmo-countermeasures-company/",
+      "https://bell-co.jp/media/llmo-cost-pricing-guide",
+      "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "plan-b.co.jp": 2,
-    "note.com": 1,
-    "adcal-inc.com": 1,
+    "note.com": 2,
+    "adcal-inc.com": 2,
     "solution.brandcloud.co.jp": 1,
     "bravo-web.com": 1,
     "youtube.com": 1,
@@ -2149,7 +2877,14 @@
     "cloudcircus.jp": 1,
     "llmo-insight.jp": 1,
     "benchlm.ai": 1,
-    "blitz-marketing.co.jp": 1
+    "blitz-marketing.co.jp": 1,
+    "bridge-world.jp": 1,
+    "prtimes.jp": 1,
+    "three-dots.co.jp": 1,
+    "ai-and-marketing.jp": 1,
+    "geo.ascentnet.co.jp": 1,
+    "wakudori.co.jp": 1,
+    "bell-co.jp": 1
    }
   },
   {
@@ -2200,7 +2935,39 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "coomil.co.jp",
+      "stock-sun.com",
+      "leosophia.co.jp",
+      "seohacks.net",
+      "enterprise.goworkship.com",
+      "kenran-seo.com",
+      "bell-co.jp",
+      "creative-drive.jp",
+      "digital-reclame.co.jp",
+      "note.com",
+      "shwat.jp",
+      "protea-inc.co.jp",
+      "ksbrand-inc.com",
+      "tl-marketing.jp",
+      "thinktion.net"
+     ],
+     "urls": [
+      "https://coomil.co.jp/column/seo-outsourcing/",
+      "https://stock-sun.com/column/seo-outsourcing/",
+      "https://leosophia.co.jp/marketing/seo-outsourcing/",
+      "https://www.seohacks.net/blog/10185/",
+      "https://enterprise.goworkship.com/lp/outsourcization/seo-outsourcing-needs",
+      "https://kenran-seo.com/blog/seo-outsource/",
+      "https://bell-co.jp/media/seo-outsourcing-guide-how-to-choose",
+      "https://creative-drive.jp/column/5249/",
+      "https://www.digital-reclame.co.jp/blog/seo-outsourcing-cost-and-selection/",
+      "https://note.com/akirakishi/n/n5a28dc89cbdb",
+      "https://shwat.jp/ultra/seo-outsourcing/",
+      "https://www.protea-inc.co.jp/sub-media/outsourcing-failure/"
+     ]
     }
    },
    "ai_answered": true,
@@ -2215,7 +2982,22 @@
     "searchatlas.com": 1,
     "cloudcircus.jp": 1,
     "trioseo.com": 1,
-    "kumaseo.com": 1
+    "kumaseo.com": 1,
+    "coomil.co.jp": 1,
+    "stock-sun.com": 1,
+    "leosophia.co.jp": 1,
+    "seohacks.net": 1,
+    "enterprise.goworkship.com": 1,
+    "kenran-seo.com": 1,
+    "bell-co.jp": 1,
+    "creative-drive.jp": 1,
+    "digital-reclame.co.jp": 1,
+    "note.com": 1,
+    "shwat.jp": 1,
+    "protea-inc.co.jp": 1,
+    "ksbrand-inc.com": 1,
+    "tl-marketing.jp": 1,
+    "thinktion.net": 1
    }
   },
   {
@@ -2288,18 +3070,49 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "nexer.co.jp",
+      "bridge-world.jp",
+      "bakuri.co.jp",
+      "hiidel.com",
+      "threesix36.com",
+      "ad-tomedical.co.jp",
+      "method-innovation.co.jp",
+      "clinic.s-suteki.co.jp",
+      "corp.sai-labs.co.jp",
+      "paraworks.jp",
+      "aikoukoku.jp",
+      "meditex.jp",
+      "aikoukoku-hikaku.jp",
+      "adcal-inc.com"
+     ],
+     "urls": [
+      "https://nexer.co.jp/blog/clinic_llmo",
+      "https://www.bridge-world.jp/seo/column/clinic_llmo/",
+      "https://www.bakuri.co.jp/aio-lab/llmo-for-healthcare/",
+      "https://hiidel.com/column/clinic-llmo/",
+      "https://www.threesix36.com/column/clinic-llmo-five-preparations",
+      "https://ad-tomedical.co.jp/__trashed/",
+      "https://www.method-innovation.co.jp/llmo/",
+      "https://clinic.s-suteki.co.jp/blog/clinic-llmo-guide/",
+      "https://ad-tomedical.co.jp/%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AFllmo%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%AF%EF%BC%9Fai%E6%A4%9C%E7%B4%A2%E3%81%A7%E6%8C%87%E5%90%8D%E3%81%95%E3%82%8C%E3%82%8B%E5%8C%BB%E9%99%A2%E3%81%AB/",
+      "https://corp.sai-labs.co.jp/llmo/industries/clinic/",
+      "https://paraworks.jp/services/clinic-click/column/clinic-llmo/",
+      "https://aikoukoku.jp/llmo/jissen-iryou/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
     "iryoto.jp": 1,
-    "clinic.s-suteki.co.jp": 1,
-    "method-innovation.co.jp": 1,
+    "clinic.s-suteki.co.jp": 2,
+    "method-innovation.co.jp": 2,
     "nahls.co.jp": 1,
     "medical-dx.com": 1,
-    "adcal-inc.com": 1,
+    "adcal-inc.com": 2,
     "hodock.jp": 1,
     "ilabs.jp": 1,
     "trilia.co.jp": 1,
@@ -2312,7 +3125,18 @@
     "ai-commerce.jp": 1,
     "leosophia.co.jp": 1,
     "okipro.co.jp": 1,
-    "ai-hack.co.jp": 1
+    "ai-hack.co.jp": 1,
+    "nexer.co.jp": 1,
+    "bridge-world.jp": 1,
+    "bakuri.co.jp": 1,
+    "hiidel.com": 1,
+    "threesix36.com": 1,
+    "ad-tomedical.co.jp": 1,
+    "corp.sai-labs.co.jp": 1,
+    "paraworks.jp": 1,
+    "aikoukoku.jp": 1,
+    "meditex.jp": 1,
+    "aikoukoku-hikaku.jp": 1
    }
   },
   {
@@ -2363,7 +3187,30 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "lany.co.jp",
+      "coomil.co.jp",
+      "media-growth.co.jp",
+      "grannet.co.jp",
+      "shopowner-support.net",
+      "grill.co.jp",
+      "convy.co.jp",
+      "re-v.co.jp",
+      "young-bush.com"
+     ],
+     "urls": [
+      "https://www.lany.co.jp/blog/custom-home-seo",
+      "https://coomil.co.jp/column/construction-company/",
+      "https://media-growth.co.jp/seo-engineering-firm/",
+      "https://grannet.co.jp/column/constructioncompany-seo",
+      "https://www.shopowner-support.net/attracting_customers/construction/builders/seo/",
+      "https://grill.co.jp/marketing-log/4009/",
+      "https://convy.co.jp/koumuten-websites-attracting-customers/",
+      "https://re-v.co.jp/column/3332/",
+      "https://young-bush.com/column/komuten-seo-strategy/"
+     ]
     }
    },
    "ai_answered": true,
@@ -2376,9 +3223,17 @@
     "blog.nb-a.jp": 1,
     "mirai-style.net": 1,
     "casa-p.com": 1,
-    "grannet.co.jp": 1,
+    "grannet.co.jp": 2,
     "shwat.jp": 1,
-    "var-c.com": 1
+    "var-c.com": 1,
+    "lany.co.jp": 1,
+    "coomil.co.jp": 1,
+    "media-growth.co.jp": 1,
+    "shopowner-support.net": 1,
+    "grill.co.jp": 1,
+    "convy.co.jp": 1,
+    "re-v.co.jp": 1,
+    "young-bush.com": 1
    }
   },
   {
@@ -2426,19 +3281,44 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "tax.jusnet.co.jp",
+      "wonderspace.co.jp",
+      "44jyuku.com",
+      "makepoyo.com",
+      "zeirishi-ai.com",
+      "trade-king.biz"
+     ],
+     "urls": [
+      "https://tax.jusnet.co.jp/news/detail/news20261026_01",
+      "https://wonderspace.co.jp/seminar_list/seminar_list-9635/",
+      "https://wonderspace.co.jp/magazine/9344/",
+      "https://wonderspace.co.jp/magazine/8954/",
+      "https://44jyuku.com/blog/zeirishi-ai-katsuyo/",
+      "https://makepoyo.com/lawyer-tax-advisors-ai-consultation-web-marketing-strategy/",
+      "https://www.zeirishi-ai.com/",
+      "https://www.zeirishi-ai.com/blog",
+      "https://trade-king.biz/ai-attract-review23/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "note.com": 1,
-    "zeirishi-ai.com": 1,
+    "zeirishi-ai.com": 2,
     "openai.com": 1,
     "rakuzei.jp": 1,
     "kaitakumusou.mugenkaitaku.com": 1,
     "kimura-count-base.com": 1,
-    "okipro.co.jp": 1
+    "okipro.co.jp": 1,
+    "tax.jusnet.co.jp": 1,
+    "wonderspace.co.jp": 1,
+    "44jyuku.com": 1,
+    "makepoyo.com": 1,
+    "trade-king.biz": 1
    }
   },
   {
@@ -2485,19 +3365,46 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "facilo.jp",
+      "housing.funaisoken.co.jp",
+      "note.com",
+      "property-force.jp",
+      "obot-ai.com",
+      "m-i-p.co.jp",
+      "media.souzoh-official.com",
+      "yoshikazunomori.com"
+     ],
+     "urls": [
+      "https://www.facilo.jp/blog/fudousan-ai/",
+      "https://housing.funaisoken.co.jp/blogs/column/fudousan-ai",
+      "https://note.com/dw_dev_com/n/n8b74b390ba70",
+      "https://property-force.jp/column/real-estate-utilize-ai/",
+      "https://obot-ai.com/column/14473/",
+      "https://www.m-i-p.co.jp/blog/real-estate-ai-marketing-automation/",
+      "https://media.souzoh-official.com/fudosan-ai/",
+      "https://yoshikazunomori.com/blog/real_estate/real_estate_ai/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": true,
    "ai_domains": {
     "smallest.ai": 1,
-    "property-force.jp": 1,
+    "property-force.jp": 2,
     "simplified.com": 1,
     "classlab.co.jp": 1,
     "salesforce.com": 1,
-    "media.souzoh-official.com": 1,
-    "biz4group.com": 1
+    "media.souzoh-official.com": 2,
+    "biz4group.com": 1,
+    "facilo.jp": 1,
+    "housing.funaisoken.co.jp": 1,
+    "note.com": 1,
+    "obot-ai.com": 1,
+    "m-i-p.co.jp": 1,
+    "yoshikazunomori.com": 1
    }
   },
   {
@@ -2572,15 +3479,47 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "nexer.co.jp",
+      "stellagent.ai",
+      "ai-hack.co.jp",
+      "nex-t-planning.co.jp",
+      "temanashi.co",
+      "aio.shiokonbu.com",
+      "fizjapan.com",
+      "queue-tech.jp",
+      "ai-search.techsuite.co.jp",
+      "hermandot.co.jp",
+      "abin.co.jp",
+      "snac-marketing.co.jp",
+      "wakudori.co.jp",
+      "llmoa.ai",
+      "owned.co.jp"
+     ],
+     "urls": [
+      "https://nexer.co.jp/blog/aio-cost",
+      "https://stellagent.ai/ja/ai-search-dock/blog/ai-search-cost",
+      "https://ai-hack.co.jp/blog/aio-cost",
+      "https://nex-t-planning.co.jp/aio-cost-guide/",
+      "https://temanashi.co/blog/aio-taisaku-hiyou-souba/",
+      "https://aio.shiokonbu.com/cost/aio-cost/",
+      "https://fizjapan.com/column/detail/aio-taisaku-hiyou/",
+      "https://queue-tech.jp/blog/ai-search-services-japan/aio-costs-pricing-comparison-selection",
+      "https://ai-search.techsuite.co.jp/4460/",
+      "https://nexer.co.jp/blog/aio-consulting-osusume",
+      "https://hermandot.co.jp/media/llmo-taisaku-company/",
+      "https://abin.co.jp/know-how/llmo-company-osusume/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
-    "nexer.co.jp": 1,
+    "nexer.co.jp": 2,
     "youtube.com": 1,
-    "owned.co.jp": 1,
+    "owned.co.jp": 2,
     "search-engine-pirates.co.jp": 1,
     "media-growth.co.jp": 1,
     "conmark.jp": 1,
@@ -2597,7 +3536,20 @@
     "up-blog.com": 1,
     "ozlink.co.jp": 1,
     "leadcreation.co.jp": 1,
-    "evort.jp": 1
+    "evort.jp": 1,
+    "stellagent.ai": 1,
+    "ai-hack.co.jp": 1,
+    "nex-t-planning.co.jp": 1,
+    "temanashi.co": 1,
+    "aio.shiokonbu.com": 1,
+    "fizjapan.com": 1,
+    "queue-tech.jp": 1,
+    "ai-search.techsuite.co.jp": 1,
+    "hermandot.co.jp": 1,
+    "abin.co.jp": 1,
+    "snac-marketing.co.jp": 1,
+    "wakudori.co.jp": 1,
+    "llmoa.ai": 1
    }
   },
   {
@@ -2647,7 +3599,28 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "stock-sun.com",
+      "partner.imitsu.jp",
+      "biz.refo-sumu.jp",
+      "grill.co.jp",
+      "tsukunobi.com",
+      "rearcs.net",
+      "malnage.com"
+     ],
+     "urls": [
+      "https://stock-sun.com/service/reform/",
+      "https://partner.imitsu.jp/useful/info/agency-service",
+      "https://biz.refo-sumu.jp/column_all/column/001",
+      "https://grill.co.jp/marketing-log/3198/",
+      "https://tsukunobi.com/columns/reform-shukyaku-site-hiyo",
+      "https://rearcs.net/gaiheki-tosou-agency/",
+      "https://rearcs.net/house-cleaning-shukyaku-daikou/",
+      "https://malnage.com/reform-shukaku-seika-hoshu-d762e0/",
+      "https://malnage.com/shinki-kaitaku-hoho-d02fcd/"
+     ]
     }
    },
    "ai_answered": true,
@@ -2661,7 +3634,14 @@
     "mirai-style.net": 1,
     "islandbrain.co.jp": 1,
     "tosoma.co.jp": 1,
-    "whitedish.co.jp": 1
+    "whitedish.co.jp": 1,
+    "stock-sun.com": 1,
+    "partner.imitsu.jp": 1,
+    "biz.refo-sumu.jp": 1,
+    "grill.co.jp": 1,
+    "tsukunobi.com": 1,
+    "rearcs.net": 1,
+    "malnage.com": 1
    }
   },
   {
@@ -2729,14 +3709,45 @@
      ]
     },
     "Claude": {
-     "error": "claude -p が失敗しました: You've hit your weekly limit · resets 8am (Asia/Tokyo)\n"
+     "answered": true,
+     "ours": false,
+     "domains": [
+      "fsi.co.jp",
+      "note.com",
+      "seo-best.jp",
+      "axone.co.jp",
+      "auto-aio.jp",
+      "amour-inc.jp",
+      "netbot.jp",
+      "one-produce.co.jp",
+      "uravation.com",
+      "digital-marketing.jp",
+      "bakuri.co.jp",
+      "akarumi.jp",
+      "ai.e-team.co.jp",
+      "web.lacks-japan.co.jp"
+     ],
+     "urls": [
+      "https://www.fsi.co.jp/techtips/quick/1270/",
+      "https://note.com/gentle_ixora5914/n/n4c4f460310c1",
+      "https://seo-best.jp/topics/web/aio/aio/",
+      "https://axone.co.jp/digitalport/aio-measures-case-studies-cv-improvement-ai-search-guide/",
+      "https://auto-aio.jp/media/aio-implementation-guide-seo-strategy",
+      "https://amour-inc.jp/case-study/",
+      "https://www.netbot.jp/aiseo/",
+      "https://one-produce.co.jp/aio-optimization-case-study-structured-data-steps/",
+      "https://uravation.com/media/aio-ai-search-seo-guide/",
+      "https://digital-marketing.jp/seo/what-is-aio/",
+      "https://note.com/bakuri/n/n1aa72ec6b68a",
+      "https://www.bakuri.co.jp/aio-lab/ai-overview/"
+     ]
     }
    },
    "ai_answered": true,
    "ai_ours": false,
    "ai_domains": {
     "ui.userlocal.jp": 1,
-    "note.com": 2,
+    "note.com": 3,
     "okayama-axternet.co.jp": 1,
     "btobmarketing.tmedia.co.jp": 1,
     "youtube.com": 1,
@@ -2749,7 +3760,20 @@
     "en.hello-aioi.com": 1,
     "myaio.com": 1,
     "agent-signal.ai": 1,
-    "aiologic.io": 1
+    "aiologic.io": 1,
+    "fsi.co.jp": 1,
+    "seo-best.jp": 1,
+    "axone.co.jp": 1,
+    "auto-aio.jp": 1,
+    "amour-inc.jp": 1,
+    "netbot.jp": 1,
+    "one-produce.co.jp": 1,
+    "uravation.com": 1,
+    "digital-marketing.jp": 1,
+    "bakuri.co.jp": 1,
+    "akarumi.jp": 1,
+    "ai.e-team.co.jp": 1,
+    "web.lacks-japan.co.jp": 1
    }
   },
   {
