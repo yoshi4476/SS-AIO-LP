@@ -264,6 +264,7 @@ def test_quarterly_research_goes_one_industry_a_day():
         check("集計に失敗したら生の回答も元に戻す", go(q2, full, rc=1), ([("clinic", True)], ["dental"], [True, True], True))
         check("全部済んでいる・調べる月でないときは聞かない",
               (go({"quarter": "2027-Q2", "done": ["dental", "clinic"]}, full)[0], go({}, full, day=(2027, 5, 2))[0]), ([], []))
+        check("同じ日の2回目は次の業種へ進まない（Claude の週の上限を1日で使わない）", go(dict(q2, date="2027-04-02"), full)[0], [])
         check("最後の日まで終わらなければ知らせる", go({}, full, day=(2027, 4, RR.LAST_RETRY))[3], True)
     wf = (ROOT / ".github" / "workflows" / "research.yml").read_text(encoding="utf-8")
     check("門の前に結果を控え、止まったら次の回へ残す",
@@ -271,7 +272,7 @@ def test_quarterly_research_goes_one_industry_a_day():
     check("取り直しの回が、ランキングと業種別の調査の両方を見る",
           [x in wf for x in (f'"0 2 1-{RR.LAST_RETRY} * *"', "ai_ranking.py --missing", "research_refresh.py --scheduled")], [True] * 3)
     check("聞けた答えを次の回へ持ち越し、push の後に公開を起動する",
-          ("key: ai-cache-" in wf and "actions/cache/save" in wf, wf.index("          git push\n") < wf.index("gh workflow run deploy.yml")), (True, True))
+          ("key: ai-cache-" in wf and "actions/cache/save" in wf, wf.index("python scripts/rebase_push.py") < wf.index("gh workflow run deploy.yml")), (True, True))
 
 
 def test_workflows_with_carried_answers_can_push():
@@ -279,12 +280,43 @@ def test_workflows_with_carried_answers_can_push():
     pull = re.compile(r"git pull\b[^\n|&]*--rebase[^\n|&]*")
 
     def bad(text):
+        if "python scripts/rebase_push.py" in text and "git config rebase.autoStash true" not in text:
+            return ["rebase_push.py（控えをよけていない）"]
         return [x for x in pull.findall(text) if "--autostash" not in x]
     wfs = {p.name: p.read_text(encoding="utf-8") for p in (ROOT / ".github" / "workflows").glob("*.yml")}
     carry = {n: t for n, t in wfs.items() if "restore-keys: ai-cache-" in t}
     check("対象の工程を見つけている", sorted(carry), ["industry-research.yml", "research-refill.yml", "research.yml"])
-    check("取り込みで、書き換わった控えをよけている", {n: bad(t) for n, t in carry.items() if bad(t) or not pull.findall(t)}, {})
-    check("よけない書き方は拾う", len(bad('if git pull --rebase -q origin "x" && git push -q; then')), 1)
+    check("取り込みで、書き換わった控えをよけている", {n: bad(t) for n, t in carry.items() if bad(t) or not (pull.findall(t) or "rebase_push.py" in t)}, {})
+    check("よけない書き方は拾う", [len(bad(x)) for x in ('if git pull --rebase -q origin "x" && git push -q; then', "python scripts/rebase_push.py")], [1, 1])
+    check("公開用のページも送る2つの工程は、ぶつかりを解く道具で送る",
+          [n for n, t in carry.items() if re.search(r"git add .*\bsite\b|docs/research-diff-\*\.md site", t) and "python scripts/rebase_push.py" not in t], [])
+    with tempfile.TemporaryDirectory() as tmp:
+        base = Path(tmp)
+
+        def g(cwd, *a):
+            return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.com", *a], cwd=cwd, capture_output=True, text=True, encoding="utf-8")
+
+        def put(d, **kw):
+            for k, v in kw.items():
+                (d / k).write_text(v, encoding="utf-8")
+        g(base, "init", "-q", "--bare", "-b", "master", "hub.git")
+        g(base, "clone", "-q", "hub.git", "a")
+        a = base / "a"
+        put(a, page="前\n", cache="前\n")
+        g(a, "add", "-A"), g(a, "commit", "-qm", "1"), g(a, "push", "-q", "origin", "HEAD:master")
+        g(base, "clone", "-q", "hub.git", "b")
+        put(a, page="先の工程\n")
+        g(a, "commit", "-qam", "2"), g(a, "push", "-q", "origin", "HEAD:master")
+        b = base / "b"
+        for k, v in (("user.name", "t"), ("user.email", "t@example.com"), ("rebase.autoStash", "true")):
+            g(b, "config", k, v)
+        put(b, page="調査\n", data="調査の数字\n")
+        g(b, "add", "-A"), g(b, "commit", "-qm", "3")
+        put(b, cache="書き換わった控え\n")
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "rebase_push.py"), "--branch", "master", "--tries", "1"],
+                           cwd=b, capture_output=True, text=True, encoding="utf-8")
+        got = [g(base / "hub.git", "show", f"master:{f}").stdout for f in ("page", "data", "cache")]
+    check("ページがぶつかり、控えが書き換わっていても、調査の数字は届く", (r.returncode, got), (0, ["先の工程\n", "調査の数字\n", "前\n"]))
 
 def test_gate_workflows_have_japanese_font():
     print("\n■ 公開の前に門を回す工程は、図の門に要る日本語フォントと claude を入れる（業種調査が止まった。2027-01-02）")

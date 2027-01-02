@@ -150,8 +150,10 @@ jobs:
           for p in docs/announcements data/social_queue.jsonl; do if [ -e "$p" ]; then git add "$p"; fi; done
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -q -m "research: ${MODE} $(date '+%Y-%m-%d')"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || { git rebase --abort; exit 1; }
-          git push
+          # ほかの工程が先に公開用のページ（site/）を作り直しているとぶつかる。先に入った側を残して送り、
+          # 公開（deploy.yml）が data/ から作り直す。持ち越した控えは書き換わったままなので、よけて取り込む（2027-01-02）
+          git config rebase.autoStash true
+          python scripts/rebase_push.py || { echo "::error::push できませんでした"; exit 1; }
           # GITHUB_TOKEN の push では他のワークフローが動かないので、公開を明示的に起動する
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::公開を起動できませんでした（次の push で反映されます）"
 

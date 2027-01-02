@@ -29,12 +29,16 @@ def quarter(d):
     return f"{d.year}-Q{(d.month - 1) // 3 + 1}"
 
 
+def state():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
 def done(q):
     """その四半期に調べ直した業種"""
-    try:
-        d = json.loads(STATE.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return []
+    d = state()
     return list(d.get("done") or []) if d.get("quarter") == q else []
 
 
@@ -53,6 +57,9 @@ def main():
     left = [i for i in QP.INDS if i not in fin]
     if not left or ("--scheduled" in sys.argv and today.month not in MONTHS):
         print("RESEARCH_OK=already（この四半期は調べ済みか、調べる月ではありません）")
+        return 0
+    if fin and "--scheduled" in sys.argv and state().get("date") == today.isoformat():
+        print("RESEARCH_OK=already（今日の1業種は済んでいます。次は明日の回）")
         return 0
     last = "--scheduled" in sys.argv and today.day >= LAST_RETRY
     ind = left[0]

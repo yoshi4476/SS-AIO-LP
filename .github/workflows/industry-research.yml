@@ -129,17 +129,12 @@ jobs:
           for p in data/research data/ai_survey data/subsidy_survey docs/research-diff-*.md site; do if [ -e "$p" ]; then git add "$p"; fi; done
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -q -m "業種調査の更新 $(date '+%Y-%m-%d')"
-          # --autostash: 持ち越した控え（data/ai_cache）は git にもあるので、書き換わったまま残る。無いと取り込みが必ず止まる（2027-01-02）
-          for i in 1 2 3; do
-            if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then
-              # GITHUB_TOKEN の push では deploy.yml が動かないので、公開を明示的に起動する
-              GH_TOKEN="${{ github.token }}" gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::公開を起動できませんでした"
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            sleep 5
-          done
-          echo "::error::push できませんでした"; exit 1
+          # ほかの工程が先に公開用のページ（site/）を作り直しているとぶつかる。先に入った側を残して送り、
+          # 公開（deploy.yml）が data/ から作り直す。持ち越した控えは書き換わったままなので、よけて取り込む（2027-01-02）
+          git config rebase.autoStash true
+          python scripts/rebase_push.py || { echo "::error::push できませんでした"; exit 1; }
+          # GITHUB_TOKEN の push では deploy.yml が動かないので、公開を明示的に起動する
+          GH_TOKEN="${{ github.token }}" gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::公開を起動できませんでした"
 
       # コーポレート（Next.js・別リポジトリ）の調査ページは、中身を配信先に置いて push する
       - name: コーポレートの調査ページを配信
