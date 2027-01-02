@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""業種調査を、まだ集計の無い業種から順に、サブスクと無料枠だけで回す（課金APIは使わない）。
+"""業種調査を、まだ集計の無い業種から順に、契約の枠の ChatGPT と Claude だけで回す（課金APIは使わない）。
 
 1回の実行は --minutes で打ち切り、次の実行で続きから（答えは30日キャッシュされるので、途中まで聞いた分は聞き直さない）。
 
@@ -76,7 +76,7 @@ def main():
             print(f"RESEARCH_RUN=paused 残り時間が足りないので次の実行で続ける（済: {done}）")
             return 0
         print(f"■ {name}（{slug}）{'（ChatGPT の聞き直し）' if thin(slug) else ''}", flush=True)
-        # Claude・Gemini の答えは30日キャッシュされるので、聞き直しで課金や二重の負荷は出ない
+        # 答えは30日キャッシュされるので、聞き直しで課金や二重の負荷は出ない
         # 生の回答がある業種は欠けた問いだけを聞き足す。--sub で聞き直すと生の回答を丸ごと書き直し、
         # その回に聞かなかった Gemini・Perplexity の答えが消えていた（2026-10-05 に6業種）
         mode = "--refill" if (ROOT / "data" / "research" / f"{slug}-raw.json").is_file() else "--sub"

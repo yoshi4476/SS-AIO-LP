@@ -136,16 +136,19 @@ def industry_spec(hl):
 
 
 def ranking_spec(cur, names, url):
-    """ランキングの図。各業種の1位のサイトが、出典つきで答えた質問のうち何問の出典になったか（集計のまま）"""
+    """ランキングの図。各業種の1位のサイトが、出典つきの答えのうちいくつで出典になったか（集計のまま）"""
+    import ai_ranking as AK
+    u = AK.unit(cur)
     rows = []
     for ind, d in cur["industries"].items():
         if not d.get("top"):
             continue
         dom, _, n = d["top"][0]
-        rows.append((f"{names.get(ind, ind)}　1位 {dom}", n, d["answered"], f"{n}/{d['answered']}問"))
+        rows.append((f"{names.get(ind, ind)}　1位 {dom}", n, d["answered"], f"{n}/{d['answered']}{u}"))
     return {"title": "AIが出典にするサイト：各業種の1位",
             "sub": f"{ym_text(cur['date'])}調べ・{cur['engine']}・「{cur['group']}」の質問",
-            "groups": [("1位のサイトが出典になった質問の数（出典つきで答えた質問のうち）", rows)],
+            "groups": [("1位のサイトが出典になった回答の数（出典つきの回答のうち）" if u == "回答"
+                        else "1位のサイトが出典になった質問の数（出典つきで答えた質問のうち）", rows)],
             "foot": f"出典: {org_label(LAB)}　{url}"}
 
 

@@ -1,4 +1,4 @@
-# 業種別のAI調査と、記事の問いをAIに聞いた調査（3か月に1回。ChatGPT は Codex、Claude は Claude Code、Gemini は月の上限の中で）
+# 業種別のAI調査と、記事の問いをAIに聞いた調査（3か月に1回。ChatGPT は Codex、Claude は Claude Code。どちらも契約の枠で、追加の費用はかからない）
 # 2026-10-04 まで手元のパソコンで回しており、電源が切れると止まった。CI に移す。
 # 未完了の業種と、ChatGPT の回答が足りない業種（利用上限で取れなかった分）だけを回す。
 # 利用上限に当たったら research_run.py が明けるまで待つ。答えは data/ai_cache をキャッシュで持ち越す。
@@ -6,7 +6,7 @@ name: 業種調査
 
 on:
   schedule:
-    - cron: "0 18 1 1,4,7,10 *"   # 3か月に1回（1・4・7・10月の2日 03:00 JST）。答えは月ごとに大きく変わらず、ChatGPT の利用上限と Gemini の料金を食うため（2026-10-04）
+    - cron: "0 18 1 1,4,7,10 *"   # 3か月に1回（1・4・7・10月の2日 03:00 JST）。答えは月ごとに大きく変わらず、契約の枠を食うため（2026-10-04）
   workflow_dispatch:
 
 concurrency:
@@ -72,7 +72,6 @@ jobs:
       - name: AIに聞く記事を選ぶ
         env:
           GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # 選ぶだけなら使わない。スクリプトが読む鍵は渡しておく（門 gates_history_d）
         run: |
           trap 'rm -f indexing-service-account.json' EXIT
           printf '%s' "$GCP_SERVICE_ACCOUNT_JSON" > indexing-service-account.json
@@ -82,10 +81,6 @@ jobs:
       - name: 調べる（未完了・ChatGPT が足りない業種だけ）
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          # Gemini は月の検索回数を管制塔の台帳で数える（残りが無ければ呼ばない）
-          HUB_URL: ${{ secrets.HUB_URL }}
-          HUB_SECRET: ${{ secrets.HUB_SECRET }}
           PYTHONIOENCODING: utf-8
         run: |
           python scripts/research_extra.py --draft 2>&1 | tail -5 || true
@@ -134,8 +129,9 @@ jobs:
           for p in data/research data/ai_survey data/subsidy_survey docs/research-diff-*.md site; do if [ -e "$p" ]; then git add "$p"; fi; done
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -q -m "業種調査の更新 $(date '+%Y-%m-%d')"
+          # --autostash: 持ち越した控え（data/ai_cache）は git にもあるので、書き換わったまま残る。無いと取り込みが必ず止まる（2027-01-02）
           for i in 1 2 3; do
-            if git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q; then
+            if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then
               # GITHUB_TOKEN の push では deploy.yml が動かないので、公開を明示的に起動する
               GH_TOKEN="${{ github.token }}" gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::公開を起動できませんでした"
               exit 0

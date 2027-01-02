@@ -101,7 +101,7 @@ def industry_page(ind):
             else:
                 a = (f'{hl["lp"]}%／{hl["lc"]}%', f'{T["owner"]}を探す質問で、出典になった{T["portal"]}と{T["owner_site"]}（ほぼ同じ）')
             research = (f'<div class="rs-box"><h3>自社調査: {_h.escape(hl["name"])}の質問に、AIは何を出典に答えるか'
-                        f'（{hl["questions"]}問×4つのAI・{hl["date"]}）</h3><div style="display:grid;grid-template-columns:1fr 1fr;gap:6mm">'
+                        f'（{hl["questions"]}問×{hl["n_engines"]}つのAI・{hl["date"]}）</h3><div style="display:grid;grid-template-columns:1fr 1fr;gap:6mm">'
                         f'<div><p class="rs-n">{_h.escape(a[0])}</p><p>{_h.escape(a[1])}</p></div>'
                         f'<div><p class="rs-n">{hl["oa"]}%</p><p>{_h.escape(T["other_short"])}を調べる質問で、回答が{_h.escape(T["owner_site"])}を1つ以上出典にしていた割合</p></div>'
                         f'</div><p class="note">詳細: {hl["url"]}</p></div>')

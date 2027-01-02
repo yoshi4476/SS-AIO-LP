@@ -1996,7 +1996,7 @@ def build_ranking_page():
     u = "/research/ranking/"
     # 説明文には集計の方法を足す（本文の冒頭に書いてある方法そのもの）
     page = BLOG_PAGE.format(items=body, **page_shell(title, desc, [
-        "毎月1日に業種ごとの質問をGemini（Google検索つき）に聞き、答えの出典になったサイトを数えています。"]))
+        "毎月、業種ごとの質問をWeb検索つきのAIに聞き、答えの出典になったサイトを数えています。"]))
     page = page.replace(f"{SITE_URL}/blog/", SITE_URL + u)
     page = re.sub(r'<input type="search" id="blogSearch".*?</div>\n', "", page, count=1, flags=re.S)
     page = re.sub(r'<nav class="breadcrumb".*?</nav>', lambda m: (

@@ -168,52 +168,123 @@ def test_unanswered_pairs_are_asked_again():
           ("ai_cite_check.py --missing" in wf, "compete.py --missing" in wf, "-weekly" in wf), (True, True, True))
 
 
-def test_paid_research_is_not_lost_or_paid_twice():
-    print("\n■ 有料の調査: 門で止まっても結果を残し、同じ四半期に二度払わず、Claude が上限の日は始めない（2027-01-01）")
+RESEARCH = ("ChatGPT", "Claude")
+
+
+def fake_raw(ok, n=20, err="ChatGPT は利用上限です"):
+    """各AIが ok[AI] 問まで a.example を出典に答えた生の回答"""
+    return {"industry": "dental", "date": "2027-04-02", "engines": list(RESEARCH), "answers": {
+        f"q{i}": {"group": "地域で探す", **{e: {"urls": ["https://www.a.example/x", "https://a.example/y"] if i < ok[e] else [],
+                                                "error": "" if i < ok[e] else err} for e in RESEARCH}} for i in range(n)}}
+
+
+def test_research_uses_only_subscriptions():
+    print("\n■ 調査はお金を使わない: 聞くのは契約の枠の ChatGPT と Claude だけ（2027-01-02 運用者の決定）")
+    import ai_cite_check as AC
+    import industry_ai_sources as IAS
+    import subsidy_survey as SV
+    asked = []
+
+    def eng(name):
+        return lambda q: asked.append(name) or ["https://a.example/"]
+    free = {e: eng(e) for e in RESEARCH}
+    with patched((AC, "subscription_engines", lambda site=None: free), (AC, "engines_available", lambda site=None: {"Gemini": eng("Gemini"), "Perplexity": eng("Perplexity")}),
+                 (AC, "gemini_budget_ok", lambda: True), (AC, "_env", lambda k: "x"),
+                 (IAS, "questions", lambda ind: [("地域で探す", "a"), ("費用", "b")])), contextlib.redirect_stdout(io.StringIO()):
+        raw = IAS.ask_all("dental", sub=True)
+        check("業種別の調査が聞くAI", (raw["engines"], sorted(set(asked))), (list(RESEARCH), list(RESEARCH)))
+        asked.clear()
+        check("種類を渡すと、その質問だけを聞く（ランキング）", (list(IAS.ask_all("dental", sub=True, group="地域で探す")["answers"]), len(asked)), (["a"], 2))
+        asked.clear()
+        with tempfile.TemporaryDirectory() as tmp, patched((SV, "questions", lambda *a: ["a"]), (SV, "classify", lambda r: {}), (SV, "out_dir", lambda s: Path(tmp))):
+            check("記事の問いの調査が聞くAI", (SV.survey("x", "ai-lab")["engines"], sorted(set(asked))), (list(RESEARCH), list(RESEARCH)))
+    raw = {"engines": list(RESEARCH), "answers": {"q": {"group": "g"}}}
+    with tempfile.TemporaryDirectory() as tmp, patched((AC, "CACHE_DIR", Path(tmp))):
+        import hashlib
+        f = Path(tmp) / "Gemini" / (hashlib.md5("Gemini\nq".encode()).hexdigest() + ".json")
+        f.parent.mkdir()
+        f.write_text('{"urls": ["https://old.example/"]}', encoding="utf-8")
+        IAS.fill_from_cache(raw)
+    check("古い Gemini の控えを、新しい調査に混ぜない", "Gemini" in raw["answers"]["q"], False)
+    paid = ("GEMINI_API_KEY", "OPENAI_API_KEY", "PERPLEXITY_API_KEY")
+    bad = [f"{n}: {k}" for n in ("research.yml", "industry-research.yml", "research-refill.yml") for k in paid
+           if k in (ROOT / ".github" / "workflows" / n).read_text(encoding="utf-8")]
+    check("調査の3つの工程に、従量課金の鍵を渡していない", bad, [])
+
+
+def test_quarterly_research_goes_one_industry_a_day():
+    print("\n■ 四半期の調査: 1回に1業種。答えが足りない回は前回の数字のまま、次の回が続きから（2027-01-01 は結果ごと消えた）")
     from datetime import date
     import ai_cite_check as AC
     import industry_ai_sources as IAS
+    import question_pages as QP
     import research_refresh as RR
     check("四半期の数え方", [RR.quarter(date(2027, m, 1)) for m in (1, 3, 4, 12)], ["2027-Q1", "2027-Q1", "2027-Q2", "2027-Q4"])
-
-    def limited(q):
-        raise AC.UsageLimit("Claude", datetime(2027, 1, 2, 8, 5))
-
-    def broken(q):
-        raise RuntimeError("別の失敗")
-    check("上限だけを上限と読む", [bool(RR.claude_limited(f)) for f in (limited, broken, lambda q: [])], [True, False, False])
-    ran = []
-
-    def ask(*a, **k):
-        ran.append(1)
-        raise RuntimeError("聞き始めた所で止める（この先は本物の配布物を作り直す）")
-
-    class Day(date):
-        @classmethod
-        def today(cls):
-            return cls(2027, 4, 2)
     with tempfile.TemporaryDirectory() as tmp:
-        st = Path(tmp) / "refresh_state.json"
+        st, out = Path(tmp) / "state.json", Path(tmp)
 
-        def go(state, lim, argv):
-            st.write_text(json.dumps({"paid": state}), encoding="utf-8")
+        def go(state, ok, argv=("--scheduled",), day=(2027, 4, 2), rc=0):
+            st.write_text(json.dumps(state), encoding="utf-8")
+            for i in ("dental", "clinic"):
+                (out / f"{i}-raw.json").write_text("前回", encoding="utf-8")
+            asked = []
+
+            class Day(date):
+                @classmethod
+                def today(cls):
+                    return cls(*day)
+
+            def ask(ind, sub=False, **k):
+                asked.append((ind, sub))
+                return fake_raw(ok, 100)
             buf = io.StringIO()
-            with patched((RR, "STATE", st), (RR, "date", Day), (RR, "claude_limited", lambda: lim), (RR, "estimate", lambda: (1, 1.0)),
-                         (RR.subprocess, "run", ask),
-                         (IAS, "CLASS_FILE", Path(tmp) / "none.json"), (sys, "argv", ["x"] + argv)), \
-                    contextlib.redirect_stdout(buf):
-                ran.clear()
-                with contextlib.suppress(Exception):
+            fake_mod = type(sys)("checklist_make")
+            fake_mod.main = lambda: None
+            had = sys.modules.get("checklist_make")
+            sys.modules["checklist_make"] = fake_mod
+            try:
+                with patched((RR, "STATE", st), (RR, "date", Day), (IAS, "OUT", out), (IAS, "ask_all", ask), (QP, "INDS", ["dental", "clinic"]),
+                             (QP, "build_data", lambda ind: None), (AC, "subscription_engines", lambda site=None: dict.fromkeys(RESEARCH)),
+                             (RR.subprocess, "run", lambda *a, **k: subprocess.CompletedProcess(a, rc, "", "集計の失敗")),
+                             (sys, "argv", ["x", *argv])), contextlib.redirect_stdout(buf):
                     RR.main()
-            return bool(ran)
-        check("定時: 払い終えた四半期は聞かない", go("2027-Q2", "", ["--scheduled"]), False)
-        check("定時: まだ払っていない四半期は聞く", go("2027-Q1", "", ["--scheduled"]), True)
-        check("Claude が上限なら聞かない", go("2027-Q1", "上限", ["--scheduled"]), False)
+            finally:
+                if had is None:
+                    sys.modules.pop("checklist_make")
+                else:
+                    sys.modules["checklist_make"] = had
+            kept = [(out / f"{i}-raw.json").read_text(encoding="utf-8") == "前回" for i in ("dental", "clinic")]
+            return asked, json.loads(st.read_text(encoding="utf-8")).get("done"), kept, "要対応" in buf.getvalue()
+        full, q2 = {"ChatGPT": 95, "Claude": 90}, {"quarter": "2027-Q2", "done": ["dental"]}
+        check("前の四半期の記録しか無ければ最初の業種を、契約の枠で聞く",
+              go({"quarter": "2027-Q1", "done": ["dental", "clinic"]}, full), ([("dental", True)], ["dental"], [False, True], False))
+        check("次の回は残りの業種。全部済んだら提案書の作り直しを知らせる", go(q2, full), ([("clinic", True)], ["dental", "clinic"], [True, False], True))
+        check("片方のAIの答えが8割に満たなければ、前回の数字のまま・済みにしない",
+              go(q2, {"ChatGPT": 79, "Claude": 100}), ([("clinic", True)], ["dental"], [True, True], False))
+        check("集計に失敗したら生の回答も元に戻す", go(q2, full, rc=1), ([("clinic", True)], ["dental"], [True, True], True))
+        check("全部済んでいる・調べる月でないときは聞かない",
+              (go({"quarter": "2027-Q2", "done": ["dental", "clinic"]}, full)[0], go({}, full, day=(2027, 5, 2))[0]), ([], []))
+        check("最後の日まで終わらなければ知らせる", go({}, full, day=(2027, 4, RR.LAST_RETRY))[3], True)
     wf = (ROOT / ".github" / "workflows" / "research.yml").read_text(encoding="utf-8")
     check("門の前に結果を控え、止まったら次の回へ残す",
           wf.index("pending/research.patch\n          if [") < wf.index("python tests/test_gates.py") and "if: failure() && hashFiles('pending/research.patch')" in wf, True)
-    check("やり直しの回がある", '"0 2 2-6 * *"' in wf and "ai_ranking.py --missing" in wf and "research_refresh.py --scheduled" in wf, True)
+    check("取り直しの回が、ランキングと業種別の調査の両方を見る",
+          [x in wf for x in (f'"0 2 1-{RR.LAST_RETRY} * *"', "ai_ranking.py --missing", "research_refresh.py --scheduled")], [True] * 3)
+    check("聞けた答えを次の回へ持ち越し、push の後に公開を起動する",
+          ("key: ai-cache-" in wf and "actions/cache/save" in wf, wf.index("          git push\n") < wf.index("gh workflow run deploy.yml")), (True, True))
 
+
+def test_workflows_with_carried_answers_can_push():
+    print("\n■ 答えの控えを持ち越す工程: 控えが書き換わったままでも送り出せる（2027-01-02 は24本ぶんの答えが公開されずに止まった）")
+    pull = re.compile(r"git pull\b[^\n|&]*--rebase[^\n|&]*")
+
+    def bad(text):
+        return [x for x in pull.findall(text) if "--autostash" not in x]
+    wfs = {p.name: p.read_text(encoding="utf-8") for p in (ROOT / ".github" / "workflows").glob("*.yml")}
+    carry = {n: t for n, t in wfs.items() if "restore-keys: ai-cache-" in t}
+    check("対象の工程を見つけている", sorted(carry), ["industry-research.yml", "research-refill.yml", "research.yml"])
+    check("取り込みで、書き換わった控えをよけている", {n: bad(t) for n, t in carry.items() if bad(t) or not pull.findall(t)}, {})
+    check("よけない書き方は拾う", len(bad('if git pull --rebase -q origin "x" && git push -q; then')), 1)
 
 def test_gate_workflows_have_japanese_font():
     print("\n■ 公開の前に門を回す工程は、図の門に要る日本語フォントと claude を入れる（業種調査が止まった。2027-01-02）")
@@ -258,47 +329,41 @@ def test_ci_logs_are_readable_with_new_gh():
     check("ほかの失敗では取り直さず、理由をそのまま出す", ("HTTP 404" in got, calls), (True, [False]))
 
 
-def test_ranking_survives_one_busy_answer():
-    print("\n■ 月次ランキング: 1問の混雑や空の答えで約100問を捨てない。枠切れと続けての停止ではやめる（2027-01-02）")
-    import urllib.error
-    import ai_cite_check as AC
+def test_ranking_counts_answers_of_two_engines():
+    print("\n■ 月次ランキング: ChatGPT と Claude の回答を数え、足りない月は残さず、聞くAIが替わった月は前月と比べない（2027-01-02）")
     import ai_ranking as K
-    import ai_recheck as AR
     import industry_ai_sources as IAS
     import question_pages as QP
-    waits, calls = [], []
+    import research_announce as RA
+    import research_cite as RC
 
-    def go(answer, budget=True):
-        waits.clear()
-        calls.clear()
+    def go(ok):
+        with tempfile.TemporaryDirectory() as tmp, \
+                patched((K, "OUT", Path(tmp)), (QP, "INDS", ["dental"]), (IAS, "ask_all", lambda ind, sub=False, group=None: fake_raw(ok) if sub and group == K.GROUP else 1 / 0),
+                        (IAS, "classify", lambda raw: lambda d, u="": "portal")), contextlib.redirect_stdout(io.StringIO()):
+            return K.run(), len(list(Path(tmp).glob("*.json")))
+    cur, n = go({"ChatGPT": 20, "Claude": 18})
+    d = cur["industries"]["dental"]
+    check("1つの回答で同じサイトは1回だけ数え、2つのAIの回答を足す", (n, d["questions"], d["answered"], d["top"]), (1, 20, 38, [["a.example", "portal", 38]]))
+    check("片方のAIの答えが足りない月は残さない", go({"ChatGPT": 20, "Claude": K.MIN_ANSWERED - 1}), (None, 0))
+    old = {"ym": "2026-12", "date": "2026-12-03", "engine": "Gemini（Google検索つき）", "group": K.GROUP,
+           "industries": {"dental": {"questions": 20, "answered": 19, "top": [["b.example", "portal", 18]]}}}
+    check("数え方の単位と、前月と比べてよいか", (K.unit(cur), K.unit(old), K.comparable(cur, old), K.comparable(cur, cur)), ("回答", "問", False, True))
 
-        def ask(q):
-            calls.append(q)
-            r = answer(q, calls.count(q))
-            if isinstance(r, Exception):
-                raise r
-            return "本文", r
-        with tempfile.TemporaryDirectory() as tmp:
-            with patched((K, "OUT", Path(tmp)), (K.time, "sleep", waits.append), (AR, "ask", ask),
-                         (AC, "gemini_budget_ok", lambda: budget), (QP, "INDS", ["dental"]),
-                         (IAS, "questions", lambda ind: [(K.GROUP, f"q{i}") for i in range(20)])), \
-                    contextlib.redirect_stdout(io.StringIO()):
-                got = K.run()
-            return got and got["industries"]["dental"]["answered"], len(list(Path(tmp).glob("*.json")))
-    ok = ["r.example"]
-
-    def http(code):
-        return urllib.error.HTTPError("u", code, "x", {}, None)
-    check("応答待ち切れの1問は聞き直して取る",
-          (go(lambda q, n: TimeoutError("timed out") if q == "q3" and n == 1 else ok), waits), ((20, 1), [K.WAITS[0]]))
-    check("聞き直しても通らない1問と、空の答えの1問は、答えなかった数に入れて続ける",
-          go(lambda q, n: http(503) if q == "q3" else AR.NoAnswer(q) if q == "q9" else ok), (18, 1))
-    check("枠切れ（429）は聞き直さずにやめ、途中の数字を残さない",
-          (go(lambda q, n: http(429) if q == "q3" else ok), len(calls), waits), ((None, 0), 4, []))
-    check("月の検索回数を使い切ったらやめる", (go(lambda q, n: AR.NoAnswer(q), budget=False), len(calls)), ((None, 0), 1))
-    check("続けて止まる日は、上限の問数でやめる",
-          (go(lambda q, n: http(503)), len(set(calls))), ((None, 0), K.MAX_BUSY))
-    check("答えが足りない業種があれば残さない", go(lambda q, n: [] if int(q[1:]) < 6 else ok), (None, 0))
+    def page(*ms):
+        with patched((K, "months", lambda: [m["ym"] for m in ms]), (K, "load", lambda ym: next(m for m in ms if m["ym"] == ym))):
+            return " ".join(K.body())
+    first = page(old, cur)
+    check("AIが替わった月のページ: 回答で数え、替えたことを書き、順位の動きを出さない",
+          ("38/38回答" in first, "前月の順位とは比べていません" in first, "初登場" in first, "Gemini" in first), (True, True, False, False))
+    nxt = page(dict(cur, ym="2026-11"), cur)
+    check("同じAIの月どうしは比べる", ("前月の順位とは比べていません" in nxt, '<td class="rk-m">→</td>' in nxt), (False, True))
+    was = page(old)
+    check("前のAIの月の表示は変えない", ("18/19問" in was, "Gemini（Google検索つき）" in was), (True, True))
+    check("図の単位も合わせる", [RC.ranking_spec(c, {}, "u")["groups"][0][1][0][3] for c in (cur, old)], ["38/38回答", "18/19問"])
+    title, md, posts, wh = RA.compose(cur, old)
+    check("お知らせ: 前月と比べず、集計に無い数字を書かない",
+          ("前月とは比べていません" in md, "出典つきの38回答のうち38回答" in md, RA.problems(md + "\n".join(posts.values()), cur, old, wh)), (True, True, []))
 
     class Late(datetime):
         @classmethod
@@ -310,7 +375,7 @@ def test_ranking_survives_one_busy_answer():
         K.main()
     check("やり直しの最後の日まで取れなければ知らせる", buf.getvalue().startswith("要対応"), True)
     wf = (ROOT / ".github" / "workflows" / "research.yml").read_text(encoding="utf-8")
-    check("最後の日は工程の予定と同じ", f'"0 2 2-{K.LAST_RETRY_DAY} * *"' in wf, True)
+    check("最後の日は工程の予定と同じ", f'"0 2 1-{K.LAST_RETRY_DAY} * *"' in wf, True)
 
 
 def test_article_survey_picks_with_the_key_and_asks_without_it():

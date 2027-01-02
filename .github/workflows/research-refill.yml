@@ -111,8 +111,9 @@ jobs:
           git add data/research
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
           git commit -q -m "業種調査の ChatGPT の聞き足し $(date '+%Y-%m-%d')"
+          # --autostash: 持ち越した控え（data/ai_cache）は git にもあるので、書き換わったまま残る。無いと取り込みが必ず止まる（2027-01-02）
           for i in 1 2 3; do
-            if git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q; then
+            if git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push -q; then
               # GITHUB_TOKEN の push では他のワークフローが動かないので、公開を明示的に起動する
               gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::公開を起動できませんでした（次の push で反映されます）"
               exit 0

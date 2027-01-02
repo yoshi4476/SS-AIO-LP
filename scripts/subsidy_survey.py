@@ -7,7 +7,7 @@
 公的機関のページを根拠にしない回答が多いことは、読者が公式で確かめるべき理由そのもので、
 ほかのサイトには無い数字になる。
 
-課金APIは使わない（ChatGPT・Claude はサブスク、Gemini は無料枠。答えは30日キャッシュ）。
+課金APIは使わない（ChatGPT・Claude の契約の枠だけ。答えは30日キャッシュ）。
 分類はルールだけで行う（公的機関＝go.jp・lg.jp など。判断の割れる分類を機械に任せない）。
 
   python scripts/subsidy_survey.py <slug> [<slug> ...]   # 聞いて data/subsidy_survey/<slug>.json に残す
@@ -128,10 +128,6 @@ def survey(slug, site=None):
     site = site or site_of(slug)
     AC.NEED_TEXT = True        # 「何と答えたか」を数えるので、本文の無い古いキャッシュは使わない
     eng = AC.subscription_engines()
-    # Gemini も聞く。答えは30日キャッシュから先に使い（追加の料金なし）、新しく聞く分だけ
-    # 月の検索回数の上限の中で呼ぶ（ask_gemini が残りを確かめ、無ければ呼ばない）
-    if AC._env("GEMINI_API_KEY"):
-        eng["Gemini"] = AC._cached("Gemini", AC.ask_gemini)
     qs = questions(slug, site)
     tasks = [(q, n) for q in qs for n in eng]
 

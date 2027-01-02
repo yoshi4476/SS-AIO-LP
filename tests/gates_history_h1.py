@@ -261,7 +261,7 @@ def test_research_refill_keeps_existing_answers_and_runs_in_ci():
     import industry_ai_sources as IAS
     raw = {"engines": ["ChatGPT", "Claude"], "answers": {"問": {"group": "g", "ChatGPT": {"urls": ["https://a.jp/"], "error": ""}}}}
     IAS.fill_from_cache(raw)
-    check("埋め戻しは、その調査で使ったAIと Gemini だけ（試しの Perplexity を混ぜない）", "Perplexity" in raw["engines"], False)
+    check("埋め戻しは、その調査で使ったAIだけ（試しの Perplexity を混ぜない）", "Perplexity" in raw["engines"], False)
     wf = (ROOT / ".github" / "workflows" / "research-refill.yml").read_text(encoding="utf-8")
     check("CI: 毎日回し、更新されたログイン情報を Secrets に戻し、公開を起動する",
           ("cron:" in wf, "gh secret set CODEX_AUTH_JSON" in wf, "gh workflow run deploy.yml" in wf), (True, True, True))
@@ -285,7 +285,7 @@ def test_ai_visits_are_not_counted_as_organic():
             return type("Rep", (), {"rows": [R("Organic Search", "google", 128), R("Organic Search", "openai", 10)]})
     got = M.ai_out_of_organic(GA(), "p", "2026-09-01", "2026-09-30", [("Organic Search", 138), ("AI Assistant", 27)])
     check("自然検索から引き、AI経由に足す", dict(got), {"Organic Search": 128, "AI Assistant": 37})
-    for wf in ("research-refill.yml", "photo-shelf.yml", "industry-research.yml"):
+    for wf in ("research-refill.yml", "photo-shelf.yml", "industry-research.yml", "research.yml"):
         s = (ROOT / ".github" / "workflows" / wf).read_text(encoding="utf-8")
         check(f"{wf}: Codex を使う工程は同じ順番待ちで、更新されたログイン情報を戻す",
               ("group: industry-research" in s, "gh secret set CODEX_AUTH_JSON" in s), (True, True))

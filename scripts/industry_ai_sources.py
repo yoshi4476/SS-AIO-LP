@@ -236,17 +236,12 @@ def estimate(n):
     return usd
 
 
-def ask_all(ind, workers=6, sub=False):
+def ask_all(ind, workers=6, sub=False, group=None):
+    """全部の質問（group を渡すとその種類だけ）を聞く"""
     import ai_cite_check as AC
-    # sub=True は課金APIを使わない（ChatGPT・Claude はサブスク、Gemini は無料枠）
+    # sub=True は課金APIを使わない。契約の枠の ChatGPT と Claude だけ（2027-01-02 運用者の決定: お金を使わず、この2つでよい）
     eng = AC.subscription_engines() if sub else AC.engines_available()
-    if sub and AC.gemini_budget_ok():
-        # 説明には「Gemini は無料枠」とあるのに、sub では Gemini を入れていなかった（2026-10-21 システム開発の調査が2つの AI だけに
-        # なった）。月の無料枠の残りがあるときは Gemini も聞く（従量課金の API は使わない）
-        g = AC.engines_available().get("Gemini")
-        if g:
-            eng = {**eng, "Gemini": g}
-    qs = questions(ind)
+    qs = [(g, q) for g, q in questions(ind) if group in (None, g)]
     tasks = [(g, q, name) for g, q in qs for name in eng]
     res = defaultdict(dict)
 
@@ -278,9 +273,9 @@ def fill_from_cache(raw):
     import hashlib
     import ai_cite_check as AC
     n = 0
-    # その業種の調査で使ったAIと、予算で外れることのある Gemini だけ。別の時期に試しで聞いた答え
-    # （例: 外壁塗装の Perplexity 1件）を混ぜると、聞いたAIの数が実際より多く書かれてしまう
-    targets = set(raw.get("engines") or []) | {"Gemini"}
+    # その業種の調査で使ったAIだけ。別の時期に試しで聞いた答え（例: 外壁塗装の Perplexity 1件）を混ぜると、
+    # 聞いたAIの数が実際より多く書かれてしまう
+    targets = set(raw.get("engines") or [])
     for q, by in raw["answers"].items():
         for eng, names in CACHE_NAMES.items():
             if eng not in targets or (by.get(eng) or {}).get("urls"):
@@ -452,6 +447,13 @@ TEXT = {"dental": {
 
 ENGINE_NOTE = {"ChatGPT": "gpt-4.1-mini＋Web検索", "Gemini": "Gemini Flash＋Google検索", "Perplexity": "Agent API（fast）",
                "Claude": "Claude Sonnet＋Web検索"}
+
+
+def engine_note(e, s):
+    """AIの版の注記。従量課金の回（Perplexity も聞いた回）だけ gpt-4.1-mini で、契約の枠の回は ChatGPT の Codex で聞いている"""
+    if e == "ChatGPT" and "Perplexity" not in (s.get("engines") or []):
+        return "ChatGPT の契約版（Codex）＋Web検索"
+    return ENGINE_NOTE.get(e, "")
 
 
 # 業種ハブ（data/industries.json の slug）→ 調査。記事・業種ハブ・提案書・調査ページがここを見る
@@ -1103,7 +1105,7 @@ def render(ind):
         f"<td>{pct(c, 'public')}%</td><td>{apct(g, 'clinic')}%</td><td>{apct(g, 'portal')}%</td></tr>"
         for g, c in s["by_group"].items())
     eng_rows = "".join(
-        f"<tr><th>{H.escape(e)}<br><small>{ENGINE_NOTE.get(e, '')}</small></th><td>{s['answered'].get(e, 0)}/{s['questions']}</td>"
+        f"<tr><th>{H.escape(e)}<br><small>{engine_note(e, s)}</small></th><td>{s['answered'].get(e, 0)}/{s['questions']}</td>"
         f"<td>{round(s['sources'][e] / max(s['answered'][e], 1), 1)}</td><td>{pct(c, 'clinic')}%</td><td>{pct(c, 'portal')}%</td></tr>"
         for e, c in s["by_engine"].items())
     portals = "、".join(H.escape(d) for d, _ in s["portal_top"][:6])
@@ -1219,12 +1221,12 @@ def main():
     ap.add_argument("--industry", default="dental", choices=sorted(QUESTIONS))
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--classify", action="store_true")
-    ap.add_argument("--sub", action="store_true", help="課金APIを使わず、サブスクと無料枠だけで聞く")
+    ap.add_argument("--sub", action="store_true", help="課金APIを使わず、契約の枠の ChatGPT と Claude だけで聞く")
     ap.add_argument("--refill", action="store_true", help="既にある答えは残し、ChatGPT の欠けた問いだけを聞き足す")
     ap.add_argument("--restore", action="store_true", help="AIは呼ばず、キャッシュから欠けた答えを埋め戻して集計し直す")
     a = ap.parse_args()
     qs = questions(a.industry)
-    cost = "課金なし（ChatGPT・Claude はサブスク、Gemini は無料枠）" if a.sub else f"見積もり 約${estimate(len(qs)):.1f}（Claudeはサブスク・Geminiは無料枠）"
+    cost = "課金なし（ChatGPT・Claude の契約の枠）" if a.sub else f"見積もり 約${estimate(len(qs)):.1f}（Claudeはサブスク・Geminiは無料枠）"
     print(f"■ {QUESTIONS[a.industry]['name']}: 質問{len(qs)}問 / {cost}")
     for g, items in QUESTIONS[a.industry]["groups"].items():
         print(f"   {g}: {len(items)}問")

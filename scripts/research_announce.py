@@ -48,6 +48,9 @@ def compose(cur, prev):
     import ai_ranking as AR
     import research_cite as RC
     names = _names(cur)
+    u = AR.unit(cur)
+    changed = bool(prev) and not AR.comparable(cur, prev)
+    prev = None if changed else prev
     ym = RC.ym_text(cur["date"])
     page_title = f"AIが出典にするサイトのランキング（{ym}）"
     title = f"{page_title}を公開しました"
@@ -62,7 +65,9 @@ def compose(cur, prev):
     for i in inds:
         d = cur["industries"][i]
         dom, c, n = d["top"][0]
-        firsts.append(f"{names[i]}は {dom}（{_labels(i).get(c, c)}）で、出典つきで答えた{d['answered']}問のうち{n}問の出典でした")
+        firsts.append(f"{names[i]}は {dom}（{_labels(i).get(c, c)}）で、"
+                      + (f"出典つきの{d['answered']}回答のうち{n}回答の出典でした" if u == "回答" else
+                         f"出典つきで答えた{d['answered']}問のうち{n}問の出典でした"))
     p1 = "各業種の1位: " + "。".join(firsts) + "。"
     if prev:
         same = [names[i] for i in inds if prev["industries"].get(i, {}).get("top")
@@ -70,6 +75,8 @@ def compose(cur, prev):
         moved = [names[i] for i in inds if names[i] not in same]
         p2 = ("前月との比較: " + (f"1位が前月と同じサイトだった業種は{'・'.join(same)}。" if same else "")
               + (f"1位が入れ替わった業種は{'・'.join(moved)}。" if moved else ""))
+    elif changed:
+        p2 = "前月との比較: 今月から聞くAIを替えたため、前月とは比べていません。順位の動きは、来月の版から載せます。"
     else:
         p2 = "前月との比較: 今月が最初の調べです。前月からの順位の動きは、来月の版から載せます。"
     tops = []
@@ -87,7 +94,8 @@ def compose(cur, prev):
     method = [f"質問: 業種ごとに「{cur['group']}」の質問（地域名＋業種名で事業者を探す言い回し、各{qtxt}）",
               f"AI: {cur['engine']}",
               f"調べた日: {cur['date']}",
-              "数え方: 出典つきで答えた質問のうち、そのサイトが何問の出典になったかで並べました（1つの答えで同じサイトは1回）",
+              ("数え方: 出典つきの回答のうち、そのサイトがいくつの回答の出典になったかで並べました（1つの答えで同じサイトは1回）" if u == "回答" else
+               "数え方: 出典つきで答えた質問のうち、そのサイトが何問の出典になったかで並べました（1つの答えで同じサイトは1回）"),
               "AIの答えは日によって変わります。この結果は調べた日時点のものです"]
     md = [f"# {title}", "",
           "> 下書きです（自動作成）。配信・送信はしていません。出すかどうか・どこに出すかは人が決めます。", "",

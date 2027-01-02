@@ -157,7 +157,7 @@ def hero(key, c):
         else:
             first = (f'{hl["lp"]}%／{hl["lc"]}%', f'{T["owner"]}を探す質問で、AIの出典になった{T["portal"]}と{T["owner_site"]}の割合（ほぼ同じ）')
         stats = (f'<div class="lx-console ilp-console" aria-label="調査の要点"><div class="lx-console-head"><b>AIは何を出典に答えるか</b>'
-                 f'<small>{_e(label)}・{hl["questions"]}問×4つのAI</small></div>'
+                 f'<small>{_e(label)}・{hl["questions"]}問×{hl["n_engines"]}つのAI</small></div>'
                  f'<div class="lx-stat"><b>{_e(first[0])}</b><span>{_e(first[1])}</span></div>'
                  f'<div class="lx-stat"><b>{hl["oa"]}%</b><span>{_e(T["other_short"])}を調べる質問で、回答が{_e(T["owner_site"])}を1つ以上出典にしていた割合</span></div>'
                  f'<p class="lx-console-foot"><a href="/research/{r}-ai-sources/" data-cta="lp_{key}_hero_research">調査の詳細を見る（{hl["date"]}）</a></p></div>')
@@ -219,7 +219,7 @@ def data_section(key, c):
             f'<p class="ilp-n">{_e(big)}</p><p>{_e(cap)}</p></div>'
             f'<div class="ilp-card ilp-stat"><p class="ilp-k">{_e(label)}｜{_e(T["other_short"])}の質問</p>'
             f'<p class="ilp-n">{hl["oa"]}%</p><p>の回答が{_e(T["owner_site"])}を1つ以上出典にしていた</p>'
-            f'<p class="ilp-src"><a href="/research/{r}-ai-sources/" data-cta="lp_{key}_research_{r}">調査の詳細（{hl["questions"]}問×4つのAI・{hl["date"]}）</a>'
+            f'<p class="ilp-src"><a href="/research/{r}-ai-sources/" data-cta="lp_{key}_research_{r}">調査の詳細（{hl["questions"]}問×{hl["n_engines"]}つのAI・{hl["date"]}）</a>'
             f'　<a href="{IAS.checklist_url(r)}" data-cta="lp_{key}_checklist_{r}">チェックリスト（PDF）</a></p></div>')
     if not cards:
         return ""

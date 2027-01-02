@@ -1,21 +1,19 @@
 # -*- coding: utf-8 -*-
 """月次: AIが出典にするサイトのランキング（/research/ranking/）。
 
-業種ごとに「地域で探す」質問（各20問）を Gemini（Google検索つき）に聞き、出典になったサイトを
-「何問で出典になったか」で並べる。毎月の順位の動きが分かるので、業界紙やSNSで取り上げられやすく、
-社名が書かれる機会になる。Gemini は無料枠（超えると 429 で止まり、課金されない）。5業種で約100回。
+業種ごとに「地域で探す」質問（各20問）を ChatGPT と Claude（どちらも契約の枠・追加の費用なし）に聞き、出典になったサイトを
+「いくつの回答で出典になったか」で並べる。毎月の順位の動きが分かるので、業界紙やSNSで取り上げられやすく、
+社名が書かれる機会になる。2026年12月までは Gemini だけに聞いていた。混雑で答えが返らず、運用者の決定で替えた（2027-01-02）。
 
     python scripts/ai_ranking.py            # 今月分を調べて data/research/ranking/<年-月>.json に残す
-    python scripts/ai_ranking.py --missing  # 今月分が残っていないときだけ調べる（混雑で止まった日の翌日から）
+    python scripts/ai_ranking.py --missing  # 今月分が残っていないときだけ調べる（上限で止まった日の翌日から）
     python scripts/ai_ranking.py --show     # いま残っている月の一覧
 
 ページは build.py が JSON から作る。調べきれなかった業種がある月は残さない（途中の数字を公開しない）。
+聞けた答えは30日の控え（data/ai_cache）に残り、次の回は欠けた分だけを聞く。
 """
-import http.client
 import json
 import sys
-import time
-import urllib.error
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -24,10 +22,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 OUT = ROOT / "data" / "research" / "ranking"
 GROUP = "地域で探す"
-MIN_ANSWERED = 15          # 20問のうち、出典つきの答えがこれ未満の業種がある月は残さない
-WAITS = (15, 45)           # 混雑のときに聞き直すまでの秒
-MAX_BUSY = 3               # 聞き直しても通らない質問がこれだけ続いたら、その日はやめる
-LAST_RETRY_DAY = 6         # research.yml のやり直しの回（毎月2〜6日）の最後の日
+ENGINES = ("ChatGPT", "Claude")
+ENGINE_TEXT = "ChatGPT・Claude（どちらもWeb検索つき）"
+MIN_ANSWERED = 15          # 20問のうち、出典つきの答えがこれ未満のAIがある月は残さない
+LAST_RETRY_DAY = 10        # research.yml のやり直しの回（毎月1〜10日）の最後の日
 JST = timezone(timedelta(hours=9))
 
 
@@ -40,75 +38,43 @@ def load(ym):
     return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else None
 
 
-def transient(e):
-    """待てば通る失敗か（応答待ち切れ・切断・5xx）。429 の枠切れと 4xx は待っても通らない"""
-    if isinstance(e, urllib.error.HTTPError):
-        return e.code in (500, 502, 503, 504)
-    return isinstance(e, (OSError, http.client.HTTPException))
+def unit(cur):
+    """数え方の単位。2つのAIに聞く月は「回答」（20問×2つ）、Gemini だけに聞いた月は「問」"""
+    return "回答" if cur.get("engines") else "問"
 
 
-def ask(q):
-    """出典のサイトを返す。1回の混雑で約100問を捨てないよう、間を空けて聞き直す（2027-01-02 は1問の応答待ち切れで全部消えた）"""
-    import ai_recheck as AR
-    for wait in (*WAITS, None):
-        try:
-            return AR.ask(q)[1]
-        except Exception as e:
-            if wait is None or not transient(e):
-                raise
-            time.sleep(wait)
+def comparable(cur, prev):
+    """前月と順位を比べてよいか。聞いたAIが違う月は、出典の選び方の違いを順位の動きと取り違える"""
+    return bool(prev) and prev.get("engine") == cur.get("engine")
 
 
 def run():
-    import ai_cite_check as AC
-    import ai_recheck as AR
     import industry_ai_sources as IAS
     import question_pages as QP
-    known = json.loads(IAS.CLASS_FILE.read_text(encoding="utf-8")) if IAS.CLASS_FILE.is_file() else {}
     now = datetime.now(JST)
     ym = now.strftime("%Y-%m")
-    out = {"ym": ym, "date": now.strftime("%Y-%m-%d"), "engine": "Gemini（Google検索つき）", "group": GROUP, "industries": {}}
-    new_domains = set()
-    busy = 0
+    out = {"ym": ym, "date": now.strftime("%Y-%m-%d"), "engine": ENGINE_TEXT, "engines": list(ENGINES), "group": GROUP, "industries": {}}
     for ind in QP.INDS:
-        qs = [q for g, q in IAS.questions(ind) if g == GROUP]
-        cnt, answered = Counter(), 0
-        for q in qs:
-            try:
-                hosts = ask(q)
-                busy = 0
-            except Exception as e:
-                # 混雑と空の答えは「答えなかった1問」に数える。続けて止まる・枠切れ・鍵の誤りは、聞き続けても取れない
-                empty = isinstance(e, AR.NoAnswer) and AC.gemini_budget_ok()
-                busy = 0 if empty else busy + 1
-                if not (empty or transient(e)) or busy >= MAX_BUSY:
-                    print(f"  {ind}: Gemini が止まりました（{str(e)[:60]}）。今月分は残しません")
-                    print("RANKING_OK=no")
-                    return None
-                hosts = []
-            if hosts:
-                answered += 1
-            for h in set(hosts):
-                cnt[h] += 1
-        if answered < MIN_ANSWERED:
-            print(f"  {ind}: 出典つきの答えが {answered}/{len(qs)} 問だけでした。今月分は残しません")
+        raw = IAS.ask_all(ind, sub=True, group=GROUP)
+        cnt, got = Counter(), dict.fromkeys(ENGINES, 0)
+        for by in raw["answers"].values():
+            for e in ENGINES:
+                hosts = {IAS.domain(u) for u in (by.get(e) or {}).get("urls") or []} - {""}
+                got[e] += bool(hosts)
+                cnt.update(hosts)
+        n = len(raw["answers"])
+        if min(got.values()) < MIN_ANSWERED:
+            why = next((r["error"] for by in raw["answers"].values() for e, r in by.items()
+                        if e != "group" and r.get("error")), "聞けないか、出典が付かない")
+            print(f"  {ind}: 出典つきの答えが足りません（{'・'.join(f'{e} {got[e]}/{n}問' for e in ENGINES)}。{why[:60]}）。今月分は残しません")
             print("RANKING_OK=no")
             return None
-
-        def cls(d):
-            c = IAS.rule_class(d) or known.get(f"{ind}|{d}") or known.get(d)
-            if not c:
-                new_domains.add(d)
-            return c or "other"
-        out["industries"][ind] = {"questions": len(qs), "answered": answered,
-                                  "top": [[d, cls(d), n] for d, n in cnt.most_common(25)]}
-        print(f"  {ind}: {answered}/{len(qs)}問 上位 {', '.join(d for d, _, _ in out['industries'][ind]['top'][:3])}")
+        cls = IAS.classify(raw)        # 種類の決まっていないサイトは Claude が分けて source_class.json に残す
+        out["industries"][ind] = {"questions": n, "answered": sum(got.values()), "by_engine": got,
+                                  "top": [[d, cls(d), c] for d, c in cnt.most_common(25)]}
+        print(f"  {ind}: {sum(got.values())}/{n * len(ENGINES)}回答 上位 {', '.join(d for d, _, _ in out['industries'][ind]['top'][:3])}")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{ym}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
-    if new_domains:
-        # 種類が決まっていないサイトは「その他」で出る。人が確かめて data/research/source_class.json に足す
-        print(f"要対応: ランキングに種類の決まっていないサイトが {len(new_domains)} 件あります（「その他」で表示中）: "
-              + "・".join(sorted(new_domains)) + "（data/research/source_class.json に種類を足す）")
     print("RANKING_OK=yes")
     return out
 
@@ -130,6 +96,9 @@ def body():
         return None
     cur = load(ms[-1])
     prev = load(ms[-2]) if len(ms) > 1 else None
+    changed = bool(prev) and not comparable(cur, prev)
+    prev = None if changed else prev
+    U = unit(cur)
     E = html.escape
     y, m = cur["ym"].split("-")
     secs = []
@@ -148,24 +117,28 @@ def body():
             b = before.get(dom)
             move = "—" if not prev else ("初登場" if b is None else ("→" if b == i else (f"↑{b - i}" if b > i else f"↓{i - b}")))
             rows.append(f'<tr><td class="rk-n">{i}</td><td class="rk-d">{E(dom)}</td><td>{E(lab.get(c, c))}</td>'
-                        f'<td class="rk-c">{n}/{d["answered"]}問</td><td class="rk-m">{move}</td></tr>')
+                        f'<td class="rk-c">{n}/{d["answered"]}{U}</td><td class="rk-m">{move}</td></tr>')
         secs.append(f'<section class="rk-sec"><h2>{E(name)}</h2>'
-                    f'<p class="qa-lead">「地域名＋{E(T["owner"])}を探す」{d["questions"]}問のうち、出典つきで答えた{d["answered"]}問で、'
-                    '何問の出典になったかの順です。</p>'
-                    '<div class="rk-wrap"><table class="rk"><thead><tr><th>順位</th><th>サイト</th><th>種類</th><th>出典になった質問</th><th>前月</th></tr></thead>'
+                    + (f'<p class="qa-lead">「地域名＋{E(T["owner"])}を探す」{d["questions"]}問を{len(cur["engines"])}つのAIに聞き、'
+                       f'出典つきの{d["answered"]}回答のうち、いくつの回答で出典になったかの順です。</p>' if cur.get("engines") else
+                       f'<p class="qa-lead">「地域名＋{E(T["owner"])}を探す」{d["questions"]}問のうち、出典つきで答えた{d["answered"]}問で、'
+                       '何問の出典になったかの順です。</p>') +
+                    f'<div class="rk-wrap"><table class="rk"><thead><tr><th>順位</th><th>サイト</th><th>種類</th><th>出典になった{"回答" if U == "回答" else "質問"}</th><th>前月</th></tr></thead>'
                     f'<tbody>{"".join(rows)}</tbody></table></div>'
                     f'<p class="qa-how"><a href="/research/{ind}-ai-sources/">{E(name)}の調査（{_study(ind)}）</a> ／ '
                     f'<a href="{QP.url(ind)}">質問ごとの出典</a></p></section>')
     hist = "・".join(f'{x[:4]}年{int(x[5:])}月' for x in ms)
-    intro = ('<section class="qa-intro"><p class="qa-how">毎月1日に、業種ごとの「地域で探す」質問を Gemini（Google検索つき）に聞き、'
+    intro = ('<section class="qa-intro"><p class="qa-how">毎月1日に、業種ごとの「地域で探す」質問を ' + E(cur["engine"]) + ' に聞き、'
              '答えの出典になったサイトを数えています。AIの答えは日によって変わるため、1か月の順位だけで判断せず、どの種類のサイトが'
-             f'上位に並ぶかを見てください。これまでの調べ: {E(hist)}</p></section>')
+             f'上位に並ぶかを見てください。これまでの調べ: {E(hist)}</p>'
+             + (f'<p class="qa-how">{int(m)}月から、聞くAIを {E(cur["engine"].split("（")[0])} に替えました。'
+                '出典の選び方がAIによって違うため、前月の順位とは比べていません。</p>' if changed else '') + '</section>')
     cta = ('<section class="qa-cta"><h2>御社のサイトは、AIの答えの出典に入っていますか</h2>'
            '<p class="qa-btns"><a class="btn btn-primary" href="/tools/ai-check/" data-cta="ranking_ai">AI診断で確かめる</a>'
            '<a class="btn btn-ghost" href="/tools/" data-cta="ranking_tools">無料ツールの一覧</a></p></section>')
     title = f"AIが出典にするサイトのランキング（{y}年{int(m)}月）"
-    desc = (f"歯科・クリニック・不動産・工務店・士業で、地域の事業者を探す質問にAI（Gemini）が出典にしたサイトを、"
-            f"出典になった質問の数で並べました（{cur['date']}調べ・毎月更新）。")
+    desc = (f"歯科・クリニック・不動産・工務店・士業で、地域の事業者を探す質問にAI（{cur['engine'].split('（')[0]}）が出典にしたサイトを、"
+            f"出典になった{'回答' if U == '回答' else '質問'}の数で並べました（{cur['date']}調べ・毎月更新）。")
     import research_cite as RC
     spec = chart_spec(cur)
     w, h = RC.size(spec)
@@ -199,7 +172,7 @@ def main():
         print("RANKING_OK=already（今月分は残っています）")
         return 0
     if run() is None and datetime.now(JST).day >= LAST_RETRY_DAY:
-        print("要対応: 今月の出典ランキングが、やり直しの最後の日まで取れていません（前月のページのまま）")
+        print("要対応: 今月の出典ランキングが、やり直しの最後の日まで取れていません（前の月のページのまま）")
     return 0
 
 

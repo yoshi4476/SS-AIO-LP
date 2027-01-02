@@ -1,21 +1,16 @@
 # -*- coding: utf-8 -*-
-"""四半期: 業種別の調査（5業種×100問×4つのAI）を調べ直し、数字・質問集・チェックリストを作り直す。
+"""四半期: 業種別の調査（5業種×100問）を調べ直し、数字・質問集・チェックリストを作り直す。
 
-    python scripts/research_refresh.py --estimate   # 見積もりだけ（課金なし）
-    python scripts/research_refresh.py              # 見積もりが上限内なら調べ直す
+    python scripts/research_refresh.py              # この四半期にまだの業種を1つ調べ直す
+    python scripts/research_refresh.py --scheduled  # 同じ。1・4・7・10月だけ動く（research.yml の定時の回）
 
-費用（2026-10-03 原口さん了承）: ChatGPT の検索つき回答と Perplexity が従量課金で、1回 約17ドル（約2,500円）。
-Gemini は無料枠、Claude はサブスク。見積もりが RESEARCH_USD_CAP（既定25ドル）を超えたら調べない。
-出典のドメインの種類は data/research/source_class.json（手で確かめた直しを含む）を使い、
-新しく出たドメインだけ claude が分ける。新しいドメインは人が確かめるよう「要対応」で知らせる。
-提案書（デスクトップの PDF）は手元でしか作れないため、作り直しを「要対応」で知らせる。
-
-定時の回（--scheduled）は、その四半期に払った記録（data/research/refresh_state.json）があれば調べない。2027-01-01 は
-Claude が週の上限で全問を落としたまま有料の2つに払い、結果は公開前の門で止まって保存されずに消えた。Claude が上限の日は
-始めずに翌日の回へ回し、門で止まった結果は工程が控えて翌日の回が公開する（research.yml）。
+ChatGPT と Claude に契約の枠で聞く。追加の費用はかからない（2027-01-02 運用者の決定「お金を使わず GPT と Claude でいい」。
+それまでは従量課金の ChatGPT・Perplexity に1回 約17ドルを払い、2027-01-01 の回は公開前の門で止まって結果ごと消えた）。
+1回に1業種（100問×2）だけにする。5業種を1日で聞くと、記事を書く Claude の週の上限を使い切る。
+答えは30日の控え（data/ai_cache）に残るので、上限で止まっても次の回は欠けた分だけを聞く。
+どちらかの答えが8割に満たない回は、前回の数字のまま公開を変えない。
 """
 import json
-import os
 import subprocess
 import sys
 from datetime import date
@@ -25,93 +20,86 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 STATE = ROOT / "data" / "research" / "refresh_state.json"
 MONTHS = (1, 4, 7, 10)     # 調べ直す月
-LAST_RETRY = 6             # 定時のやり直しは6日まで（research.yml の予定）
+LAST_RETRY = 10            # 定時の回は10日まで（research.yml の予定）
+ENGINES = ("ChatGPT", "Claude")
+MIN_RATE = 0.8
 
 
 def quarter(d):
     return f"{d.year}-Q{(d.month - 1) // 3 + 1}"
 
 
-def paid():
-    """最後に払って調べた四半期"""
+def done(q):
+    """その四半期に調べ直した業種"""
     try:
-        return json.loads(STATE.read_text(encoding="utf-8")).get("paid", "")
+        d = json.loads(STATE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return ""
+        return []
+    return list(d.get("done") or []) if d.get("quarter") == q else []
 
 
-def claude_limited(ask=None):
-    """Claude（契約の枠）が利用上限ならその知らせ。1問だけ聞いて確かめる。聞けない・別の失敗なら空"""
-    import ai_cite_check as AC
-    if ask is None and not AC._claude_cli_ready():
-        return ""
-    try:
-        (ask or AC.ask_claude_cli)("歯科医院の予約の取り方を1文で")
-    except AC.UsageLimit as e:
-        return str(e)
-    except Exception:
-        return ""
-    return ""
-
-
-def estimate():
-    import industry_ai_sources as IAS
-    import question_pages as QP
-    n = sum(len(IAS.questions(i)) for i in QP.INDS)
-    return n, IAS.estimate(n)
+def answered(raw):
+    """AIごとの、出典つきで答えた質問の数"""
+    return {e: sum(1 for by in raw["answers"].values() if (by.get(e) or {}).get("urls")) for e in ENGINES}
 
 
 def main():
+    import ai_cite_check as AC
     import industry_ai_sources as IAS
     import question_pages as QP
-    n, usd = estimate()
-    cap = float(os.environ.get("RESEARCH_USD_CAP") or 25)
-    print(f"RESEARCH_EST_USD={usd:.2f}（{n}問・上限 {cap:.0f}ドル）")
-    if "--estimate" in sys.argv:
-        return 0
-    if usd > cap:
-        print(f"要対応: 調査の見積もり {usd:.1f}ドルが上限 {cap:.0f}ドルを超えたため、調べ直しを止めました")
-        return 0
     today = date.today()
-    if "--scheduled" in sys.argv and (today.month not in MONTHS or paid() == quarter(today)):
+    q = quarter(today)
+    fin = done(q)
+    left = [i for i in QP.INDS if i not in fin]
+    if not left or ("--scheduled" in sys.argv and today.month not in MONTHS):
         print("RESEARCH_OK=already（この四半期は調べ済みか、調べる月ではありません）")
         return 0
-    lim = claude_limited()
-    if lim:
-        # 4つのうち1つが全滅した数字に払わない
-        last = today.day >= LAST_RETRY or "--scheduled" not in sys.argv
-        print(f"{'要対応: ' if last else ''}調査を始めませんでした（{lim}）。"
-              + ("上限が明けたら research.yml を full で動かしてください" if last else "明日の回でもう一度試します"))
+    last = "--scheduled" in sys.argv and today.day >= LAST_RETRY
+    ind = left[0]
+    miss = [e for e in ENGINES if e not in AC.subscription_engines()]
+    if miss:
+        print(f"要対応: 業種別の調査を始められません。{'・'.join(miss)} に契約の枠でログインできていません")
+        print("RESEARCH_OK=no")
         return 0
-    before = set(json.loads(IAS.CLASS_FILE.read_text(encoding="utf-8"))) if IAS.CLASS_FILE.is_file() else set()
-    failed = []
-    for ind in QP.INDS:
-        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "industry_ai_sources.py"), "--industry", ind],
-                           capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=7200)
-        print(r.stdout[-600:])
-        if r.returncode != 0:
-            failed.append(ind)
-            print(f"  {ind}: 失敗 {r.stderr[-300:]}")
-    if failed:
-        print(f"要対応: 調査の調べ直しに失敗した業種があります: {', '.join(failed)}（前回の数字のまま）")
-    if len(failed) < len(QP.INDS):
-        STATE.write_text(json.dumps({"paid": quarter(today), "date": today.isoformat()}), encoding="utf-8", newline="\n")
-    for ind in QP.INDS:
-        if ind not in failed:
-            QP.build_data(ind)
+    raw = IAS.ask_all(ind, sub=True)
+    got, n = answered(raw), len(raw["answers"])
+    txt = "・".join(f"{e} {got[e]}/{n}問" for e in ENGINES)
+    if min(got.values()) < n * MIN_RATE:
+        why = next((r["error"] for by in raw["answers"].values() for e, r in by.items() if e != "group" and r.get("error")), "")
+        print(f"  {ind}: 答えが足りません（{txt}。{why[:60]}）。聞けた分は控えに残し、次の回が続きから聞きます")
+        if last:
+            print(f"要対応: 業種別の調査が{LAST_RETRY}日までに終わりませんでした（残り {len(left)}業種は前回の数字のまま）")
+        print("RESEARCH_OK=no")
+        return 0
+    path = IAS.OUT / f"{ind}-raw.json"
+    before = path.read_bytes() if path.is_file() else None
+    path.write_text(json.dumps(raw, ensure_ascii=False, indent=1), encoding="utf-8")
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "industry_ai_sources.py"), "--industry", ind, "--classify"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3600)
+    print(r.stdout[-600:])
+    if r.returncode != 0:
+        # 集計できない生の回答を残すと、次の定時の作り直しがそれを読む
+        if before is None:
+            path.unlink()
+        else:
+            path.write_bytes(before)
+        print(f"要対応: 業種別の調査（{ind}）の集計に失敗しました: {r.stderr[-200:]}（前回の数字のまま）")
+        print("RESEARCH_OK=no")
+        return 0
+    QP.build_data(ind)
+    STATE.write_text(json.dumps({"quarter": q, "done": fin + [ind], "date": today.isoformat()}), encoding="utf-8", newline="\n")
     try:
         import checklist_make
         checklist_make.main()
     except Exception as e:
         print(f"要対応: チェックリスト（PDF）を作り直せませんでした（{str(e)[:80]}）")
-    after = set(json.loads(IAS.CLASS_FILE.read_text(encoding="utf-8"))) if IAS.CLASS_FILE.is_file() else set()
-    new = sorted(after - before)
-    if new:
-        print(f"要対応: 調査に新しく出典として出たドメインが {len(new)} 件あります。種類（claude が分けたもの）を確かめる: "
-              + "・".join(new[:10]) + "（data/research/source_class.json）")
-    print("要対応: 調査の数字が新しくなりました。提案書（デスクトップの AIO系 の PDF）は手元で "
-          "python scripts/proposal_make.py --industry <業種> を走らせて作り直してください")
-    print(f"RESEARCH_OK={'no' if failed else 'yes'}")
+    print(f"  {ind}: 調べ直しました（{txt}）。残り {len(left) - 1}業種")
+    if len(left) == 1:
+        print("要対応: 業種別の調査の数字が全部新しくなりました。提案書（デスクトップの AIO系 の PDF）は手元で "
+              "python scripts/proposal_make.py --industry <業種> を走らせて作り直してください")
+    elif last:
+        print(f"要対応: 業種別の調査が{LAST_RETRY}日までに終わりませんでした（残り {len(left) - 1}業種は前回の数字のまま）")
+    print("RESEARCH_OK=yes")
     return 0
 
 
