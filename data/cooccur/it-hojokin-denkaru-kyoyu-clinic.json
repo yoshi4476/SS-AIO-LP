@@ -1,26 +1,26 @@
 {
  "keyword": "電子カルテ情報共有サービス 補助金 クリニック",
  "sources": [
-  "https://www.mekiki-inosuke.com/dx-contents/emr-information-sharing/",
-  "https://www.yamanashi-med.or.jp/assets/files/medical/20251021sisutemuhojokin.pdf",
-  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE27S7XllqVLrCewsyyUCWvixjklk1DhMPAvQuz_Eq7PGPzNGOfVLDLuYMw2sdKlizKxqaQOTS6f79dRmm4QwLS0evdue7ZCiAMENwqxemWPTL85EERu9GP3EKqwiDF1yGUAhcOF9xrc4gmY5-Tdg==",
-  "https://hojokin-agent.jp/subsidy/102899",
-  "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/clinic_digital_suishin",
-  "https://www.phchd.com/jp/medicom/park/idea/opening-subsidy-introduction"
+  "https://www.yuyama.co.jp/column/medicalrecord/electronic-health-record/",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe85oIHkPaKpxdsG1erB3MVtGnZOGyWDgHtTU0ishfZMWg7ThW0Hz5IuTdjvlBd-rVRPa9TZYKA1DWjk_w_RkKXnqr1QkNcJkbce44EHZ8jlnQMhDqi1VGVmVNnW-NcDWINJN2BGqrU5o1udyVhXHUaEoge0a_SatAl-T7GQ==",
+  "https://lp.henry-app.jp/news/%E9%9B%BB%E5%AD%90%E3%82%AB%E3%83%AB%E3%83%86%E3%81%AB%E4%BD%BF%E3%81%88%E3%82%8B%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+  "https://iryohokenjyoho.service-now.com/csm?id=kb_article_view&sysparm_article=KB0010765",
+  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/denkaru_iryoujuuji.html",
+  "https://iryohokenjyoho.hpdx.or.jp/sys_attachment.do?sys_id=c6208a892b7093108cc7f4645e91bfbe"
  ],
  "missing": [
-  "診療科別クリニック開業",
-  "東京都電子カルテ補助金",
-  "費用シミュレーション",
-  "申請前チェックリスト",
-  "健康診断結果報告書",
-  "準備チェックリスト",
-  "クラウド電子カルテ",
-  "医療情報化支援基金",
-  "クリニック開業戦略",
-  "オンライン資格確認",
-  "逆算スケジュール",
-  "年度診療報酬改定"
+  "オンライン資格確認関係",
+  "段階的導入スケジュール",
+  "介護情報利活用検討会",
+  "医療情報化支援基金等",
+  "categories",
+  "ソーシャルメディア",
+  "医療情報システム",
+  "セキュリティ対策",
+  "サービス利用申請",
+  "情報配信サービス",
+  "プライバシー保護",
+  "マスタマッピング"
  ],
- "covered": 0.31
+ "covered": 0.24
 }
