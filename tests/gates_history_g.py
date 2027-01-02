@@ -213,7 +213,7 @@ def test_ai_answer_pages_for_three_sites():
     wf = (ROOT / ".github" / "workflows" / "industry-research.yml").read_text(encoding="utf-8")
     rp = (ROOT / "scripts" / "research_publish.py").read_text(encoding="utf-8")
     check("3か月ごと: 調べる対象は RULES から取り（AI集客ラボ・コーポレートを含む）、コーポレートへ配信する",
-          ("S.RULES" in wf and {"ai-lab", "corporate"} <= set(SV.RULES), "research_publish.py --push" in wf,
+          ("subsidy_survey.py --pick" in wf and {"ai-lab", "corporate"} <= set(SV.RULES), "research_publish.py --push" in wf,
            'default="corporate"' in rp), (True, True, True))
     check("コーポレートのページの雛形がある", (ROOT / "templates" / "corporate_research_page.tsx").is_file(), True)
 

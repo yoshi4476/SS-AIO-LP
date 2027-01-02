@@ -67,6 +67,17 @@ jobs:
       - name: 持ち越した答えからお客様の社を外す
         run: python scripts/client_private.py --scrub
 
+      # 記事の問いをAIに聞く調査は、検索での表示が多い記事から選ぶ。鍵はこの手順だけに置き、AI の手順の前に消す
+      # （2027-01-02 まで鍵が無く、失敗も表に出ないまま一度も更新できていなかった）
+      - name: AIに聞く記事を選ぶ
+        env:
+          GCP_SERVICE_ACCOUNT_JSON: ${{ secrets.GCP_SERVICE_ACCOUNT_JSON }}
+        run: |
+          trap 'rm -f indexing-service-account.json' EXIT
+          printf '%s' "$GCP_SERVICE_ACCOUNT_JSON" > indexing-service-account.json
+          python scripts/subsidy_survey.py --pick > /tmp/survey_slugs || { : > /tmp/survey_slugs; echo "::warning::AIに聞く記事を選べませんでした（この回は聞き取り調査を更新しません）"; }
+          echo "聞く記事 $(grep -c . /tmp/survey_slugs || true) 本"
+
       - name: 調べる（未完了・ChatGPT が足りない業種だけ）
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -78,11 +89,11 @@ jobs:
         run: |
           python scripts/research_extra.py --draft 2>&1 | tail -5 || true
           python scripts/research_run.py --minutes 290 2>&1 | grep -vE "^\s+[0-9]+/[0-9]+$" | tail -40
-          # 記事の問いをAIに聞いた調査（AI集客ラボ・コーポレート・補助金の旧記事）。答えは30日キャッシュ
-          # 対象は subsidy_survey.RULES から取る（サイトIDを直書きしない。補助金の旧記事は取り下げ済みなので外す）
-          for s in $(python -c "import sys; sys.path.insert(0, 'scripts'); import subsidy_survey as S; print(' '.join(k for k in S.RULES if k != 'subsidy'))"); do
-            python scripts/subsidy_survey.py --site "$s" 12 2>&1 | tail -3 || true
-          done
+          # 記事の問いをAIに聞いた調査（AI集客ラボ・コーポレート）。答えは30日キャッシュ
+          if [ -s /tmp/survey_slugs ]; then
+            xargs python scripts/subsidy_survey.py < /tmp/survey_slugs > /tmp/survey.log 2>&1 || echo "::warning::記事の問いをAIに聞いた調査が途中で止まりました"
+            tail -5 /tmp/survey.log
+          fi
 
       - name: 更新されたログイン情報を Secrets に戻す
         if: always()

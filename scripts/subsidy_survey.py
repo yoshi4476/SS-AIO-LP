@@ -12,6 +12,7 @@
 
   python scripts/subsidy_survey.py <slug> [<slug> ...]   # 聞いて data/subsidy_survey/<slug>.json に残す
   python scripts/subsidy_survey.py --facts <slug>        # 記事に書ける文だけ出す
+  python scripts/subsidy_survey.py --pick                # 調べる記事の slug だけを出す（自社2サイト・各12本）
 """
 import json
 import re
@@ -280,6 +281,12 @@ def pick(site, n=12):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--pick" in sys.argv:
+        # CI: 表示の多い記事を選ぶには Search Console の鍵が要る。AI の手順には鍵を渡さないので、選ぶだけを先に別の手順で行う
+        for site in RULES:
+            if site != "subsidy":                  # 補助金の旧記事は取り下げ済み
+                print("\n".join(pick(site)))
+        return 0
     if "--site" in sys.argv:
         # python scripts/subsidy_survey.py --site ai-lab [本数]   … 表示の多い記事から選んで調べる
         i = sys.argv.index("--site")

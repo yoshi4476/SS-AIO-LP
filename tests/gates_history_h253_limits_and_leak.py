@@ -311,3 +311,24 @@ def test_ranking_survives_one_busy_answer():
     check("やり直しの最後の日まで取れなければ知らせる", buf.getvalue().startswith("要対応"), True)
     wf = (ROOT / ".github" / "workflows" / "research.yml").read_text(encoding="utf-8")
     check("最後の日は工程の予定と同じ", f'"0 2 2-{K.LAST_RETRY_DAY} * *"' in wf, True)
+
+
+def test_article_survey_picks_with_the_key_and_asks_without_it():
+    print("\n■ 記事の問いをAIに聞く調査: 鍵のある手順で記事を選び、AI の手順には鍵を置かない（鍵が無くて一度も更新できなかった。2027-01-02）")
+    import subsidy_survey as SV
+    import yaml
+    buf = io.StringIO()
+    with patched((SV, "pick", lambda site, n=12: [f"{site}-a", f"{site}-b"]), (sys, "argv", ["x", "--pick"]),
+                 (SV, "survey", lambda *a: 1 / 0)), contextlib.redirect_stdout(buf):
+        SV.main()
+    check("選ぶだけの実行: 自社2サイトの slug だけを1行ずつ出す（旧記事は入れない）",
+          buf.getvalue().split(), ["ai-lab-a", "ai-lab-b", "corporate-a", "corporate-b"])
+    wf = yaml.safe_load((ROOT / ".github" / "workflows" / "industry-research.yml").read_text(encoding="utf-8"))
+    steps = wf["jobs"]["research"]["steps"]
+    at = {k: i for i, st in enumerate(steps) for k in ("--pick", "/tmp/survey_slugs > /tmp/survey.log") if k in (st.get("run") or "")}
+    pick, ask = steps[at["--pick"]], steps[at["/tmp/survey_slugs > /tmp/survey.log"]]
+    check("選ぶ手順は鍵を受け取り、終わったら必ず消す",
+          ("GCP_SERVICE_ACCOUNT_JSON" in pick["env"], "trap 'rm -f indexing-service-account.json' EXIT" in pick["run"]), (True, True))
+    check("聞く手順は選んだ後に別で動き、鍵を持たない",
+          (at["--pick"] < at["/tmp/survey_slugs > /tmp/survey.log"], "GCP_SERVICE_ACCOUNT_JSON" in ask["env"]), (True, False))
+    check("止まったら表に出す", ("::warning::" in pick["run"], "::warning::記事の問い" in ask["run"]), (True, True))
