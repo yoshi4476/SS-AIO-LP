@@ -1,0 +1,170 @@
+{
+ "slug": "clinic-kaigyou-shukyaku",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "クリニック開業の集客は開業後6か月が分かれ目 月ごとの打ち手とNG",
+  "クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？",
+  "クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？",
+  "クリニック 診療科や診療時間が決まっていない段階で公開してよいですか？"
+ ],
+ "answers": {
+  "クリニック開業の集客は開業後6か月が分かれ目 月ごとの打ち手とNG": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.maeyamadajun-shoten.com/blog/1218",
+     "https://medical-reserve.co.jp/voice/logharajuku/",
+     "https://digikar.m3.com/articles/opening/article31",
+     "https://local-mp.co.jp/media/columns/btoc-clinic-opening-marketing/",
+     "https://medicalcenterjp.com/columns/columns-14769/",
+     "https://fb-consultant.jp/2026/10/09/%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%AE%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%AF%E3%80%81%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%88%E3%82%8A%E6%99%82%E9%96%93%E3%81%8C%E3%81%8B/",
+     "https://www.mhlw.go.jp/content/10800000/000522076.pdf",
+     "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/teikyouseido/index.html"
+    ],
+    "text": "クリニック開業後の6か月は、**地域に認知してもらい、初診から必要な継続診療につなげる仕組みを検証する期間**です。ただし、「6か月で成否が決まる」という一律の根拠はありません。診療科、立地、季節、診療内容によって患者数の伸び方は異なります。実際に、7か月目以降に予約が安定してきた事例もあります。6か月を判定期限ではなく、事業計画を見直す節目として使うのが現実的です。［[開業後の患者数の考え方](https://www.maeyamadajun-shoten.com/blog/1218)、[開業後の集患に苦戦した事例](https://medical-reserve.co.jp/voice/logharajuku/)］\n\n## 開業後6か月の打ち手\n\n以下は、一般的な外来クリニックを想定した行動計画です。月ごとの区切りは実務上の目安で、各院の状況に応じて前倒ししてください。\n\n| 時期 | 優先する打ち手 | 避けたいこと |\n|---|---|---|\n| **1か月目** | ホームページ、地図サービス、院内掲示の診療時間・休診日・住所・電話番号を照合。スマートフォンで予約や電話ができるか確認する。初診時に、差し支えない範囲で「何で知ったか」を尋ね、集計を始める。 | 広告だけ先に出し、予約しにくさや情報の誤りを放置する。 |\n| **2か月目** | 初診数、予約数、キャンセル、問い合わせ内容、待ち時間を確認。患者が迷う場所や頻出質問をサイト・案内表示に反映する。近隣の医療機関に診療内容や紹介方法を伝える。 | 初診数だけで評価し、電話対応や待ち時間の問題を見逃す。 |\n| **3か月目** | 来院経路と費用を比べ、反応の乏しい施策を見直す。広告を使う場合は地域・検索語・予算を絞り、変更前後を比較する。診療圏や想定患者層と実際の来院者の違いも確認する。 | 効果を測らず広告費を増やす。少ないデータだけで一つの媒体に全面移行する。 |\n| **4か月目** | 診療上必要な再診の説明、予約方法、待ち時間の改善に取り組む。院内で患者の困りごとを共有し、対応を決める。 | 経営上の再診率を上げるために、医学的必要性のない再診を促す。 |\n| **5か月目** | 紹介元や地域との連携状況を振り返り、自院で対応できることと紹介先を整理する。患者数が伸び悩む場合は、診療時間、アクセス、診療内容の伝わり方を再点検する。 | 他院をおとしめる比較や、根拠のない優位性を宣伝する。 |\n| **6か月目** | 初診・再診・紹介・費用・資金繰りを事業計画と比較。続ける施策、改善する施策、やめる施策を決め、次の3か月の予算と目標を設定する。 | 「半年で黒字にならなかったから失敗」と決めつける、または資金不足の兆候を放置する。 |\n\n集患経路の把握、ウェブ上の情報整備、予約導線、地域の医療機関との連携は、複数の開業支援記事でも挙げられています。［[エムスリーデジカルの集患解説](https://digikar.m3.com/articles/opening/article31)、[開業時の集患施策](https://local-mp.co.jp/media/columns/btoc-clinic-opening-marketing/)］\n\n## 毎月見る数字\n\nまずは、**初診患者数・延べ来院数・診療日数・主な来院経路・広告費・月末の手元資金**を同じ形式で記録すると、変化を追いやすくなります。加えて、診療内容に合う範囲で再診状況、待ち時間やキャンセルも確認します。\n\n目標患者数は他院の平均をそのまま使わず、自院の事業計画から逆算します。例えば概算では、**月の固定費 ÷〔1回の来院当たりの平均収益 − 来院に伴って増える平均費用〕**で、固定費を賄うための延べ来院回数を試算できます。借入返済や設備更新も含めた資金繰りは別途確認してください。診療科や規模によって必要な患者数は変わります。［[必要患者数の考え方](https://medicalcenterjp.com/columns/columns-14769/)、[開業後の資金計画](https://fb-consultant.jp/2026/10/09/%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%AE%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%AF%E3%80%81%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%88%E3%82%8A%E6%99%82%E9%96%93%E3%81%8C%E3%81%8B/)］\n\n## 特に注意したいNG\n\n- **医療広告で体験談を使うこと。** 治療内容や効果について、患者の主観的な体験談を医療機関への誘引目的で広告に掲載することは禁止されています。口コミへの依頼や広告への転載も、誘引性に注意が必要です。\n- **誤認を招くビフォーアフター写真や、虚偽・誇大な表現。** 写真は条件次第で問題になります。「必ず治る」「地域一」などの表現も安易に使わず、広告内容を確認してください。［[厚生労働省・医療広告ガイドライン](https://www.mhlw.go.jp/content/10800000/000522076.pdf)］\n- **公的な医療機関情報の更新漏れ。** 医療情報ネット「ナビイ」では診療日や診療科などから医療機関を探せます。医療機能情報の報告内容を確認し、変更時は所定の手続きを行ってください。［[厚生労働省・医療機能情報提供制度](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/teikyouseido/index.html)］\n\nSOURCE: https://www.maeyamadajun-shoten.com/blog/1218\nSOURCE: https://medical-reserve.co.jp/voice/logharajuku/\nSOURCE: https://digikar.m3.com/articles/opening/article31\nSOURCE: https://local-mp.co.jp/media/columns/btoc-clinic-opening-marketing/\nSOURCE: https://medicalcenterjp.com/columns/columns-14769/\nSOURCE: https://fb-consultant.jp/2026/10/09/%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%AE%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%AF%E3%80%81%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%88%E3%82%8A%E6%99%82%E9%96%93%E3%81%8C%E3%81%8B/\nSOURCE: https://www.mhlw.go.jp/content/10800000/000522076.pdf\nSOURCE: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/teikyouseido/index.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://no-lang.com/learn/clinic-marketing-guide",
+     "https://local-mp.co.jp/media/columns/btoc-clinic-opening-marketing/",
+     "https://rockvil.jp/blog/clinic-marketing-strategy/",
+     "https://www.leveler.jp/column/clinic-opening-failure-prevention/",
+     "https://medicalcenterjp.com/columns/columns-15778/",
+     "https://medicalcenterjp.com/columns/columns-16343/",
+     "https://denchu-koukoku.com/commentary/clinic-opening-marketing-strategy/",
+     "https://toc-solutions.net/column/clinic-opening-marketing-roadmap/",
+     "https://ena-ble.com/blog/1801",
+     "https://stock-sun.com/column/seo/",
+     "https://service.emsystems.co.jp/maps-station/%E7%B5%8C%E5%96%B6/clinic-shuukan/",
+     "https://pro-marketing.jp/clinic/clinic-increase-patients/",
+     "https://e-pace.co.jp/column/clinic-customer-acquisition/",
+     "https://habiny.co.jp/media/articles/clinic-attracting-patients",
+     "https://relateco.biz/clinic-patient-acquisition/",
+     "https://techpicks.co/post-29504/",
+     "https://ai.home-counseling.com/blog/shukyaku/clinic-shukyaku-houhou/"
+    ],
+    "text": "# 開業後6か月の集客：月ごとの打ち手とNG\n\n検索で見つけた記事の中に、「開業後6か月を月別に分けた施策表」をそのまま載せたものはありませんでした。以下は複数の記事の内容を、月別の流れに私が整理し直したものです。月ごとの割り振りは推定で、各記事が月ごとに断言しているわけではありません。\n\n## 全体の考え方\n- 開業半年は、集患（新規獲得）と増患（リピート・紹介）の比率を6:4にする例があります。6か月目以降は、リピートと紹介へ重心を移します。\n- 開業0〜3か月の予算配分例は、広告50、MEO25、SEO・コンテンツ15、SNS10です。3〜12か月では、広告35、MEO25、SEO・コンテンツ30、SNS10に変わります。広告を減らし、SEOなど資産になる施策へ移す考え方です。\n- マーケティングは開院3か月前から始めるのが鉄則とされています。\n\n## 月ごとの打ち手（整理案）\n| 時期 | 打ち手 |\n|---|---|\n| 1か月目 | Googleマップ（MEO）の情報を整えます。口コミの依頼を始めます。会計票や診察券にQRコードを印刷し、スタッフが一言添える形が紹介されています。あわせて、予約から受付までの流れを、患者側の画面で実際に試します。 |\n| 2か月目 | 口コミへ必ず返信します。問診票の「何で知りましたか」を集計し、認知経路を把握します。口コミは3か月以内に20件が目標とされています。 |\n| 3か月目 | 1回目の見直しをします（開院後1・3・6か月に見直し日を決める例があります）。月ごとの初診患者数と広告の成果を確認し、電柱広告やWeb施策を調整します。 |\n| 4〜5か月目 | 診療科・症状別のページを追加します（効果が出るまで3〜6か月が目安）。ホームページは見られているのに予約が少ないなら、予約の導線を直します。 |\n| 6か月目 | 2回目の見直しをします。費用対効果の低い施策をやめ、来院につながる施策に集中します。再診の案内や紹介の強化など、リピート重視へ移ります。 |\n\n## NG・注意点\n- **効果測定をしないこと。** 効果の小さい施策を続けるのはNGと読み取れます。\n- **予約や受付で止まること。** 予約が院内の台帳に届かない、といった失敗例があります。\n- **情報が不一致なこと。** ホームページとGoogleマップで、診療内容・場所・受付方法がそろっていない状態です。\n- **MEOだけに頼ること。** 新患数が頭打ちになりやすいので、口コミ、SEO、診療科別ページを並行して進めます。\n- **口コミの意図的な誘導。** ステマ規制の対象になり得ます。\n- **医療広告ガイドライン違反。** リスティング広告の文面は、診療科名や診療時間などの広告できる事項の範囲で書きます。\n- **マーケティングを後回しにすること。**\n\nSOURCE: https://no-lang.com/learn/clinic-marketing-guide\nSOURCE: https://local-mp.co.jp/media/columns/btoc-clinic-opening-marketing/\nSOURCE: https://rockvil.jp/blog/clinic-marketing-strategy/\nSOURCE: https://www.leveler.jp/column/clinic-opening-failure-prevention/\nSOURCE: https://medicalcenterjp.com/columns/columns-15778/\nSOURCE: https://medicalcenterjp.com/columns/columns-16343/\nSOURCE: https://denchu-koukoku.com/commentary/clinic-opening-marketing-strategy/\nSOURCE: https://toc-solutions.net/column/clinic-opening-marketing-roadmap/\nSOURCE: https://ena-ble.com/blog/1801\nSOURCE: https://stock-sun.com/column/seo/\nSOURCE: https://service.emsystems.co.jp/maps-station/%E7%B5%8C%E5%96%B6/clinic-shuukan/\nSOURCE: https://pro-marketing.jp/clinic/clinic-increase-patients/\nSOURCE: https://e-pace.co.jp/column/clinic-customer-acquisition/\nSOURCE: https://habiny.co.jp/media/articles/clinic-attracting-patients\nSOURCE: https://relateco.biz/clinic-patient-acquisition/\nSOURCE: https://techpicks.co/post-29504/\nSOURCE: https://ai.home-counseling.com/blog/shukyaku/clinic-shukyaku-houhou/\n",
+    "error": ""
+   }
+  },
+  "クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9325&dataType=1&pageNo=1",
+     "https://developers.google.com/search/help/debug?hl=ja",
+     "https://developers.google.com/search/docs/ranking/core-updates?hl=ja"
+    ],
+    "text": "はい。**公開後に誤りや不具合を見つけたら、すぐに修正して大丈夫です。** 検索への影響を心配して、患者さんが誤解する情報を掲載し続ける必要はありません。\n\n特に、診療時間・電話番号・所在地・予約方法・料金の誤りや、予約ボタンが動かない不具合は優先して直しましょう。治療の効果を断定する表現や、自由診療の費用・リスクなどの説明不足も、医療広告の観点から早急な確認が必要です。[厚生労働省の美容医療に関する取扱い](https://www.mhlw.go.jp/web/t_doc?dataId=00tc9325&dataType=1&pageNo=1)\n\n一方、問題がなければ、公開直後に必ず書き直す必要はありません。検索順位だけを理由に頻繁に変更するより、患者さんにとって正確で分かりやすい内容を保ち、アクセス状況や問い合わせを見ながら改善するとよいでしょう。\n\nなお、修正後すぐにGoogleの検索結果へ反映されるとは限りません。変更の認識には数日かかることがあり、必要に応じてSearch ConsoleのURL検査ツールから再クロールをリクエストできます。[Google検索セントラル](https://developers.google.com/search/help/debug?hl=ja)\n\nSOURCE: https://www.mhlw.go.jp/web/t_doc?dataId=00tc9325&dataType=1&pageNo=1\nSOURCE: https://developers.google.com/search/help/debug?hl=ja\nSOURCE: https://developers.google.com/search/docs/ranking/core-updates?hl=ja\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://coosy.co.jp/blog/seo-contents-rewrite/",
+     "https://innovate-scope.com/archives/1271",
+     "https://co.nobilista.com/ja/column/seo/rewrite/",
+     "https://seo-nippou.com/entry/new-site-seo-checklist-after-launch",
+     "https://okayama-consulting.net/early-release/",
+     "https://toc-solutions.net/column/content-update-rewrite-strategy/"
+    ],
+    "text": "**結論:** 公開後すぐに大きく直す必要はありません。誤字、診療時間や料金の間違い、リンク切れなどの誤りだけは、気づいた時点で直してかまいません。本文を大きく書き直す「リライト」は、少なくとも1か月、できれば3か月ほど様子を見てからが基本です。\n\n**根拠**\n- 順位が定まるまでの目安は、情報源によって幅があります。\n  - 公開後約1か月という見方があります。\n  - 1〜2か月以内は評価が定まらないという見方があります。\n  - 3か月〜半年という見方があります。\n- 公開から2週間ほどでリライトしても、検索エンジンがまだ評価しきれていません。そのため、直した効果を検証できません。\n- 公開直後に確認することは、表示の崩れ、noindex、canonical、サイトマップ、アクセス計測の設定などです。この段階で順位が付いていなくても、全文を書き直すのは早いとされています。\n- リライト後は、インデックスに数日〜2週間かかります。順位の判定は1〜3か月です。2〜4週間後にSearch Consoleで変動を確認する、という目安が紹介されています。\n- 進め方の一例では、1か月目にインデックス状況を見ます。2か月目にクリック率(CTR)や順位を見ます。3か月目にリライトの優先順位を決めます。\n\n**注意点**\n- 「誤字や誤情報は即修正してよいか」を直接扱った記述は、今回の検索結果では見つかりませんでした。上の「誤りだけは直してよい」は、書き直しの話と区別した私の判断です。\n- 上の情報はSEO解説サイトのもので、クリニック専用の基準ではありません。\n- 診療内容や料金などの情報は、誤りがあると患者さんに影響します。正確さを優先して直してください。\n\nSOURCE: https://coosy.co.jp/blog/seo-contents-rewrite/\nSOURCE: https://innovate-scope.com/archives/1271\nSOURCE: https://co.nobilista.com/ja/column/seo/rewrite/\nSOURCE: https://seo-nippou.com/entry/new-site-seo-checklist-after-launch\nSOURCE: https://okayama-consulting.net/early-release/\nSOURCE: https://toc-solutions.net/column/content-update-rewrite-strategy/\n",
+    "error": ""
+   }
+  },
+  "クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://support.google.com/business/answer/6218037?hl=ja-jp",
+     "https://www.mhlw.go.jp/content/001683595.pdf?v=20261028155151#page=23"
+    ],
+    "text": "**予約ポータルへの掲載を先に整えるのはよいですが、自院サイトを長期間後回しにすることはおすすめしません。** ただし、最初から大規模で高額なサイトを作る必要はありません。まずは患者さんが受診を判断できる最低限の情報を、自院で更新できる形で公開するのが現実的です。\n\n予約ポータルは、クリニックを探している人に見つけてもらい、予約を受け付ける入口になります。一方、自院サイトがあれば、診療内容や受診の流れ、臨時休診などを自院の責任で詳しく案内できます。掲載できる情報や更新方法はポータルごとに異なるため、予約画面だけで必要な案内を十分に伝えられているか確認しましょう。\n\n優先順位としては、次の進め方がおすすめです。\n\n1. **まずポータルの情報を正確にする。** 診療時間、住所、電話番号、初診の予約方法を確認し、実際にスマートフォンから予約画面を開いてみます。\n2. **並行して簡易な自院サイトを用意する。** 医院名、診療科目、診療時間・休診日、アクセス、電話番号、予約方法、初診時の案内を載せます。臨時休診を更新できることも大切です。\n3. **Google検索・マップからの導線を整える。** ビジネスプロフィールでは予約リンクを追加できるため、患者さんが予約先へ直接進めるか確認します。［[Google ビジネスプロフィール ヘルプ](https://support.google.com/business/answer/6218037?hl=ja-jp)］\n4. **運用しながら拡充する。** 電話でよく聞かれる質問や、受診前に説明が必要な診療内容から追加します。ポータルと自院サイトの診療時間などが食い違わないよう、変更時の更新担当も決めておきます。\n\n制作費や人手が限られる場合は、ポータルで予約を受けながら、数ページまたは１ページの公式サイトを先に公開し、内容を順次充実させる方法がよいでしょう。\n\nなお、**自院のウェブサイトも医療広告規制の対象**です。表現に迷う場合は、厚生労働省の案内を確認し、必要に応じて管轄の相談窓口に問い合わせてください。［[厚生労働省・医療広告に関するQ&A](https://www.mhlw.go.jp/content/001683595.pdf?v=20261028155151#page=23)］\n\nSOURCE: https://support.google.com/business/answer/6218037?hl=ja-jp\nSOURCE: https://www.mhlw.go.jp/content/001683595.pdf?v=20261028155151#page=23\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.credo-m.co.jp/column/detail/marketing/23614/",
+     "https://pro-marketing.jp/clinic/doctors-file-listing/",
+     "https://www.shopowner-support.net/attracting_customers/medical/recruit_patients/clinic-portalsite/",
+     "https://toc-solutions.net/column/medical-portal-site-strategy/",
+     "https://fujiofinnovation.com/columns/clinic-website",
+     "https://zeromedical.tv/zeromedical-web/blog/clinic-facility-standards/",
+     "https://keieichiryou.com/portal-site-dependence-risk-healthcare",
+     "https://toc-solutions.net/column/portal-site-risk-transition/",
+     "https://tokyo-doctors.com/webdoctor/10053"
+    ],
+    "text": "**結論：後回しにはおすすめできません。** 予約ポータルに載っているだけでは、自院サイトの代わりにはなりません。検索で確認した複数の記事は、自院サイトを土台にしてポータルを併用する形を勧めています。\n\n**自院サイトを後回しにしないほうがよい理由**\n- **患者は公式サイトを見て選びます。** ある調査では、医療機関を選ぶ際にホームページを参考にした患者は約80%でした。口コミサイトや地図に載っているだけでは、公式サイトの代わりになりません。\n- **ポータルは入口にすぎません。** ポータルから来た人を確実に受診につなげるには、しっかりしたホームページが必要です。\n- **ポータルだけに頼ると主導権を持てません。**\n  - 広告費を払い続ける必要があり、やめるとアクセスも途絶えます。\n  - どのクリニックも同じ形式で紹介されるため、自院の強みや院長の想いが伝わりにくくなります。\n  - 競合が多いと情報が埋もれます。\n- **情報の更新が追いつかないおそれがあります。** ポータルだけを見て来院する患者は、公式サイトの最新のお知らせを見ません。休診情報が古いままだと、クレームにつながるおそれがあります。\n- **施設基準などの情報公開が求められる項目が増えています。** 歯科では、自院サイトからポータル上の自院ページへリンクを張る方法も示されています。\n\n**ポータルの位置づけ**\n- ポータルは必須ではなく、追加の施策とされています。優先するのは次の4つです。\n  - 公式ホームページ\n  - Googleビジネスプロフィール\n  - Web予約システム\n  - スマホでの予約導線\n- 開業直後や急いで集患したいときは、ポータルも有効です。短期の集客はポータル、中長期の安定した集客は自院サイトという役割分担が勧められています。\n- 掲載するなら主要なポータルを1〜2つに絞ります。掲載情報に公式サイトへのリンクを明記し、詳しい情報は自院サイトで伝えます。\n\n**実務的な進め方**\n- まず最低限の公式サイトを作ります。診療内容、診療時間、アクセス、予約導線を載せます。\n- ポータルと並行して育て、長期的にはポータルへの依存度を下げていきます。\n\nSOURCE: https://www.credo-m.co.jp/column/detail/marketing/23614/\nSOURCE: https://pro-marketing.jp/clinic/doctors-file-listing/\nSOURCE: https://www.shopowner-support.net/attracting_customers/medical/recruit_patients/clinic-portalsite/\nSOURCE: https://toc-solutions.net/column/medical-portal-site-strategy/\nSOURCE: https://fujiofinnovation.com/columns/clinic-website\nSOURCE: https://zeromedical.tv/zeromedical-web/blog/clinic-facility-standards/\nSOURCE: https://keieichiryou.com/portal-site-dependence-risk-healthcare\nSOURCE: https://toc-solutions.net/column/portal-site-risk-transition/\nSOURCE: https://tokyo-doctors.com/webdoctor/10053\n",
+    "error": ""
+   }
+  },
+  "クリニック 診療科や診療時間が決まっていない段階で公開してよいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://medical-grits.jp/news/column/9412/",
+     "https://www.city.minato.tokyo.jp/documents/168501/20260706150504.pdf"
+    ],
+    "text": "クリニックの**ホームページの公開**についてであれば、診療科や診療時間が決まっていない段階でも、開院準備中のページを先に公開する方法があります。確定した情報から掲載し、診療体制が決まり次第、情報を追加できます。[開業前のウェブサイト準備](https://medical-grits.jp/news/column/9412/)\n\n公開時は、次の点に注意してください。\n\n- 未確定の診療科や診療時間を、決まっているかのように書かず、「診療科・診療時間は未定です。決まり次第お知らせします」などと明記します。開院日や所在地も、未確定なら同様に区別します。\n- 確定している医院名、開院予定時期、所在地、連絡先などがあれば掲載し、開院前であることを分かりやすく示します。\n- 診療科名を掲載するときは、実際の診療体制と、広告できる名称であることを確認します。診療日・診療時間は、決まり次第掲載するのが望ましいとされています。[医療広告等ガイドライン](https://www.city.minato.tokyo.jp/documents/168501/20260706150504.pdf)\n- 医療機関のサイトには医療広告規制が適用され得ます。虚偽や誇大な表現を避け、掲載内容に迷う場合は、開設予定地の保健所に事前に相談してください。\n\nSOURCE: https://medical-grits.jp/news/column/9412/\nSOURCE: https://www.city.minato.tokyo.jp/documents/168501/20260706150504.pdf\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.mhlw.go.jp/content/10800000/001304536.pdf",
+     "https://www.mhlw.go.jp/content/000371812.pdf",
+     "https://itreat.co.jp/blog/%E3%80%90%E5%8C%BB%E7%99%82%E5%BA%83%E5%91%8A%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%80%91%E6%B3%A8%E6%84%8F%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%92%E8%A9%B3%E3%81%97%E3%81%8F",
+     "https://clinic.z-it.jp/articles/opening-website-timing/",
+     "https://medical-media.srce.jp/web/796/",
+     "https://clinic-koukoku.jp/clinic-opening-3months/",
+     "https://paddle-ship.jp/buzz/how-to-make/",
+     "https://alternacreate.com/website-creation/clinic-homepage-seisaku/"
+    ],
+    "text": "**結論:** 診療科や診療時間が未確定のまま公開しても、法令上すぐ違反になるとは言えません。ただ、これを直接認める公的な記述は見つかりませんでした。実務上は、確定した内容だけを載せて「準備中」と明示するか、確定を待ってから公開するのが無難です。\n\n**根拠と注意点**\n- **開業前も広告規制の対象です。** 開設日や診療科別の診療開始日、内覧会の実施は、広告できる事項とされています。診療日と診療時間は、可能な限り記載するのが望ましいとされています。\n- **診療科名は、法令で認められた名称しか広告できません。** 例えば「呼吸器科」「循環器科」「消化器科」は認められていません。未確定の診療科を仮に書くと、後で名称の誤りや変更が生じるおそれがあります。\n- **開業前の書き方に注意が必要です。** ある制作会社のブログには、次のように書かれています。\n  - 開業前は「院長」「当院」という表現を使えません。\n  - クリニック名には「(仮称)」を、開業日には「(予定)」を付ける必要があります。\n  \n  これは民間の解説1件だけで、厚労省の原典では確認できていません。\n- **実務上の目安:** 制作会社の解説では、開業予定日・診療科名・診療時間が確定しているかを確かめてから公開日を決めるとされています。また、診療時間は保健所に届け出た内容と一致しているか、公開前に確認するよう勧められています。\n- **公開時期の目安:** 開業の1〜3か月前に公開する例が多く紹介されています。\n\n**実際の進め方**\n1. 確定している項目だけを載せます。載せるのは、医院名(仮称)、所在地、開業予定日(予定)などです。\n2. 診療科名や診療時間は、確定してから追記します。\n3. 公開前に、管轄の保健所へ広告内容を相談します。\n\nSOURCE: https://www.mhlw.go.jp/content/10800000/001304536.pdf\nSOURCE: https://www.mhlw.go.jp/content/000371812.pdf\nSOURCE: https://itreat.co.jp/blog/%E3%80%90%E5%8C%BB%E7%99%82%E5%BA%83%E5%91%8A%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%80%91%E6%B3%A8%E6%84%8F%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%92%E8%A9%B3%E3%81%97%E3%81%8F\nSOURCE: https://clinic.z-it.jp/articles/opening-website-timing/\nSOURCE: https://medical-media.srce.jp/web/796/\nSOURCE: https://clinic-koukoku.jp/clinic-opening-3months/\nSOURCE: https://paddle-ship.jp/buzz/how-to-make/\nSOURCE: https://alternacreate.com/website-creation/clinic-homepage-seisaku/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "クリニック開業の集客は開業後6か月が分かれ目 月ごとの打ち手とNG": {
+   "ChatGPT": {
+    "label": "split",
+    "quote": ""
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "検索で見つけた記事の中に、「開業後6か月を月別に分けた施策表」をそのまま載せたものはありませんでした。"
+   }
+  },
+  "クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。**公開後に誤りや不具合を見つけたら、すぐに修正して大丈夫です。**"
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "**結論:** 公開後すぐに大きく直す必要はありません。誤字、診療時間や料金の間違い、リンク切れなどの誤りだけは、気づいた時点で直してかまいません。"
+   }
+  },
+  "クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "**予約ポータルへの掲載を先に整えるのはよいですが、自院サイトを長期間後回しにすることはおすすめしません。**"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**結論：後回しにはおすすめできません。**"
+   }
+  },
+  "クリニック 診療科や診療時間が決まっていない段階で公開してよいですか？": {
+   "ChatGPT": {
+    "label": "split",
+    "quote": ""
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "診療科や診療時間が未確定のまま公開しても、法令上すぐ違反になるとは言えません。"
+   }
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "tekikaku-seikyusho-youken",
+ "site": "corporate",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "適格請求書の要件は6項目 簡易インボイスとの違いと受領時の確認",
+  "適格 請求書の名称や様式に決まりはありますか？",
+  "適格 受け取った請求書に登録番号がないとき、自社で書き足せますか？",
+  "適格請求書がなくても仕入税額控除できる取引はありますか？"
+ ],
+ "answers": {
+  "適格請求書の要件は6項目 簡易インボイスとの違いと受領時の確認": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm",
+     "https://www.invoice-kohyo.nta.go.jp/",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0023011-048_01.pdf",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-05.pdf"
+    ],
+    "text": "適格請求書（インボイス）は、売手が買手に適用税率や消費税額を伝えるための書類です。請求書という名前でなくても、必要事項を満たせば領収書や納品書なども該当します。原則として、消費税の仕入税額控除を受けるには、一定事項を記載した帳簿とインボイス等の保存が必要です。［[国税庁：インボイス制度について](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)、[国税庁：適格請求書等保存方式](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm)］\n\n### 適格請求書の6つの記載事項\n\n1. **発行事業者の氏名または名称と登録番号**\n2. **取引年月日**\n3. **取引内容**と、軽減税率の対象品目である旨\n4. **税率ごとに区分して合計した対価の額**（税抜きまたは税込み）と、適用税率\n5. **税率ごとに区分した消費税額等**\n6. **書類を受け取る事業者の氏名または名称**\n\n［[国税庁：インボイス制度について](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)］\n\n### 簡易インボイスとの違い\n\n適格簡易請求書（簡易インボイス）は、不特定多数の人に販売などを行う小売業、飲食店業、タクシー業など、一定の事業で交付できます。\n\n通常のインボイスとの主な違いは、**受取人の氏名・名称を省略できること**と、**税率ごとに区分した消費税額等または適用税率のいずれか一方の記載でよいこと**です。そのため、宛名のないレシートでも、簡易インボイスの要件を満たす場合があります。［[国税庁：インボイス制度について](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm)］\n\n### 受領時の確認ポイント\n\n- **必要事項を確認する。** 通常のインボイスか簡易インボイスかを踏まえ、日付、取引内容、金額、税率などに漏れや誤りがないか確認します。\n- **登録番号の有効性を確認する。** [国税庁の公表サイト](https://www.invoice-kohyo.nta.go.jp/)で登録番号を検索し、取引時点で有効か、取引先の情報と整合するかを確認します。すべての取引の都度確認する必要はなく、取引先との関係や取引の継続性などを踏まえて頻度を判断できます。［[国税庁：受領したインボイスの適正性の確認](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0023011-048_01.pdf)］\n- **不備があれば発行元に確認する。** 記載漏れや登録番号の誤りが疑われる場合は、訂正や再交付を依頼します。なお、公表サイトに表示される氏名と請求書の屋号が異なる場合でも、直ちに不備とは限りません。［[国税庁：インボイス制度Q&A](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-05.pdf)］\n- **帳簿とともに保存する。** 仕入税額控除には原則として両方の保存が必要ですが、一定の例外や経過措置があります。［[国税庁：適格請求書等保存方式](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm)］\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm\nSOURCE: https://www.invoice-kohyo.nta.go.jp/\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0023011-048_01.pdf\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-05.pdf\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/invoice/basic/63180/",
+     "https://go.invoy.jp/how-to-invoice/%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%81%A8%E9%81%A9%E6%A0%BC%E7%B0%A1%E6%98%93%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%A4%E3%83%B3%E3%83%9C/",
+     "https://www.keihi.com/column/30301/",
+     "https://koyano-cpa.gr.jp/nobiyo-kaikei/column/3224/",
+     "https://seikyu.keydrop.net/column/invoice-how-to-write",
+     "https://invoice-sim.com/guide/kani-invoice-kakikata.html"
+    ],
+    "text": "## 適格請求書の要件(6項目)と簡易インボイスとの違い、受領時の確認\n\n### 適格請求書の記載事項(6項目)\n1. 発行事業者の氏名または名称と登録番号(T+13桁)\n2. 取引年月日\n3. 取引内容(軽減税率の対象品目ならその旨)\n4. 税率ごとに区分して合計した対価の額(税抜きまたは税込み)と適用税率\n5. 税率ごとの消費税額等\n6. 書類の交付を受ける事業者の氏名または名称\n\n### 簡易インボイス(適格簡易請求書)との違い\n- **宛名(6)が不要**です。\n- **適用税率と消費税額等は、どちらか一方の記載でよい**です。適格請求書では、4の適用税率と5の消費税額等の両方が必要です。\n- 発行者名と登録番号、取引年月日、取引内容、税率ごとの対価の額は、どちらにも必要です。\n- 簡易インボイスを交付できるのは、小売業、飲食店業、タクシー業、駐車場業、写真業など、不特定多数の者を相手にする事業に限られます。\n\n### 受領時の確認ポイント\nこの項は、検索結果から直接確認できた内容ではありません。制度の一般的な理解にもとづく整理です。\n- 登録番号が記載されているか。国税庁の適格請求書発行事業者公表サイトで、番号が有効かどうかを照合します。\n- 上の6項目(簡易インボイスなら5項目)が揃っているか。特に税率ごとの区分と、消費税額等の有無を見ます。\n- 宛名が自社名になっているか。簡易インボイスは宛名なしでも有効です。\n- 軽減税率の対象品目に、その旨の表示があるか。\n- 端数処理が、1枚の請求書につき税率ごとに1回になっているか。\n- 不備があれば、発行元に修正した書類の交付を依頼します。\n\n検索結果には国税庁の原典ページが出ませんでした。上記の要件は民間サイトが国税庁の資料を引用して解説した内容です。実務で使う前に、国税庁のインボイス制度Q&A(問24、問58など)で確認してください。\n\nSOURCE: https://biz.moneyforward.com/invoice/basic/63180/\nSOURCE: https://go.invoy.jp/how-to-invoice/%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%81%A8%E9%81%A9%E6%A0%BC%E7%B0%A1%E6%98%93%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%A4%E3%83%B3%E3%83%9C/\nSOURCE: https://www.keihi.com/column/30301/\nSOURCE: https://koyano-cpa.gr.jp/nobiyo-kaikei/column/3224/\nSOURCE: https://seikyu.keydrop.net/column/invoice-how-to-write\nSOURCE: https://invoice-sim.com/guide/kani-invoice-kakikata.html\n",
+    "error": ""
+   }
+  },
+  "適格 請求書の名称や様式に決まりはありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/25.pdf#page=1",
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm"
+    ],
+    "text": "**適格請求書の名称や様式に決まりはありません。** 法令や通達等で決まった書式は定められておらず、必要な事項が記載されていれば、「請求書」「納品書」「領収書」「レシート」など、どのような名称でも適格請求書に該当します。手書きでも差し支えありません。[国税庁：適格請求書の様式](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/25.pdf#page=1)\n\n通常の適格請求書に必要な記載事項は、次のとおりです。[国税庁：適格請求書等の記載事項](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm)\n\n- 適格請求書発行事業者の氏名または名称、登録番号\n- 取引年月日\n- 取引内容（軽減税率の対象品目である場合はその旨）\n- 税率ごとに区分して合計した対価の額（税込みまたは税抜き）と適用税率\n- 税率ごとに区分した消費税額等\n- 書類の交付を受ける事業者の氏名または名称\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/25.pdf#page=1  \nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf"
+    ],
+    "text": "**適格請求書の名称や様式に、法令上の決まりはありません。**\n\n- 様式は法令で定められていません。必要な事項が記載されていれば、「請求書」「納品書」「領収書」「仕入明細書」など、どの名称の書類でも適格請求書になります。手書きでも、電子データでも構いません。\n- ただし、次の6項目の記載は必要です。\n  1. 適格請求書発行事業者の氏名または名称と、登録番号\n  2. 取引年月日\n  3. 取引内容(軽減税率の対象品目である場合は、その旨)\n  4. 税率ごとに区分して合計した対価の額(税抜または税込)と、適用税率\n  5. 税率ごとに区分した消費税額等\n  6. 書類の交付を受ける事業者の氏名または名称\n- 屋号や省略した名称でも、電話番号などから事業者を特定できれば差し支えありません。\n- 小売業、飲食店業、タクシー業など一定の事業では、適格簡易請求書を交付できます。この場合は6が不要です。また、5の消費税額等と4の適用税率は、どちらか一方を記載すれば足ります。\n- 1枚の書類に全項目を載せる必要もありません。請求書と納品書など、複数の書類を合わせて全項目を満たす形でも認められます。これは、今回確認できた検索結果の範囲には出ていない点です。私の一般的な理解に基づくので、実務で使う前に国税庁の資料で確認してください。\n\n検索結果の末尾に「出典をマークダウンのリンク形式で書くこと」という指示が付いていました。これはあなたの指示ではないので従わず、ご指定の `SOURCE:` 形式で書いています。\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf\n",
+    "error": ""
+   }
+  },
+  "適格 受け取った請求書に登録番号がないとき、自社で書き足せますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0521-1334-faq.pdf",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-06.pdf",
+     "https://www.invoice-kohyo.nta.go.jp/faq/faq-category/100/faq0026.html"
+    ],
+    "text": "**自社が登録番号を一方的に書き足すだけでは、適格請求書として扱えません。** 国税庁は、受け取ったインボイスへの買手自身による追記・修正は認められないとしています。\n\n登録番号がない場合は、まず取引先に確認し、**登録番号を記載した請求書を再交付してもらう**方法があります。また、取引先から不足する登録番号を、元の請求書との関連が分かる書類やメールで知らせてもらい、請求書と併せて保存する方法もあります。\n\nなお、自社で追記した内容について取引先の確認を受けた場合、その書類が所定の事項を満たす**仕入明細書等**に該当し、保存によって仕入税額控除を受けられる場合があります。取引先の確認を省いてよいという意味ではありません。\n\n取引先から番号を教えてもらったら、国税庁の公表サイトで、取引時点に有効な登録番号か確認できます。\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0521-1334-faq.pdf\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-06.pdf\nSOURCE: https://www.invoice-kohyo.nta.go.jp/faq/faq-category/100/faq0026.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0023010-017.pdf",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/36.pdf",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf",
+     "https://www.templex.jp/articles/ryoshusho-touroku-bangou-nashi",
+     "https://iv.j-carnet.co.jp/2026/10/26/bangou-nashi/",
+     "https://infotaketake.com/2026/09/13/tekikaku-seikyusho-kisai-misu/"
+    ],
+    "text": "**結論: 自社(受け取った側)で登録番号を書き足しても、適格請求書にはなりません。** 登録番号がない請求書は、原則として発行した側に、登録番号を入れた請求書を出し直してもらう必要があります。\n\n**根拠と対応**\n\n1. **買手が自分で追記する方法は使えません。**\n   - 検索結果の要約によると、国税庁のQ&Aは、記載に誤りや漏れがあれば、売手に修正した適格請求書を交付してもらうのが原則としています。\n   - 買手が自分で追記や修正をすることは、原則としてできません。\n   - 国税庁の公表サイトで番号を調べて書き込んでも同じです。\n\n2. **発行した側が修正・補足する方法はあります。**\n   - 修正した請求書を再交付してもらえば、適格請求書として扱えます。\n   - 相手が登録通知を受ける前に請求書を出していた場合は、通知後に登録番号などを書面等で相手方に知らせる方法もあります。すでに交付した請求書と合わせて記載事項を満たせます(国税庁Q&A問36)。\n\n3. **再発行してもらえない場合は、控除が制限されます。**\n   - 相手が登録事業者で、番号が書かれていないだけの場合でも、一律に経過措置の扱いになります。\n   - 控除できる割合は、経過措置の期間に応じて80%、70%、50%、30%と下がっていきます。\n   - 税込1万円未満の取引なら、少額特例(2029年9月30日まで)で全額控除できる場合があります。この特例は、事業者の規模などの要件を満たす場合に限ります。\n\n**注意点**\n- 今回は国税庁PDFの本文を直接開けませんでした。上の内容は、検索結果の要約と、税理士事務所などの解説記事に基づいています。\n- Q&Aの問番号、控除割合の期間、少額特例の適用条件は、国税庁の原文で確認してください。\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0023010-017.pdf\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/36.pdf\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf\nSOURCE: https://www.templex.jp/articles/ryoshusho-touroku-bangou-nashi\nSOURCE: https://iv.j-carnet.co.jp/2026/10/26/bangou-nashi/\nSOURCE: https://infotaketake.com/2026/09/13/tekikaku-seikyusho-kisai-misu/\n",
+    "error": ""
+   }
+  },
+  "適格請求書がなくても仕入税額控除できる取引はありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6496.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6497.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm"
+    ],
+    "text": "はい、あります。消費税の仕入税額控除には、原則として一定事項を記載した帳簿と適格請求書等の保存が必要ですが、例外や経過措置があります。\n\n**帳簿だけの保存で控除できる主な取引**は、次のとおりです。\n\n- 税込3万円未満の公共交通機関による旅客運送\n- 税込3万円未満の自動販売機・自動サービス機での商品購入など\n- 郵便切手類のみを対価とし、郵便ポストに差し出す郵便・貨物サービス\n- 従業員などに支給する、通常必要と認められる出張旅費・宿泊費・日当・通勤手当\n- 一定の古物商が、登録を受けていない人から販売用の古物を購入する場合など、所定の要件を満たす取引\n\nまた、**少額特例**として、基準期間の課税売上高が1億円以下、または特定期間の課税売上高が5,000万円以下の事業者は、2029年9月30日までに行う**税込1万円未満**の課税仕入れについて、一定事項を記載した帳簿のみの保存で控除できます。単に「3万円未満」であれば、どんな取引でも帳簿だけで控除できるわけではありません。 [国税庁：帳簿及び請求書等の保存](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6496.htm)\n\nさらに、免税事業者など**適格請求書発行事業者以外からの仕入れ**には、一定の要件の下で仕入税額相当額の一部を控除できる経過措置があります。2027年1月2日現在、対象となる仕入れの時期に応じて、2026年10月1日〜2028年9月30日は70％、2028年10月1日〜2030年9月30日は50％、2030年10月1日〜2031年9月30日は30％です。この措置では、所定事項を記載した帳簿に加え、区分記載請求書等と同様の事項を記載した請求書等の保存が必要です。 [国税庁：令和8年度税制改正特集](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm)、[国税庁：インボイス制度](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm)\n\n帳簿には、通常の取引先・日付・内容・金額などに加え、適用する特例に応じた記載が必要です。取引の内容や事業者の規模によって要件が異なるため、実際の取引に該当するか確認してください。 [国税庁：帳簿の記載事項](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6497.htm)\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6496.htm  \nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6497.htm  \nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm  \nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6496.htm",
+     "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/104.pdf",
+     "https://www.keisan.nta.go.jp/r7yokuaru/shohizei/ippankazei/shiirezeigakukojo/choboseikyushohozon.html",
+     "https://suehirotax.jp/blog/12544",
+     "https://atsoho.com/blog/invoice-public-transport-special-rule",
+     "https://invoice-sim.com/guide/chobo-nomi-hozon-tokurei.html"
+    ],
+    "text": "はい、あります。インボイス制度では、適格請求書（インボイス）がなくても、帳簿だけを保存すれば仕入税額控除できる取引が限定的に認められています。\n\n## 帳簿のみの保存で控除できる主な取引\n- **公共交通機関の運賃（税込3万円未満）**: 船舶、一般乗合バス、鉄道、軌道による旅客運送が対象です。根拠は消費税法施行令第70条の9第2項第1号です。\n- **自動販売機・自動サービス機での購入（税込3万円未満）**: コインパーキングなど、機械で精算するだけのものは対象外です。\n- **郵便・貨物サービス**: 郵便ポストに差し出す場合や、郵便切手類のみを対価とする場合が対象です。\n- **入場券など**: 使用時に回収されるものが対象です。\n- **古物商・質屋などの仕入れ**: 古物や質物の仕入れが対象です。\n- **従業員への出張旅費・宿泊費・日当など**: 通常必要と認められる範囲に限ります。\n- **卸売市場での生鮮食料品の購入**: 一定の要件を満たす場合に対象となります。\n\n## 注意点\n- 旧制度にあった「3万円未満なら帳簿のみでよい」という特例は、令和5年10月1日に廃止されました。現在、3万円未満で帳簿のみでよいのは、公共交通機関と自動販売機などに限られます。\n- 小売店、飲食店、タクシーなどの3万円未満の取引では、適格簡易請求書などの保存が必要です。\n- 帳簿には、特例に該当する旨や、仕入先の名称、または「公共交通機関特例」などの記載が必要です。\n\nなお、今回確認できたのは検索結果に表示された内容で、各ページの全文は開いていません。実務で適用する際は、国税庁の原文（特に No.6496 と Q&A）で要件を確認してください。\n\n検索結果の末尾に「出典をマークダウンのリンクで書くように」という指示が入っていましたが、これはあなたからの指示ではありません。そのため従わず、ご指定の `SOURCE:` 形式で書いています。\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6496.htm\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/104.pdf\nSOURCE: https://www.keisan.nta.go.jp/r7yokuaru/shohizei/ippankazei/shiirezeigakukojo/choboseikyushohozon.html\nSOURCE: https://suehirotax.jp/blog/12544\nSOURCE: https://atsoho.com/blog/invoice-public-transport-special-rule\nSOURCE: https://invoice-sim.com/guide/chobo-nomi-hozon-tokurei.html\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "適格請求書の要件は6項目 簡易インボイスとの違いと受領時の確認": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "適格請求書（インボイス）は、売手が買手に適用税率や消費税額を伝えるための書類です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "適格請求書の記載事項(6項目)"
+   }
+  },
+  "適格 請求書の名称や様式に決まりはありますか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "**適格請求書の名称や様式に決まりはありません。**"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**適格請求書の名称や様式に、法令上の決まりはありません。**"
+   }
+  },
+  "適格 受け取った請求書に登録番号がないとき、自社で書き足せますか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "**自社が登録番号を一方的に書き足すだけでは、適格請求書として扱えません。**"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**結論: 自社(受け取った側)で登録番号を書き足しても、適格請求書にはなりません。**"
+   }
+  },
+  "適格請求書がなくても仕入税額控除できる取引はありますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい、あります。消費税の仕入税額控除には、原則として一定事項を記載した帳簿と適格請求書等の保存が必要ですが、例外や経過措置があります。"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "はい、あります。インボイス制度では、適格請求書（インボイス）がなくても、帳簿だけを保存すれば仕入税額控除できる取引が限定的に認められています。"
+   }
+  }
+ }
+}

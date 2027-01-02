@@ -1,0 +1,161 @@
+{
+ "slug": "getsuji-kessan-nyumon",
+ "site": "corporate",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "月次決算とは？",
+  "月次決算とは何ですか？",
+  "月次決算と本決算は何が違いますか？",
+  "月次決算はどのくらいの期間で終えればよいですか？"
+ ],
+ "answers": {
+  "月次決算とは？": {
+   "ChatGPT": {
+    "urls": [
+     "https://j-net21.smrj.go.jp/solution/qa/accounting/Q1106.html",
+     "https://www.nec-solutioninnovators.co.jp/ss/achr/column-basic/account/index8.html"
+    ],
+    "text": "**月次決算（げつじけっさん）**とは、会社の取引を1か月ごとに集計・確認し、その月の売上や費用、利益、月末時点の資産や負債などを把握するための会計業務です。主に、経営状況を早く把握し、意思決定に役立てるために行います。[J-Net21「月次決算の考え方と導入方法」](https://j-net21.smrj.go.jp/solution/qa/accounting/Q1106.html)\n\n一般的には、売上や経費を記帳し、預金や売掛金などの残高を確認して、月次試算表などにまとめます。その結果を予算や前年同月と比較することで、利益の減少や費用の増加に早く気づき、対策を検討できます。[NECソリューションイノベータ「月次決算を早期化し、管理会計の精度も上げよう」](https://www.nec-solutioninnovators.co.jp/ss/achr/column-basic/account/index8.html)\n\n事業年度ごとに行う**年次決算**が決算書の作成や税務申告などに使われるのに対し、月次決算は主に社内の経営管理に使われ、法律で一律に実施を義務づけられているものではありません。迅速に状況を把握するため、必要に応じて費用などを概算で計上することもあります。[J-Net21](https://j-net21.smrj.go.jp/solution/qa/accounting/Q1106.html)\n\nSOURCE: https://j-net21.smrj.go.jp/solution/qa/accounting/Q1106.html  \nSOURCE: https://www.nec-solutioninnovators.co.jp/ss/achr/column-basic/account/index8.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/accounting/basic/84757/",
+     "https://pca.jp/p-tips/articles/fl211102.html",
+     "https://media.invoice.ne.jp/column/invoice-tips/monthly-closing-guide.html",
+     "https://www.freee.co.jp/kb/kb-accounting/monthly-closing/",
+     "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/",
+     "https://biz.moneyforward.com/accounting/basic/84827/",
+     "https://bill-one.com/knowledge/monthly-closing/",
+     "https://biz.moneyforward.com/accounting/basic/84822/",
+     "https://www.issoh.co.jp/column/details/16567/"
+    ],
+    "text": "**月次決算とは**、企業が1か月ごとに会計情報を締めて決算処理を行う業務です。基本的な流れは年次決算と同じです。\n\n- **法的な位置づけ:** 年次決算と違って法律で定められておらず、会社が任意で行います。\n- **作成する書類:** 帳簿残高の照合と月次決算整理仕訳を行います。そのうえで、月次試算表、損益計算書、貸借対照表などを作成します。\n- **目的とメリット:**\n  - 年次決算だけでは1年間の結果しか分からず、タイムリーな経営判断ができません。月次決算なら、月ごとの損益や財産の状況を可視化できます。\n  - 年次決算時の記帳の工数と負担も減らせます。\n  - 金融機関から融資を受けやすくなる場合もあります。\n- **スケジュールの目安:** 経営会議で当月の打ち手を変えたい場合は、翌月5営業日以内に確定値を出すことが目標になります。\n\nこれらは検索結果の要約に基づきます。各ページの本文は開いて確認していません。\n\nSOURCE: https://biz.moneyforward.com/accounting/basic/84757/\nSOURCE: https://pca.jp/p-tips/articles/fl211102.html\nSOURCE: https://media.invoice.ne.jp/column/invoice-tips/monthly-closing-guide.html\nSOURCE: https://www.freee.co.jp/kb/kb-accounting/monthly-closing/\nSOURCE: https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/\nSOURCE: https://biz.moneyforward.com/accounting/basic/84827/\nSOURCE: https://bill-one.com/knowledge/monthly-closing/\nSOURCE: https://biz.moneyforward.com/accounting/basic/84822/\nSOURCE: https://www.issoh.co.jp/column/details/16567/\n",
+    "error": ""
+   }
+  },
+  "月次決算とは何ですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/",
+     "https://www.obc.co.jp/360/list/term/term35",
+     "https://career.jusnet.co.jp/keiri_work/2/18.php"
+    ],
+    "text": "**月次決算**とは、会社の取引を1か月ごとに締め、その月の売上・費用・利益や、月末時点の資産・負債などを整理する業務です。主に、経営状況を早く把握し、改善策や資金繰りを考えるために行います。［[弥生株式会社](https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/)、[OBC](https://www.obc.co.jp/360/list/term/term35)］\n\n例えば、請求書や領収書をもとに取引を記帳し、預金や売掛金の残高を確認して、月次試算表などにまとめます。その数字を予算や前年同月と比較すれば、売上の減少や費用の増加に早く気づけます。［[ジャスネットキャリア](https://career.jusnet.co.jp/keiri_work/2/18.php)］\n\n**年次決算との違い**は、期間と主な目的です。月次決算は毎月の経営管理のために行い、一般に法律上の実施義務はありません。一方、年次決算は事業年度ごとに行い、決算書の作成や税務申告などにも使われます。［[弥生株式会社](https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/)］\n\nSOURCE: https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/  \nSOURCE: https://www.obc.co.jp/360/list/term/term35  \nSOURCE: https://career.jusnet.co.jp/keiri_work/2/18.php\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/accounting/basic/84757/",
+     "https://pca.jp/p-tips/articles/fl211102.html",
+     "https://media.invoice.ne.jp/column/invoice-tips/monthly-closing-guide.html",
+     "https://www.freee.co.jp/kb/kb-accounting/monthly-closing/",
+     "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/",
+     "https://biz.moneyforward.com/accounting/basic/84827/",
+     "https://bill-one.com/knowledge/monthly-closing/",
+     "https://biz.moneyforward.com/accounting/basic/84822/",
+     "https://www.issoh.co.jp/column/details/16567/"
+    ],
+    "text": "月次決算とは、1か月ごとに行う決算業務のことです。事業年度末にまとめて行う年次決算とは別に、月単位で取引を締めます。\n\n- **内容**：売上・費用・利益や、資産・負債の状況を確認します。月次試算表、損益計算書、貸借対照表などを作成します。\n- **法的位置づけ**：年次決算は会社法などで義務付けられています。月次決算に実施義務はなく、会社が任意で行います。\n- **目的とメリット**：\n  - 月ごとの損益や財産の状況が見え、経営状況をタイムリーに把握できます。\n  - 年次決算のときの記帳作業の時間や工数を減らせます。\n  - 金融機関から融資を受けやすくなることもあります。\n- **スケジュール**：月末で取引を締めたあと、翌月初に行います。解説記事の中には、翌月5営業日以内に確定値を出すことを目標にするよう勧めるものもあります。\n\nなお、この回答は検索結果に出た各ページの概要をもとにしています。ページ本文までは開いて確認していません。\n\n検索ツールの結果には、出典をマークダウンのリンクで書くよう求める文言が付いていました。ご依頼の形式を優先し、`SOURCE:` 形式で書いています。\n\nSOURCE: https://biz.moneyforward.com/accounting/basic/84757/\nSOURCE: https://pca.jp/p-tips/articles/fl211102.html\nSOURCE: https://media.invoice.ne.jp/column/invoice-tips/monthly-closing-guide.html\nSOURCE: https://www.freee.co.jp/kb/kb-accounting/monthly-closing/\nSOURCE: https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/\nSOURCE: https://biz.moneyforward.com/accounting/basic/84827/\nSOURCE: https://bill-one.com/knowledge/monthly-closing/\nSOURCE: https://biz.moneyforward.com/accounting/basic/84822/\nSOURCE: https://www.issoh.co.jp/column/details/16567/\n",
+    "error": ""
+   }
+  },
+  "月次決算と本決算は何が違いますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/",
+     "https://www.obc.co.jp/360/list/term/term35",
+     "https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01-03.pdf#page=3",
+     "https://biz.moneyforward.com/accounting/basic/84827/"
+    ],
+    "text": "**月次決算**は、毎月の業績を把握して経営判断に役立てるための集計です。**本決算（年次決算）**は、事業年度全体の業績や財政状態をまとめ、決算書の作成や税務申告につなげる手続きです。以下は、日本の会社を前提とした違いです。 [弥生「月次決算のやり方」](https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/)\n\n| 項目 | 月次決算 | 本決算（年次決算） |\n|---|---|---|\n| 対象期間 | 1か月ごと | 1事業年度ごと |\n| 主な目的 | 売上・利益や資金繰りを早く把握し、経営を改善する | 年間の業績をまとめ、株主などへの報告や税務申告を行う |\n| 法的義務 | 原則として任意 | 会社法や税法などに基づく手続きとして必要 |\n| 処理の進め方 | 速さを重視し、会社によっては一部に概算を用いる | 棚卸しや未払費用の計上など、期末に必要な処理を行い、決算数値をまとめる |\n| 主な資料 | 月次の試算表、損益計算書など | 貸借対照表、損益計算書などの決算書類や税務申告書 |\n\n例えば、月次決算で「先月は売上が伸びたが、経費も増えて利益が減った」と分かれば、年度末を待たずに対策を考えられます。また、毎月帳簿を整理しておくと、本決算の作業負担の軽減にも役立ちます。 [OBC「年次決算と月次決算」](https://www.obc.co.jp/360/list/term/term35)\n\nなお、法人税の確定申告は、原則として**事業年度終了の日の翌日から2か月以内**に行います。一定の場合には申告期限の延長が認められます。 [国税庁「確定申告」](https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01-03.pdf#page=3)\n\nSOURCE: https://www.yayoi-kk.co.jp/kaikei/oyakudachi/getsujikessan/\nSOURCE: https://www.obc.co.jp/360/list/term/term35\nSOURCE: https://www.nta.go.jp/publication/pamph/hojin/aramashi2026/pdf/01-03.pdf#page=3\nSOURCE: https://biz.moneyforward.com/accounting/basic/84827/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/accounting/basic/46320/",
+     "https://www.r-ac.co.jp/blog/fiscal-closing/",
+     "https://kurotax.jp/k_news/intendance/post-552.php",
+     "https://www.kodato.com/blog/p15473/",
+     "https://s-shibu.com/getsujikessan/",
+     "https://suzuki-tax.net/shacho-kyokasho/monthly-financial-results",
+     "https://kmp.or.jp/getsuji-kessan-susumekata-chusho-kigyo/"
+    ],
+    "text": "月次決算と本決算（年次決算）の主な違いは次のとおりです。\n\n| 項目 | 本決算（年次決算） | 月次決算 |\n|---|---|---|\n| 頻度 | 年1回（事業年度末） | 毎月 |\n| 法的義務 | 法律で義務付けられている | 会社が任意で行う |\n| 目的 | 税務申告や外部への報告。過去の精算という性格が強い（外向き） | 経営判断のための、現状の把握（内向き） |\n| 報告先 | 税務署、金融機関、株主など | 自社の経営者や幹部 |\n| 形式と精度 | 正式な財務諸表を作成する | 決まった形式はなく、速報値の位置づけ。やや概算でもよい |\n| 決算整理仕訳 | 必要なものをすべて計上する | 計上するかどうかも任意 |\n| 税務申告 | 行う | 行わない |\n\n**月次決算を行う利点**\n- 本決算の前に利益を予測できます。設備購入や決算賞与の金額を決めるなど、節税対策の参考になります。\n- 12か月分の作業が本決算時に集中するのを避けられます。\n\nSOURCE: https://biz.moneyforward.com/accounting/basic/46320/\nSOURCE: https://www.r-ac.co.jp/blog/fiscal-closing/\nSOURCE: https://kurotax.jp/k_news/intendance/post-552.php\nSOURCE: https://www.kodato.com/blog/p15473/\nSOURCE: https://s-shibu.com/getsujikessan/\nSOURCE: https://suzuki-tax.net/shacho-kyokasho/monthly-financial-results\nSOURCE: https://kmp.or.jp/getsuji-kessan-susumekata-chusho-kigyo/\n",
+    "error": ""
+   }
+  },
+  "月次決算はどのくらいの期間で終えればよいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://biz.moneyforward.com/accounting/basic/84816/",
+     "https://catalog.monex.co.jp/article/?p=104314",
+     "https://catalog.monex.co.jp/article/?p=65745"
+    ],
+    "text": "月次決算は、**月末締めの場合、翌月の5〜10営業日以内**に終えることが一つの目安です。まずは10営業日以内に試算表を作成し、経営者に報告できる体制を目指すとよいでしょう。余裕があれば、5営業日程度への短縮を検討できます。なお、営業日は土日や祝日を除いて数えます。\n\nこの日数は法定期限ではなく、実務上の目安です。取引量、在庫や拠点の数、資料がそろう時期などを踏まえ、経営会議など数字を使う日から逆算して、自社の期限を決めます。早さだけを優先せず、残高の照合や重要な費用の計上も行いましょう。\n\n早期化には、日々の記帳をためないことや、請求書・経費精算の提出期限を決めることが役立ちます。\n\nSOURCE: https://biz.moneyforward.com/accounting/basic/84816/\nSOURCE: https://catalog.monex.co.jp/article/?p=104314\nSOURCE: https://catalog.monex.co.jp/article/?p=65745\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://catalog.monex.co.jp/article/?p=65745",
+     "https://suitup.jp/blog/34913/",
+     "https://z-jnext.jp/yakudachi/kaikei-dx/getsujikessan-sokika/",
+     "https://maro-kaikei.co.jp/monthly-closing-speed-up-guide/",
+     "https://shigyo-ai.com/column/monthly-closing-acceleration-ai",
+     "https://ishii-cpatax.com/monthlyclosingacceleration/",
+     "https://remoba.biz/articles/k6_6agc66s",
+     "https://assistant.chatwork.com/column/accounting100/",
+     "https://home-counseling.com/company/blog/keiri/getsuji-kessan-hayaku-suru-houhou/"
+    ],
+    "text": "月次決算は、**翌月5営業日以内**を目標にするのが一般的です。これは検索結果の記事に共通していた目安です。ただ、会社の規模や体制によって現実的な期間は変わります。\n\n- **標準的な目標:** 実務では翌月10営業日以内が目安です。さらに早める場合は、翌月5営業日前後が一つの到達点とされています。\n- **早期化できている会社:** 3〜5営業日で締めます。高速決算の会社や上場企業では、3営業日以内を目指すこともあります。\n- **上場準備・成長企業:** 5営業日で締めるのが標準的になっています。\n- **中小企業:** 10日〜15日以上かかっている会社も多く、翌月末近くまでかかることもあります。その場合は、まず翌月15日前後で安定させるのが現実的な最初の目標です。そのうえで、1〜2営業日ずつ前倒しします。\n- **5営業日で締める場合のスケジュール例（Chatworkの記事より）:**\n  - 2営業日目: 証憑の回収と仕訳入力を完了します。\n  - 3営業日目: 速報値を作成し、未着の請求書は概算で計上します。\n  - 4営業日目: 決算整理仕訳を入力します。\n  - 5営業日目: 試算表を確定します。\n\n月次決算は、経営判断に使えるよう、できるだけ早く数字を出すことが大切です。そのため、自社の現状から段階的に短縮していくのがよいでしょう。\n\nSOURCE: https://catalog.monex.co.jp/article/?p=65745\nSOURCE: https://suitup.jp/blog/34913/\nSOURCE: https://z-jnext.jp/yakudachi/kaikei-dx/getsujikessan-sokika/\nSOURCE: https://maro-kaikei.co.jp/monthly-closing-speed-up-guide/\nSOURCE: https://shigyo-ai.com/column/monthly-closing-acceleration-ai\nSOURCE: https://ishii-cpatax.com/monthlyclosingacceleration/\nSOURCE: https://remoba.biz/articles/k6_6agc66s\nSOURCE: https://assistant.chatwork.com/column/accounting100/\nSOURCE: https://home-counseling.com/company/blog/keiri/getsuji-kessan-hayaku-suru-houhou/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "月次決算とは？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**月次決算（げつじけっさん）**とは、会社の取引を1か月ごとに集計・確認し、その月の売上や費用、利益、月末時点の資産や負債などを把握するための会計業務です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "**月次決算とは**、企業が1か月ごとに会計情報を締めて決算処理を行う業務です。"
+   }
+  },
+  "月次決算とは何ですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**月次決算**とは、会社の取引を1か月ごとに締め、その月の売上・費用・利益や、月末時点の資産・負債などを整理する業務です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "月次決算とは、1か月ごとに行う決算業務のことです。"
+   }
+  },
+  "月次決算と本決算は何が違いますか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**月次決算**は、毎月の業績を把握して経営判断に役立てるための集計です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "月次決算と本決算（年次決算）の主な違いは次のとおりです。"
+   }
+  },
+  "月次決算はどのくらいの期間で終えればよいですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "月次決算は、**月末締めの場合、翌月の5〜10営業日以内**に終えることが一つの目安です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "月次決算は、**翌月5営業日以内**を目標にするのが一般的です。"
+   }
+  }
+ }
+}

@@ -2,24 +2,45 @@
 2026-10-04,aiかんたん集客 AIかんたん集客に向いている業種はありますか？,ChatGPT,はい（対象になる・できる）,はい。飲食店、美容室・サロン、整体院、士業など、検索やSNSを通じて来店・相談につなげたい業種で活用しやすいと考えられます。,https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/
 2026-10-04,aiかんたん集客 AIかんたん集客に向いている業種はありますか？,Claude,結論が読み取れず,,https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/
 2026-10-04,aiかんたん集客 AIかんたん集客に向いている業種はありますか？,Gemini,はい（対象になる・できる）,「AIかんたん集客」（AIを活用したWeb集客ツールやノウハウ）は、「専門のマーケティング担当者がいない」「集客のための継続的な情報発信（ブログ・SNS・Googleマップなど）に時間やノウハウを割けない」という事業者にとって非常に相性が良,https://ai.7senses.co.jp/ai-marketing/ai-kantan-shukyaku/
+2027-01-02,aio AIOとLLMOは別々に契約する必要がありますか？,ChatGPT,いいえ（対象外・できない）,オレンジソフトウェアのAIO対策・LLMO対策については、別々に契約する必要はありません。,https://ai.7senses.co.jp/aio/aio-kotoba/
+2027-01-02,aio AIOとLLMOは別々に契約する必要がありますか？,Claude,いいえ（対象外・できない）,結論：基本的に、AIOとLLMOを別々に契約する必要はありません。,https://ai.7senses.co.jp/aio/aio-kotoba/
+2027-01-02,aio AIOとLLMOは別々に契約する必要がありますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-kotoba/
+2027-01-02,aio対策 導入してもメリットが出ないことはありますか？,ChatGPT,はい（対象になる・できる）,はい、AIO対策を導入しても、期待したメリットが出ないことはあります。,https://ai.7senses.co.jp/aio/aio-taisaku-donyu-hoho/
+2027-01-02,aio対策 導入してもメリットが出ないことはありますか？,Claude,はい（対象になる・できる）,結論:あります。 AIO対策（AI Overviewsなど、AI検索に引用されるための対策）は、やり方・対象・測り方を誤ると、メリットが出ないことがあります。,https://ai.7senses.co.jp/aio/aio-taisaku-donyu-hoho/
+2027-01-02,aio対策 導入してもメリットが出ないことはありますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-taisaku-donyu-hoho/
+2027-01-02,aio対策 具体例を真似するだけでAI Overviewに引用されますか？,ChatGPT,いいえ（対象外・できない）,いいえ。AIO対策の具体例を真似するだけで、GoogleのAI Overviewに引用される保証はありません。,https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/
+2027-01-02,aio対策 具体例を真似するだけでAI Overviewに引用されますか？,Claude,いいえ（対象外・できない）,結論:具体例を真似するだけでは、引用される保証はありません。,https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/
+2027-01-02,aio対策 具体例を真似するだけでAI Overviewに引用されますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-taisaku-gutairei/
 2026-10-04,aio対策 レポートに引用の中身まで記録すべきですか？,ChatGPT,はい（対象になる・できる）,はい。AIO対策のレポートには、引用元URLだけでなく「AIの回答でどう使われたか」まで記録することをおすすめします。,https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/
 2026-10-04,aio対策 レポートに引用の中身まで記録すべきですか？,Claude,条件による,結論: 引用の全文までは不要です。ただし「引用元URL・引用された自社ページ・引用の有無」は必ず記録し、回答文の抜粋やスクリーンショットは主要クエリに絞って残すのがよいです。,https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/
 2026-10-04,aio対策 レポートに引用の中身まで記録すべきですか？,Gemini,結論が読み取れず,,https://ai.7senses.co.jp/aio/aio-taisaku-keisoku-houhou/
-2026-10-04,aio対策 AIO対策は無料ツールだけでできますか？,ChatGPT,はい（対象になる・できる）,はい、基本的なAIO対策は無料ツールだけでできます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 AIO対策は無料ツールだけでできますか？,Claude,条件による,結論: 小規模なサイトや店舗なら、無料ツールだけで始められるし、計測まで回せます。ただし、サイト数や記事数が増えたり、原因診断まで求めたりする場合は有料ツールか専門家が必要になります。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 AIO対策は無料ツールだけでできますか？,Gemini,はい（対象になる・できる）,結論から申し上げますと、AIO対策（AI Overview/GEO対策）は無料ツールだけで十分に対応可能です。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 構造化データのエラーは無料で確認できますか？,ChatGPT,はい（対象になる・できる）,はい、構造化データのエラーは無料で確認できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 構造化データのエラーは無料で確認できますか？,Claude,はい（対象になる・できる）,はい、無料で確認できます。会員登録も不要です。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 構造化データのエラーは無料で確認できますか？,Gemini,はい（対象になる・できる）,結論から申し上げますと、構造化データのエラーは完全無料で確認できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 無料のAIOツールで定点観測まで自動化できますか？,ChatGPT,条件による,はい、無料のAIOツールでも、限られた質問数・頻度なら定点観測まで自動化できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 無料のAIOツールで定点観測まで自動化できますか？,Claude,条件による,部分的にできます。ただし、無料枠の範囲内に限られます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
-2026-10-04,aio対策 無料のAIOツールで定点観測まで自動化できますか？,Gemini,いいえ（対象外・できない）,結論から申し上げますと、完全無料で「定点観測（定期的なプロンプト実行・順位や言及の自動トラッキング）」まで全自動化できる既存のAIO（LLMO/GEO）ツールは、2026年現在ほぼ存在しません。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 AIO対策は無料ツールだけでできますか？,ChatGPT,はい（対象になる・できる）,はい。AIO対策の基本は、無料ツールだけでも始められます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 AIO対策は無料ツールだけでできますか？,Claude,条件による,結論：小規模なサイトや店舗なら、無料ツールだけでも始められます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 AIO対策は無料ツールだけでできますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 構造化データのエラーは無料で確認できますか？,ChatGPT,はい（対象になる・できる）,はい、構造化データのエラーは無料で確認できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 構造化データのエラーは無料で確認できますか？,Claude,はい（対象になる・できる）,はい、構造化データのエラーは無料で確認できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 構造化データのエラーは無料で確認できますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 無料のAIOツールで定点観測まで自動化できますか？,ChatGPT,条件による,はい。無料ツールでも、対象と回数を絞れば、AI検索での自社の露出を定期的に測るところまで自動化できます。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 無料のAIOツールで定点観測まで自動化できますか？,Claude,いいえ（対象外・できない）,結論：無料のツールだけで、定点観測まで完全に自動化するのは難しいです。,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aio対策 無料のAIOツールで定点観測まで自動化できますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-taisaku-muryou-tool/
+2027-01-02,aioとは AIOとSEOは別々に対策する必要がありますか？,ChatGPT,いいえ（対象外・できない）,結論：AIOとSEOを完全に別々の施策として進める必要はありません。,https://ai.7senses.co.jp/aio/aio-towa/
+2027-01-02,aioとは AIOとSEOは別々に対策する必要がありますか？,Claude,いいえ（対象外・できない）,別々に行う必要はありません。SEOを土台にして、AIO向けの工夫を足す形が基本です。,https://ai.7senses.co.jp/aio/aio-towa/
+2027-01-02,aioとは AIOとSEOは別々に対策する必要がありますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-towa/
+2027-01-02,aioとは llms.txtを置けばAIOの対策になりますか？,ChatGPT,いいえ（対象外・できない）,AIO対策のために llms.txt を置く必要はありません。,https://ai.7senses.co.jp/aio/aio-towa/
+2027-01-02,aioとは llms.txtを置けばAIOの対策になりますか？,Claude,いいえ（対象外・できない）,結論は、置いただけでは対策としてほぼ不十分です。,https://ai.7senses.co.jp/aio/aio-towa/
+2027-01-02,aioとは llms.txtを置けばAIOの対策になりますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/aio-towa/
 2026-10-04,病院 低評価の口コミは削除できますか？,ChatGPT,条件による,病院の低評価の口コミは、削除できる場合があります。,https://ai.7senses.co.jp/meo/byoin-kuchikomi-henshin-reibun/
 2026-10-04,病院 低評価の口コミは削除できますか？,Claude,条件による,結論: 条件付きで削除できます。,https://ai.7senses.co.jp/meo/byoin-kuchikomi-henshin-reibun/
 2026-10-04,病院 低評価の口コミは削除できますか？,Gemini,結論が読み取れず,,https://ai.7senses.co.jp/meo/byoin-kuchikomi-henshin-reibun/
 2026-10-04,注文住宅 ポータルサイトへの掲載はやめるべきですか？,ChatGPT,条件による,工務店・住宅会社の集客についてなら、注文住宅ポータルサイトへの掲載を一律にやめる必要はありません。成約につながる費用と営業負担を確認し、採算の悪い掲載から縮小するのが妥当です。,https://ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/
 2026-10-04,注文住宅 ポータルサイトへの掲載はやめるべきですか？,Claude,条件による,結論: 一律にやめるべきではありません。 反響から成約までの費用が計画内に収まっているなら続け、そうでないなら縮小または撤退します。,https://ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/
 2026-10-04,注文住宅 ポータルサイトへの掲載はやめるべきですか？,Gemini,条件による,結論から言うと、「すぐにすべてをやめる」のではなく、自社の成約データと自社集客力を分析した上で、段階的に依存度を下げる（あるいは活用方法を見直す）のが最も現実的でリスクの低い判断です。,https://ai.7senses.co.jp/seo/chumon-jutaku-seo-taisaku/
+2027-01-02,クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？,ChatGPT,はい（対象になる・できる）,はい。公開後に誤りや不具合を見つけたら、すぐに修正して大丈夫です。,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
+2027-01-02,クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？,Claude,条件による,結論: 公開後すぐに大きく直す必要はありません。誤字、診療時間や料金の間違い、リンク切れなどの誤りだけは、気づいた時点で直してかまいません。,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
+2027-01-02,クリニック 新しく作ったページは公開後すぐに直したほうがよいですか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
+2027-01-02,クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？,ChatGPT,いいえ（対象外・できない）,予約ポータルへの掲載を先に整えるのはよいですが、自院サイトを長期間後回しにすることはおすすめしません。,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
+2027-01-02,クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？,Claude,いいえ（対象外・できない）,結論：後回しにはおすすめできません。,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
+2027-01-02,クリニック 予約ポータルに載っていれば自院のサイトは後回しでよいですか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/clinic-kaigyou-shukyaku/
 2026-10-04,googleマップ 低評価の口コミにも返信すべきですか？,ChatGPT,はい（対象になる・できる）,はい、Googleマップの低評価の口コミにも、基本的には返信することをおすすめします。,https://ai.7senses.co.jp/meo/googlemap-kuchikomi-henshin/
 2026-10-04,googleマップ 低評価の口コミにも返信すべきですか？,Claude,はい（対象になる・できる）,はい、低評価の口コミにも返信すべきです。,https://ai.7senses.co.jp/meo/googlemap-kuchikomi-henshin/
 2026-10-04,googleマップ 低評価の口コミにも返信すべきですか？,Gemini,はい（対象になる・できる）,結論からお伝えすると、基本的には低評価の口コミにも返信すべきです。,https://ai.7senses.co.jp/meo/googlemap-kuchikomi-henshin/
@@ -29,12 +50,15 @@
 2026-10-04,医療広告ガイドラインは施設形態によって内容が変わりますか？,ChatGPT,条件による,基本ルールは共通ですが、施設の種類によって、適用される規定や広告できる事項に違いがあります。,https://ai.7senses.co.jp/meo/iryou-meo-taisaku/
 2026-10-04,医療広告ガイドラインは施設形態によって内容が変わりますか？,Claude,条件による,医療広告ガイドライン自体は、病院・診療所・歯科診療所・助産所でほぼ共通のルールです。施設形態で内容が変わるのは、あん摩・マッサージ・指圧・はり・きゅう・柔道整復の「施術所」です。,https://ai.7senses.co.jp/meo/iryou-meo-taisaku/
 2026-10-04,医療広告ガイドラインは施設形態によって内容が変わりますか？,Gemini,条件による,結論から言うと、医療広告ガイドラインの「大枠の基本ルール（禁止事項など）」は全医療機関で共通ですが、施設形態（病院、診療所、歯科、助産所など）や提供する医療内容（保険診療／自由診療）によって「広告できる内容」や「実務上の注意点」が変わります,https://ai.7senses.co.jp/meo/iryou-meo-taisaku/
-2026-10-04,工務店のインスタ集客はフォロワーが少なくても効果がありますか？,ChatGPT,はい（対象になる・できる）,はい、工務店のインスタ集客は、フォロワーが少なくても効果を期待できます。,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
-2026-10-04,工務店のインスタ集客はフォロワーが少なくても効果がありますか？,Claude,はい（対象になる・できる）,結論: 効果はあります。ただし、フォロワー数より「商圏内の見込み客に届いているか」と「問い合わせ導線」で決まります。,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
-2026-10-04,工務店のインスタ集客はフォロワーが少なくても効果がありますか？,Gemini,はい（対象になる・できる）,結論から言うと、工務店のインスタ集客はフォロワーが少なくても十分に効果があります。,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
-2026-10-04,工務店 完成予想図をそのまま投稿しても問題ありませんか？,ChatGPT,条件による,SNS掲載を含む許可があり、その条件を守っていれば投稿できます。許可が不明なら、まず工務店に確認するのが確実です。,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
-2026-10-04,工務店 完成予想図をそのまま投稿しても問題ありませんか？,Claude,いいえ（対象外・できない）,結論:そのまま投稿するのはおすすめしません。,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
-2026-10-04,工務店 完成予想図をそのまま投稿しても問題ありませんか？,Gemini,いいえ（対象外・できない）,許可なく無断でそのままSNSやブログ等に投稿するのは避けたほうが無難です,https://ai.7senses.co.jp/ai-marketing/koumuten-instagram-shukyaku/
+2027-01-02,工務店のホームページに料金ページは必須ですか？,ChatGPT,いいえ（対象外・できない）,工務店のホームページに、独立した「料金ページ」を設けることは、原則として必須ではありません。,https://ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/
+2027-01-02,工務店のホームページに料金ページは必須ですか？,Claude,いいえ（対象外・できない）,結論:独立した「料金ページ」は必須ではありません。ただ、価格の目安は何らかの形で載せたほうがよいです。,https://ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/
+2027-01-02,工務店のホームページに料金ページは必須ですか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/ai-marketing/koumuten-hp-shukyaku/
+2027-01-02,LLMO代理店を始めるのに資格は必要ですか？,ChatGPT,いいえ（対象外・できない）,日本で、AIの回答に企業や商品が取り上げられやすくなるよう支援するLLMO代理店を始める場合、通常、LLMO専用の国家資格や免許は必要ありません。,https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/
+2027-01-02,LLMO代理店を始めるのに資格は必要ですか？,Claude,いいえ（対象外・できない）,結論：LLMO代理店を始めるのに、必須の資格や許認可はありません。,https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/
+2027-01-02,LLMO代理店を始めるのに資格は必要ですか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/
+2027-01-02,LLMO対策に費用をかけないほうがよい会社はありますか？,ChatGPT,条件による,はい。顧客が生成AIを使って商品や取引先を探す可能性が低い会社や、他の施策のほうが売上につながりやすい会社は、LLMOに専用の予算をかける優先度が低いと考えられます。,https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/
+2027-01-02,LLMO対策に費用をかけないほうがよい会社はありますか？,Claude,条件による,あります。 検索で見つかった情報では、次のような会社は、LLMO対策に多くの費用をかけることを急がなくてよい、または後回しでよいとされています。,https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/
+2027-01-02,LLMO対策に費用をかけないほうがよい会社はありますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/aio/llmo-taisaku-hiyou/
 2026-10-04,meo MEOのアルゴリズムは公開されていますか？,ChatGPT,いいえ（対象外・できない）,Googleマップの検索順位を改善する「MEO」を指す場合、順位を決めるアルゴリズムの詳細は公開されていません。ただし、主な評価要素は公開されています。,https://ai.7senses.co.jp/meo/meo-algorithm-kouryaku/
 2026-10-04,meo MEOのアルゴリズムは公開されていますか？,Claude,いいえ（対象外・できない）,結論: いいえ、MEO（ローカル検索）のアルゴリズムそのものは公開されていません。 公開されているのは、順位を決める大きな考え方だけです。,https://ai.7senses.co.jp/meo/meo-algorithm-kouryaku/
 2026-10-04,meo MEOのアルゴリズムは公開されていますか？,Gemini,いいえ（対象外・できない）,MEO（Map Engine Optimization / ローカルSEO）の完全なアルゴリズム（詳細な計算式や内部システム、各因子の正確な重み付けなど）は公開されていません。,https://ai.7senses.co.jp/meo/meo-algorithm-kouryaku/
@@ -53,6 +77,18 @@
 2026-10-04,整骨院のMEO対策でも柔整広告ガイドラインは適用されますか？,ChatGPT,結論が読み取れず,,https://ai.7senses.co.jp/meo/seikotsuin-meo-taisaku/
 2026-10-04,整骨院のMEO対策でも柔整広告ガイドラインは適用されますか？,Claude,はい（対象になる・できる）,適用されます。,https://ai.7senses.co.jp/meo/seikotsuin-meo-taisaku/
 2026-10-04,整骨院のMEO対策でも柔整広告ガイドラインは適用されますか？,Gemini,はい（対象になる・できる）,はい、整骨院・接骨院のMEO対策（Googleビジネスプロフィールの運用など）においても「柔道整復師法」および厚生労働省の「あはき・柔整広告ガイドライン」が適用されます。,https://ai.7senses.co.jp/meo/seikotsuin-meo-taisaku/
+2027-01-02,seo対策の費用節約方法 SEO対策の費用は、自社でやれば0円になりますか？,ChatGPT,条件による,自社でSEO対策を行えば、外部業者への支払いを0円にすることは可能です。ただし、SEOにかかるコスト全体が0円になるとは限りません。,https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-setsuyaku/
+2027-01-02,seo対策の費用節約方法 SEO対策の費用は、自社でやれば0円になりますか？,Claude,いいえ（対象外・できない）,結論：自社でやっても「0円」にはなりません。,https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-setsuyaku/
+2027-01-02,seo対策の費用節約方法 SEO対策の費用は、自社でやれば0円になりますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/seo/seo-taisaku-hiyou-setsuyaku/
+2027-01-02,歯科医院の開業費用は5000万円？,ChatGPT,はい（対象になる・できる）,"はい。歯科医院の開業費用として、5,000万円は一つの目安です。",https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業費用は5000万円？,Claude,条件による,"結論:5,000万円は「最低ライン」に近い目安で、実際は開業形態によって4,500万円〜1億円超と幅があります。",https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業費用は5000万円？,Gemini,（聞けず）,,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業資金は自己資金だけで用意できますか？,ChatGPT,はい（対象になる・できる）,はい、開業に必要な費用と開業後の運転資金を十分に確保できれば、自己資金だけで歯科医院を開業することは可能です。,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業資金は自己資金だけで用意できますか？,Claude,条件による,結論：自己資金だけで用意するのは、ふつうは現実的ではありません。,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業資金は自己資金だけで用意できますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業費用を抑える方法はありますか？,ChatGPT,はい（対象になる・できる）,はい。歯科医院の開業費用は、物件・内装・医療機器の選び方を工夫することで抑えられる可能性があります。,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業費用を抑える方法はありますか？,Claude,はい（対象になる・できる）,歯科医院の開業費用は、主に次の方法で抑えられます。,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
+2027-01-02,歯科医院の開業費用を抑える方法はありますか？,Gemini,（聞けず）,,https://ai.7senses.co.jp/meo/shika-kaigyou-hiyou/
 2026-10-04,税理士 複数のチャネルを同時に始めても大丈夫ですか？,ChatGPT,条件による,複数を同時に始めることは可能ですが、人手や時間が限られるなら、まず注力するチャネルを1つに絞るのがおすすめです。,https://ai.7senses.co.jp/ai-marketing/zeirishi-shukyaku-channel/
 2026-10-04,税理士 複数のチャネルを同時に始めても大丈夫ですか？,Claude,結論が読み取れず,,https://ai.7senses.co.jp/ai-marketing/zeirishi-shukyaku-channel/
 2026-10-04,税理士 複数のチャネルを同時に始めても大丈夫ですか？,Gemini,いいえ（対象外・できない）,個人（または少人数の事務所）で運用する場合、複数のチャネルを同時に始めることはあまりおすすめできません。,https://ai.7senses.co.jp/ai-marketing/zeirishi-shukyaku-channel/

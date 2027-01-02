@@ -1,0 +1,141 @@
+{
+ "slug": "seikyusho-mitsuori-yarikata",
+ "site": "corporate",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "請求書の三つ折りのやり方 向きを間違えない3ステップ",
+  "請求書はどちらから先に折ればいいですか？",
+  "請求書 三つ折りにしない方がよい書類はありますか？",
+  "請求書 三つ折り作業の負担を減らす方法はありますか？"
+ ],
+ "answers": {
+  "請求書の三つ折りのやり方 向きを間違えない3ステップ": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/",
+     "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/delivery-envelope/"
+    ],
+    "text": "A4の請求書を長形3号の封筒に入れる場合は、**印字面を内側にして、下から先に折る**と覚えると簡単です。\n\n1. **請求書を置く**  \n   文字が読める向きにし、印字面を上にして置きます。\n\n2. **下から折る**  \n   下端を上に持ち上げ、用紙の約3分の1の位置で折ります。\n\n3. **上から折り重ねる**  \n   上端を下に折り、先ほど折った部分に重ねます。開いたときに「請求書」の文字が最初に見えれば完成です。  \n   [弥生株式会社の解説](https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/)\n\n封筒に入れるときは、**封筒の裏側から見て、最後に折り重ねた請求書の上部が右側**に来る向きにします。窓付き封筒を使う場合は、宛名が窓から見えるように折り方と位置を調整してください。  \n[弥生株式会社の解説](https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/)、[納品書の封筒に関する解説](https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/delivery-envelope/)\n\nSOURCE: https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/\nSOURCE: https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/delivery-envelope/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html",
+     "https://www.templex.jp/articles/seikyusho-fuutou-irekata",
+     "https://del-f.co.jp/faq/%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%81%A3%E3%81%A6%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B%EF%BC%9F%E6%9B%B8%E9%A1%9E%E3%82%92%E9%83%B5%E9%80%81%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E6%AD%A3%E3%81%97/",
+     "https://bisicare-receipt.com/1488/"
+    ],
+    "text": "請求書の三つ折りは、次の3ステップで向きを間違えずにできます。ただし、根拠にしたのは検索結果の要約だけです。各ページの本文は確認していません。ページを開く操作が許可されなかったためです。\n\n## 3ステップ\n\n1. **書類を文字面を上にして縦に置きます。** 折る前に、請求書の宛名や「請求書」の文字が自分から読める向きか確認します。\n2. **下の3分の1を上へ折ります。** 次に上の3分の1を折り重ねます。開いたときに最初に目に入るのが「請求書」の文字になるのが正しい向きです。A4を三つ折りにすると、長形3号封筒の幅にちょうど収まります。\n3. **封筒に入れる向きを確認します。**\n   - **窓なし封筒:** 封筒を裏返して手前に置きます。請求書の上辺が右側にくるように入れます。\n   - **窓付き封筒:** 宛名が窓から見えるように折って入れます。巻き三つ折りでは上部が内側に巻き込まれ、宛名が窓から見えなくなることがあります。その場合はZ折り（じゃばら折り）にします。窓から宛名以外の情報が見えていないことも確認します。\n\n送付状を付ける場合は、送付状を一番上に重ねます。そのうえで、まとめて三つ折りにします。\n\n## 注意点\n- 折り方や向きの細かい点は、ページによって表現が違う可能性があります。送付先の会社の慣習も確認してください。\n\nSOURCE: https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html\nSOURCE: https://www.templex.jp/articles/seikyusho-fuutou-irekata\nSOURCE: https://del-f.co.jp/faq/%E4%B8%89%E3%81%A4%E6%8A%98%E3%82%8A%E3%81%A3%E3%81%A6%E3%81%A9%E3%81%86%E3%82%84%E3%82%8B%EF%BC%9F%E6%9B%B8%E9%A1%9E%E3%82%92%E9%83%B5%E9%80%81%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E6%AD%A3%E3%81%97/\nSOURCE: https://bisicare-receipt.com/1488/\n",
+    "error": ""
+   }
+  },
+  "請求書はどちらから先に折ればいいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/"
+    ],
+    "text": "請求書を三つ折りにする場合は、**下側から先に折ります**。\n\n文字が書かれた面を上にして置き、下から3分の1を内側に折り上げます。次に、上から3分の1をかぶせるように折ります。こうすると、受け取った人が開いたときに「請求書」の文字を先に確認できます。［[弥生株式会社](https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/)］\n\nSOURCE: https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.onamae.com/business/article/334025/",
+     "https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html",
+     "https://www.robotpayment.co.jp/blog/billing-business/billing/8683/",
+     "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/",
+     "https://www.templex.jp/articles/seikyusho-fuutou-irekata",
+     "https://bisicare-receipt.com/1488/"
+    ],
+    "text": "**三つ折りなら、先に下から折ります。** 下の3分の1を上に折り上げ、次に上の3分の1をその上に折り重ねます。文字が書かれた面が内側になる折り方です。\n\n- 封筒を開けた相手が最初に「請求書」のタイトルを目にする向きになります。\n- 送付状を付ける場合は、送付状を請求書の上に重ね、2枚一緒に同じ順で折ります。\n- 封筒に入れるときは、封筒の表を下にして、折り目の上側が右に来る向きにするという説明がありました。ただし向きに法的な決まりはありません。「請求書」の面を手前の右側にするという流派もあります。\n\n今回は検索結果の要約だけを見ました。ページ本文を開いて確認しようとしましたが、権限が許可されず取得できませんでした。そのため、詳細は各ページでご確認ください。\n\nSOURCE: https://www.onamae.com/business/article/334025/\nSOURCE: https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html\nSOURCE: https://www.robotpayment.co.jp/blog/billing-business/billing/8683/\nSOURCE: https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/\nSOURCE: https://www.templex.jp/articles/seikyusho-fuutou-irekata\nSOURCE: https://bisicare-receipt.com/1488/\n",
+    "error": ""
+   }
+  },
+  "請求書 三つ折りにしない方がよい書類はありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/",
+     "https://biz.moneyforward.com/invoice/basic/54023/",
+     "https://www.heart-group.co.jp/support/knowledge/contract.html"
+    ],
+    "text": "はい。**請求書自体は、一般的には三つ折りにして郵送しても問題ありません。** ただし、取引先から「折らずに送ってほしい」と指定されている場合は、その指示に従いましょう。[弥生：請求書の封筒への入れ方](https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/)\n\n請求書と一緒に次のようなものを送る場合は、三つ折りを避けるのが無難です。[マネーフォワード：三つ折りしない方がいい書類](https://biz.moneyforward.com/invoice/basic/54023/)\n\n- **契約書・覚書などの重要書類**：長期保存やスキャンを考え、きれいな状態に保つため。\n- **図面・地図など細かい記載があるもの**：折り目で文字や線が読みづらくなるため。\n- **写真や冊子**：折り目が見栄えを損ねたり、傷みの原因になったりするため。\n- **履歴書などの応募書類**：見栄えや、受け取る側の扱いやすさに配慮するため。\n\nA4の書類を折らずに送るなら、**角形2号封筒**を使えます。契約書も必ず折ってはいけないわけではありませんが、原本や製本されたものは折らずに送るとよいでしょう。[ハート：契約書を郵送する封筒の選び方](https://www.heart-group.co.jp/support/knowledge/contract.html)\n\nSOURCE: https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-how-to-insert-an-envelope/  \nSOURCE: https://biz.moneyforward.com/invoice/basic/54023/  \nSOURCE: https://www.heart-group.co.jp/support/knowledge/contract.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/invoice/basic/54023/",
+     "https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html",
+     "https://sellmarke.jp/article/direct-mail-list/enclosing-folding-etiquette/"
+    ],
+    "text": "はい、あります。請求書そのものは三つ折りで問題ありません。三つ折りが一般的な折り方で、マナー違反にもなりません。ただ、次の書類は折らないか、折り方を控えめにする方がよいとされています。\n\n**折らない方がよい書類**\n- **履歴書などの応募書類**: 折ると見栄えが悪くなり、開く手間もかかります。二つ折りでA4かB5になるものは問題ありません。それ以上は折らない方がよいとされます。三つ折りや十字折りは文字が見えづらくなるため、極力避けた方が好印象という記載もあります。\n- **契約書や覚書などの重要書類**: 長期保存や印刷・スキャンをすることがあるため、なるべくきれいな状態で送ります。\n- **図面や地図など細かい記載のある書類**: 折り目が重なると読みづらくなります。\n- **写真と冊子**: 見栄えが悪くなります。枚数が多いものは特に汚くなります。\n\n**請求書でも折らずに送る方がよい場合**\n- 複数ページや明細が多く、枚数がかさむ場合は、折らずに角形2号などの大きい封筒に入れる方がきれいです。複数ページは左上を斜め45度でホチキス留めするのがマナーです。\n- 折り目を付けたくない重要書類として送る場合や、ほかの資料も同封する場合は、角2封筒を使う企業も少なくありません。取引先から「折らずに送付してください」と指定されることもあります。\n- 封筒はA4を三つ折りにするなら長形3号、折らずに送るなら角形2号が一般的です。\n\n**三つ折りにする場合の注意**\n- 取引先の社名や住所、自社の印影に折り目が重ならないようにします。\n\nこの回答は検索結果の要約をもとにしています。各ページの本文を開いて確認したわけではありません。\n\nSOURCE: https://biz.moneyforward.com/invoice/basic/54023/\nSOURCE: https://media.invoice.ne.jp/column/invoice-tips/how-to-fold-an-invoice-correctly.html\nSOURCE: https://sellmarke.jp/article/direct-mail-list/enclosing-folding-etiquette/\n",
+    "error": ""
+   }
+  },
+  "請求書 三つ折り作業の負担を減らす方法はありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.makeleaps.com/special/document-sending/",
+     "https://www.post.japanpost.jp/service/send/domestic/web/webletter/invoice.html",
+     "https://www.post.japanpost.jp/service/send/domestic/web/webletter/",
+     "https://www.iguazu-pitneybowes.jp/application/files/9716/3636/1885/catalog_relay1000_202111.pdf"
+    ],
+    "text": "はい。請求書の三つ折り作業は、**郵送する件数を減らす、折る作業を機械化する、発送ごと外部に任せる**ことで軽減できます。\n\n1. **電子送付に切り替える**  \n   取引先に確認したうえで、PDFのメール送付やWebでの交付に変更します。印刷・三つ折り・封入が不要になります。紙を希望する取引先だけ郵送する運用も考えられます。電子送付する請求書は、電子帳簿保存法上の保存方法も確認してください。[MakeLeaps](https://www.makeleaps.com/special/document-sending/)\n\n2. **郵送代行を利用する**  \n   請求書データを渡し、印刷から三つ折り、封入、発送まで依頼する方法です。例えば日本郵便のWebレターはPDFまたはWordを受け付け、A4用紙を三つ折りにして発送します。[日本郵便：Webレター請求書発送](https://www.post.japanpost.jp/service/send/domestic/web/webletter/invoice.html)  \n   料金例は、日本郵便のWebレターが**1通129円（税込）から**です。枚数などで料金が変わるため、実際の条件を確認してください。[日本郵便：Webレター](https://www.post.japanpost.jp/service/send/domestic/web/webletter/)\n\n3. **紙折り機・封入封かん機を使う**  \n   社内での郵送を続けるなら、紙折り機で折る工程を省力化できます。封入封かん機には、三つ折りから封筒への封入、封かんまで行う製品もあります。導入前に、請求書の用紙、複数枚の重ね折り、封筒のサイズに対応するか確認するとよいでしょう。[ピツニーボウズ：製品カタログ](https://www.iguazu-pitneybowes.jp/application/files/9716/3636/1885/catalog_relay1000_202111.pdf)\n\nまずは、**月間の発送件数と作業時間**を測り、電子送付できる取引先から切り替えるのがおすすめです。残る郵送分について、代行費用と、機械の導入・保守費用を比較すると選びやすくなります。代行を使う場合は、発送までの日数や、請求先情報の取り扱いも確認してください。\n\nSOURCE: https://www.makeleaps.com/special/document-sending/\nSOURCE: https://www.post.japanpost.jp/service/send/domestic/web/webletter/invoice.html\nSOURCE: https://www.post.japanpost.jp/service/send/domestic/web/webletter/\nSOURCE: https://www.iguazu-pitneybowes.jp/application/files/9716/3636/1885/catalog_relay1000_202111.pdf\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.rakus.co.jp/rakurakucloud/meisai/column/efficiency/2008182.php",
+     "https://www.keihi.com/column/52535/",
+     "https://www.futo-tatujin.com/blog/?p=1182"
+    ],
+    "text": "あります。主な方法は次の4つです。\n\n**1. 封入封緘機(インサーター)を導入する**\n- 書類を折る、封筒に入れる、のり付けする、までを自動で行えます。\n- 大量の書類を手作業で折ると負担が大きく、ミスも起きやすくなります。インサーターは、人件費の削減とミス防止のために導入する企業が多いです。\n\n**2. 卓上の折り機を使う**\n- 複数枚を同じ位置で一度に折れます。\n- 手作業のずれがなくなり、仕上がりもきれいになります。\n\n**3. 印刷業者に折り加工を頼む**\n- 1枚ずつ手で折るのは時間も手間もかかります。\n- 紙で大量に発送するなら、印刷業者の折り加工に出すと負担が減ります。\n\n**4. 請求書発行システムを使い、封筒と折り方を見直す**\n- 発行システムなら、宛名と請求書を一緒に印刷できます。大量発送に向いています。\n- 窓付き封筒とZ折りを組み合わせると、宛名を手書きしたり印刷したりする手間がなくなります。\n- 折り方を社内でそろえると、処理時間が短くなり、送付漏れや誤送付も減ります。\n- 封入後に封筒を軽く振り、書類がずれて宛先が窓から外れていないか確認してください。\n\n件数が少なければ、窓付き封筒と折り方の統一だけでも効果があります。件数が多ければ、折り機やインサーター、外注を検討するとよいでしょう。\n\nなお、今回は検索結果の要約しか確認していません。各ページの本文までは開いていません。\n\nSOURCE: https://www.rakus.co.jp/rakurakucloud/meisai/column/efficiency/2008182.php\nSOURCE: https://www.keihi.com/column/52535/\nSOURCE: https://www.futo-tatujin.com/blog/?p=1182\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "請求書の三つ折りのやり方 向きを間違えない3ステップ": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "A4の請求書を長形3号の封筒に入れる場合は、**印字面を内側にして、下から先に折る**と覚えると簡単です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "請求書の三つ折りは、次の3ステップで向きを間違えずにできます。"
+   }
+  },
+  "請求書はどちらから先に折ればいいですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "請求書を三つ折りにする場合は、**下側から先に折ります**。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "**三つ折りなら、先に下から折ります。**"
+   }
+  },
+  "請求書 三つ折りにしない方がよい書類はありますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。**請求書自体は、一般的には三つ折りにして郵送しても問題ありません。** ただし、取引先から「折らずに送ってほしい」と指定されている場合は、その指示に従いましょう。"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "はい、あります。請求書そのものは三つ折りで問題ありません。"
+   }
+  },
+  "請求書 三つ折り作業の負担を減らす方法はありますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。請求書の三つ折り作業は、**郵送する件数を減らす、折る作業を機械化する、発送ごと外部に任せる**ことで軽減できます。"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "あります。主な方法は次の4つです。"
+   }
+  }
+ }
+}

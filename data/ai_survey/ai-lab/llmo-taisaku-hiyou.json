@@ -1,0 +1,167 @@
+{
+ "slug": "llmo-taisaku-hiyou",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "LLMO対策の費用で損する3つの落とし穴 払う前の試算",
+  "LLMO対策に費用をかけないほうがよい会社はありますか？",
+  "LLMO対策の費用はいくらですか？",
+  "LLMO対策の外注費用はどのくらいかかりますか？"
+ ],
+ "answers": {
+  "LLMO対策の費用で損する3つの落とし穴 払う前の試算": {
+   "ChatGPT": {
+    "urls": [
+     "https://sender.works/blog/llmo-cost/",
+     "https://laboz.jp/column/ai-search-llmo-cost-guide-2026",
+     "https://jitsuzo.jp/categories/aio-taisaku/articles/llmo-taisaku-hiyo-souba/",
+     "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English"
+    ],
+    "text": "LLMO対策で損を避けるには、**月額の安さやAIへの掲載回数だけで判断せず、契約総額と必要な追加利益を先に計算すること**が大切です。LLMOとは、ChatGPTなどの生成AIによる回答で、自社の情報が参照・紹介されやすくなることを目指す取り組みです。\n\n公開料金の調査では、計測ツールは月数万円台から、助言を中心とする支援は月10万〜30万円程度、制作や実装を含む支援はそれ以上の例があります。ただし、調査対象や作業範囲によって幅が大きく、金額だけでは比較できません。以下の金額はすべて**試算用の仮定**です。実際の見積もりでは税込・税抜をそろえてください。［[料金タイプの比較](https://sender.works/blog/llmo-cost/)、[作業範囲と料金の比較](https://laboz.jp/column/ai-search-llmo-cost-guide-2026)］\n\n### 落とし穴1：月額だけを見て、契約総額を見落とす\n\n初期費用、最低契約期間、記事制作やサイト修正の追加費用、社内担当者の工数まで含めて比べます。月額に含まれるのが「改善案の提示」だけなのか、「制作・公開」までなのかでも負担が変わります。［[費用の内訳と確認事項](https://jitsuzo.jp/categories/aio-taisaku/articles/llmo-taisaku-hiyo-souba/)］\n\n例えば、初期費用30万円、月額25万円を6か月、記事制作が月2本・1本5万円、社内工数が月10時間・時給換算3,000円なら、\n\n**30万円＋25万円×6か月＋5万円×2本×6か月＋0.3万円×10時間×6か月＝258万円**\n\nとなります。見積書には、対象AIと調査回数、記事本数、修正・公開の担当者、追加費用、解約条件を明記してもらいましょう。\n\n### 落とし穴2：「AIに掲載される保証」にお金を払う\n\nAIの回答は同じ質問でも変わり得るため、特定の回答への掲載や成果を確実に約束する説明には注意が必要です。Googleも、AI検索機能向けに特別な技術要件や専用のファイルは不要と案内しています。まず、既存のSEO支援に含まれる改善と新しい見積もりが重複していないか確認しましょう。［[GoogleのAI検索向けガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English)、[計測上の注意](https://jitsuzo.jp/categories/aio-taisaku/articles/llmo-taisaku-hiyo-souba/)］\n\n「何を保証するか」より、**対象範囲の調査、改善案、実際の修正、報告をどこまで行うか**を成果物として確認する方が、費用を比較しやすくなります。\n\n### 落とし穴3：掲載回数を成果とみなし、売上とのつながりを確かめない\n\nAIで自社名が紹介されても、必ず問い合わせや受注につながるわけではありません。契約前に主要な質問での掲載状況と問い合わせ数を記録し、契約後も同じ条件で追跡します。掲載率は途中経過の指標、問い合わせ・受注・利益は事業上の指標として分けて見ると判断しやすくなります。\n\n先ほどの6か月総費用258万円を回収したい場合、追加受注1件あたりの粗利が30万円なら、\n\n**258万円 ÷ 30万円＝8.6件 → 追加受注が少なくとも9件必要**\n\nです。問い合わせから受注になる割合を20％と仮定すると、**追加で約45件の問い合わせ**が必要です。粗利は売上から商品原価などの変動費を引いた金額を使い、通常でも得られた受注を除いて考えます。\n\nこれはあくまで判断用の試算です。AIからの流入や間接的な影響を完全に特定するのは難しいため、問い合わせ時の回答や流入元も併せて確認し、他施策の影響を踏まえて評価しましょう。\n\n契約前には、まず自社の数字でこの計算を行い、必要な追加受注数が現実的かを確認してください。\n\nSOURCE: https://sender.works/blog/llmo-cost/\nSOURCE: https://laboz.jp/column/ai-search-llmo-cost-guide-2026\nSOURCE: https://jitsuzo.jp/categories/aio-taisaku/articles/llmo-taisaku-hiyo-souba/\nSOURCE: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.bridge-world.jp/seo/column/llmo-cost/",
+     "https://tatap.jp/knowledge/llmo-measures-cost/",
+     "https://three-dots.co.jp/llmo-cost/",
+     "https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/",
+     "https://freelance-meikan.com/freelance/3186/blog/1661",
+     "https://wakudori.co.jp/knowledge-blog/choice-for-llmo-countermeasures-company/",
+     "https://www.llmo-navi.com/articles/llmo-ranking/llmo-agency-selection-costs",
+     "https://bell-co.jp/media/llmo-cost-pricing-guide",
+     "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/",
+     "https://nexer.co.jp/marketing/aio/llmo-kpi",
+     "https://mieru-ca.com/ai-seo/llmo-cost/",
+     "https://www.sinceed.co.jp/column/llmo-cost/",
+     "https://lab.llmo-optimization.com/column/llmo-cost/",
+     "https://uravation.com/llmo/llmo-roi-keiei-setsumei/",
+     "https://kenkyo.ai/llmo-hiyou-taikouka/"
+    ],
+    "text": "# LLMO対策の費用で損する3つの落とし穴と、払う前の試算\n\n検索結果の要約を根拠にまとめました。各ページの本文は開いていません。費用の数字の多くは、LLMO支援会社が自社サービスの宣伝を兼ねて載せた記事のものです。参考値として見てください。\n\n## 相場の目安\n- 診断は10〜50万円、月額コンサルは20〜80万円ほどが中心帯です。\n- 計測ツール(SaaS)は月数万〜20万円です。\n- 公開料金95件の中央値は、計測ツールが月約4万円、診断が1回15万円、対策支援が月27.5万円、記事制作が1本3.3万円でした。\n- 大規模サイト(EC、多言語など)は月50万〜150万円に初期費用が加わります。\n\n## 落とし穴1:同じ金額でも中身が違い、比較できない\n- 料金を公開している会社は75社中16社で、約8割は「要問合せ」です。\n- 診断だけの会社と、実装や記事制作まで含む会社が混在しています。\n- 公開料金の「〜円から」は下限表示で、実際は都度見積もりです。\n- 費用を左右するのは、対象AIの範囲、サイト規模、実装の有無、サイト外まで手を入れるかの4点です。\n- **対策**:支援範囲、制作・実装の担当者、追加料金、計測と報告の内容を書面でそろえて比べます。\n\n## 落とし穴2:最低契約期間と、成果の出ない固定費\n- 対策支援は最低6か月契約が多く、総額は約180万円が目安です。\n- 月額固定型は、成果が出なくても費用が発生します。\n- 成果報酬型は、成果の定義や計測方法でもめやすいとされています。\n- 効果は保証されません。「llms.txtや記事制作だけで成果が出る」という説明には注意が必要です。\n- **対策**:開始前にやめる条件を書いておきます。3か月で作業の進捗と回答の誤りの減少を確認し、6か月で問い合わせ・受注・粗利を見て続けるか決める、という例があります。\n\n## 落とし穴3:測定設計がなく、費用対効果を判断できない\n- 測る質問を決めていない、施策前の結果を残していない、測定条件が不揃い、1回の回答だけで判断している、競合の変化を見ていない、といった失敗が挙がっています。\n- 内製の場合は人件費が見落とされがちです。\n- **対策**:契約前に、基準値を取る時期、対象のAIとプロンプト、比較対象、報告頻度を決めます。指標は「言及・引用 → 指名検索・流入 → 問い合わせ・商談」の順に追います。\n\n## 払う前の試算の例\n1. **総コスト**は「初期費用+月額×最低契約月数+記事制作費+社内の人件費」で出します。例:初期30万円+月27.5万円×6か月=195万円。\n2. **損益分岐**は「総コスト ÷ (粗利単価 × 受注率 × 商談化率)」で、必要な問い合わせ件数に換算します。\n3. すべてを金額にしようとせず、CVR・商談化率・受注率・粗利で概算できる部分と、仮説やリスクとして扱う部分を分けます。後者の先行指標は、誤説明の減少、根拠URLの変化、AI検索経由の流入、問い合わせの質などです。\n4. 指名検索が発生しない業種、月間検索数が少ないニッチ商材、情報の鮮度が重要な分野は、今のところ投資対効果が低いとされています。\n5. 全ページを一度に直さず、流入の多い主要ページから小さく始めます。\n\nSOURCE: https://www.bridge-world.jp/seo/column/llmo-cost/\nSOURCE: https://tatap.jp/knowledge/llmo-measures-cost/\nSOURCE: https://three-dots.co.jp/llmo-cost/\nSOURCE: https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/\nSOURCE: https://freelance-meikan.com/freelance/3186/blog/1661\nSOURCE: https://wakudori.co.jp/knowledge-blog/choice-for-llmo-countermeasures-company/\nSOURCE: https://www.llmo-navi.com/articles/llmo-ranking/llmo-agency-selection-costs\nSOURCE: https://bell-co.jp/media/llmo-cost-pricing-guide\nSOURCE: https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/\nSOURCE: https://nexer.co.jp/marketing/aio/llmo-kpi\nSOURCE: https://mieru-ca.com/ai-seo/llmo-cost/\nSOURCE: https://www.sinceed.co.jp/column/llmo-cost/\nSOURCE: https://lab.llmo-optimization.com/column/llmo-cost/\nSOURCE: https://uravation.com/llmo/llmo-roi-keiei-setsumei/\nSOURCE: https://kenkyo.ai/llmo-hiyou-taikouka/\n",
+    "error": ""
+   }
+  },
+  "LLMO対策に費用をかけないほうがよい会社はありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English",
+     "https://www.sinceed.co.jp/column/llmo-cost/",
+     "https://www.plan-b.co.jp/blog/seo/90659/"
+    ],
+    "text": "はい。**顧客が生成AIを使って商品や取引先を探す可能性が低い会社や、他の施策のほうが売上につながりやすい会社は、LLMOに専用の予算をかける優先度が低い**と考えられます。\n\nLLMOは、生成AIの回答に自社の情報が引用・言及されやすくなることを狙う施策です。ただし、「すべての会社に必要」とは限りません。次のような会社では、高額なツールや継続的な外注契約を急がなくてよいでしょう。\n\n- **顧客の獲得経路が限られている会社**：例えば、既存顧客からの継続受注や紹介、入札が売上の大半を占め、新規顧客がAIで取引先を探す機会が少ない会社。\n- **対応できる注文や顧客数に余裕がない会社**：新たな認知を増やすより、採用、生産能力、既存顧客への対応を優先したほうが成果につながりやすい場合。\n- **基本情報や通常の集客施策に改善余地が大きい会社**：公式サイトの事業内容、連絡先、料金・対応範囲などが不明瞭なら、まずそれらを整えるほうが広く役立ちます。\n- **費用対効果を説明できない会社**：想定顧客がAIに何を尋ねるか、問い合わせや商談をどう測るかが決まらないまま、高額な月額契約を結ぼうとしている場合。\n\nこれは会社の属性だけで一律に決まる話ではありません。紹介中心の会社でも、紹介後に顧客がAIで評判を調べる可能性はあります。まずは顧客に情報収集方法を聞き、代表的な質問を複数のAIに試し、自社について重大な誤りがないかを確認するとよいでしょう。\n\nGoogleは、AIを使った検索機能への対応でも、独自性があり人に役立つ情報や、読みやすいページなどの基本を重視しています。一方、LLMOの支援料金や範囲は契約によって異なります。外注を検討するなら、**現状の問い合わせ数などを記録し、何を実施し、何をもって継続・終了を判断するか**を先に決めるのがおすすめです。\n\nSOURCE: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?content_language=English\nSOURCE: https://www.sinceed.co.jp/column/llmo-cost/\nSOURCE: https://www.plan-b.co.jp/blog/seo/90659/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://freelance-kou.com/llmo%E5%AF%BE%E7%AD%96%E3%81%AE%E5%BF%85%E8%A6%81%E6%80%A7%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BB%8A%E3%81%99%E3%81%90%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%80%E3%81%B9%E3%81%8D%E4%BC%81%E6%A5%AD%E3%81%A8/",
+     "https://www.sakurasaku-marketing.co.jp/labo/blogs/llmo-is-not-magic",
+     "https://renoword.com/blog/llmo-taisaku_kaisha/",
+     "https://akarumi.jp/knowledge/llmo-cost/",
+     "https://mediareach.co.jp/blog/llmo-geo-aio--price-japan",
+     "https://hachinosu-seisaku.co.jp/column/seo/llmo-taisaku-hiyou-taikouka/",
+     "https://kenkyo.ai/llmo-hiyou-taikouka/",
+     "https://dreamteller.biz/column/llmo-aio/llmo-cost-effectiveness/"
+    ],
+    "text": "**あります。** 検索で見つかった情報では、次のような会社は、LLMO対策に多くの費用をかけることを急がなくてよい、または後回しでよいとされています。\n\n**費用をかけなくてよい、または後回しでよい会社**\n- **Web・AI検索が売上に関係しない会社**：AI検索が購買、採用、問い合わせにほとんど関係しない会社です。紹介営業が中心の会社や、Web上で比較されにくい事業もこれに当たります。\n- **公開できる一次情報が少ない会社**：実績や強みがなく、「特にない」まま施策だけを求める会社は向いていないとされています。事例や数字などの一次情報の提供も含めて、外部に丸投げしたい会社も同様です。\n- **Webサイトの土台が未整備の会社**：会社概要、サービス内容、料金、対応エリア、実績、よくある質問などの基本情報が足りない会社は、先にサイトを整備するべきです。基本的なSEOや問い合わせ導線が未整備の会社も同じです。\n- **他に改善余地の大きい施策がある会社**：他チャネルの改善余地が明らかに大きいなら、LLMO対策を急がない判断も合理的です。\n- **予算が限られる中小企業**：最初から月額数十万円で専門会社と契約する必要はないとされています。先にSEOとサイトの整備、無料でできる現状確認を進め、依頼はその後に考えれば足ります。\n\n**費用をかける場合の注意点**\n- 効果の時期や大きさは保証されません。AIに表示されるための特別なファイルやマークアップは必須ではありません。\n- 現状把握をしないまま、毎月高額な費用を払い続けるのは推奨されていません。\n- 予算が限られる場合は、診断・アセスメントだけを0〜50万円（無料の場合もあります）で頼む方法があります。診断の結果、社内で対応できる施策が多ければ、月額の支援を契約しなくても構いません。\n- 自社の強みの言語化など、無料でできる対策もあります。\n- 費用対効果は、6か月分の費用を1件あたりの粗利で割って、必要な獲得件数を出す方法で確認できます。\n- 費用の目安は次のとおりです。\n  - SEOコンサル型：月30〜50万円程度\n  - 専門コンサル型：月20〜50万円程度（調査費は別）\n  - 制作会社系のスポット施策：10〜100万円程度\n  - 低価格帯の会社：月5万〜15万円程度\n- 相場は会社ごとに大きく違います。\n\n**留意点**\n- 上の情報は、LLMO対策会社や制作会社のブログが中心です。営業上のポジションが含まれている可能性があります。\n- 「競合が対策を進めている業界では、対策しないとAI検索での露出を失う」という反対の見方もあります。ただし、これは対策を売る会社の主張です。\n- つまり、紹介中心の会社や、比較検討がWebで行われない事業、サイトの土台が未整備の会社は、まず他の施策を優先するのが妥当です。\n\nSOURCE: https://freelance-kou.com/llmo%E5%AF%BE%E7%AD%96%E3%81%AE%E5%BF%85%E8%A6%81%E6%80%A7%E3%81%A8%E3%81%AF%EF%BC%9F%E4%BB%8A%E3%81%99%E3%81%90%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%80%E3%81%B9%E3%81%8D%E4%BC%81%E6%A5%AD%E3%81%A8/\nSOURCE: https://www.sakurasaku-marketing.co.jp/labo/blogs/llmo-is-not-magic\nSOURCE: https://renoword.com/blog/llmo-taisaku_kaisha/\nSOURCE: https://akarumi.jp/knowledge/llmo-cost/\nSOURCE: https://mediareach.co.jp/blog/llmo-geo-aio--price-japan\nSOURCE: https://hachinosu-seisaku.co.jp/column/seo/llmo-taisaku-hiyou-taikouka/\nSOURCE: https://kenkyo.ai/llmo-hiyou-taikouka/\nSOURCE: https://dreamteller.biz/column/llmo-aio/llmo-cost-effectiveness/\n",
+    "error": ""
+   }
+  },
+  "LLMO対策の費用はいくらですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.extage-marketing.co.jp/web-school/llmo-cost/",
+     "https://sender.works/blog/llmo-cost/",
+     "https://probsol.co.jp/service/llmo-consulting/",
+     "https://aiconsulting-inc.jp/column/llmo-cost"
+    ],
+    "text": "LLMO対策を外注する費用は、**月額20万〜30万円程度が一つの目安**です。支援会社37社を対象にした調査では、料金を公開していた会社のLLMO支援単体の中央値は月20万円でした。ただし、調査対象や支援範囲によって金額は変わります。税表記も会社ごとに異なります。 [EXTAGEの調査](https://www.extage-marketing.co.jp/web-school/llmo-cost/)\n\n| 依頼内容 | 費用の目安 |\n|---|---:|\n| 計測ツールの利用 | 月3万〜10万円 |\n| コンサルティング | 月10万〜30万円 |\n| 診断から実装・運用まで | 月25万〜100万円 |\n| 単発の診断 | 調査例では中央値20万円 |\n\n上記は複数の調査・料金例を整理した目安です。実際には、対象のAIサービスや質問数、記事制作・サイト改修の有無によって変わります。 [センダーの費用解説](https://sender.works/blog/llmo-cost/)／[EXTAGEの調査](https://www.extage-marketing.co.jp/web-school/llmo-cost/)\n\n例えばPROBSOLの公開料金は、初期診断15万円、継続支援が月20万〜40万円で、いずれも税別です。最低契約期間は診断後3か月なので、最も安いプランでも最低期間の合計は**75万円（税別）**です。 [PROBSOLの料金ページ](https://probsol.co.jp/service/llmo-consulting/)\n\n見積もりでは、月額だけでなく、**初期費用・最低契約期間・記事制作や修正作業が含まれるか**を確認すると比較しやすくなります。AIの回答は質問や時期によって変わるため、掲載や引用が保証されるかのような説明にも注意が必要です。 [AIコンサルティングの費用解説](https://aiconsulting-inc.jp/column/llmo-cost)\n\nSOURCE: https://www.extage-marketing.co.jp/web-school/llmo-cost/  \nSOURCE: https://sender.works/blog/llmo-cost/  \nSOURCE: https://probsol.co.jp/service/llmo-consulting/  \nSOURCE: https://aiconsulting-inc.jp/column/llmo-cost\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.bridge-world.jp/seo/column/llmo-cost/",
+     "https://mediareach.co.jp/blog/llmo-geo-aio--price-japan",
+     "https://three-dots.co.jp/llmo-cost/",
+     "https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/",
+     "https://sender.works/blog/llmo-cost/",
+     "https://bell-co.jp/media/llmo-cost-pricing-guide",
+     "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/"
+    ],
+    "text": "LLMO対策の費用は、初期診断が10万〜50万円前後、月額が10万〜100万円以上というのが、多くの情報源に共通する相場です。\n\n- **初期診断・戦略設計(単発):** 簡易診断は5万〜30万円、詳細診断と戦略設計は20万〜80万円です。\n- **月額コンサル:**\n  - コンサル型は月10万〜30万円です。\n  - コンテンツ制作や構造化データの実装まで含む包括支援型は、月30万〜100万円以上です。\n  - 中小企業なら月10万〜30万円が目安とされています。\n- **会社タイプ別:** ツール型は月3万〜10万円、コンサル型は月10万〜30万円、一気通貫型は月25万〜100万円です。\n- **中央値(公開料金95件):** 対策支援が月27.5万円、診断が1回15万円、記事制作が1本3.3万円、計測ツールが月3.99万円でした。実際の支払いは月30万〜50万円が中心とされています。\n- **記事制作:** 含める場合は、1記事あたり3万〜15万円が上乗せされます。\n- **会社別の公開料金の例:** ナイルはLLMO単体で月30万円〜、SEO併用で月60万円〜です。Bridgeは月40万円〜です。\n\n**注意点:**\n- 公開料金の多くは「〜円から」の下限で、実際は都度見積もりが前提です。\n- 診断のみの会社と実装まで含む会社が混在するため、同じ月額でも中身は揃っていません。\n- 見積もりを比べるときは、支援範囲(診断のみか、制作・実装込みか)、サイト規模、契約期間を揃えてください。\n\nSOURCE: https://www.bridge-world.jp/seo/column/llmo-cost/\nSOURCE: https://mediareach.co.jp/blog/llmo-geo-aio--price-japan\nSOURCE: https://three-dots.co.jp/llmo-cost/\nSOURCE: https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/\nSOURCE: https://sender.works/blog/llmo-cost/\nSOURCE: https://bell-co.jp/media/llmo-cost-pricing-guide\nSOURCE: https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/\n",
+    "error": ""
+   }
+  },
+  "LLMO対策の外注費用はどのくらいかかりますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://akarumi.jp/knowledge/llmo-cost/",
+     "https://corp.ei-o.com/service/llmo/"
+    ],
+    "text": "LLMO対策の外注費用は、**継続的なコンサルティングで月10万〜50万円程度、制作やサイト改修まで任せる場合は月30万〜100万円程度**が一つの目安です。単発の現状診断や施策だけなら、10万〜80万円程度の例があります。対象範囲や作業量によって大きく変わります。 [AKARUMIの費用解説](https://akarumi.jp/knowledge/llmo-cost/)\n\n| 依頼内容 | 費用の目安 | 主な内容 |\n|---|---:|---|\n| 単発の診断・施策 | 10万〜80万円／回 | AI上での表示状況の調査、ページ改善など |\n| 継続コンサルティング | 月10万〜50万円 | 表示状況の観測、分析、改善提案 |\n| 制作・実装を含む継続支援 | 月30万〜100万円 | 上記に加え、コンテンツ制作やサイト改修など |\n\n実際の公開料金では、合同会社えいおうが、月3ページのコンテンツ最適化や構造化データの実装・保守を含むプランを**月22万円（税込）**で提供しています。外部での言及獲得やPR支援も含むプランは、**月33万円（税込）から**です。 [えいおうの料金プラン](https://corp.ei-o.com/service/llmo/)\n\n予算を組む際は、月額だけでなく、**初期費用・最低契約期間・記事制作や実装の追加費用を含む総額**を確認してください。たとえば月30万円で最低6か月契約なら、月額分だけで180万円です。また、料金に改善提案だけが含まれるのか、実際の修正作業まで含まれるのかを確認すると比較しやすくなります。LLMOはAIの回答での露出を改善する取り組みですが、特定の質問に必ず掲載・引用されることを保証できるものではありません。\n\nSOURCE: https://akarumi.jp/knowledge/llmo-cost/\nSOURCE: https://corp.ei-o.com/service/llmo/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.jiji.com/jc/article?k=000000201.000149156&g=prt",
+     "https://prtimes.jp/main/html/rd/p/000000201.000149156.html",
+     "https://note.com/cio_seo_/n/n0fb7083cfc43",
+     "https://mihata.jp/column/llmo-outsourcing-cost",
+     "https://reprompt.jp/insights/llmo-service-cost",
+     "https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/",
+     "https://geo.ascentnet.co.jp/lab/llmo-cost/",
+     "https://dgtrends.com/blogs/llmo-cost/",
+     "https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/"
+    ],
+    "text": "LLMO対策を外注する場合の費用は、月額30万〜50万円が中心です。依頼する範囲によって大きく変わります。\n\n- **実態調査:** PRIZMAの調査(2026年7月)では、毎月の支払総額は「月額40万円程度」が18.4%で最多でした。次いで「50万円程度」が17.2%、「30万円程度」が15.1%でした。過半数が月30万〜50万円に収まります。\n- **作業別の目安:**\n  - 単発の診断は、数万〜80万円前後です。\n  - 設計・実装は、80万〜250万円前後です。\n  - 継続の運用コンサルは、月額20万〜80万円前後です。\n  - 大規模サイト、多言語サイト、ECサイトは、月額50万〜150万円前後に初期費用が加わります。\n- **公開料金の中央値(95件):** 計測ツールは月約4万円、診断は1回15万円、対策支援は月27.5万円、記事制作は1本3.3万円でした。\n- **中小企業:** 売上10億円未満の企業では月10万〜30万円が多いです。最低6か月契約の対策支援は、6か月で180万円前後が目安です。\n- **コンテンツ・PR系:** コンテンツ最適化は1記事3万〜10万円です。デジタルPR支援は月額20万〜50万円です。\n- **注意点:** 分析と助言だけの契約と、記事制作やサイト改修まで任せる契約では内容が違います。見積もりを比べるときは、依頼範囲をそろえてください。成果が出るまでには通常3〜6か月かかるため、中長期の契約が一般的です。\n\n検索結果の要約をもとに答えています。各ページ本文は開いて確認していません。\n\nSOURCE: https://www.jiji.com/jc/article?k=000000201.000149156&g=prt\nSOURCE: https://prtimes.jp/main/html/rd/p/000000201.000149156.html\nSOURCE: https://note.com/cio_seo_/n/n0fb7083cfc43\nSOURCE: https://mihata.jp/column/llmo-outsourcing-cost\nSOURCE: https://reprompt.jp/insights/llmo-service-cost\nSOURCE: https://ces-up.co.jp/news/llmo-taisaku-hiyou-souba/\nSOURCE: https://geo.ascentnet.co.jp/lab/llmo-cost/\nSOURCE: https://dgtrends.com/blogs/llmo-cost/\nSOURCE: https://www.adcal-inc.com/column/llmo_seo_meo/llmo-cost/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "LLMO対策の費用で損する3つの落とし穴 払う前の試算": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO対策で損を避けるには、**月額の安さやAIへの掲載回数だけで判断せず、契約総額と必要な追加利益を先に計算すること**が大切です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "検索結果の要約を根拠にまとめました。"
+   }
+  },
+  "LLMO対策に費用をかけないほうがよい会社はありますか？": {
+   "ChatGPT": {
+    "label": "cond",
+    "quote": "はい。**顧客が生成AIを使って商品や取引先を探す可能性が低い会社や、他の施策のほうが売上につながりやすい会社は、LLMOに専用の予算をかける優先度が低い**と考えられます。"
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "**あります。** 検索で見つかった情報では、次のような会社は、LLMO対策に多くの費用をかけることを急がなくてよい、または後回しでよいとされています。"
+   }
+  },
+  "LLMO対策の費用はいくらですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO対策を外注する費用は、**月額20万〜30万円程度が一つの目安**です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "LLMO対策の費用は、初期診断が10万〜50万円前後、月額が10万〜100万円以上というのが、多くの情報源に共通する相場です。"
+   }
+  },
+  "LLMO対策の外注費用はどのくらいかかりますか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO対策の外注費用は、**継続的なコンサルティングで月10万〜50万円程度、制作やサイト改修まで任せる場合は月30万〜100万円程度**が一つの目安です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "LLMO対策を外注する場合の費用は、月額30万〜50万円が中心です。"
+   }
+  }
+ }
+}

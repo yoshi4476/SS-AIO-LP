@@ -1,0 +1,177 @@
+{
+ "slug": "llmo-dairiten-boshu",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "LLMO代理店募集の見分け方 確認すべき5つの条件",
+  "LLMO代理店を始めるのに資格は必要ですか？",
+  "LLMO代理店の募集では何を確認すればよいですか？",
+  "LLMO代理店の募集はどこで見つかりますか？"
+ ],
+ "answers": {
+  "LLMO代理店募集の見分け方 確認すべき5つの条件": {
+   "ChatGPT": {
+    "urls": [
+     "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja",
+     "https://global.fujitsu/ja-JP/library/llmo",
+     "https://webridge.co.jp/llmo-agency/",
+     "https://www.hits-company.co.jp/alliance/column/agency-contract/",
+     "https://www.jetro.go.jp/world/qa/04A-000912.html",
+     "https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/",
+     "https://www.inpit.go.jp/content/100874827.pdf#page=24"
+    ],
+    "text": "LLMO代理店募集は、**報酬の高さだけでなく、サービスの実態と契約上の責任まで確認して選ぶ**ことが大切です。LLMOは、生成AIの回答で企業やサービスが言及・引用されやすくなるよう情報を整える取り組みですが、回答内容は変動するため、成果を一律に保証できるものではありません。\n\n確認すべき条件は次の5つです。\n\n1. **提供内容と実績が具体的か**  \n   診断、コンテンツ改善、実装、効果測定のうち、何が料金に含まれるかを確認します。導入社数だけでなく、業種、実施内容、測定期間、改善結果が分かる事例を見せてもらいましょう。「必ずAIに引用される」といった断定には慎重になる必要があります。Googleは、同社の生成AI検索機能について、基本的なSEOの実践が引き続き重要だと説明しています。  \n   参考：[Googleの生成AI検索向けガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)、[富士通のLLMO解説](https://global.fujitsu/ja-JP/library/llmo)\n\n2. **報酬と費用を差し引いて採算が合うか**  \n   紹介料か継続マージンか、報酬の発生条件、支払時期、顧客の解約時の扱いを確認します。あわせて、加盟金、研修費、ツール利用料、最低仕入れや販売ノルマの有無も書面で確認し、想定受注数で利益を試算しましょう。募集によっては初期費用・ランニングコストが不要なものもあります。  \n   参考：[WeBridgeの代理店募集](https://webridge.co.jp/llmo-agency/)、[代理店契約の確認ポイント](https://www.hits-company.co.jp/alliance/column/agency-contract/)\n\n3. **顧客との契約関係と責任分担が明確か**  \n   紹介のみなのか、自社が顧客と契約して再販するのかを確認します。営業、提案、実作業、問い合わせ対応、請求、クレーム対応を誰が担うかも重要です。「代理店」という名称だけでは権利と義務は分からないため、契約書で明確にしましょう。  \n   参考：[ジェトロの代理店・販売店契約の解説](https://www.jetro.go.jp/world/qa/04A-000912.html)\n\n4. **効果測定の方法が妥当か**  \n   対象AI、測定する質問、測定頻度、比較対象を確認します。例えば、回答での言及・引用、AI経由の流入、指名検索などを、施策前後で継続的に見る方法があります。一度だけの回答結果で成果を判断せず、レポートのサンプルを確認しましょう。  \n   参考：[富士通のLLMO解説](https://global.fujitsu/ja-JP/library/llmo)\n\n5. **サポートと契約終了条件が明確か**  \n   営業資料や研修の有無、専門家への相談窓口、顧客への報告支援を確認します。契約期間、自動更新、解約通知期限、違約金、顧客情報や作成物の扱いも契約前にチェックしてください。口頭で約束された重要条件は、契約書に反映してもらいましょう。  \n   参考：[LLMO代理店募集の見分け方](https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/)、[INPITの契約事例集](https://www.inpit.go.jp/content/100874827.pdf#page=24)\n\n比較するときは、各社に**契約書、料金表、報酬計算例、レポート見本、実績事例**を求め、同じ条件で並べると判断しやすくなります。\n\nSOURCE: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja\nSOURCE: https://global.fujitsu/ja-JP/library/llmo\nSOURCE: https://webridge.co.jp/llmo-agency/\nSOURCE: https://www.hits-company.co.jp/alliance/column/agency-contract/\nSOURCE: https://www.jetro.go.jp/world/qa/04A-000912.html\nSOURCE: https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/\nSOURCE: https://www.inpit.go.jp/content/100874827.pdf#page=24\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/",
+     "https://dreamteller.biz/business-partner/",
+     "https://llmocheki.com/blog/llmo/llmoaioagencynaruniha",
+     "https://aikoukoku-hikaku.jp/llmo-hikaku/llmo-dairiten-hikaku/",
+     "https://umoren.ai/blog/ranking/how-to-choose-llmo-agency",
+     "http://omakase-loan.com/llmo-agency-revenue-selection-guide/",
+     "https://uravation.com/llmo/llmo-taisaku-kaisha/",
+     "https://ai-search.techsuite.co.jp/4084/",
+     "https://kenkyo.ai/llmo-taisaku-kaisha/",
+     "https://airaxai.com/ja/digital-marketing/insights/geo-taisaku-gaisha-erabikata",
+     "https://dreamteller.biz/column/llmo-aio/llmo-vendor-selection/"
+    ],
+    "text": "検索結果から、5つの条件は次のとおりです。WebFetchの許可が得られず、元ページ全文は読めていません。そのため、5条件の名前と「避けたい例」は検索結果の要約に基づいています。各条件の細かい中身は未確認です。\n\n## LLMO代理店募集の見分け方：確認すべき5つの条件\n（7senses のガイドが挙げる5条件）\n\n1. **実績の公開有無**: 具体的な成果や事例、数値を示せるかを見ます。比較ガイドでは、納品済みの引用率改善の実績と、ビフォーアフターの数値を商談で出せるかが評価点です。ChatGPT、Gemini、Google AI Overviewsなど複数のAIでの引用実績を示せるかも確認点です。\n2. **提供範囲の明確さ**: 営業だけなのか、実装や運用まで任せられるのかを確認します。ホワイトラベルで自社名義の納品ができるかも見ます。\n3. **契約期間と解約条件**: 契約期間や解約条件が書面で明記されているかを確認します。契約書と口頭説明が一致していることも必要です。\n4. **報酬体系**: 初期費用、月額固定費、販売ノルマの有無、報酬の種類を確認します。月額料金だけでは比較できません。\n5. **サポート体制**: 研修、営業資料、問い合わせ窓口があるかを確認します。\n\n**避けたい募集の例**\n- 実績を出せない。\n- 範囲があいまい。\n- 条件が口頭説明だけ。\n- 条件を後出しする。\n- 窓口が不明。\n\n**補足（悪質業者の兆候）**\n- 「AI検索で1位を保証」「1か月で成果」といった約束をする業者は避けます。\n- 成果の測り方があいまいだったり、従来のSEO施策を使い回すだけだったりする業者も避けます。\n- リスクや不利な点を説明しない業者にも注意します。\n\nSOURCE: https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/\nSOURCE: https://dreamteller.biz/business-partner/\nSOURCE: https://llmocheki.com/blog/llmo/llmoaioagencynaruniha\nSOURCE: https://aikoukoku-hikaku.jp/llmo-hikaku/llmo-dairiten-hikaku/\nSOURCE: https://umoren.ai/blog/ranking/how-to-choose-llmo-agency\nSOURCE: http://omakase-loan.com/llmo-agency-revenue-selection-guide/\nSOURCE: https://uravation.com/llmo/llmo-taisaku-kaisha/\nSOURCE: https://ai-search.techsuite.co.jp/4084/\nSOURCE: https://kenkyo.ai/llmo-taisaku-kaisha/\nSOURCE: https://airaxai.com/ja/digital-marketing/insights/geo-taisaku-gaisha-erabikata\nSOURCE: https://dreamteller.biz/column/llmo-aio/llmo-vendor-selection/\n",
+    "error": ""
+   }
+  },
+  "LLMO代理店を始めるのに資格は必要ですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/",
+     "https://apex-japan-aio.co.jp/llmo-agency-recruitment-guide/",
+     "https://www.nta.go.jp/publication/pamph/koho/kurashi/pdf/22.pdf",
+     "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/"
+    ],
+    "text": "日本で、AIの回答に企業や商品が取り上げられやすくなるよう支援する**LLMO代理店を始める場合、通常、LLMO専用の国家資格や免許は必要ありません**。民間資格も、事業を始めるために必須ではありません。これは、一般的なLLMOの営業・コンサルティング・コンテンツ改善業務を前提とした回答です。提供する業務が広がる場合は、その内容に応じた規制を確認してください。 [LLMO代理店の解説](https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/)\n\nただし、次の点は開業前に確認しておくと安心です。\n\n- **代理店契約の条件**：他社のLLMOサービスを販売する場合、提供元が独自に法人格、研修、販売実績などを条件にすることがあります。費用、報酬、契約期間、営業と運用の担当範囲を書面で確認しましょう。 [代理店募集の解説](https://apex-japan-aio.co.jp/llmo-agency-recruitment-guide/)\n- **開業手続き**：個人事業として始める場合は、税務署への開業届などの手続きが必要です。青色申告を希望する場合には、別途申請も検討します。 [国税庁：個人で事業を始めたとき](https://www.nta.go.jp/publication/pamph/koho/kurashi/pdf/22.pdf)\n- **広告表示**：クライアントの宣伝を扱う場合、広告であることを隠した投稿などは、景品表示法上のステルスマーケティング規制に関わります。 [消費者庁：ステルスマーケティング規制](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/)\n\n資格の取得よりも、**生成AIや検索の基礎、情報の正確性を確認する力、成果の測定方法**を身につけ、顧客に提供範囲と成果の限界を説明できることが実務上大切です。\n\nSOURCE: https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/\nSOURCE: https://apex-japan-aio.co.jp/llmo-agency-recruitment-guide/\nSOURCE: https://www.nta.go.jp/publication/pamph/koho/kurashi/pdf/22.pdf\nSOURCE: https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://ipeinc.jp/media/blog/llmo-aio-tools-agency/",
+     "https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/",
+     "https://llmocheki.com/blog/llmo/llmoaioagencynaruniha",
+     "https://llmocheki.com/agency",
+     "https://dreamteller.biz/business-partner/",
+     "https://citadex.io/ja/blog/llmo-2026",
+     "https://jinrai.co.jp/blog/2026/07/22/llmo-tools-for-agencies/",
+     "https://www.allegretto.co.jp/cmb/partner/website-agency-license-requirements.html",
+     "https://dairitenboshu.com/column/detail/hoken2"
+    ],
+    "text": "**結論：LLMO代理店を始めるのに、必須の資格や許認可はありません。**\n\n**資格まわりの状況**\n- 各社のパートナー制度は法人向けの契約が中心で、公的な資格は求められていません。提供元が見るのは、顧客に提案できる接点と、AI検索の仕組みを説明できる知識です。\n- 開発元によっては、研修の受講や最低契約数が条件になることがあります。\n- 海外ツールのProfoundのパートナー審査では、利用実績、認定資格、顧客からの推薦、成果が見られます。これはベンダーが設ける任意の認定で、法的な資格ではありません。\n- OtterlyAIは、申請にStandard以上の有料プランの契約が必要です。\n- 周辺業種も比較できます。広告代理業やホームページ制作代理店にも、法律上必須の資格はありません。保険代理店は試験合格と登録が必要で、事情が違います。\n\n**始め方の流れ（多くの提供元に共通）**\n1. 問い合わせ、または資料請求をします。\n2. 説明を受け、紹介・再販・OEMのモデルを選びます。\n3. 必要に応じて簡単な審査を受けます。\n4. 契約を結びます。\n5. 勉強会を受けて、販売を始めます。\n\nLLMOチェキでは、相談から提供開始まで2週間〜が目安です。\n\n**費用・条件の例（各社の公開情報）**\n- ドリームテラー：初期費用・月額固定費が0円で、ノルマはありません。個人事業主でも提携できます。\n- LLMOチェキ：最低契約期間は12ヶ月です。比較記事によると、パートナープランは月額150,000円（税別）、初期費用100,000円です。\n- トロパス：通常プランは月額9,900円です。OEM提供は初期費用0円と同社が説明しています。\n\n**注意点**\n上の内容は提供元が公開している情報で、条件は会社ごとに違います。契約前に、実績、提供範囲、契約期間、報酬体系、サポート体制を確認してください。ホワイトラベル（自社名義での納品）の可否も確認しておくと安心です。\n\nSOURCE: https://ipeinc.jp/media/blog/llmo-aio-tools-agency/\nSOURCE: https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/\nSOURCE: https://llmocheki.com/blog/llmo/llmoaioagencynaruniha\nSOURCE: https://llmocheki.com/agency\nSOURCE: https://dreamteller.biz/business-partner/\nSOURCE: https://citadex.io/ja/blog/llmo-2026\nSOURCE: https://jinrai.co.jp/blog/2026/07/22/llmo-tools-for-agencies/\nSOURCE: https://www.allegretto.co.jp/cmb/partner/website-agency-license-requirements.html\nSOURCE: https://dairitenboshu.com/column/detail/hoken2\n",
+    "error": ""
+   }
+  },
+  "LLMO代理店の募集では何を確認すればよいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.members.co.jp/services/marketing/llmo",
+     "https://prtimes.com/main/html/rd/p/000000089.000177930.html",
+     "https://llmocheki.com/pricing",
+     "https://ipeinc.jp/media/blog/llmo-aio-tools-agency/",
+     "https://www.w-endless.co.jp/blog/llmo-osusume/",
+     "https://www.no-trouble.caa.go.jp/what/businessopportunity/"
+    ],
+    "text": "LLMO代理店の募集では、**「何を売り、誰が作業し、費用を引いていくら残るか」**を、契約前に書面で確認することが大切です。LLMOは、生成AIの回答で企業や商品が正確に紹介・参照されやすくなるよう、公開情報などを整える取り組みです。募集によって、紹介だけを行う形から、自社ブランドで販売する形まで異なります。([LLMOサービスの説明](https://www.members.co.jp/services/marketing/llmo)、[代理店募集の例](https://prtimes.com/main/html/rd/p/000000089.000177930.html))\n\n確認したい点は次のとおりです。\n\n1. **契約形態と担当範囲**  \n   紹介、再販、OEM・ホワイトラベルのどれに当たるかを確認します。営業、顧客との契約・請求、診断、記事制作、サイト改修、月次報告、問い合わせ対応を、それぞれ誰が担当するかも明確にしましょう。診断だけでなく、改善の実装まで含まれるかがポイントです。\n\n2. **費用と利益**  \n   加盟金・初期費用、月額固定費、ツール利用料、最低販売数、追加作業費を確認します。「初期費用ゼロ」でも、その後の固定費や仕入れ費用は別に確認が必要です。1社当たりの販売額から仕入れ費と営業・運用の人件費を引き、固定費を回収するのに何社必要か試算しましょう。([代理店向け料金の例](https://llmocheki.com/pricing)、[費用回収の考え方](https://ipeinc.jp/media/blog/llmo-aio-tools-agency/))\n\n3. **報酬の条件**  \n   紹介料や継続報酬の金額・計算方法、支払時期、顧客が解約した場合の扱いを確認します。既存顧客や自分で獲得した顧客に対して、契約終了後も報酬が続くかも聞いておくとよいでしょう。\n\n4. **サービスの内容とサポート**  \n   対象のAI、診断項目、納品物、改善作業、報告頻度を確認し、実際のレポートや提案資料のサンプルを見せてもらいます。研修、商談同席、技術的な質問への対応、顧客トラブル時の支援があるかも確認しましょう。([募集内容の例](https://prtimes.com/main/html/rd/p/000000089.000177930.html))\n\n5. **成果の測り方と保証**  \n   AIの回答は質問文や時期などによって変動するため、「必ずAIに掲載される」といった説明は慎重に確認します。対象AI、質問文、測定回数、比較期間、成功の判定基準を明示してもらい、成果保証がある場合は返金や免責の条件も書面で確認しましょう。([効果測定と保証の確認点](https://www.w-endless.co.jp/blog/llmo-osusume/))\n\n6. **契約期間・終了条件と顧客情報**  \n   最低契約期間、自動更新、解約の予告期限、違約金、解約後の顧客対応を確認します。あわせて、顧客データやレポートの所有・利用範囲、秘密保持、情報管理、競業や直販に関する制限も確認しておきましょう。\n\n7. **募集元の実態**  \n   法人情報、所在地、連絡先、担当者、導入実績を確認し、実績については対象サービスと測定条件を尋ねます。「誰でも簡単に稼げる」「すぐ契約しないと枠がなくなる」といった説明だけで判断せず、契約書と収支の根拠を持ち帰って検討しましょう。仕事の提供をうたって費用負担を求める契約は、内容によっては特定商取引法の「業務提供誘引販売取引」に該当する場合があります。([消費者庁の解説](https://www.no-trouble.caa.go.jp/what/businessopportunity/))\n\nまずは募集元に、**契約書案、料金表、報酬規定、作業分担表、レポート見本**の提示を求めると、条件を比較しやすくなります。\n\nSOURCE: https://www.members.co.jp/services/marketing/llmo  \nSOURCE: https://prtimes.com/main/html/rd/p/000000089.000177930.html  \nSOURCE: https://llmocheki.com/pricing  \nSOURCE: https://ipeinc.jp/media/blog/llmo-aio-tools-agency/  \nSOURCE: https://www.w-endless.co.jp/blog/llmo-osusume/  \nSOURCE: https://www.no-trouble.caa.go.jp/what/businessopportunity/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/",
+     "http://omakase-loan.com/llmo-agency-revenue-selection-guide/",
+     "https://ipeinc.jp/media/blog/llmo-aio-tools-agency/",
+     "https://aikoukoku-hikaku.jp/llmo-hikaku/llmo-dairiten-hikaku/",
+     "https://akarumi.jp/knowledge/llmo-cost/",
+     "https://meril.co.jp/handsup/llmo-countermeasures-recommendations",
+     "https://umoren.ai/blog/ranking/how-to-choose-llmo-agency",
+     "https://zekno.co.jp/llmo-agency/",
+     "https://gyaku-ten.jp/column/llmo-pillar-kaisha-hiyo-20260909"
+    ],
+    "text": "LLMO代理店の募集では、次の点を契約前に確認するとよいです。\n\n## 確認すべきポイント\n\n**1. 提供元の信頼性**\n- 特定商取引法に基づく表記や法人登記など、会社情報を確認します。\n- 会社概要が曖昧なまま契約金だけを求める募集は、候補から外すのが安全です。\n- 相場からかけ離れた好条件の募集も、実態を細かく確認します。\n\n**2. 実績と提供範囲**\n- 「引用率のビフォーアフター」など、具体的な数値を示せるかを確認します。守秘義務で社名を出せない場合も、業種、サイト規模、施策内容、変化の傾向は説明できるはずです。\n- SEO会社が「LLMOも対応」と言う場合は、実績を慎重に確認します。\n- 実装まで任せられるか、代理店と提供元の役割をどこで線引きするかも確認します。\n\n**3. 契約条件**\n- 最低契約期間と解約条件を確認します。最低期間が6〜12カ月の契約では、途中解約時の返金対応を代理店側が負うことがあります。精算ルールが明記されているかを見てください。\n- 固定費や販売ノルマの有無を確認します。\n- 契約書と口頭説明が一致しているかも確認します。\n- AI回答への掲載を保証するなど、非現実的な成果保証がないかも見ます。\n\n**4. 報酬体系（収益構造）**\n- 取り分の目安は、初期診断・設計と月額運用がそれぞれ20〜40%、追加コンテンツ制作の紹介フィーが5〜20%です。\n- マージン率より、レポートの粒度、モニタリング方法、クレーム時の責任分解点のほうが重要だとされています。\n\n**5. 成果の定義・計測・レポート**\n- 成果の定義（引用回数か、AI経由の問い合わせ数かなど）と、KPIの数値目標を明文化します。\n- 計測方法（どのAIに何問を月何回投げるか）と再計測の頻度を確認します。\n- 順位表だけが届く契約は、実質SEOレポートです。引用や言及の増減と、翌月の改善案まで示されるかを確認します。\n\n**6. ホワイトラベル・OEMと運用面**\n- ロゴ、ドメイン、メール送信元、レポートのフッター、サポート窓口の5点で、どこまで自社名にできるかを確認します。\n- 複数顧客を1画面で管理できるか、顧客ごとにプロジェクトや閲覧権限を分けられるかを確認します。\n- 登録できる顧客数や計測枠の上限は費用に影響します。\n- 営業同行や技術的な質問への対応など、サポート体制も確認します。\n\n検索結果には、月額コンサルティングの相場が月10万〜50万円（実装込みで30万〜100万円）という記載もありました。\n\nSOURCE: https://ai.7senses.co.jp/aio/llmo-dairiten-boshu/\nSOURCE: http://omakase-loan.com/llmo-agency-revenue-selection-guide/\nSOURCE: https://ipeinc.jp/media/blog/llmo-aio-tools-agency/\nSOURCE: https://aikoukoku-hikaku.jp/llmo-hikaku/llmo-dairiten-hikaku/\nSOURCE: https://akarumi.jp/knowledge/llmo-cost/\nSOURCE: https://meril.co.jp/handsup/llmo-countermeasures-recommendations\nSOURCE: https://umoren.ai/blog/ranking/how-to-choose-llmo-agency\nSOURCE: https://zekno.co.jp/llmo-agency/\nSOURCE: https://gyaku-ten.jp/column/llmo-pillar-kaisha-hiyo-20260909\n",
+    "error": ""
+   }
+  },
+  "LLMO代理店の募集はどこで見つかりますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://webridge.co.jp/llmo-agency/",
+     "https://akarumi.jp/partner/",
+     "https://apex-japan-aio.co.jp/service/dairitenn/",
+     "https://b-seeds.com/products/me-llmooem",
+     "https://dairiten-cloud.jp/listings/aiaiollmoseo-nc57l5"
+    ],
+    "text": "LLMO対策の代理店募集は、**サービス提供会社の募集ページ**や、**代理店募集サイト**で見つかります。検索で確認できた例は次のとおりです。\n\n- [WeBridge](https://webridge.co.jp/llmo-agency/)：LLMO対策の代理店・パートナーを募集。紹介先へのクロージングを同社が担当する形もあり、募集ページから資料請求や問い合わせができます。\n- [AKARUMI](https://akarumi.jp/partner/)：AIO／LLMO分析ツールの販売代理店・パートナーを募集。販売代理店が提案から申し込み、請求までを担当するプランなどがあります。\n- [Apex Japan](https://apex-japan-aio.co.jp/service/dairitenn/)：関連領域のAIO対策について販売代理店を募集。紹介型・販売代理型・再販型などの契約条件は個別に相談できます。\n- [代理店ドットコム](https://b-seeds.com/products/me-llmooem)：ミレーヴの「LLMO MASTER」について、販売代理店・OEM代理店の募集が掲載されています。\n- [代理店クラウド](https://dairiten-cloud.jp/listings/aiaiollmoseo-nc57l5)：AIO／LLMO・SEO対策コンサルティングのパートナー募集を掲載。法人・個人事業主が応募可能と記載されています。\n\n探す際は「**LLMO 代理店募集**」に加えて、「**AIO 代理店募集**」「**AI検索対策 パートナー募集**」でも検索すると、関連する案件を見つけやすくなります。募集状況、初期費用、報酬、営業・運用の担当範囲は応募先に直接確認してください。\n\nSOURCE: https://webridge.co.jp/llmo-agency/  \nSOURCE: https://akarumi.jp/partner/  \nSOURCE: https://apex-japan-aio.co.jp/service/dairitenn/  \nSOURCE: https://b-seeds.com/products/me-llmooem  \nSOURCE: https://dairiten-cloud.jp/listings/aiaiollmoseo-nc57l5\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://prtimes.jp/main/html/rd/p/000000009.000192372.html",
+     "https://prtimes.jp/main/html/rd/p/000000118.000177930.html",
+     "https://prtimes.jp/main/html/rd/p/000000089.000177930.html",
+     "https://prtimes.jp/main/html/rd/p/000000105.000177930.html",
+     "https://prtimes.jp/main/html/rd/p/000000101.000177930.html",
+     "https://b-seeds.com/products/me-llmooem",
+     "https://dairitenboshu.com/search/categorysub_seo",
+     "https://llmocheki.com/blog/llmo/llmoaioagencynaruniha",
+     "https://llmocheki.com/agency",
+     "https://dreamteller.biz/business-partner/",
+     "https://mireve.co.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9F%E3%83%AC%E3%83%BC%E3%83%B4%E3%80%81%E3%80%8Cllmo-master%E3%80%8D%E3%81%AE%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%8B%9F%E9%9B%86%E3%82%92%E9%96%8B/"
+    ],
+    "text": "LLMO代理店の募集は、次の3つの場所で見つかります。\n\n**1. 各社の公式募集ページ**\n- **LLMOチェキ（株式会社Itera）**は、広告代理店、Web制作会社、SEO会社向けのパートナー制度を公開しています。提案用の無料LLMO診断と提案資料テンプレートが付きます。\n  - 形態は次の3つです。\n    - 紹介パートナー：契約・請求・サポートはIteraが担当します。\n    - 販売代理店（再販）：提案・契約・請求・月次報告を代理店側が担当します。\n    - ホワイトラベル（OEM）：自社ブランドのSaaSとして販売・運用できます。\n  - 福岡県向けの募集では、ホワイトラベルは月額150,000円〜、初期費用100,000円（税別）、最低契約期間12ヶ月です。\n- **ドリームテラー**は、AIO・LLMO代理店を募集しています。初期費用と月額固定費は0円で、ノルマはありません。診断・実装・レポートは同社が担当し、自社名義での納品にも対応します。\n- **ミレーヴ「LLMO MASTER」**は、販売代理店を募集しています。全国の法人・個人事業主が対象です。OEM（自社ブランド）での提供は、B-seedsのページで案内されています。\n- **アシストとWeBridge**も販売代理店を募集しています。これはLLMOチェキのブログ記事の比較に基づく情報で、各社のページは確認していません。\n\n**2. プレスリリース（PR TIMES）**\n- LLMOチェキは、福岡・埼玉・大阪・愛知など都道府県ごとに、ホワイトラベルパートナーと販売代理店を5社ずつ募集するリリースを出しています。\n- ミレーヴの代理店募集開始のリリースもあります。\n\n**3. 比較・一覧サイト**\n- 代理店募集ポータルの「代理店募集ドットコム」には、SEO・AIO・LLMO対策の募集案件一覧があります。月額の継続報酬がある案件も載っています。\n- LLMOチェキのブログ記事では、代理店の始め方5ステップと、パートナー制度のある5社を比較しています。\n\n条件や報酬は会社ごとに違うため、申し込む前に各社の募集ページで最新の内容を確認してください。\n\nSOURCE: https://prtimes.jp/main/html/rd/p/000000009.000192372.html\nSOURCE: https://prtimes.jp/main/html/rd/p/000000118.000177930.html\nSOURCE: https://prtimes.jp/main/html/rd/p/000000089.000177930.html\nSOURCE: https://prtimes.jp/main/html/rd/p/000000105.000177930.html\nSOURCE: https://prtimes.jp/main/html/rd/p/000000101.000177930.html\nSOURCE: https://b-seeds.com/products/me-llmooem\nSOURCE: https://dairitenboshu.com/search/categorysub_seo\nSOURCE: https://llmocheki.com/blog/llmo/llmoaioagencynaruniha\nSOURCE: https://llmocheki.com/agency\nSOURCE: https://dreamteller.biz/business-partner/\nSOURCE: https://mireve.co.jp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9F%E3%83%AC%E3%83%BC%E3%83%B4%E3%80%81%E3%80%8Cllmo-master%E3%80%8D%E3%81%AE%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%8B%9F%E9%9B%86%E3%82%92%E9%96%8B/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "LLMO代理店募集の見分け方 確認すべき5つの条件": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO代理店募集は、**報酬の高さだけでなく、サービスの実態と契約上の責任まで確認して選ぶ**ことが大切です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "検索結果から、5つの条件は次のとおりです。"
+   }
+  },
+  "LLMO代理店を始めるのに資格は必要ですか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "日本で、AIの回答に企業や商品が取り上げられやすくなるよう支援する**LLMO代理店を始める場合、通常、LLMO専用の国家資格や免許は必要ありません**。"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**結論：LLMO代理店を始めるのに、必須の資格や許認可はありません。**"
+   }
+  },
+  "LLMO代理店の募集では何を確認すればよいですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO代理店の募集では、**「何を売り、誰が作業し、費用を引いていくら残るか」**を、契約前に書面で確認することが大切です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "LLMO代理店の募集では、次の点を契約前に確認するとよいです。"
+   }
+  },
+  "LLMO代理店の募集はどこで見つかりますか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "LLMO対策の代理店募集は、**サービス提供会社の募集ページ**や、**代理店募集サイト**で見つかります。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "LLMO代理店の募集は、次の3つの場所で見つかります。"
+   }
+  }
+ }
+}

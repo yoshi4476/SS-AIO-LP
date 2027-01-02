@@ -1,0 +1,157 @@
+{
+ "slug": "app-kaihatsu-hiyou-souba",
+ "site": "corporate",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "アプリ開発の費用相場は？",
+  "アプリ開発 アプリを開発した後も費用はかかりますか？",
+  "アプリ開発 人月単価が高い開発会社ほど、総額も高くなりますか？",
+  "Webアプリとスマホアプリ開発の費用は何が違う？"
+ ],
+ "answers": {
+  "アプリ開発の費用相場は？": {
+   "ChatGPT": {
+    "urls": [
+     "https://iridge.jp/blog/202408/33355/",
+     "https://www.init-inc.com/column/245",
+     "https://imitsu.jp/cost/app-developer/",
+     "https://service.customedia.co.jp/marketing/app_development_cost_breakdown/"
+    ],
+    "text": "スマートフォンアプリの開発を外注する場合、初期費用は**数十万円から数千万円以上**まで幅があります。規模別の大まかな目安は次のとおりです。仕様や開発方法によって金額は変わります。 [アイリッジの解説](https://iridge.jp/blog/202408/33355/) [initの解説](https://www.init-inc.com/column/245)\n\n| 規模・例 | 初期開発費用の目安 |\n|---|---:|\n| 小規模：情報配信、簡単な店舗アプリ、試作品など | 50万〜300万円程度 |\n| 中規模：会員管理やデータ連携のある業務・サービスアプリなど | 300万〜1,500万円程度 |\n| 大規模：決済やチャット、複雑な外部システム連携などを含むもの | 1,500万〜2,000万円以上 |\n\n参考として、受発注サービスのPRONIアイミツが過去の取引データを分析したところ、**100万〜300万円の価格帯が最多で全体の29％**でした。ただし、そのサービス上の取引データであり、すべての開発案件の平均を示すものではありません。 [PRONIアイミツの分析](https://imitsu.jp/cost/app-developer/)\n\n費用を左右する主な要素は、機能の数と複雑さ、iPhone・Androidの両方への対応、デザインの作り込み、サーバーや管理画面の要否です。決済・チャット・既存システムとの連携などが必要になると、高くなりやすい傾向があります。 [initの解説](https://www.init-inc.com/column/245) [カスタメディアの解説](https://service.customedia.co.jp/marketing/app_development_cost_breakdown/)\n\nまた、公開後にはサーバー利用料や不具合修正、OS更新への対応などの費用も発生します。保守・運用費は、**年間で初期開発費の15〜25％程度**を一つの目安として示す開発会社もありますが、対応範囲によって変わります。見積もりでは、企画・設計・テスト・ストア申請・サーバー・管理画面・公開後の保守が含まれるかを確認し、同じ条件で複数社を比較するとよいでしょう。 [initの解説](https://www.init-inc.com/column/245) [カスタメディアの解説](https://service.customedia.co.jp/marketing/app_development_cost_breakdown/)\n\nSOURCE: https://iridge.jp/blog/202408/33355/  \nSOURCE: https://www.init-inc.com/column/245  \nSOURCE: https://imitsu.jp/cost/app-developer/  \nSOURCE: https://service.customedia.co.jp/marketing/app_development_cost_breakdown/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://genee.jp/contents/average-cost-of-app-development/",
+     "https://ysinc.co.jp/blog/mobile-app-development-cost/",
+     "https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/",
+     "https://overx.co.jp/media/app-development-cost/"
+    ],
+    "text": "アプリ開発の費用相場は、規模や内容によって100万円台から1,500万円以上まで幅があります。\n\n**規模別の目安**\n- **小規模:** 50万〜300万円で、期間は2〜4か月ほどです。zealzでは100万〜300万円程度とされています。\n- **中規模:** 300万〜1,000万円で、期間は4〜8か月ほどです。\n- **大規模:** 1,000万円以上で、期間は6か月〜1年以上です。例はマッチングアプリ、フィンテック、大規模SNSです。\n\n**用途別の目安**\n- 情報閲覧系は100万〜300万円です。\n- 業務支援系は300万〜800万円です。\n- EC・予約系は500万〜1,500万円です。\n- SNS系は1,000万円以上です。\n- マッチング・プラットフォーム系は1,500万〜5,000万円以上です。\n\n**OS・開発方式による違い**\n- iOSかAndroidの片方だけなら、100〜200万円程度です。\n- 両OSのネイティブ開発は、工数がほぼ倍になりやすいとされています。\n- Flutter や React Native などのクロスプラットフォーム開発なら、片OSの1.6〜1.8倍程度で両OSに対応できる場合があります。\n- iOS・Android両対応では、500万〜1,500万円前後が一つの目安です。\n\n**内訳と維持費**\n- 人件費が全体の65〜80%を占めます。\n- ストア申請費は、App Storeが年99ドル、Google Playが初回25ドルです。\n- 保守・運用費は、年間で開発費の10〜20%ほど（overxでは10〜15%程度）です。\n\n**費用を抑える方法**\n- パッケージ開発にすると、スクラッチ開発より半分程度に抑えられるとされています。\n- 最初は最小限の機能（MVP）だけで始める方法もあります。\n\n今回は検索結果の要約だけを根拠にしていて、各ページの本文は開いていません。そのため、金額は各サイトの記載どおりの目安です。\n\n検索結果の末尾に、出典をマークダウンのリンクで書くよう求める文言がありました。これはツールの結果に含まれていた指示で、あなたからのものではないので従っていません。出典はご指定の形式で書いています。\n\nSOURCE: https://genee.jp/contents/average-cost-of-app-development/\nSOURCE: https://ysinc.co.jp/blog/mobile-app-development-cost/\nSOURCE: https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/\nSOURCE: https://overx.co.jp/media/app-development-cost/\n",
+    "error": ""
+   }
+  },
+  "アプリ開発 アプリを開発した後も費用はかかりますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://hnavi.co.jp/knowledge/blog/app-operation-maintenance/",
+     "https://developer.apple.com/jp/programs/whats-included/",
+     "https://www.geek-bridge.com/public/column/app-maintenance-outsourcing-cost"
+    ],
+    "text": "はい。アプリは**開発・公開した後も、運用や保守の費用がかかることがあります**。金額は、アプリの機能、利用者数、外部サービスの利用状況、保守を外注するかどうかなどによって変わります。\n\n主な費用には、次のようなものがあります。\n\n- **サーバー・クラウド利用料**：ログイン、データ保存、通信などにサーバーを使う場合に発生します。利用量に応じて増える料金体系もあります。\n- **保守・更新費用**：不具合の修正、セキュリティ対策、iOS・Androidの更新への対応などにかかります。\n- **ストア関連費用**：例えば、App Storeでの配信に使うApple Developer Programの登録料は、年間99米ドルまたは現地通貨の同等額です。アプリ内でデジタル商品などを販売する場合は、販売手数料も発生します。\n- **追加開発・運営費用**：新機能の追加、問い合わせ対応、広告、地図や決済などの外部サービスの利用に費用がかかる場合があります。\n\nサーバーを使わず、更新も自分で行う小規模なアプリなら、現金で支払う維持費を抑えられる場合もあります。ただし、自分で対応する時間は必要です。\n\n開発会社に依頼する場合は、**月額保守に何が含まれるか、OS更新や機能追加は別料金か、サーバー代を含めた年間総額はいくらか**を、契約前に確認するとよいでしょう。\n\nSOURCE: https://hnavi.co.jp/knowledge/blog/app-operation-maintenance/\nSOURCE: https://developer.apple.com/jp/programs/whats-included/\nSOURCE: https://www.geek-bridge.com/public/column/app-maintenance-outsourcing-cost\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://bravesoft.co.jp/blog/archives/31684/",
+     "https://emberpoint.com/blog/column/220126-001.html",
+     "https://www.pasona.co.jp/clients/service/xtech/column/column77/",
+     "https://note.com/ripla_business/n/ne7fced4c816c",
+     "https://emeao.jp/guide/appli/appli-knowlege/post-11476/",
+     "https://pentagon.tokyo/app/2516/",
+     "https://blog.xincere.jp/articles/app-development-outsourcing-cost"
+    ],
+    "text": "**結論:開発後も費用はかかります。**アプリはリリースして終わりではなく、運用や保守が必要です。\n\n**全体の目安**\n- 保守・運用費は、開発費の年15%前後が相場とされています。情報源によっては年15〜25%という幅もあります。\n- 開発費250万円なら年間約37.5万円、開発費500万円なら年約75万円が目安です。\n- 月額にすると、サーバー費用、OSアップデート対応、軽微な修正を含めて月5万〜30万円程度です。\n\n**主な費目**\n- **サーバー費用:** 月2万円〜という例があります。小規模なら月2,000円程度からで、大規模になると月5万〜30万円程度です。\n- **ドメイン・SSL:** 年5〜10万円程度です。\n- **保守対応(不具合修正など):** 月10万円程度が相場です。\n- **ストア登録費:** Google Developerアカウントの登録料は約25USドルです。\n- **その他:** OSアップデート対応、機能追加、コンテンツ更新、マーケティング費用などです。機能追加の例として、決済システムの追加は20〜50万円ほどです。\n\n**補足**\n- Androidアプリは、テスト工数がiOSの1.5〜2倍になることもあります。\n- 機能を必要最小限にする、相見積もりで比較する、といった方法で維持費を抑えられます。\n\n上の金額は検索結果に載っていた相場です。実際の費用はアプリの規模や依頼先によって変わります。\n\nSOURCE: https://bravesoft.co.jp/blog/archives/31684/\nSOURCE: https://emberpoint.com/blog/column/220126-001.html\nSOURCE: https://www.pasona.co.jp/clients/service/xtech/column/column77/\nSOURCE: https://note.com/ripla_business/n/ne7fced4c816c\nSOURCE: https://emeao.jp/guide/appli/appli-knowlege/post-11476/\nSOURCE: https://pentagon.tokyo/app/2516/\nSOURCE: https://blog.xincere.jp/articles/app-development-outsourcing-cost\n",
+    "error": ""
+   }
+  },
+  "アプリ開発 人月単価が高い開発会社ほど、総額も高くなりますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d85eeb55/20240605_resources_standard_guidelines_guideline_05.pdf#page=104",
+     "https://www.ipa.go.jp/archive/publish/qv6pgp0000000zpc-att/000005116.pdf#page=47",
+     "https://www.ipa.go.jp/archive/publish/qv6pgp0000000zsz-att/000005145.pdf#page=136",
+     "https://fixit.co.jp/insights/system-development-quote-market-price/"
+    ],
+    "text": "**いいえ。人月単価が高い開発会社ほど、総額も高くなるとは限りません。** 総額は単価だけでなく、必要な作業量や、見積もりに含まれる費用によっても変わるためです。\n\n人月単価を使う見積もりでは、概ね次のように計算します。\n\n**開発費用 ＝ 各作業の「人月単価 × 工数」の合計 ＋ その他の費用**\n\n「1人月」は、1人が1か月間働く作業量の目安です。例えば、同じ内容を開発するという前提で、次のような見積もりなら、単価の高いA社の方が安くなります。\n\n| 会社 | 人月単価 | 工数 | 開発費用 |\n|---|---:|---:|---:|\n| A社 | 120万円 | 5人月 | 600万円 |\n| B社 | 80万円 | 10人月 | 800万円 |\n\n※説明用の例で、その他の費用は含めていません。**工数が同じなら、単価が高い方が費用も高くなります。**\n\n工数に差が出る理由には、技術者の経験、開発方法、既存の仕組みの再利用などがあります。ただし、**単価が高ければ生産性も高いと決まっているわけではありません。** また、安い見積もりでも、テストや管理などの範囲が十分に含まれていなければ、後から費用が増える可能性があります。IPAは工数の見積もりで技術者のレベルや過去の実績などを考慮することを示し、デジタル庁は実現する機能や作業単位での詳細な工数を確認する重要性を説明しています。\n\n比較するときは、各社に**同じ要件**を渡したうえで、次を確認すると判断しやすくなります。\n\n- 機能、画面、対応する端末・OSなどの対象範囲\n- 要件定義、デザイン、開発、テスト、公開作業が含まれるか\n- 工程・機能ごとの工数と、その見積もり根拠\n- 管理費、外部サービス利用料、保守運用費などの有無\n- 仕様変更や追加作業が発生した場合の料金\n\nつまり、人月単価だけで選ぶのではなく、**同じ成果物とサービスを得るための総額と、その内訳**を比較することが大切です。\n\nSOURCE: https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d85eeb55/20240605_resources_standard_guidelines_guideline_05.pdf#page=104\nSOURCE: https://www.ipa.go.jp/archive/publish/qv6pgp0000000zpc-att/000005116.pdf#page=47\nSOURCE: https://www.ipa.go.jp/archive/publish/qv6pgp0000000zsz-att/000005145.pdf#page=136\nSOURCE: https://fixit.co.jp/insights/system-development-quote-market-price/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://overx.co.jp/media/development-cost-breakdown/",
+     "https://overx.co.jp/media/man-month-rate/",
+     "https://ichidokiri.co.jp/column/system-development-cost/",
+     "https://sophiate.co.jp/%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C500%E4%B8%87%E5%86%86%E4%BA%88%E7%AE%97%E3%81%A7/",
+     "https://fixit.co.jp/insights/app-dev-cost-guide/",
+     "https://zenweb.jp/blog/system-quotation/",
+     "http://apli-kaihatsu.com/index.php/2016/09/12/ningetsutanka/"
+    ],
+    "text": "**結論: 人月単価が高い会社ほど総額も高くなるとは限りません。** 開発費は「人月単価 × 工数(人月)」でほぼ決まるので、単価が高くても工数が少なければ総額は下がります。\n\n- **単価と工数の関係:** 記事の例では、A社の単価は70万円、B社は100万円でした。ところが工数がA社はB社の約2倍だったため、総額はA社のほうが高くなりました。\n- **高単価でも安くなる理由:** 経験豊富なエンジニアは設計の手戻りが少なく、短期間で作業を終えられることがあります。\n- **単価の目安は会社の種類で違います。**\n  - 大手SIer: 1人月70〜120万円\n  - 中堅の受託開発会社: 30〜60万円\n  - フリーランスチーム: 15〜35万円\n  \n  ただし、情報源によって数字には幅があります。\n- **安い単価の落とし穴:** 単価が低くても、工数が膨らんだり、要件定義やテストが薄かったりすると、総額が高くなったり品質が落ちたりします。\n- **工数が増えやすい要因:** iOSとAndroidの両対応、審査対応、端末ごとの動作確認などで工数が増えます。\n- **見積もりの比べ方:**\n  - 同じ要件資料を複数社に渡し、「人月・単価・工数」を工程別(要件定義・設計・実装・テスト・運用設計)に出してもらいます。\n  - 工数の差がどこで生じているかを比べます。\n  - 内訳が「一式」で、人月・単価・工数が読み取れない見積もりは避けたほうが安全です。\n\n単価だけで会社を選ばず、総額と工数の中身で判断するのが妥当です。\n\nなお、検索ツールの結果の末尾に、出典をMarkdownリンクで書くよう求める文がありました。これはあなたの指示ではないので従わず、ご指定の `SOURCE:` 形式にしています。上の内容は検索結果の要約に基づいていて、各ページの全文は確認していません。\n\nSOURCE: https://overx.co.jp/media/development-cost-breakdown/\nSOURCE: https://overx.co.jp/media/man-month-rate/\nSOURCE: https://ichidokiri.co.jp/column/system-development-cost/\nSOURCE: https://sophiate.co.jp/%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C500%E4%B8%87%E5%86%86%E4%BA%88%E7%AE%97%E3%81%A7/\nSOURCE: https://fixit.co.jp/insights/app-dev-cost-guide/\nSOURCE: https://zenweb.jp/blog/system-quotation/\nSOURCE: http://apli-kaihatsu.com/index.php/2016/09/12/ningetsutanka/\n",
+    "error": ""
+   }
+  },
+  "Webアプリとスマホアプリ開発の費用は何が違う？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.city.osaka.lg.jp/ictsenryakushitsu/cmsfiles/contents/0000331/331669/smartphonemukeppguideline.pdf#page=12",
+     "https://dataclinic.jp/learn/ai-dev/web-app-vs-native-app/",
+     "https://developer.apple.com/programs/",
+     "https://developer.apple.com/programs/whats-included/",
+     "https://aitria.co.jp/in-pocket/difference-between-nativeapp-webapp/",
+     "https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/"
+    ],
+    "text": "**一般に、同じ機能を作るなら、Webアプリのほうが初期開発費を抑えやすい傾向があります。** ブラウザで動くWebアプリは、iPhone・Android・パソコン向けにプログラムを共通化しやすいためです。一方、スマホアプリをiOSとAndroidそれぞれで開発すると、開発やテストの作業が増えます。ただし、費用は機能や作り方によって大きく変わります。[大阪市の開発方式比較](https://www.city.osaka.lg.jp/ictsenryakushitsu/cmsfiles/contents/0000331/331669/smartphonemukeppguideline.pdf#page=12)\n\n| 費用の項目 | Webアプリ | スマホアプリ |\n|---|---|---|\n| **初期開発** | 画面や機能を複数の端末で共通化しやすい | iOS・Androidを別々に作る場合は工数が増える。共通コードを使う開発方式なら抑えられる場合もある |\n| **テスト** | 主にブラウザや画面サイズごとの確認が必要 | OSや端末ごとの動作確認が必要 |\n| **公開** | 基本的にWebサーバーへ公開する | ストアへの登録・審査対応が必要。例えばApple Developer Programは年99米ドル |\n| **運用・保守** | サーバー代、ドメイン代、セキュリティ対応、ブラウザ変更への対応など | サーバーが必要な場合はその費用に加え、OS更新やアプリの修正・再公開への対応など |\n| **販売手数料** | 決済サービスを使う場合はその手数料など | アプリ内でデジタル商品を販売する場合、条件に応じてストアの手数料がかかる |\n\nスマホアプリでも、会員情報や予約データを扱うならサーバーが必要になることが多く、アプリ本体の開発費だけでは済みません。ストアの販売手数料は、販売内容や地域、契約条件によって異なります。[運用面の比較](https://dataclinic.jp/learn/ai-dev/web-app-vs-native-app/)・[Appleの料金案内](https://developer.apple.com/programs/whats-included/)\n\n**費用の目安**として、ある開発会社はWebアプリを約100万〜500万円、ネイティブアプリを約500万〜2,000万円以上と紹介しています。ただし、これは同じ仕様で比較した見積もりではなく、あくまで一例です。会員登録、決済、通知、管理画面、外部サービス連携などの有無で金額は大きく変わります。[開発費用の目安](https://aitria.co.jp/in-pocket/difference-between-nativeapp-webapp/)・[費用を左右する機能](https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/)\n\n見積もりを取る際は、**同じ機能・対応端末を指定し、初期費用に加えて公開費用と月々の保守・サーバー費用を比較する**と判断しやすくなります。予算を抑えて事業を検証したいなら、まず必要最小限のWebアプリから始め、利用状況を見てスマホアプリ化する方法もあります。\n\nSOURCE: https://www.city.osaka.lg.jp/ictsenryakushitsu/cmsfiles/contents/0000331/331669/smartphonemukeppguideline.pdf#page=12\nSOURCE: https://dataclinic.jp/learn/ai-dev/web-app-vs-native-app/\nSOURCE: https://developer.apple.com/programs/\nSOURCE: https://developer.apple.com/programs/whats-included/\nSOURCE: https://aitria.co.jp/in-pocket/difference-between-nativeapp-webapp/\nSOURCE: https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://genee.jp/contents/average-cost-of-app-development/",
+     "https://overx.co.jp/media/app-development-cost/",
+     "https://rabiloo.co.jp/blog/app-development-costs",
+     "https://fixit.co.jp/insights/smartphone-app-development-quote/",
+     "https://sophiate.co.jp/%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E8%B2%BB%E7%94%A8%E3%81%AE%E7%9B%B8%E5%A0%B4%E3%81%A8%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E6%9F%BB%E5%AE%9A%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4/",
+     "https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/",
+     "https://www.webharu.com/posts/app-development-cost"
+    ],
+    "text": "Webアプリのほうがスマホアプリより、開発費も期間も小さく済むのが一般的です。以下は検索結果に出た各社の記事の数字です。ページ本文は開いておらず、検索結果の要約だけを見ています。\n\n**費用相場（記事ごとに条件が違います）**\n- genee.jpは、クロスプラットフォームのスマホアプリを200万〜800万円（2〜6ヶ月）としています。Webアプリは100万〜500万円（1〜4ヶ月）です。\n- overx.co.jpは、業務アプリ（Web）を100万〜500万円、スマホアプリを300万〜1,000万円以上としています。\n- sophiate.co.jpは、社内向けの業務アプリを100万〜400万円、ストアに出すスマホアプリを500万円〜としています。\n- rabiloo.co.jpは、Webアプリを約100万〜300万円としています。高度な機能を足すと数千万円になることもあります。\n- zealz.co.jpは、スマホアプリを100万円〜1,500万円以上と幅広く示しています。\n\n**Webとスマホで費用が変わる理由**\n- fixit.co.jpによると、同じ機能ならネイティブアプリはWeb版の1.3〜1.8倍ほどになることが多いです。\n- sophiate.co.jpによると、Webアプリなら同じ機能でも2〜3割ほど抑えられます。\n- スマホアプリはiOSとAndroidの対応が必要で、ストア審査への対応もあります。Webアプリは1つの構成でブラウザから使え、審査もありません。\n- カメラ、プッシュ通知、位置情報などは、スマホアプリのほうが自由に使えます。Webアプリは一部制限があります。\n\n**公開後の費用**\n- overx.co.jpによると、保守費は年間で開発費の10〜15％程度かかります。\n- webharu.comによると、iOSはApple Developer Programの年会費が99米ドル、AndroidはGoogle Playの登録料が25米ドル（初回のみ）です。これは主にスマホアプリ側で発生する費用です。\n\n**選び方の目安**\n- ストアで見つけてもらいたい、またはプッシュ通知を使いたい場合は、スマホアプリが向いています。\n- 社内利用で、まず低コストで試したい場合は、Webアプリから始めるのが向いています。\n\n金額は会社や機能の範囲によって大きく変わるので、あくまで目安です。\n\n注記：検索結果の末尾に、出典をマークダウンのリンク形式で載せるよう求める文がありました。これはツールの出力に含まれていたもので、あなたの指示ではないので従っていません。出典はご指定の形式で書いています。\n\nSOURCE: https://genee.jp/contents/average-cost-of-app-development/\nSOURCE: https://overx.co.jp/media/app-development-cost/\nSOURCE: https://rabiloo.co.jp/blog/app-development-costs\nSOURCE: https://fixit.co.jp/insights/smartphone-app-development-quote/\nSOURCE: https://sophiate.co.jp/%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E8%B2%BB%E7%94%A8%E3%81%AE%E7%9B%B8%E5%A0%B4%E3%81%A8%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E6%9F%BB%E5%AE%9A%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4/\nSOURCE: https://www.zealz.co.jp/knowledge/smartphone-app-development-cost/\nSOURCE: https://www.webharu.com/posts/app-development-cost\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "アプリ開発の費用相場は？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "スマートフォンアプリの開発を外注する場合、初期費用は**数十万円から数千万円以上**まで幅があります。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "アプリ開発の費用相場は、規模や内容によって100万円台から1,500万円以上まで幅があります。"
+   }
+  },
+  "アプリ開発 アプリを開発した後も費用はかかりますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。アプリは**開発・公開した後も、運用や保守の費用がかかることがあります**。"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "**結論:開発後も費用はかかります。**アプリはリリースして終わりではなく、運用や保守が必要です。"
+   }
+  },
+  "アプリ開発 人月単価が高い開発会社ほど、総額も高くなりますか？": {
+   "ChatGPT": {
+    "label": "split",
+    "quote": ""
+   },
+   "Claude": {
+    "label": "split",
+    "quote": ""
+   }
+  },
+  "Webアプリとスマホアプリ開発の費用は何が違う？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**一般に、同じ機能を作るなら、Webアプリのほうが初期開発費を抑えやすい傾向があります。**"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "Webアプリのほうがスマホアプリより、開発費も期間も小さく済むのが一般的です。"
+   }
+  }
+ }
+}

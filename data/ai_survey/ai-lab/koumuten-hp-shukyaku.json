@@ -1,0 +1,167 @@
+{
+ "slug": "koumuten-hp-shukyaku",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "工務店のホームページ集客とは？",
+  "工務店のホームページに料金ページは必須ですか？",
+  "工務店 ホームページとInstagramはどちらを優先すべきですか？",
+  "工務店 ホームページは自作と制作会社、どちらが向いていますか？"
+ ],
+ "answers": {
+  "工務店のホームページ集客とは？": {
+   "ChatGPT": {
+    "urls": [
+     "https://koujitsu.co.jp/blogs/builder-customer-acquisition/",
+     "https://nagomi-design.co.jp/koumuten-homepage-shukyaku/"
+    ],
+    "text": "**工務店のホームページ集客**とは、家づくりやリフォームを検討している人にホームページを見つけてもらい、自社の施工実績や強みを伝えて、相談・資料請求・見学会予約などにつなげる取り組みです。ホームページを作って公開するだけでなく、見てもらう工夫と、問い合わせしやすい仕組みを整えることが大切です。［[工務店の集客方法](https://koujitsu.co.jp/blogs/builder-customer-acquisition/)］\n\n主な取り組みには、次のようなものがあります。\n\n- **見つけてもらう**：「地域名＋注文住宅」「地域名＋リフォーム」などの検索を意識したページを作り、SNSやGoogleマップ、広告などからもホームページへ案内します。\n- **信頼してもらう**：施工事例の写真や工事内容、対応エリア、費用の考え方、スタッフ紹介などを掲載し、依頼後のイメージを持ってもらいます。\n- **行動につなげる**：電話番号や問い合わせフォーム、資料請求、見学会予約などの窓口を分かりやすく設けます。\n- **改善を続ける**：どこから訪問されたか、有効な問い合わせが何件あったかを確認し、ページや案内方法を見直します。［[工務店のホームページで集客する方法](https://nagomi-design.co.jp/koumuten-homepage-shukyaku/)］\n\n例えば、「○○市で平屋を建てたい」と検索した人が施工事例を読み、その工務店の家づくりに関心を持って相談を申し込む、という流れがホームページ集客の一例です。\n\nSOURCE: https://koujitsu.co.jp/blogs/builder-customer-acquisition/\nSOURCE: https://nagomi-design.co.jp/koumuten-homepage-shukyaku/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://stock-sun.com/column/koumuten-marketing/",
+     "https://www.fdc-inc.co.jp/plantable/blog_management-builder_marketing_strategy/",
+     "https://www.souki-inc.co.jp/blog/builder-web-guide/",
+     "https://yoshikazunomori.com/blog/digitalmarketing/construction_company_homepage_customer_attraction/",
+     "https://www.gotta-ride.com/blog/3589.html",
+     "https://convy.co.jp/koumuten-websites-attracting-customers/",
+     "https://genji-group.com/blog0010/",
+     "https://blog-hp.jp/2025/03/24/%E3%80%902025%E5%B9%B4%E6%9C%80%E6%96%B0%E3%80%91%E5%B7%A5%E5%8B%99%E5%BA%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E9%9B%86%E5%AE%A2%EF%BD%9C%E6%88%90%E5%8A%9F%E4%BA%8B%E4%BE%8B/",
+     "https://www.aster-link.co.jp/komuten-hp/articles/komuten-marketing/"
+    ],
+    "text": "**工務店のホームページ集客とは**\n\n工務店が自社のホームページを使って、家を建てたい人やリフォームしたい人を見つけ、問い合わせや資料請求、来場予約につなげる取り組みです。ホームページを作って終わりにはしません。検索で見つけてもらい、信頼してもらい、問い合わせしてもらうところまでを一連の流れとして設計します。\n\n検索結果で挙げられていた主な施策は次のとおりです。\n\n- **SEO対策**:「◯◯市 工務店」「◯◯市 注文住宅」などの地域キーワードで、検索結果の上位に自社サイトを表示させます。札幌市の事例では、年間40万PVから90万PVに増え、売上が2倍になったと紹介されていました。\n- **コンテンツの充実**:施工事例、お客様の声、専門的なコラムを蓄積します。ブログは、書き手が書きたいことより、顧客が知りたい情報や悩みに答える内容にすると信頼と検索評価を得やすくなります。\n- **MEO対策**:Googleビジネスプロフィールを整えます。「地名+工務店」で検索する地域のユーザーに、Googleマップ上で見つけてもらえます。\n- **リスティング広告**:費用をかけて短期間で上位に表示させます。具体的なキーワードで見込み客を集められます。\n- **SNS運用**:Instagramなどに施工事例やイベント情報を投稿します。SNSだけでは成果が出にくいため、SNSで認知を広げ、ホームページで信頼を得る連携型の運用が有効です。\n- **問い合わせ導線の整備**:電話番号、フォーム、CVボタンを設置します。資料請求、LINE登録、カタログDLなど複数の入口を用意し、スマホでの見やすさも確認します。\n- **ポータルサイトとオフライン施策の併用**:SUUMOやホームズへの掲載、チラシ、看板、見学会などです。看板にQRコードを付けてホームページに誘導するなど、オンラインと連携させます。\n- **ニッチ戦略**:古民家再生やペットリフォームなど、特定のニーズに特化して、その分野に関心のある客層を集めます。\n\nひとつの施策だけに頼らず、複数を組み合わせると安定した集客につながります。\n\nSOURCE: https://stock-sun.com/column/koumuten-marketing/\nSOURCE: https://www.fdc-inc.co.jp/plantable/blog_management-builder_marketing_strategy/\nSOURCE: https://www.souki-inc.co.jp/blog/builder-web-guide/\nSOURCE: https://yoshikazunomori.com/blog/digitalmarketing/construction_company_homepage_customer_attraction/\nSOURCE: https://www.gotta-ride.com/blog/3589.html\nSOURCE: https://convy.co.jp/koumuten-websites-attracting-customers/\nSOURCE: https://genji-group.com/blog0010/\nSOURCE: https://blog-hp.jp/2025/03/24/%E3%80%902025%E5%B9%B4%E6%9C%80%E6%96%B0%E3%80%91%E5%B7%A5%E5%8B%99%E5%BA%97%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E9%9B%86%E5%AE%A2%EF%BD%9C%E6%88%90%E5%8A%9F%E4%BA%8B%E4%BE%8B/\nSOURCE: https://www.aster-link.co.jp/komuten-hp/articles/komuten-marketing/\n",
+    "error": ""
+   }
+  },
+  "工務店のホームページに料金ページは必須ですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.cgr.mlit.go.jp/kensei/kensetsu/shidou/koshukai/pdf/torihiki.pdf#page=19",
+     "https://www.no-trouble.caa.go.jp/qa/advertising.html"
+    ],
+    "text": "**工務店のホームページに、独立した「料金ページ」を設けることは、原則として必須ではありません。** 工事ごとに仕様や現場条件が異なるため、すべての工事について一律の価格表を掲載しなくても、個別に見積もる方法が考えられます。\n\nただし、次の点には注意が必要です。\n\n- **見積書の交付**：建設業者は、注文者から請求された場合、請負契約が成立するまでに見積書を交付する必要があります。これはホームページへの価格掲載とは別の義務です。[国土交通省の資料](https://www.cgr.mlit.go.jp/kensei/kensetsu/shidou/koshukai/pdf/torihiki.pdf#page=19)\n- **サイトから契約を申し込める場合**：通信販売に該当する取引では、特定商取引法に基づく価格などの表示が必要になる場合があります。問い合わせフォームを設ける場合も含め、実際の取引の仕組みに応じて確認してください。[消費者庁・通信販売広告Q&A](https://www.no-trouble.caa.go.jp/qa/advertising.html)\n\n集客の面では、専用ページがなくても、**予算の目安を分かりやすく伝えること**をおすすめします。例えば、施工事例に工事内容と費用を掲載したり、代表的なリフォームの参考価格を載せたりする方法があります。その際は、税込価格、価格に含まれる工事、追加費用が発生する条件、見積もりの流れも併記すると、相談する人が判断しやすくなります。\n\nSOURCE: https://www.cgr.mlit.go.jp/kensei/kensetsu/shidou/koshukai/pdf/torihiki.pdf#page=19\nSOURCE: https://www.no-trouble.caa.go.jp/qa/advertising.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://readdy.ai/ja/blog/komuten-homepage-creation",
+     "https://e-pace.co.jp/column/builder-website/",
+     "https://webcan.jp/column/koumuten-hp-seisaku/",
+     "https://rexia-official.jp/column/koumuten-hp-seisaku/",
+     "https://grill.co.jp/marketing-log/5273/",
+     "https://localcross.jp/column/koumuten-homepage-seisaku/",
+     "https://bravo-web.com/news/koumuten-homepage",
+     "https://netlab.works/52/502/",
+     "https://netlab.works/53/1078/",
+     "http://assist-plus-nagoya.co.jp/koumuten-kakaku/",
+     "https://ppc-master.jp/autohp/guide/home-builder-web-guide/"
+    ],
+    "text": "**結論:独立した「料金ページ」は必須ではありません。ただ、価格の目安は何らかの形で載せたほうがよいです。**\n\n**載せたほうがよい理由**\n- 「価格は要問い合わせ」だけだと、検討初期の人が他社へ流れやすくなります。\n- 価格帯を出すと、予算が合わない人を事前に絞れます。商談の効率が上がり、信頼感にもつながります。\n- 価格帯の明示は、問い合わせを生む柱の一つとされています。\n\n**専用ページがなくてもよい理由**\n- 施工事例の中に、延床面積や地域などの条件と一緒に総額の幅を載せる方法があります。これがいちばん誤解が少ないとされています。\n- モデルプランの一覧に参考価格を付ける方法もあります。\n- 総額が出せないときは、坪単価のレンジや価格帯の分布で目安を示せます。\n\n**注意点**\n- 「坪単価◯万円〜」だけで終えるのは、よくある失敗です。最低価格だけが目に入り、見積もりで「思ったより高い」と言われやすくなります。\n- 本体工事だけの価格か、付帯工事や諸費用を含むかを明記してください。消費税込みの総額で示し、坪単価の計算に使った面積も書いてください。\n- 実際に請求していない「通常価格」と比べて割引を強調すると、景品表示法に触れるおそれがあります。\n- 競合に坪単価を知られて相見積もりで不利になる、安売り競争に巻き込まれる、という懸念もあります。だからこそ、幅と条件を添えて出すのが無難です。\n\nなお、検索結果の多くは制作会社のコラムなので、載せる方向に寄った意見が多いかもしれません。\n\nSOURCE: https://readdy.ai/ja/blog/komuten-homepage-creation\nSOURCE: https://e-pace.co.jp/column/builder-website/\nSOURCE: https://webcan.jp/column/koumuten-hp-seisaku/\nSOURCE: https://rexia-official.jp/column/koumuten-hp-seisaku/\nSOURCE: https://grill.co.jp/marketing-log/5273/\nSOURCE: https://localcross.jp/column/koumuten-homepage-seisaku/\nSOURCE: https://bravo-web.com/news/koumuten-homepage\nSOURCE: https://netlab.works/52/502/\nSOURCE: https://netlab.works/53/1078/\nSOURCE: http://assist-plus-nagoya.co.jp/koumuten-kakaku/\nSOURCE: https://ppc-master.jp/autohp/guide/home-builder-web-guide/\n",
+    "error": ""
+   }
+  },
+  "工務店 ホームページとInstagramはどちらを優先すべきですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.mlit.go.jp/report/press/content/001900667.pdf#page=79",
+     "https://www.homes.co.jp/cont/data/data_00132/",
+     "https://iezukuri-business.homes.jp/column/marketing-00149"
+    ],
+    "text": "**どちらか一方から始めるなら、まずホームページを優先するのがおすすめです。** 施工事例や会社情報を確認でき、問い合わせまで進める状態を整えたうえで、Instagramで認知を広げると、それぞれの役割を生かせます。\n\n国土交通省の令和6年度調査では、注文住宅を取得した世帯のうち、全国で78.6％がインターネットで情報収集し、46.0％がインターネットを通じた問い合わせや説明会・内見の申し込みを利用していました。ただし、これはホームページとInstagramを直接比較した数字ではありません。 [国土交通省調査](https://www.mlit.go.jp/report/press/content/001900667.pdf#page=79)\n\n住宅会社選びについてのLIFULL HOME'Sの調査では、土地を買って注文住宅を建てた500人のうち、会社のホームページを見た人は50.8％、SNSを見た人は29.4％でした。この調査もInstagram単独との比較ではなく、調査対象や時期によって結果は変わります。 [LIFULL HOME'S調査](https://www.homes.co.jp/cont/data/data_00132/)\n\n実務では、次の順番が取り組みやすいでしょう。\n\n1. **ホームページの基本を整える。** 対応エリア、施工事例、家づくりの特徴、価格帯の目安、会社概要、問い合わせ先をスマートフォンで見やすく掲載する。\n2. **Instagramで施工事例を発信する。** 写真や短い動画で住まいの雰囲気を伝え、プロフィールからホームページの事例詳細や問い合わせ先につなげる。Instagramは施工事例や暮らしの提案を視覚的に伝えるのに向いています。 [LIFULL HOME'S Business](https://iezukuri-business.homes.jp/column/marketing-00149)\n3. **問い合わせのきっかけを確認する。** 初回相談時に「何で当社を知りましたか」と尋ね、反応の良い媒体に時間を配分する。\n\nすでに必要な情報が見やすく、問い合わせしやすいホームページがあるなら、次はInstagramを優先して構いません。逆に、Instagramからの反応が多く、DMで相談まで進んでいるなら、その運用を続けながらホームページの不足情報を補うとよいでしょう。\n\nSOURCE: https://www.mlit.go.jp/report/press/content/001900667.pdf#page=79\nSOURCE: https://www.homes.co.jp/cont/data/data_00132/\nSOURCE: https://iezukuri-business.homes.jp/column/marketing-00149\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.hermanus.co.jp/column/builder-marketing-methods/",
+     "https://tone-branding.jp/knowledge/komuten-shukyaku-houhou-junban/",
+     "https://www.zoddo.info/blog/zoddo260828/",
+     "https://wakudori.co.jp/knowledge-blog/method-custom-home/",
+     "http://netlab.works/18/942/",
+     "https://netlab.works/40/974/",
+     "https://buildersnet.jp/bn/2025/01/29/%E5%B7%A5%E5%8B%99%E5%BA%97%E3%81%AE%E9%9B%86%E5%AE%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Binstagram%E3%81%AE%E9%87%8D%E8%A6%81%E6%80%A7/",
+     "https://www.zoddo.info/blog/zoddo_260901/",
+     "https://netlab.works/59/646/",
+     "https://sinmido.com/news/p7346/",
+     "https://marklis.com/koumuten-sns-complete-guide/"
+    ],
+    "text": "**結論：どちらか一方を優先するより、まずホームページを「最低限の受け皿」として整え、その上でInstagramを集客の入口として育てるのが妥当です。** 検索結果では、この順番と役割分担を支持する記事が多くありました。ただし、Instagramを先にすすめる記事もあります。\n\n## 役割の違い\n- Instagramは知ってもらい、共感してもらう入口です。ホームページは詳しく確かめて、信頼して問い合わせる受け皿です。\n- 「Instagramで出会い、ホームページで確かめる」という整理があります（TONE BRANDING）。\n- 流れは「SNS→ホームページ→相談」です。ホームページがないままフォロワーを増やしても、興味を持った人が詳しい情報を確認できません（ZoDDo）。\n- 「いいね」やフォロワーが増えても問い合わせにつながらない工務店が多いそうです。原因は、Instagramからホームページへの導線が弱いことだとされています（netlab）。\n\n## 意見が分かれる点\n- **Instagram先行派**\n  - 家づくりの意思決定に影響する20〜40代女性がよく使うためです（netlab）。\n  - 施工写真や完成見学会の写真が豊富で、更新しやすいためです（Builders Net）。\n  - 年間棟数が少なく時間に余裕があるなら、まずInstagramから始める案もあります（Hermanus）。\n- **ホームページ先行派**\n  - 考え方を言語化し、ホームページを固めてから発信や広告に進む順番です。中身が薄いままでは、投稿を増やしても最後で離脱されるとされています（TONE BRANDING）。\n\n## 実践のポイント\n1. ホームページには、施工事例、強みや性能、お客様の声、会社情報、問い合わせや見学予約のページを最低限そろえます。\n2. Instagramは施工事例、ビフォーアフター、現場の様子、スタッフ紹介を中心に投稿します。プロフィールのリンクから、詳細な施工事例ページや見学会の予約ページへつなげます（ZoDDo、シンミドウ）。\n3. 導線の例は、平屋の投稿なら平屋の事例ページ、見学会の投稿ならイベント予約ページへつなぐ形です。\n4. 事例として、Instagram経由の見学予約が月0〜2件から約7件に増え、社名検索も約180%増えた工務店があります。Instagramで知った人が、Googleで社名を検索して事例ページを見ていました（Wakudori）。\n\n## 状況別の目安\n- **ホームページが未整備・古い場合**：ホームページの最低限の整備を優先します。\n- **ホームページはあるが見られていない場合**：Instagramで認知を広げ、導線をつなぎます。\n- **年間の棟数が少なく、人手も限られる場合**：Instagramを軸にし、ホームページは受け皿として最小限にとどめます。\n\nSOURCE: https://www.hermanus.co.jp/column/builder-marketing-methods/\nSOURCE: https://tone-branding.jp/knowledge/komuten-shukyaku-houhou-junban/\nSOURCE: https://www.zoddo.info/blog/zoddo260828/\nSOURCE: https://wakudori.co.jp/knowledge-blog/method-custom-home/\nSOURCE: http://netlab.works/18/942/\nSOURCE: https://netlab.works/40/974/\nSOURCE: https://buildersnet.jp/bn/2025/01/29/%E5%B7%A5%E5%8B%99%E5%BA%97%E3%81%AE%E9%9B%86%E5%AE%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Binstagram%E3%81%AE%E9%87%8D%E8%A6%81%E6%80%A7/\nSOURCE: https://www.zoddo.info/blog/zoddo_260901/\nSOURCE: https://netlab.works/59/646/\nSOURCE: https://sinmido.com/news/p7346/\nSOURCE: https://marklis.com/koumuten-sns-complete-guide/\n",
+    "error": ""
+   }
+  },
+  "工務店 ホームページは自作と制作会社、どちらが向いていますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://hp.raksul.com/column/009/",
+     "https://salutam.jp/wp-content/uploads/2026/04/checklist.pdf#page=1"
+    ],
+    "text": "**予算を抑えて会社案内を公開したいなら自作、問い合わせや採用につなげるサイトを計画的に作りたいなら制作会社への依頼が向いています。** 判断の分かれ目は、予算だけでなく、写真や文章を用意し、公開後も更新する時間を確保できるかです。\n\n| 比較項目 | 自作が向く場合 | 制作会社が向く場合 |\n|---|---|---|\n| 目的 | まず会社情報や施工事例を掲載したい | 問い合わせや見学会予約、採用を強化したい |\n| 社内の体制 | 担当者が制作方法を学び、更新できる | 企画やデザインを相談したい、制作に割ける時間が少ない |\n| 費用 | 初期費用を抑えたい | 制作費をかけて専門家に任せたい |\n| 注意点 | 制作・更新に自社の時間が必要 | 依頼範囲や公開後の費用を確認する必要がある |\n\n費用は内容によって大きく変わります。参考として、[ラクスルの中小企業向けガイド](https://hp.raksul.com/column/009/)は、制作会社に5〜10ページを依頼する場合を**30万〜80万円程度**としています。撮影、原稿作成、予約機能、公開後の保守などが含まれるかで見積もりは変わります。\n\n工務店の場合、どちらを選んでも、まずは次の情報を分かりやすく載せるとよいでしょう。\n\n- 対応地域と、注文住宅・リフォームなどの対応内容\n- 写真付きの施工事例と、家づくりのこだわり\n- 会社概要、所在地、連絡先\n- 問い合わせや相談予約の方法\n\n迷う場合は、**基本部分を制作会社に依頼し、施工事例やお知らせは自社で更新する**方法もあります。依頼前には、同じ条件で複数社から見積もりを取り、写真撮影・原稿作成の範囲、修正費、保守費、ドメインの管理者、他社への引き継ぎ方法を確認してください。[発注チェックリスト](https://salutam.jp/wp-content/uploads/2026/04/checklist.pdf#page=1)も参考になります。\n\nSOURCE: https://hp.raksul.com/column/009/  \nSOURCE: https://salutam.jp/wp-content/uploads/2026/04/checklist.pdf#page=1\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://esolab.co.jp/marketing/679/",
+     "https://boater.jp/article/11425",
+     "https://grill.co.jp/marketing-log/5273/",
+     "https://designparca.jp/blog/homepage-diy-vs-web-agency-comparison.html",
+     "https://lazorico.com/blog/website-diy-vs-pro/",
+     "https://shitami.koromo.io/blog/koumuten-hp",
+     "https://readdy.ai/ja/blog/komuten-homepage-creation",
+     "https://webcan.jp/column/koumuten-hp-seisaku/",
+     "https://mkdesign-office.com/archives/blog/construction-company-homepage",
+     "https://renoword.com/blog/koumuten_homepage-seisaku/",
+     "https://arc.bd-tsumiki.com/2024/11/06/homepage-outsourcing/",
+     "https://haward-joyman.com/koumuten/koumuten-homepage-inhouse-or-outsource/"
+    ],
+    "text": "**結論：集客や問い合わせ獲得が目的なら、工務店に強い制作会社が向いています。**名刺代わりに最低限のページがあればよく、作業時間を確保できるなら、自作でも足ります。\n\n## 判断の軸\n- **目的**：問い合わせ、採用、新規顧客の獲得が目的なら制作会社が向いています。名刺代わりや試験的な立ち上げなら自作でも十分です。\n- **事業規模**：年間10棟以上でWeb集客に本格投資するなら、制作会社が勧められています。最小コストで始めたいなら、ノーコードやAI生成での自作が候補です。\n- **収益性**：年間1棟あたりの粗利が500万円を超えるなら、制作費100万円前後は十分に回収できるという見方があります。\n\n## 自作\n- **長所**：費用が安く（ノーコードなら0〜2万円＋月1千〜8千円程度）、更新や修正を自分で自由にできます。\n- **短所**：デザインやSEOの知識が必要です。制作に50〜100時間以上かかるという目安もあり、本業の時間を削ることになります。\n\n## 制作会社\n- **長所**：デザインとSEOを任せられ、会社のブランドに合った仕上がりになります。工務店向けの会社なら、施工事例の見せ方や地域集客も考慮した構成にしてくれます。\n- **短所**：初期費用が高く、制作期間も数週間から数か月かかります。\n- **費用の目安**：\n  - 地域の中小制作会社：30〜100万円\n  - フリーランス：10〜50万円\n  - 一般的な工務店サイト：50〜100万円\n  - 集客重視のサイト：80万〜150万円以上\n- **公開後の費用**：更新・保守に月1〜3万円ほどかかります。\n\n## 工務店ならではのポイント\n- 集客に直結するのは、きれいなデザインよりも、実際の施工写真と地域名を入れた具体的な施工事例です。継続的に更新することも重要です。\n- 一般的な制作会社は、建設業界特有の事情に詳しくないことがあります。工務店の実績がある会社を選ぶと安心です。\n- 現実的な折衷案は「部分外注」です。土台は制作会社に任せ、施工事例などの更新は自社で行います。\n- どちらの場合も、独自ドメインを使い、後で移行しやすい作りにしておくと安全です。\n\nSOURCE: https://esolab.co.jp/marketing/679/\nSOURCE: https://boater.jp/article/11425\nSOURCE: https://grill.co.jp/marketing-log/5273/\nSOURCE: https://designparca.jp/blog/homepage-diy-vs-web-agency-comparison.html\nSOURCE: https://lazorico.com/blog/website-diy-vs-pro/\nSOURCE: https://shitami.koromo.io/blog/koumuten-hp\nSOURCE: https://readdy.ai/ja/blog/komuten-homepage-creation\nSOURCE: https://webcan.jp/column/koumuten-hp-seisaku/\nSOURCE: https://mkdesign-office.com/archives/blog/construction-company-homepage\nSOURCE: https://renoword.com/blog/koumuten_homepage-seisaku/\nSOURCE: https://arc.bd-tsumiki.com/2024/11/06/homepage-outsourcing/\nSOURCE: https://haward-joyman.com/koumuten/koumuten-homepage-inhouse-or-outsource/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "工務店のホームページ集客とは？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**工務店のホームページ集客**とは、家づくりやリフォームを検討している人にホームページを見つけてもらい、自社の施工実績や強みを伝えて、相談・資料請求・見学会予約などにつなげる取り組みです。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "工務店が自社のホームページを使って、家を建てたい人やリフォームしたい人を見つけ、問い合わせや資料請求、来場予約につなげる取り組みです。"
+   }
+  },
+  "工務店のホームページに料金ページは必須ですか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "**工務店のホームページに、独立した「料金ページ」を設けることは、原則として必須ではありません。**"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**結論:独立した「料金ページ」は必須ではありません。ただ、価格の目安は何らかの形で載せたほうがよいです。**"
+   }
+  },
+  "工務店 ホームページとInstagramはどちらを優先すべきですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**どちらか一方から始めるなら、まずホームページを優先するのがおすすめです。**"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "**結論：どちらか一方を優先するより、まずホームページを「最低限の受け皿」として整え、その上でInstagramを集客の入口として育てるのが妥当です。**"
+   }
+  },
+  "工務店 ホームページは自作と制作会社、どちらが向いていますか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**予算を抑えて会社案内を公開したいなら自作、問い合わせや採用につなげるサイトを計画的に作りたいなら制作会社への依頼が向いています。**"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "**結論：集客や問い合わせ獲得が目的なら、工務店に強い制作会社が向いています。**"
+   }
+  }
+ }
+}

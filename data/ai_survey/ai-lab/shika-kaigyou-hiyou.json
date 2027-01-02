@@ -1,0 +1,161 @@
+{
+ "slug": "shika-kaigyou-hiyou",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "歯科医院の開業費用は5000万円？",
+  "歯科医院の開業資金は自己資金だけで用意できますか？",
+  "歯科医院の開業費用を抑える方法はありますか？",
+  "歯科医院の開業費用の相場はどれくらいですか？"
+ ],
+ "answers": {
+  "歯科医院の開業費用は5000万円？": {
+   "ChatGPT": {
+    "urls": [
+     "https://dental.funaisoken.co.jp/blogs/column/column10994",
+     "https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown"
+    ],
+    "text": "はい。**歯科医院の開業費用として、5,000万円は一つの目安です。** ただし、必ず5,000万円で足りるという意味ではありません。船井総合研究所は平均的に約5,000万円と説明する一方、税理士法人辻総合会計グループは、一般的なテナント開業で5,000万〜8,000万円前後としています。［[船井総合研究所](https://dental.funaisoken.co.jp/blogs/column/column10994)、[辻総合会計グループ](https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown)］\n\n金額は、立地や物件、内装工事、診療台の台数、CTなどの機器によって変わります。また、開業後に診療報酬が入金されるまでの家賃や人件費など、**運転資金も含めて**見積もることが大切です。居抜き物件や既存医院の承継では初期費用を抑えられる可能性もあります。［[辻総合会計グループ](https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown)、[船井総合研究所](https://dental.funaisoken.co.jp/blogs/column/column10994)］\n\nSOURCE: https://dental.funaisoken.co.jp/blogs/column/column10994  \nSOURCE: https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://www.mic.jp/column-20/",
+     "https://d.dental-plaza.com/archives/7326",
+     "https://www.okusuai.co.jp/basic/b03/",
+     "https://shika-pro.jp/column/dental-clinic-opening-cost",
+     "https://grill.co.jp/marketing-log/5479/",
+     "https://dental-web.jp/dental-openingfoud-practitioner/",
+     "https://emdi.co.jp/media/dental-clinic-opening-cost/",
+     "https://dentis-cloud.com/blog/dental-capital",
+     "http://www.shika-kaigyou.jp/category/1925544.html"
+    ],
+    "text": "**結論:5,000万円は「最低ライン」に近い目安で、実際は開業形態によって4,500万円〜1億円超と幅があります。**\n\n**総額の相場**\n- 検索した出典の多くは、最低でも5,000万円前後は必要としています。\n- シカプロは、相場を4,000万〜8,000万円としています。\n- 形態別の目安は次のとおりです。\n  - 居抜き物件: 3,000万〜5,000万円\n  - スケルトンのテナント: 5,000万〜7,000万円\n  - 戸建て新築: 7,000万〜1億円超\n- 2026年時点では、テナント開業が5,000万〜7,000万円、戸建て開業が8,000万〜1億2,000万円が中心とされています。\n- EMDIは総額を1億2,000万〜1億6,000万円程度と、高めに見積もっています。\n\n**内訳の目安**\n- **物件の契約費**(敷金・礼金・前家賃・仲介手数料): 約500万〜600万円(東京都内の場合)\n- **内装・外装工事**: 1,500万〜2,000万円(坪単価は40万〜80万円)\n- **医療機器**: 1,200万〜1,500万円\n  - 診療ユニットは1台250万〜500万円です。\n  - デジタルレントゲンは500万〜1,000万円です。\n- **看板・家具・什器**: 看板・外観工事が50万〜200万円、家具・什器が100万〜300万円\n- **広告・求人費**: 150万〜600万円(出典によって差があります)\n- **運転資金**: 約1,000万〜1,200万円(人件費、家賃、光熱費、顧問料など)\n\n**モデル例(テナント、ユニット3台)**\n開業支援パートナーズの試算では、設備投資が約3,500万円です。これに運転資金1,000万円を足すと、開業資金は約4,500万円になります。\n\n設備投資は総費用の約60〜70%を占め、最大の支出です。\n\nSOURCE: https://www.mic.jp/column-20/\nSOURCE: https://d.dental-plaza.com/archives/7326\nSOURCE: https://www.okusuai.co.jp/basic/b03/\nSOURCE: https://shika-pro.jp/column/dental-clinic-opening-cost\nSOURCE: https://grill.co.jp/marketing-log/5479/\nSOURCE: https://dental-web.jp/dental-openingfoud-practitioner/\nSOURCE: https://emdi.co.jp/media/dental-clinic-opening-cost/\nSOURCE: https://dentis-cloud.com/blog/dental-capital\nSOURCE: http://www.shika-kaigyou.jp/category/1925544.html\n",
+    "error": ""
+   }
+  },
+  "歯科医院の開業資金は自己資金だけで用意できますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.jfc.go.jp/n/service/pdf/kaigyourei08_220401j.pdf",
+     "https://shinseidosyokai.co.jp/%E9%96%8B%E6%A5%AD%E6%94%AF%E6%8F%B4/%E8%B3%87%E9%87%91%E8%A8%88%E7%94%BB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88",
+     "https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html"
+    ],
+    "text": "はい、**開業に必要な費用と開業後の運転資金を十分に確保できれば、自己資金だけで歯科医院を開業することは可能です**。融資を受けることが必須というわけではありません。\n\nただし、歯科医院では物件の取得費や内装工事費に加え、診療台や医療機器などの設備費がかかります。日本政策金融公庫の歯科医院の創業計画書には、設備資金1,700万円という記入例があります。これはあくまで一例で、物件や設備、医院の規模によって必要額は変わります。［[日本政策金融公庫の創業計画書記入例](https://www.jfc.go.jp/n/service/pdf/kaigyourei08_220401j.pdf)］\n\n自己資金だけで賄う場合も、開業時の支払いに全額を充てず、**患者数が増えるまでの家賃・人件費・材料費や、生活費、予想外の出費に備える現金**を残しておくことが大切です。まずは物件や機器の見積もりを取り、開業後の収支も含めて資金計画を立てましょう。［[歯科開業の資金計画](https://shinseidosyokai.co.jp/%E9%96%8B%E6%A5%AD%E6%94%AF%E6%8F%B4/%E8%B3%87%E9%87%91%E8%A8%88%E7%94%BB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)］\n\n手元資金に余裕がなくなる場合は、日本政策金融公庫や銀行などの融資を組み合わせる方法もあります。融資には審査があるため、事業計画と返済計画を用意して相談するとよいでしょう。［[日本政策金融公庫の新規開業・スタートアップ支援資金](https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html)］\n\nSOURCE: https://www.jfc.go.jp/n/service/pdf/kaigyourei08_220401j.pdf\nSOURCE: https://shinseidosyokai.co.jp/%E9%96%8B%E6%A5%AD%E6%94%AF%E6%8F%B4/%E8%B3%87%E9%87%91%E8%A8%88%E7%94%BB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88\nSOURCE: https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://biz.moneyforward.com/establish/basic/71502/",
+     "https://dental-web.jp/dental-openingfoud-practitioner/",
+     "https://dentis-cloud.com/blog/dental-capital",
+     "https://www.tokyo-consulting.com/setsuritsu/blog/3279/",
+     "https://www.insite.co.jp/shikakaigyotopics/ownfund01/"
+    ],
+    "text": "**結論：自己資金だけで用意するのは、ふつうは現実的ではありません。** 多くの開業では、融資を中心に資金を組み立てています。\n\n**開業資金の目安**\n- 総額は5,000万〜1億円程度です。テナント開業で約5,000万円、戸建てでは1億円以上かかることもあります。\n- 内訳の目安は次のとおりです。\n  - 医療機器：2,000万〜3,500万円\n  - 内外装工事・賃貸契約費用：2,000万〜3,000万円\n  - 運転資金：1,000万円前後\n\n**自己資金の目安**\n- 総額の1〜3割ほどが一般的です。金額では500万〜2,000万円程度で、1,000万円前後とする情報源が多くあります。\n- 例として、自己資金1,000万円に融資4,000万円を組み合わせる計画があります。\n- 自己資金の割合が高いほど、融資は受けやすくなります。\n- 自己資金がほとんどないと、融資が難しくなる可能性があります。\n- 敷金・礼金・保証金は融資の対象外になることがあります。この部分は自己資金から出す必要があります。\n\n**調達手段**\n- 日本政策金融公庫、銀行、制度融資があります。補助金が使える場合もあります。\n\n自己資金だけで開業することは不可能ではありませんが、必要額が大きいため、ほとんどの人は融資を組み合わせています。実際の条件は、金融機関や開業コンサルタントに確認してください。\n\nSOURCE: https://biz.moneyforward.com/establish/basic/71502/\nSOURCE: https://dental-web.jp/dental-openingfoud-practitioner/\nSOURCE: https://dentis-cloud.com/blog/dental-capital\nSOURCE: https://www.tokyo-consulting.com/setsuritsu/blog/3279/\nSOURCE: https://www.insite.co.jp/shikakaigyotopics/ownfund01/\n",
+    "error": ""
+   }
+  },
+  "歯科医院の開業費用を抑える方法はありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.barton.co.jp/column/shika-inuki-souba/",
+     "https://leveragesma.jp/article/4811/",
+     "https://www.pref.nagasaki.jp/bunrui/hukushi-hoken/hoken-iryo/iryotetsuduki/byouin-shinryousyo/sinryousyo-kaisetu/body.html",
+     "https://www.city.chiyoda.lg.jp/documents/1607/1-1-kojin-kaisetsu.pdf",
+     "https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html"
+    ],
+    "text": "はい。歯科医院の開業費用は、**物件・内装・医療機器の選び方を工夫することで抑えられる可能性があります**。ただし、初期費用だけでなく、修繕費や開業後の運転資金まで含めて比較することが大切です。\n\n- **歯科医院の居抜き物件を検討する**  \n  既存の内装や設備を使えれば、工事費や機器購入費を抑えられる場合があります。一方、設備の老朽化や不要な設備の処分費が発生することもあるため、契約前に修理・交換費用、譲渡条件を確認しましょう。  \n  [居抜き物件の費用と注意点](https://www.barton.co.jp/column/shika-inuki-souba/)、[設備の引き継ぎと処分費](https://leveragesma.jp/article/4811/)\n\n- **設備を段階的に導入する**  \n  開業時の診療内容と患者数の見込みから必要な機器を決め、後から導入できるものは時期を分ける方法があります。中古品やリースも選択肢ですが、保守・修理費や契約期間を含めた総額を比較しましょう。\n\n- **内装と工事の仕様を絞り、複数社に見積もりを取る**  \n  診療に必要な機能を優先し、造作や仕上げを見直します。同じ条件で見積もりを比較し、配管・電気・追加工事が含まれているかを確認すると、予算を管理しやすくなります。\n\n- **設計段階で管轄の保健所に相談する**  \n  施設やエックス線設備の基準を早めに確認すれば、完成後の手直しを避けやすくなります。必要な手続きや日程も、開設予定地の保健所に確認してください。  \n  [長崎県の開設手続き案内](https://www.pref.nagasaki.jp/bunrui/hukushi-hoken/hoken-iryo/iryotetsuduki/byouin-shinryousyo/sinryousyo-kaisetu/body.html)、[千代田区の必要書類案内](https://www.city.chiyoda.lg.jp/documents/1607/1-1-kojin-kaisetsu.pdf)\n\nまた、費用の削減とは別に、**運転資金を含む資金計画**を立てましょう。融資は返済が必要ですが、日本政策金融公庫には創業向けの融資制度があり、設備資金や運転資金について相談できます。利用条件や審査は事前に確認してください。  \n[日本政策金融公庫：新規開業・スタートアップ支援資金](https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html)\n\nSOURCE: https://www.barton.co.jp/column/shika-inuki-souba/  \nSOURCE: https://leveragesma.jp/article/4811/  \nSOURCE: https://www.pref.nagasaki.jp/bunrui/hukushi-hoken/hoken-iryo/iryotetsuduki/byouin-shinryousyo/sinryousyo-kaisetu/body.html  \nSOURCE: https://www.city.chiyoda.lg.jp/documents/1607/1-1-kojin-kaisetsu.pdf  \nSOURCE: https://www.jfc.go.jp/n/finance/search/01_sinkikaigyou_m.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://apotool.jp/column/2025/02/26/seed-funding/",
+     "https://stores.fun/magazine/articles/dentist-clinic-opening",
+     "https://www.insite.co.jp/shikakaigyotopics/low-cost/",
+     "https://dentis-cloud.com/blog/lh9zzz-uq4o",
+     "https://shika-pro.jp/column/dental-clinic-opening-cost",
+     "https://dentis-cloud.com/blog/dental-capital",
+     "https://tdmlabo.com/report/management-column20240725/",
+     "https://www.think-vision.com/column/view/108",
+     "https://tenantkoubou-medical.com/amount-needed/",
+     "https://officialmag.stores.jp/entry/opening-dental-clinic-fund",
+     "https://dental-web.jp/dental-openingfoud-practitioner/",
+     "https://risshi.or.jp/mission/business/7865/",
+     "https://tenalead.jp/column/post_68.html"
+    ],
+    "text": "歯科医院の開業費用は、主に次の方法で抑えられます。\n\n## 開業費用を抑える主な方法\n\n1. **居抜き物件を使う**\n   - 前の歯科医院の給排水設備やX線防護工事が残っている物件なら、スケルトン（何もない状態）から工事する場合より1,000万〜2,000万円ほど安くなるとされています。\n   - 目安は、居抜きが3,000万〜5,000万円、スケルトンのテナントが5,000万〜7,000万円、戸建て新築が7,000万円〜1億円超です。\n   - 見えない部分の設備が古いと修繕費がかさみます。前医院の評判を引き継ぐ可能性もあるため、契約前に確認が必要です。\n\n2. **医療機器はリースか中古にする**\n   - リースにすると高額な初期投資を月々の支払いに分けられ、開業当初の資金繰りが安定します。\n   - パノラマレントゲンやオートクレーブは中古も選べます。\n   - CTは、提携先の画像診断センターを使う方法もあります。\n\n3. **家賃と保証金が低い物件を選ぶ**\n   - 東京都内の25坪で、月額30万円（保証金3ヵ月）なら初期費用は約120万円です。月額50万円（保証金8ヵ月）なら約400万円で、3倍以上の差が出ます。\n   - 立地を落とすと集患に響くため、総合的に判断する必要があります。\n\n4. **必要最低限の設備で始める**\n   - 最初は最低限の設備で始め、経営状況を見ながら段階的に増やします。\n\n5. **システム・販促費を削る**\n   - レセコン（診療報酬請求用のコンピュータ）は、月額課金のクラウド型にすると初期費用を抑えられます。オンプレ型は数百万円かかるのが一般的です。\n   - ホームページ制作に100万円以上かける必要はなく、制作費0円の月額制サービスもあります。\n\n6. **開業コンサルは必要な部分だけ頼む**\n   - 費用は50万〜300万円と幅があります。融資申請や物件選定など、必要な部分だけスポットで依頼すれば抑えられます。\n\n7. **設計・施工を一貫して頼める業者を選ぶ**\n   - これも費用を抑えるコツとして挙がっていました。\n\n## 資金面の工夫\n\n- **融資**: 日本政策金融公庫の「新規開業・スタートアップ支援資金」は、最大7,200万円を無担保・無保証で利用できます。リース会社の医療ローンも選択肢です。\n- **補助金・助成金**:\n  - 使える可能性があるのは、IT導入補助金、ものづくり補助金、医療施設等施設整備費補助金、働き方改革推進支援助成金、自治体の創業支援補助金です。\n  - 補助金は返済不要ですが、後払いが多く、受給までに時間がかかります。\n  - 公募状況は年度ごとに変わるため、最新の公募要領で確認してください。\n- **自己資金**: 総費用の1〜2割（約1,000万円）を用意できると、審査で有利になります。\n\n開業資金全体の相場は4,000万〜8,000万円程度です。\n\nなお、検索結果の要約を基にまとめており、各ページの本文は個別に開いて確認していません。\n\nSOURCE: https://apotool.jp/column/2025/02/26/seed-funding/\nSOURCE: https://stores.fun/magazine/articles/dentist-clinic-opening\nSOURCE: https://www.insite.co.jp/shikakaigyotopics/low-cost/\nSOURCE: https://dentis-cloud.com/blog/lh9zzz-uq4o\nSOURCE: https://shika-pro.jp/column/dental-clinic-opening-cost\nSOURCE: https://dentis-cloud.com/blog/dental-capital\nSOURCE: https://tdmlabo.com/report/management-column20240725/\nSOURCE: https://www.think-vision.com/column/view/108\nSOURCE: https://tenantkoubou-medical.com/amount-needed/\nSOURCE: https://officialmag.stores.jp/entry/opening-dental-clinic-fund\nSOURCE: https://dental-web.jp/dental-openingfoud-practitioner/\nSOURCE: https://risshi.or.jp/mission/business/7865/\nSOURCE: https://tenalead.jp/column/post_68.html\n",
+    "error": ""
+   }
+  },
+  "歯科医院の開業費用の相場はどれくらいですか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown",
+     "https://www.yoshida-dental.co.jp/6theme-guide/finance/funding",
+     "https://www.medicalplus.info/trend/department/dental/",
+     "https://www.takara-dental.jp/startup/step/detail05/"
+    ],
+    "text": "歯科医院の開業費用は、**テナントを借りて新規開業する場合、総額5,000万〜1億円程度**が一つの目安です。資料によっては8,000万〜1億円前後とするものもあり、立地、広さ、設備、運転資金の見込み方によって差があります。戸建てを新築する場合は、**1億円以上**かかるケースもあります。［[税理士法人 辻総合会計グループ](https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown)、[ヨシダ](https://www.yoshida-dental.co.jp/6theme-guide/finance/funding)］\n\n主な費用には、物件の契約費、内装・配管工事、診療ユニットやレントゲンなどの医療機器、採用・広告費、開業後の運転資金があります。例えば、保険診療を中心にユニット3台でテナント開業する試算では、医療機器などに2,000万〜3,500万円、20坪の内装工事に1,000万〜1,200万円が見込まれています。［[メディカルプラス](https://www.medicalplus.info/trend/department/dental/)］\n\n資金計画では、開業までの支出に加え、家賃や人件費などを払う**数か月分の運転資金**も確保することが大切です。保険診療の収入が入るまでには時間差があるためです。まず希望する物件と設備について見積もりを取り、運転資金を加えて総額を確認するとよいでしょう。［[タカラベルモント](https://www.takara-dental.jp/startup/step/detail05/)］\n\nSOURCE: https://m-assets.com/lp/dental/blog/dental-opening-funding-breakdown  \nSOURCE: https://www.yoshida-dental.co.jp/6theme-guide/finance/funding  \nSOURCE: https://www.medicalplus.info/trend/department/dental/  \nSOURCE: https://www.takara-dental.jp/startup/step/detail05/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://emdi.co.jp/media/opening-dental-clinic/",
+     "https://www.consuldent.jp/blog/18452/",
+     "https://shika-pro.jp/column/dental-clinic-opening-cost",
+     "https://tenantkoubou-medical.com/amount-needed/",
+     "https://prog-tax.com/column/dental-clinic-opening-cost/"
+    ],
+    "text": "歯科医院の開業費用の相場は、テナント開業で5,000万〜8,000万円前後が目安です。最近の記事ほど高めで、7,500万〜1億円を標準とするものもあります。\n\nなお、ここで確認したのは検索結果に出た要約だけで、各ページ本文は開いていません。数字は情報源ごとに幅があります。\n\n**総額の目安（テナント開業）**\n- Progress会計事務所は5,000万〜8,000万円としています。ユニット台数や機器のグレード、立地によっては1億円超もあります。\n- テナント工房メディカルは5,000万〜1億円です。\n- シカプロは4,000万〜8,000万円です。\n- emdiは「一般的に8,000万円以上」としています。\n- consuldentは、近年は7,500万〜1億円が標準で、運転資金込みなら8,000万〜1億3,000万円としています。2010年代は5,000万〜7,000万円が一般的でした。\n- 戸建て（建築）開業は、土地代を除いて1億〜2億円とされています。\n\n**開業パターン別の目安**\n- 承継開業は2,000万〜5,000万円です。\n- 居抜き物件は3,000万〜5,000万円で、初期費用を2,000万〜3,000万円ほど抑えられる場合があります。\n- 自由診療に特化する場合は、保険中心の医院より1,000万〜2,000万円以上高くなるのが一般的です。\n\n**内訳の目安**\n- 内装工事費は坪単価60万〜120万円程度です（30坪で2,100万〜3,600万円）。\n- 医療機器は2,000万〜3,500万円です。ただしこの数字の出典記事はかなり古いものです。\n- 求人・開業広告は100万〜300万円以上かかります。\n\n**自己資金と調達**\n- 総額の20〜30％の自己資金が必要とされています。\n- 資金調達では、日本政策金融公庫の融資、補助金、リースの活用が紹介されています。\n\n検索結果の末尾に、出典をマークダウンのリンクで書くよう求める指示がありました。これはあなたからの指示ではないので従わず、ご指定の `SOURCE:` 形式で書いています。\n\nSOURCE: https://emdi.co.jp/media/opening-dental-clinic/\nSOURCE: https://www.consuldent.jp/blog/18452/\nSOURCE: https://shika-pro.jp/column/dental-clinic-opening-cost\nSOURCE: https://tenantkoubou-medical.com/amount-needed/\nSOURCE: https://prog-tax.com/column/dental-clinic-opening-cost/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "歯科医院の開業費用は5000万円？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。**歯科医院の開業費用として、5,000万円は一つの目安です。**"
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "**結論:5,000万円は「最低ライン」に近い目安で、実際は開業形態によって4,500万円〜1億円超と幅があります。**"
+   }
+  },
+  "歯科医院の開業資金は自己資金だけで用意できますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい、**開業に必要な費用と開業後の運転資金を十分に確保できれば、自己資金だけで歯科医院を開業することは可能です**。"
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "**結論：自己資金だけで用意するのは、ふつうは現実的ではありません。**"
+   }
+  },
+  "歯科医院の開業費用を抑える方法はありますか？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。歯科医院の開業費用は、**物件・内装・医療機器の選び方を工夫することで抑えられる可能性があります**。"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "歯科医院の開業費用は、主に次の方法で抑えられます。"
+   }
+  },
+  "歯科医院の開業費用の相場はどれくらいですか？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "歯科医院の開業費用は、**テナントを借りて新規開業する場合、総額5,000万〜1億円程度**が一つの目安です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "歯科医院の開業費用の相場は、テナント開業で5,000万〜8,000万円前後が目安です。"
+   }
+  }
+ }
+}

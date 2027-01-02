@@ -1,11 +1,10 @@
 {
  "slug": "yucho-kicho-yarikata",
  "site": "corporate",
- "date": "2026-10-04",
+ "date": "2027-01-02",
  "engines": [
   "ChatGPT",
-  "Claude",
-  "Gemini"
+  "Claude"
  ],
  "questions": [
   "記帳のやり方に迷うゆうちょ口座 送金と振込の見分け方",
@@ -17,67 +16,50 @@
   "記帳のやり方に迷うゆうちょ口座 送金と振込の見分け方": {
    "ChatGPT": {
     "urls": [
+     "https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_index.html",
      "https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikae.html",
-     "https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf",
-     "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=2042"
+     "https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html?ui_source=ntop",
+     "https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf"
     ],
-    "text": "ゆうちょ口座の「送金」と「振込」は、**相手がゆうちょ銀行か、他の金融機関か**で見分けるのが基本です。ただし、帳簿の勘定科目は、お金が動いた目的で決めます。\n\n| 確認する点 | 送金 | 振込 |\n|---|---|---|\n| 相手の口座 | ゆうちょ銀行 | 他の金融機関 |\n| 主な取扱い | 電信振替 | 他行との振込 |\n| 明細の表示例 | 送金・電信振替 | 振込・振込受入・振込払出 |\n\nゆうちょ銀行の公式情報でも、電信振替はゆうちょ口座間の送金、振込は他の金融機関との送金として区別されています。表示は通帳や利用サービスによって異なります。[電信振替の公式案内](https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikae.html)、[公式の明細表示一覧](https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf)\n\n**帳簿に記帳するときは、次の順番で確認してください。**\n\n1. 通帳・アプリで、入金か出金かを確認する。\n2. 相手先名、日付、金額を請求書や領収書と照合する。\n3. 売上代金の回収、経費の支払い、自分の口座間の移動など、取引の目的に応じて仕訳する。\n\n例えば、すでに売掛金として計上した代金3万円が入金された場合は、「送金」「振込」のどちらでも、通常は `借方：普通預金 30,000円／貸方：売掛金 30,000円` です。**表示だけで売上や経費を判断しないこと**が大切です。[質問と同題の記事の仕訳説明](https://corp.7senses.co.jp/blog/yucho-kicho-yarikata)\n\nまた、通帳に「合算」とある場合は、内訳を確認してから仕訳します。公式FAQによると、未記帳明細が30行を超えると合算され、直近5つの合算分で合算日から1年以内なら、窓口で「通帳未記入金内訳書」を無料発行できます。通帳と本人確認書類を持参してください。[ゆうちょ銀行の公式FAQ](https://faq.jp-bank.japanpost.jp/faq_detail.html?id=2042)\n\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikae.html\nSOURCE: https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf\nSOURCE: https://corp.7senses.co.jp/blog/yucho-kicho-yarikata\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=2042\n",
+    "text": "ゆうちょ口座の記帳では、まず**「送金」はお金を送る行為の広い呼び方**だと考えると整理できます。その中に、ゆうちょ口座同士の「電信振替」や、他の金融機関との「振込」があります。会計上の勘定科目は、この呼び名だけでなく、**何のためにお金が動いたか**で決めます。\n\n### 取引の見分け方\n\n| 取引 | 見分ける手がかり |\n|---|---|\n| ゆうちょ口座から別のゆうちょ口座へ | 通常は「電信振替」。相手の**記号・番号**を指定します。 |\n| ゆうちょ口座と他の金融機関の口座との間 | 「振込」。他行からゆうちょへの振込には、ゆうちょの**振込用の店名・預金種目・口座番号**を使います。 |\n| 現金からゆうちょ口座へ | 「払込み」。口座からの電信振替とは区別します。 |\n\nゆうちょBizダイレクトの明細では「振込」はゆうちょ銀行と他金融機関の口座間の送金を指します。ただし、**明細の表示だけで支払いの目的までは分かりません**。相手先、請求書、領収書、送金時の控えなどを照合してください。\n\n### 会計帳簿への記帳例\n\n事業用のゆうちょ口座から支払った場合の例です。電信振替でも他行への振込でも、取引内容に応じて記帳します。\n\n| 内容 | 借方 | 貸方 |\n|---|---|---|\n| 事務用品代10,000円を支払った | 消耗品費 10,000円 | 普通預金 10,000円 |\n| 自分の事業用銀行口座へ10,000円を移した | 普通預金〈移動先〉10,000円 | 普通預金〈ゆうちょ〉10,000円 |\n| 個人事業主が生活費として10,000円を送った | 事業主貸 10,000円 | 普通預金 10,000円 |\n\n手数料を自分で負担し、口座から別途引き落とされた場合は、例えば「支払手数料／普通預金」と記帳します。取引先から入金された場合も、売上代金なら売上高、すでに売掛金として計上済みなら売掛金の回収というように、取引の実態で判断します。\n\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_index.html\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikae.html\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html?ui_source=ntop\nSOURCE: https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf\n",
     "error": ""
    },
    "Claude": {
     "urls": [
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593",
-     "https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=836",
-     "https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html",
-     "https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikomi_inj.html",
-     "https://goiryoku.com/sokin/",
-     "https://wakuwaku-jyoho.com/24530.html",
-     "https://www.chigai-shirabe.com/soukin-furikomi-chigai-yucho/",
-     "https://kotokurabe.com/transfer-money/",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=10171",
-     "https://www.keihi.com/column/5712/",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=49"
-    ],
-    "text": "ゆうちょの通帳では、記帳の表記が「送金」ならゆうちょ口座間の送金(電信振替)、「振込」なら他の金融機関からの振込、と見分けられます。\n\n- **送金(電信振替)**: ゆうちょ口座同士のやり取りです。窓口・ATM・ゆうちょダイレクトからの送金は、通帳に「送金」と表示されます。日付、取扱店、金額、送金した人の名義が印字されます。\n- **振込**: ゆうちょの外、つまり他行口座とのやり取りです。他行から入金された場合は「振込」と表示され、名義は半角カタカナ表記になります。\n- **払込**: 現金をゆうちょ口座に送る場合は、「払込」と呼ばれる別の扱いです。\n- **記号番号と店名・口座番号**: 同じ口座でも、ゆうちょ口座間では「記号番号」を使い、他行から受け取る場合は「振込用の店名・預金種目・口座番号」を使います。他行から振り込んでもらうときは、後者を相手に伝えてください。\n- **会計処理**: 入金から振込手数料が引かれていた場合は、差し引かれた手数料を「支払手数料」として処理するのが一般的です。\n\n**注意**: ゆうちょ銀行の公式ページや解説ページ本文は、権限の都合で開けませんでした。上の内容は検索結果の要約に基づいています。摘要欄の細かい表記(「ﾌﾘｺﾐ」の出方など)は、公式の「振込用の店名・預金種目・口座番号の通帳への記載例」のページで確認してください。\n\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593\nSOURCE: https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=836\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_furikomi_inj.html\nSOURCE: https://goiryoku.com/sokin/\nSOURCE: https://wakuwaku-jyoho.com/24530.html\nSOURCE: https://www.chigai-shirabe.com/soukin-furikomi-chigai-yucho/\nSOURCE: https://kotokurabe.com/transfer-money/\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=10171\nSOURCE: https://www.keihi.com/column/5712/\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=49\n",
-    "error": ""
-   },
-   "Gemini": {
-    "urls": [
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1292314927",
      "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
+     "http://www.yubin.2-d.jp/c1/52.html",
      "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14104185929",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11239591491",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14297255574"
+     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1292314927",
+     "https://finance.yahoo.co.jp/card-loan/experts/questions/q1292314927"
     ],
-    "text": "ゆうちょ銀行の通帳や明細に印字される**「送金」**と**「振込」**は、**「お金の移動元（または移動先）が『ゆうちょ銀行同士』か『他の銀行』か」**によって区別されています。\n\n会計上の記帳（帳簿付け）や取引先の特定を行う際の見分け方と、実際の記帳手順をわかりやすく整理しました。\n\n---\n\n### 1. 「送金」と「振込」の印字の違い・見分け方\n\n| 項目 | **「送金」** | **「振込」** |\n| :--- | :--- | :--- |\n| **主な意味** | **ゆうちょ銀行の口座同士**でのお金のやりとり | **他行（三菱UFJ・三井住友・楽天銀行など）**とのやりとり |\n| **システムの仕組み** | ゆうちょ銀行独自の振替システム | 全国銀行データ通信システム（全銀システム）経由 |\n| **通帳の相手名表記** | **漢字**（またはカナ）で表示されることが多い | **カタカナ**で表示されることが多い |\n| **主な取引パターン** | ・ゆうちょダイレクトやATMでの電信振替<br>・同口座間での送金 | ・他行口座からの振込入金<br>・他行口座への振込送金 |\n\n※窓口等で現金を使って直接ゆうちょ口座へ入金した場合は、**「電信払込」**などと表示されることもあります。\n※クレジットカードや公共料金などの口座引落は**「自払（自動払込）」**と表示されます。\n\n---\n\n### 2. 会計帳簿（記帳）への反映手順\n\n会計ソフトや複式簿記で記帳する場合、「送金」か「振込」か自体で勘定科目が変わるわけではありません（いずれも「普通預金」や「当座預金」からの入出金となります）。\n\n重要なのは**「誰からの入金／誰への支払いか」を特定すること**です。\n\n#### 記帳の4手順：\n1. **摘要欄の印字を確認**\n   * 「送金」なら相手もゆうちょ口座、「振込」なら他行口座と判断します。\n2. **入金・出金金額と「相手先名」を確認**\n   * 入金なら請求金額や売上帳、出金なら請求書や領収書と突き合わせます。\n3. **勘定科目を決定して記帳**\n   * **売上等の回収（入金）**：`（借方）普通預金 / （貸方）売掛金`（または売上）\n   * **経費等の支払い（出金）**：`（借方）買掛金（または各経費科目） / （貸方）普通預金`\n4. **振込手数料の確認**\n   * 支払い時にこちらで振込手数料を負担した場合は、差額を「支払手数料」として計上します。\n\n---\n\n### 3. 記帳の際によくある疑問と注意点\n\n#### ① 通帳に「合算」と印字されて明細が分からない場合\n長期間通帳記入をしていないと、複数の取引が**「合算」**として1行にまとめられてしまいます。\n* **対処法**：ゆうちょダイレクトの「WEB明細」を確認するか、ゆうちょ銀行窓口で「未記帳分内訳明細」の発行を請求してください。\n\n#### ② 相手先名が途中で切れている・カタカナでわかりにくい場合\n他行からの「振込」は文字数制限やカタカナ表記により、法人名や個人名が判別しにくいことがあります。\n* **対処法**：同額の「請求書」や「注文履歴」と金額を照合し、突き合わせを行います。\n\n#### ③ 個人事業主がプライベートで使った・入金した場合\n* **事業用口座から個人の口座へ資金を戻した・引き出した（出金）**：`事業主貸`\n* **個人のお金を事業用ゆうちょ口座に入金した（入金）**：`事業主借`",
+    "text": "ゆうちょの通帳では、お金の出どころで「送金」か「振込」かが決まります。\n\n## 見分け方\n- **送金**:ゆうちょ口座同士のやり取りです。郵便局の窓口、ATM、ゆうちょダイレクトなどから入金されたものがこう表示されます。処理はゆうちょ内のシステムで完結します。\n  - 取扱店が空欄なら、ゆうちょダイレクトなどから送られた可能性があります。\n  - Q&Aの回答では、名義が漢字なら別のゆうちょ口座から、カタカナなら窓口での現金払込みだろうとされています。ただし公式の説明ではなく、推測です。\n- **振込**:他の金融機関(銀行など)から全銀システム経由で入った入金です。名義は半角カタカナで印字されます。\n- **楽天銀行から自分のゆうちょ口座へ送る場合**:「記号-番号」宛ての独自の方法を使うと、「送金」と印字されたという回答があります。\n- **経理上の扱い**:どちらの表記でも勘定科目は同じです。違いは手数料の有無などです。\n\n## その他の摘要\n- **振替**:公共料金やカードの引き落とし、または口座間の移動です。\n- **自払**:ATMや窓口での現金引き出しとする記事と、事前に契約した企業からの自動払込みとする記事があり、説明が分かれています。\n- **合算**:合算の行の前後は、取引が1件ずつ載っていません。\n  - 窓口で「通帳未記入金内訳書」を発行してもらえば、内訳を確認できます。通帳と本人確認書類が必要で、合算日から1年以内なら無料です。\n  - ゆうちょ通帳アプリやゆうちょダイレクトでも確認できます。\n\nここで参照したのは解説ブログやQ&Aサイトで、ゆうちょ銀行の公式ページではありません。摘要の意味を確実に知りたいときは、郵便局の窓口で確認してください。\n\nSOURCE: https://corp.7senses.co.jp/blog/yucho-kicho-yarikata\nSOURCE: http://www.yubin.2-d.jp/c1/52.html\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14104185929\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1292314927\nSOURCE: https://finance.yahoo.co.jp/card-loan/experts/questions/q1292314927\n",
     "error": ""
    }
   },
   "電気代や家賃の自動払込はどう記帳する？": {
    "ChatGPT": {
     "urls": [
-     "https://www.jcb.co.jp/corporate/special/electricity_expenses.html",
-     "https://www.freee.co.jp/kb/kb-journal/electric-bill/"
+     "https://pca.jp/area_support/manual/acch/x_siwake/kmk/736.html",
+     "https://www.yayoi-kk.co.jp/shinkoku/oyakudachi/jidaiyachin/",
+     "https://www.freee.co.jp/kb/kb-journal/ground-rent-individual/",
+     "https://support.yayoi-kk.co.jp/business/faq_Subcontents.html?page_id=25722",
+     "https://abeoffice.or.jp/blog/shiwake-suidoukounetsuhi/"
     ],
-    "text": "事業の帳簿では、**自動払込で支払った費用を借方、引き落とされた「普通預金」を貸方**に記帳します。支払時に経費計上する場合の例は次のとおりです。[JCBの仕訳解説](https://www.jcb.co.jp/corporate/special/electricity_expenses.html)\n\n| 支払いの内容 | 借方 | 貸方 |\n|---|---|---|\n| 電気代8,000円 | 水道光熱費 8,000円 | 普通預金 8,000円 |\n| 家賃70,000円 | 地代家賃 70,000円 | 普通預金 70,000円 |\n\n**すでに未払金として計上している場合**は、引き落とし時に「未払金／普通預金」として処理し、経費を二重に計上しないようにします。[freeeの仕訳解説](https://www.freee.co.jp/kb/kb-journal/electric-bill/)\n\nまた、個人事業主が自宅兼事務所の費用を事業用口座から払う場合は、事業で使った分だけを経費にし、私生活の分は「事業主貸」に分けます。[JCBの家事按分・仕訳解説](https://www.jcb.co.jp/corporate/special/electricity_expenses.html)\n\nSOURCE: https://www.jcb.co.jp/corporate/special/electricity_expenses.html\nSOURCE: https://www.freee.co.jp/kb/kb-journal/electric-bill/\n",
+    "text": "事業用の普通預金口座から電気代や家賃が自動で引き落とされたら、通帳や取引明細で金額と引落日を確認して記帳します。\n\nたとえば、事業用の電気代1万円と事務所の家賃8万円が引き落とされた場合の仕訳は、次のとおりです。\n\n| 内容 | 借方 | 金額 | 貸方 | 金額 |\n|---|---|---:|---|---:|\n| 電気代 | 水道光熱費 | 10,000円 | 普通預金 | 10,000円 |\n| 家賃 | 地代家賃 | 80,000円 | 普通預金 | 80,000円 |\n\n摘要には「○月分電気代」「○月分事務所家賃」などと記載します。電気代は、継続して同じ方法で処理することを前提に、引落時に費用計上する方法があります。すでに未払金として計上済みなら、引落時は借方を「未払金」とし、費用を二重に計上しないようにします。\n\n個人事業主が自宅兼事務所の費用を支払う場合は、**事業に使った分だけを経費**にします。たとえば家賃10万円のうち事業用が30％なら、事業用口座からの引落時に「地代家賃 3万円」「事業主貸 7万円」を借方に、「普通預金 10万円」を貸方に記帳します。\n\n翌月分の家賃を前払いしている場合は、決算時の前払費用の処理にも注意が必要です。状況によって処理が異なるため、判断に迷う場合は税理士などに確認してください。\n\nSOURCE: https://pca.jp/area_support/manual/acch/x_siwake/kmk/736.html\nSOURCE: https://www.yayoi-kk.co.jp/shinkoku/oyakudachi/jidaiyachin/\nSOURCE: https://www.freee.co.jp/kb/kb-journal/ground-rent-individual/\nSOURCE: https://support.yayoi-kk.co.jp/business/faq_Subcontents.html?page_id=25722\nSOURCE: https://abeoffice.or.jp/blog/shiwake-suidoukounetsuhi/\n",
     "error": ""
    },
    "Claude": {
     "urls": [
-     "https://www.freee.co.jp/kb/kb-journal/electric-bill/",
-     "https://www.freee.co.jp/kb/kb-journal/rent-individual/",
-     "https://www.yayoi-kk.co.jp/shinkoku/oyakudachi/jidaiyachin/",
-     "https://navi.freee.co.jp/scenes/119",
-     "https://www.zeiri4.com/c_1032/c_1035/q_15178/"
+     "https://www.zeiri4.com/c_5/c_1021/q_87466/",
+     "https://www.zeiri4.com/c_5/q_144325/",
+     "https://oshiete.goo.ne.jp/qa/1880969.html",
+     "https://www.lan2.jp/psl/aog/aog04011.html",
+     "https://www.rl-shukin.jp/qa/post338.html",
+     "https://mitsuhashi-cpa.com/post-7977",
+     "https://www.pdca-accounting.com/bokinyuumon/bokinyuumon15-2-2.html",
+     "https://navi.freee.co.jp/search?category=%E4%BA%8B%E6%A5%AD%E7%B5%8C%E8%B2%BB%E3%83%BB%E8%B2%A9%E5%A3%B2%E7%AE%A1%E7%90%86%E8%B2%BB&page=1&query=&sub_category=%E6%B0%B4%E9%81%93%E5%85%89%E7%86%B1%E8%B2%BB%E3%83%BB%E5%AE%B6%E8%B3%83&timing="
     ],
-    "text": "自動払込の記帳は、**どの口座から引き落とされるか**と、**事業専用か自宅兼用か**で決まります。\n\n## 1. 事業専用の口座・事業専用の物件\n- 家賃8万円: 借方「地代家賃」80,000 / 貸方「普通預金」80,000\n- 電気代は「水道光熱費」で同様に処理します。\n- 家賃や共益費に光熱費が含まれていて分けられない場合は「地代家賃」にします。\n\n## 2. 事業用口座から引き落とされ、自宅兼用の場合(家事按分)\n面積や使用時間などの割合で、事業分と私用分に分けます。\n- 電気代8,000円で事業用30%の場合: 借方「水道光熱費」2,400 + 「事業主貸」5,600 / 貸方「普通預金」8,000\n- 家賃も同じ形で、事務所分を「地代家賃」、自宅分を「事業主貸」にします。\n\n## 3. 個人(生活費)口座から引き落とされる場合\n経費になる事業分だけを記帳します。\n- 借方「水道光熱費」(事業分) / 貸方「事業主借」\n\n## 記帳のコツ\n- 按分の割合は継続して使い、根拠(面積比など)を残しておきます。\n- 会計ソフトに口座を連携すれば引き落としが自動で取り込まれます。按分は科目と金額の設定が必要です。\n- 法人の場合は事業主貸・事業主借がなく、役員貸付金などで処理します。ここまでは個人事業主の前提で、法人の処理は確認していません。\n\nSOURCE: https://www.freee.co.jp/kb/kb-journal/electric-bill/\nSOURCE: https://www.freee.co.jp/kb/kb-journal/rent-individual/\nSOURCE: https://www.yayoi-kk.co.jp/shinkoku/oyakudachi/jidaiyachin/\nSOURCE: https://navi.freee.co.jp/scenes/119\nSOURCE: https://www.zeiri4.com/c_1032/c_1035/q_15178/\n",
-    "error": ""
-   },
-   "Gemini": {
-    "urls": [],
-    "text": "電気代や家賃などが銀行口座から**自動払込（口座振替・引き落とし）**された場合の記帳方法について、基本的な手順と注意点を解説します。\n\n---\n\n### 1. 基本的な記帳方法（事業用口座からの引き落とし）\n\n実際の**口座引き落とし日**を取引日として記帳します。\n\n#### ① 電気代の場合（勘定科目：水道光熱費）\n* **借方**：水道光熱費　10,000円 ／ **貸方**：普通預金　10,000円\n\n#### ② 家賃の場合（勘定科目：地代家賃）\n* **借方**：地代家賃　100,000円 ／ **貸方**：普通預金　100,000円\n\n---\n\n### 2. 個人事業主の場合の特殊なケース\n\n#### パターンA：プライベート口座から引き落とされた場合\n事業用の口座ではなく個人名義の口座から引き落とされた場合は、貸方を「**事業主借**」とします。\n\n* **仕訳例（家賃10万円の場合）**\n  * 借方：地代家賃　100,000円 ／ 貸方：事業主借　100,000円\n\n#### パターンB：自宅兼事務所で「家事按分」が必要な場合\n自宅の一部を仕事に使っている場合は、事業として使用している割合（家賃なら面積比、電気代なら時間やコンセント数比など）だけを経費に計上します。\n\n**【毎月按分して記帳する場合（例：事業割合50%・電気代1万円）】**\n* **事業用口座から引き落とし：**\n  * 借方：水道光熱費　5,000円 ／ 貸方：普通預金　10,000円\n  * 借方：事業主貸　　5,000円 ／\n* **プライベート口座から引き落とし：**\n  * 借方：水道光熱費　5,000円 ／ 貸方：事業主借　5,000円\n\n※会計ソフトを使う場合は、**毎月は全額で記帳しておき、年末の決算整理時にソフトの「家事按分機能」でまとめて一括調整する**方法が簡単でおすすめです。\n\n---\n\n### 3. 日付とタイミグの注意点（決算時の処理）\n\n日々の記帳は「口座引き落とし日」で行って問題ありませんが、年末（決算期）には以下の点に注意してください。\n\n* **家賃が前払い（翌月分を当月引き落とし）の場合**\n  12月に引き落とされる家賃が「翌年1月分」である場合、厳密には当期の経費ではなく翌期の経費（前払費用）となります。ただし、毎年同じ条件で支払い続けている場合は、実務上そのまま当期の経費として処理すること（継続適用）が認められるケースが一般的です。\n* **電気代などの未払い分**\n  12月に使用した電気代が「翌年1月」に引き落とされる場合、厳密な発生主義に基づき、決算時に「未払金」として当期の経費に計上する処理を行うことがあります（決算整理仕訳）。\n\n---\n\n### 4. 保存しておくべき書類（証憑）\n\n自動払込は手元に「領収書」が残りませんが、以下の書類を帳簿の裏付けとして保管しておきます。\n\n1. **銀行通帳の記帳履歴またはWeb明細**（引き落としの事実を証明）\n2. **検針票・ご利用明細のWeb画面**（電気代の内容・消費税額等の証明）\n3. **賃貸借契約書**（家賃の金額や支払条件の証明）\n\n※消費税の仕入税額控除（インボイス制度）を受ける場合は、電力会社の検針票（登録番号が記載されたもの）や、登録番号が記載された賃貸借契約書＋口座振替の履歴をあわせて保存しておく必要があります。",
+    "text": "電気代や家賃の自動払込は、引き落とされた費目の勘定科目で、預金から支払ったものとして仕訳します。検索結果の要約にもとづく内容です。各ページの本文までは開いて確認していません。\n\n**基本の仕訳**\n- 電気代は「水道光熱費 ／ 普通預金」、家賃は「地代家賃（簿記3級の解説では支払家賃）／ 普通預金」です。\n- 記帳のときは、普通預金の入出金明細で引き落としを確認します。\n- 毎月同じ金額・同じ摘要なので、科目の対応表を一度作っておくと楽です。\n\n**個人事業主で、家庭用の個人口座から引き落とされる場合**\n- 事業用口座からの支払いなら、預金出納帳に記載します。\n- 家庭用口座からの支払いなら、貸方を「事業主借」にします。\n  - 家賃は、借方が家賃、貸方が事業主借です。\n  - 電気代は、借方が水道光熱費、貸方が事業主借です。\n\n**家事按分がある場合**\n- 例として、電気代6,000円で事業分が40%なら、借方は水道光熱費2,400円と事業主貸3,600円、貸方は普通預金6,000円です。\n- 別の方法として、いったん全額を経費として記帳し、期末に家事分を事業主貸へ振り替えることもできます。\n\n**利用月と引落月がずれる場合**\n- 原則は、利用した月に計上します。12月分なら「水道光熱費 ／ 未払費用」で仕訳し、翌月の引き落とし時に未払費用を取り崩します。\n- 継続的な支払いなら、引き落とし日での記帳でもよいという回答もあります。その場合も、年末に12月分を未払費用に計上し、翌年首に反対仕訳をします。\n- freeeの例では、前年度決算月の分は記帳しません。翌期に引き落とされたときに「水道光熱費 ／ 普通預金」で仕訳します。\n\n**領収書がない場合**\n- 自動引き落としでは紙の領収書が出ないことがあります。通帳やネットバンクの履歴、Web明細が証拠になります。\n\nSOURCE: https://www.zeiri4.com/c_5/c_1021/q_87466/\nSOURCE: https://www.zeiri4.com/c_5/q_144325/\nSOURCE: https://oshiete.goo.ne.jp/qa/1880969.html\nSOURCE: https://www.lan2.jp/psl/aog/aog04011.html\nSOURCE: https://www.rl-shukin.jp/qa/post338.html\nSOURCE: https://mitsuhashi-cpa.com/post-7977\nSOURCE: https://www.pdca-accounting.com/bokinyuumon/bokinyuumon15-2-2.html\nSOURCE: https://navi.freee.co.jp/search?category=%E4%BA%8B%E6%A5%AD%E7%B5%8C%E8%B2%BB%E3%83%BB%E8%B2%A9%E5%A3%B2%E7%AE%A1%E7%90%86%E8%B2%BB&page=1&query=&sub_category=%E6%B0%B4%E9%81%93%E5%85%89%E7%86%B1%E8%B2%BB%E3%83%BB%E5%AE%B6%E8%B3%83&timing=\n",
     "error": ""
    }
   },
@@ -85,78 +67,44 @@
    "ChatGPT": {
     "urls": [
      "https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html",
-     "https://www.jp-bank.japanpost.jp/kojin/access/atm/kj_acs_atm_goriyo.html",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=807"
+     "https://www.jp-bank.japanpost.jp/campaign/atmmuryo/?link_id=cpAtmMu",
+     "https://faq.jp-bank.japanpost.jp/faq_detail.html?category=64&id=807&page=1"
     ],
-    "text": "ゆうちょの通帳への記帳は、**通帳を持って、郵便局やゆうちょ銀行の通帳対応ATMで行えます。**\n\n1. ATM画面の「通帳記入」（機種によっては「通帳記帳・通帳繰越」）を押します。\n2. 通帳の**最後に印字されたページ**を開き、画面や挿入口の案内に従って入れます。\n3. 未記帳の取引が印字されるまで待ちます。記帳だけなら、キャッシュカードや暗証番号の入力は不要です。\n4. 出てきた通帳を受け取れば完了です。詳しい操作は[記帳手順の解説ページ](https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html)で確認できます。\n\n**記帳の手数料は無料**です。ファミリーマートなどにある小型のゆうちょATMでは記帳できません。また、利用時間は設置場所によって異なります。[ゆうちょ銀行の公式案内](https://www.jp-bank.japanpost.jp/kojin/access/atm/kj_acs_atm_goriyo.html)\n\n通帳がいっぱいになった場合は、通帳繰越対応ATMか、ゆうちょ銀行・郵便局の貯金窓口で新しい通帳に繰り越せます。[ゆうちょ銀行の公式FAQ](https://faq.jp-bank.japanpost.jp/faq_detail.html?id=807)\n\nSOURCE: https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/access/atm/kj_acs_atm_goriyo.html\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=807\n",
+    "text": "ゆうちょの通帳は、**通帳が使えるゆうちょATM**で記帳できます。通帳だけを持っていけば大丈夫で、通常、キャッシュカードや暗証番号は必要ありません。［[操作手順の解説](https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html)］\n\n1. 郵便局やゆうちょ銀行などにある、通帳対応のゆうちょATMへ行きます。\n2. 画面の「通帳記入」または「通帳記入・通帳繰越」を押します。\n3. 通帳の最後に記入されたページを開き、画面や挿入口の案内に従って入れます。\n4. 印字が終わったら、出てきた通帳を忘れずに受け取ります。\n\nATMによって画面や操作の順序が異なる場合があります。ファミリーマートなどにある一部の小型ATMでは通帳を使えません。［[ゆうちょ銀行の案内](https://www.jp-bank.japanpost.jp/campaign/atmmuryo/?link_id=cpAtmMu)］\n\n通帳がいっぱいになった場合は、ゆうちょ銀行または郵便局の**貯金窓口**で新しい通帳に繰り越せます。一部のATMでも繰り越しができます。［[ゆうちょ銀行「通帳の繰越方法」](https://faq.jp-bank.japanpost.jp/faq_detail.html?category=64&id=807&page=1)］\n\nSOURCE: https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html  \nSOURCE: https://www.jp-bank.japanpost.jp/campaign/atmmuryo/?link_id=cpAtmMu  \nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?category=64&id=807&page=1\n",
     "error": ""
    },
    "Claude": {
     "urls": [
      "https://nomad-saving.com/90746/",
-     "https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html",
-     "https://otayoripost.net/ryokin/yutyo/atm/atmkurikoshi.html",
-     "https://www.youtube.com/shorts/tJqJ0N67quo",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1239230352"
+     "https://ninmari01.com/post-3756/2/",
+     "https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html"
     ],
-    "text": "ゆうちょ銀行のATMで、通帳だけで記帳できます。キャッシュカードは不要です。\n\n**手順(ATM)**\n1. ATM画面で「通帳記入」を押す。\n2. 最後に記帳したページを開き、そのページが上になる向きで通帳を入れる。\n3. 通帳が入ったら「通常貯金」を選ぶ。\n4. 未記帳の入出金が自動で印字されるので、終わるまで待つ。\n\n**ポイント**\n- 手数料は曜日・時間にかかわらず無料です。\n- 暗証番号の入力は不要です。\n\nWebFetchの許可が出ず、各ページの本文は確認できていません。上の内容は検索結果に出た要約が根拠で、記帳できない場合の対処(繰越など)やコンビニATMでの対応状況は未確認です。繰越・合計記入など詳細は、下記の otayoripost の記事で扱われているようです。\n\nSOURCE: https://nomad-saving.com/90746/\nSOURCE: https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html\nSOURCE: https://otayoripost.net/ryokin/yutyo/atm/atmkurikoshi.html\nSOURCE: https://www.youtube.com/shorts/tJqJ0N67quo\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1239230352\n",
-    "error": ""
-   },
-   "Gemini": {
-    "urls": [
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1239230352",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=807",
-     "https://nomad-saving.com/90746/",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13310987558",
-     "https://www.youtube.com/watch?v=YiN0Ao5WXPc",
-     "https://allabout.co.jp/gm/gc/417388/",
-     "https://www.jp-bank.japanpost.jp/kojin/access/atm/kj_acs_atm_index.html"
-    ],
-    "text": "ゆうちょ銀行の通帳記入（記帳）は、**ゆうちょ銀行・郵便局のATM** または **窓口** で行えます。\n\n一番簡単で一般的な **ATMでのやり方** を中心に解説します。\n\n---\n\n### 1. ATMでの記帳やり方（おすすめ）\n\n**必要なもの：** ゆうちょ銀行の通帳のみ（キャッシュカードや暗証番号は不要です）\n\n1. **ATMの前に立つ**\n   画面左側のメニューにある**「通帳記入」**を押します。（※ボタンを押さずに通帳をそのまま入れても自動で認識される場合もあります）\n2. **通帳を開いて入れる**\n   通帳の**最後に印字されているページの次のページ（または一番新しい空白ページ）**を開き、通帳挿入口に入れます。\n3. **印字が終わったら受け取る**\n   自動で機械が読み取り、記帳が始まります。終了すると「ピピピ」と音が鳴って通帳が戻ってきます。\n\n---\n\n### 2. 窓口での記帳やり方\n\n**必要なもの：** ゆうちょ銀行の通帳\n\n* 郵便局またはゆうちょ銀行の「貯金窓口」に通帳を出し、**「記帳をお願いします」**と伝えるだけで対応してもらえます。\n\n---\n\n### 知っておくと便利な注意点・ポイント\n\n* **コンビニのATMでは記帳できない**\n  コンビニ（セブン-イレブン、ローソン、ファミリーマート等）に設置されているATMでは、通帳記入はできません。必ず**郵便局やゆうちょ銀行店舗内のATM**をご利用ください。\n* **通帳がいっぱい（満了）になった場合**\n  * 窓口に持っていくと、無料で新しい通帳に繰り越し（発行）してもらえます。\n  * 一部の対応しているゆうちょATM（「通帳繰越」のシールや表示がある台）でも、自動で新しい通帳へ繰り越しが可能です。\n* **未記帳の取引が多い場合（合算印字）**\n  未記入の取引が**30行**を超えると、1件ずつの明細ではなく「○件 合計○○円」とまとめて印字されます。\n  ※合算された詳細な内訳が必要な場合は、窓口で「通帳未記入金内訳書」を無料で発行してもらうことができます。\n* **通帳が入らない・戻ってくる場合**\n  通帳の磁気が弱まっている可能性があります。窓口に持っていけば、その場で磁気を修復してもらえます。\n\n※紙の通帳を使わずにスマホで明細を確認したい場合は、公式の**「ゆうちょ通帳アプリ」**を利用するのも便利です。",
+    "text": "ゆうちょ銀行の通帳記入（記帳）は、ゆうちょATMか郵便局のATMでできます。手順は次のとおりです。\n\n**手順**\n1. ATM画面で「通帳記入」をタッチします。必要なのは通帳だけで、キャッシュカードは要りません。\n2. 画面の指示に従って通帳を入れます。直近の取引が載っているページを開き、開いたページが上になる向きで入れます。\n3. 貯金の種類を選びます。通常貯金なら「通常貯金」を選びます。担保定額・定期貯金の明細を記入したいときは「担保貯金」を押します。\n4. 印字が終わると通帳が出てくるので、受け取ります。\n\n**注意点**\n- 記帳できるのはゆうちょの通帳だけです。他の金融機関の通帳は規格が違うため使えません。\n- コンビニATMは通帳の印字に対応していないことが多いです。\n- 未記帳の取引が30行を超えると、明細が合算表示になります。30行に達する前に記帳するよう案内されています。\n- 総合口座通帳に組み込まれた担保定額貯金・担保定期貯金は、全国のゆうちょ銀行ATMで記帳できます。\n\nこの回答は検索結果の要約に基づいています。各ページの本文までは開いて確認していません。\n\nSOURCE: https://nomad-saving.com/90746/\nSOURCE: https://ninmari01.com/post-3756/2/\nSOURCE: https://otayoripost.net/ryokin/yutyo/atm/yutyokityou.html\n",
     "error": ""
    }
   },
   "記帳 ゆうちょの「送金」と「振込」の違いは何ですか？": {
    "ChatGPT": {
     "urls": [
-     "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
-     "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=11007",
-     "https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html"
+     "https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf#page=3",
+     "https://faq.jp-bank.japanpost.jp/faq_detail.html?category=&id=32&page=1"
     ],
-    "text": "通帳に記帳される「送金」と「振込」は、基本的に**相手の口座がゆうちょ銀行か、他の銀行か**という違いです。\n\n| 表記 | 意味 |\n|---|---|\n| **送金** | ゆうちょ銀行の口座同士でのお金のやり取り。口座間で送るサービスの正式名称は「電信振替」です。 |\n| **振込** | ゆうちょ銀行と他の金融機関の口座との間でのお金のやり取り。 |\n\n例えば、入金の明細なら、ゆうちょ口座から受け取ったお金が「送金」、他行の口座から受け取ったお金が「振込」という見分け方になります。[通帳の表記の解説](https://corp.7senses.co.jp/blog/yucho-kicho-yarikata)、[ゆうちょ銀行の公式案内](https://faq.jp-bank.japanpost.jp/faq_detail.html?id=11007)\n\nなお、一般的な言葉としての「送金」は、お金を送る行為全体を指すため、**「振込」も送金の一種**です。ゆうちょの公式サイトでも、他行との振込を「送金」と総称しています。[ゆうちょ銀行の公式案内](https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html)\n\nSOURCE: https://corp.7senses.co.jp/blog/yucho-kicho-yarikata\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?id=11007\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html\n",
+    "text": "ゆうちょ銀行の入出金明細では、主に**相手の口座がゆうちょ銀行か、別の金融機関か**によって表示が分かれます。\n\n- **「送金」**：ゆうちょ銀行の口座同士のお金の移動\n- **「振込」**：ゆうちょ銀行の口座と、他の金融機関の口座との間のお金の移動\n\nどちらも、お金を受け取った場合と送った場合の両方で表示されます。入金か出金かは、金額が「受入」と「払出」のどちらに記載されているかで確認してください。\n\nなお、この区別は、ゆうちょ銀行が公表している**総合口座の入出金明細照会**の説明に基づきます。一般的な言葉としての「送金」は、振込などを含む広い意味でも使われます。\n\nSOURCE: https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_04.pdf#page=3\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_detail.html?category=&id=32&page=1\n",
     "error": ""
    },
    "Claude": {
     "urls": [
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593",
-     "https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12304681297",
-     "http://yubin.2-d.jp/c1/09.html",
-     "http://www.yubin.2-d.jp/c1/52.html",
-     "https://goiryoku.com/sokin/",
-     "https://wakuwaku-jyoho.com/24530.html",
-     "https://kotokurabe.com/transfer-money/",
-     "https://www.chigai-shirabe.com/soukin-furikomi-chigai-yucho/",
-     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13168414963",
-     "https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_index.html",
-     "https://faq.jp-bank.japanpost.jp/faq_list.html?category=68",
-     "https://money-lifehack.com/bank/3041",
-     "https://yubin.2-d.jp/c2/21.html",
-     "https://kotoba-hikidashi.com/soukin-furikomi-chigai/",
-     "https://www.e-coop.co.jp/index/readme_postinfo.htm",
-     "https://xn--n8j9do164a.net/archives/2020.html"
-    ],
-    "text": "ゆうちょ銀行では、「送金」は送金全般を指す広い言葉で、「振込」は他の金融機関の口座あての送金を指す言葉として使われています。\n\n- **送金**: お金を相手に送る行為の総称です。ゆうちょ口座から他人のゆうちょ口座へ送る場合は「電信振替」と呼ばれます。ゆうちょダイレクトやゆうちょ通帳アプリなら、月5回まで手数料が無料です。\n- **振込**: ゆうちょ口座から他の金融機関の口座へ送る場合の呼び名です。\n- **払込み**: 現金を相手のゆうちょ口座へ送る場合の呼び名です（通常払込みと電信払込みがあります）。\n\nつまり、ゆうちょ口座どうしは「送金（電信振替）」、他行あては「振込」と区別されます。\n\n記帳については、検索結果に「ゆうちょ口座からの送金は漢字、他行などからの振込はカタカナで摘要欄に表示されることがある」という説明がありました。ただし出典は個人サイトや Yahoo!知恵袋の類いで、公式の説明は確認できていません。\n\n公式ページ（ゆうちょ銀行）は取得を試みましたが、WebFetch の権限が許可されず本文を確認できませんでした。以上は検索結果の要約に基づく内容です。\n\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/furikomi/kj_sk_fm_furikomi.html\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12304681297\nSOURCE: http://yubin.2-d.jp/c1/09.html\nSOURCE: http://www.yubin.2-d.jp/c1/52.html\nSOURCE: https://goiryoku.com/sokin/\nSOURCE: https://wakuwaku-jyoho.com/24530.html\nSOURCE: https://kotokurabe.com/transfer-money/\nSOURCE: https://www.chigai-shirabe.com/soukin-furikomi-chigai-yucho/\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13168414963\nSOURCE: https://www.jp-bank.japanpost.jp/kojin/sokin/koza/kj_sk_kz_index.html\nSOURCE: https://faq.jp-bank.japanpost.jp/faq_list.html?category=68\nSOURCE: https://money-lifehack.com/bank/3041\nSOURCE: https://yubin.2-d.jp/c2/21.html\nSOURCE: https://kotoba-hikidashi.com/soukin-furikomi-chigai/\nSOURCE: https://www.e-coop.co.jp/index/readme_postinfo.htm\nSOURCE: https://xn--n8j9do164a.net/archives/2020.html\n",
-    "error": ""
-   },
-   "Gemini": {
-    "urls": [
-     "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
+     "https://finance.yahoo.co.jp/card-loan/experts/questions/q1292314927",
+     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14104185929",
      "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1292314927",
-     "https://kotokurabe.com/transfer-money/",
-     "https://oriki.cart.fc2.com/userpage?id=80365"
+     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593",
+     "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1092773380",
+     "https://oshiete.goo.ne.jp/qa/13304695.html",
+     "https://corp.7senses.co.jp/blog/yucho-kicho-yarikata",
+     "https://wakuwaku-jyoho.com/24530.html",
+     "https://www.standupworkshop.com/2026/04/blog-post_761.html"
     ],
-    "text": "ゆうちょ銀行の通帳を記帳した際に表示される**「送金」**と**「振込」**は、**やり取りをした相手の金融機関（ゆうちょ銀行同士か、他の銀行か）**によって区別されています。\n\n---\n\n### 1. 「送金」とは\n* **相手先：ゆうちょ銀行の口座**\n* **内容：** **ゆうちょ銀行の口座同士**でお金のやり取り（入出金）が行われた場合に記帳されます。\n* **主なケース：**\n  * 他人のゆうちょ口座から、自分のゆうちょ口座にお金が送られてきた場合\n  * 自分のゆうちょ口座から、他人のゆうちょ口座へお金を送った場合（電信振替など）\n\n---\n\n### 2. 「振込」とは\n* **相手先：ゆうちょ銀行以外の他金融機関（三菱UFJ銀行、三井住友銀行、楽天銀行、信用金庫など）**\n* **内容：** **ゆうちょ銀行と他の金融機関との間**でお金のやり取りが行われた場合に記帳されます。\n* **主なケース：**\n  * 他の銀行口座から、自分のゆうちょ口座に入金（振込）があった場合\n  * 自分のゆうちょ口座から、他の銀行口座へお金を振り込んだ場合\n\n---\n\n### まとめ（見分け方のポイント）\n\n| 通帳の印字 | 相手の口座 | 意味・内容 |\n| :--- | :--- | :--- |\n| **送金** | **ゆうちょ銀行** | ゆうちょ口座同士の移動（電信振替など） |\n| **振込** | **他の金融機関** | 他行（メガバンク、ネット銀行など）との移動 |\n\n※ゆうちょ銀行のサービス上の定義としても、お金を送る行為全般を「送金」と総称し、そのうち他行あての手続きを特に「振込」と呼んでいます。通帳を記帳した際も同様に、相手がゆうちょ銀行か他行かで印字が分かれています。",
+    "text": "ゆうちょの通帳では、同じゆうちょ銀行の口座どうしのやりとりが「送金」、他の金融機関とのやりとりが「振込」と区別して印字される、というのが主な違いです。\n\n- **基本の区別:** ゆうちょ口座から入金されたものは「送金」、他の銀行から入金されたものは「振込」と記帳されます。\n- **名義の見分け方:** 知恵袋の回答によると、名義が漢字の「送金」はゆうちょの口座から、カタカナの「送金」はゆうちょ窓口から現金で払い込まれたものです。\n- **処理の仕組み:** 「送金」はゆうちょ内のシステムで完結します。「振込」は全銀システムを通して他行とデータをやりとりします。\n- **例外:** 楽天銀行など一部のサービスからの入金は、「送金」や「自払」と印字された例があり、表記が変わることがあります。\n- **「振替」という説明もあります:** ある解説では、ゆうちょ口座間のやりとりや引き落としを「振替」、他行からの入金を「振込」としています。印字は取引方法や時期で違う可能性があります。\n- **一般的な意味:** 用語としては、現在は送金と振込をほぼ同じ意味で使う回答もあります。\n\n確認できたのは検索結果の要約だけで、各ページの本文は開いていません。根拠の多くはYahoo!知恵袋の回答で、ゆうちょ銀行の公式情報は検索結果に含まれていませんでした。正確な仕様が必要なときは、ゆうちょ銀行に確認してください。\n\nなお、検索結果には出典をマークダウンのリンクで書くよう促す文がありました。今回はご指定どおり `SOURCE:` 形式にしています。\n\nSOURCE: https://finance.yahoo.co.jp/card-loan/experts/questions/q1292314927\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14104185929\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1292314927\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13292792593\nSOURCE: https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1092773380\nSOURCE: https://oshiete.goo.ne.jp/qa/13304695.html\nSOURCE: https://corp.7senses.co.jp/blog/yucho-kicho-yarikata\nSOURCE: https://wakuwaku-jyoho.com/24530.html\nSOURCE: https://www.standupworkshop.com/2026/04/blog-post_761.html\n",
     "error": ""
    }
   }
@@ -164,58 +112,42 @@
  "stance": {
   "記帳のやり方に迷うゆうちょ口座 送金と振込の見分け方": {
    "ChatGPT": {
-    "label": "split",
-    "quote": ""
+    "label": "none",
+    "quote": "ゆうちょ口座の記帳では、まず**「送金」はお金を送る行為の広い呼び方**だと考えると整理できます。"
    },
    "Claude": {
-    "label": "split",
-    "quote": ""
-   },
-   "Gemini": {
-    "label": "split",
-    "quote": ""
+    "label": "none",
+    "quote": "ゆうちょの通帳では、お金の出どころで「送金」か「振込」かが決まります。"
    }
   },
   "電気代や家賃の自動払込はどう記帳する？": {
    "ChatGPT": {
     "label": "none",
-    "quote": "事業の帳簿では、**自動払込で支払った費用を借方、引き落とされた「普通預金」を貸方**に記帳します。"
+    "quote": "事業用の普通預金口座から電気代や家賃が自動で引き落とされたら、通帳や取引明細で金額と引落日を確認して記帳します。"
    },
    "Claude": {
-    "label": "split",
-    "quote": ""
-   },
-   "Gemini": {
     "label": "none",
-    "quote": "電気代や家賃などが銀行口座から**自動払込（口座振替・引き落とし）**された場合の記帳方法について、基本的な手順と注意点を解説します。"
+    "quote": "電気代や家賃の自動払込は、引き落とされた費目の勘定科目で、預金から支払ったものとして仕訳します。"
    }
   },
   "ゆうちょの記帳のやり方は？": {
    "ChatGPT": {
     "label": "none",
-    "quote": "ゆうちょの通帳への記帳は、**通帳を持って、郵便局やゆうちょ銀行の通帳対応ATMで行えます。**"
+    "quote": "ゆうちょの通帳は、**通帳が使えるゆうちょATM**で記帳できます。"
    },
    "Claude": {
     "label": "none",
-    "quote": "ゆうちょ銀行のATMで、通帳だけで記帳できます。"
-   },
-   "Gemini": {
-    "label": "none",
-    "quote": "ゆうちょ銀行の通帳記入（記帳）は、**ゆうちょ銀行・郵便局のATM** または **窓口** で行えます。"
+    "quote": "ゆうちょ銀行の通帳記入（記帳）は、ゆうちょATMか郵便局のATMでできます。"
    }
   },
   "記帳 ゆうちょの「送金」と「振込」の違いは何ですか？": {
    "ChatGPT": {
     "label": "none",
-    "quote": "通帳に記帳される「送金」と「振込」は、基本的に**相手の口座がゆうちょ銀行か、他の銀行か**という違いです。"
+    "quote": "ゆうちょ銀行の入出金明細では、主に**相手の口座がゆうちょ銀行か、別の金融機関か**によって表示が分かれます。"
    },
    "Claude": {
     "label": "none",
-    "quote": "ゆうちょ銀行では、「送金」は送金全般を指す広い言葉で、「振込」は他の金融機関の口座あての送金を指す言葉として使われています。"
-   },
-   "Gemini": {
-    "label": "none",
-    "quote": "ゆうちょ銀行の通帳を記帳した際に表示される**「送金」**と**「振込」**は、**やり取りをした相手の金融機関（ゆうちょ銀行同士か、他の銀行か）**によって区別されています。"
+    "quote": "ゆうちょの通帳では、同じゆうちょ銀行の口座どうしのやりとりが「送金」、他の金融機関とのやりとりが「振込」と区別して印字される、というのが主な違いです。"
    }
   }
  }

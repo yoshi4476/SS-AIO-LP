@@ -1,0 +1,155 @@
+{
+ "slug": "keiri-gaichuu-hiyou-souba",
+ "site": "corporate",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "経理外注の費用相場 依頼先4タイプの料金",
+  "税務申告まで経理代行会社に頼めますか？",
+  "経理の委託費用の相場は外注と同じ？",
+  "月の仕訳数で試算すると経理の外注費用はいくら？"
+ ],
+ "answers": {
+  "経理外注の費用相場 依頼先4タイプの料金": {
+   "ChatGPT": {
+    "urls": [
+     "https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba",
+     "https://grove-tf.co.jp/keiri-daiko-souba/",
+     "https://business.ntt-east.co.jp/column/service/ohs/calculation-of-expenses-agency.html"
+    ],
+    "text": "経理外注の費用は、依頼先の種類と、任せる業務・件数によって変わります。代表的な4タイプの目安は次のとおりです。金額は概算で、消費税の扱いは見積もりごとに確認してください。[セブンセンシズの解説](https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba)\n\n| 依頼先 | 料金の目安 | 向いているケース |\n|---|---:|---|\n| **フリーランス・個人** | **時給1,000〜3,000円程度** | 入力や請求書作成など、必要な作業を柔軟に頼みたい |\n| **記帳代行専門会社** | **1仕訳50〜100円程度** | 会計ソフトへの仕訳入力を継続して任せたい |\n| **経理BPO会社** | **月5万〜20万円程度** | 記帳に加え、請求・支払処理などをまとめて任せたい |\n| **税理士事務所** | **顧問料込みで月2万円台から** | 記帳と税務相談をまとめて依頼したい |\n\n例えば、記帳代行を月100仕訳、1仕訳100円で頼むと、単純計算では**月1万円**です。ただし、最低料金や基本料金が別にかかる場合があります。税理士への依頼では、記帳代行料に加えて顧問料や決算申告料が別途必要な契約もあるため、**年間総額**で比較しましょう。[グローブ税理士事務所の解説](https://grove-tf.co.jp/keiri-daiko-souba/)\n\n見積もりでは、月の仕訳数、請求書・給与計算などの対象業務、追加料金、決算・申告の費用を確認するのがポイントです。なお、税務相談や税務申告書の作成・申告代理は、原則として税理士または税理士法人に依頼する必要があります。[NTT東日本の解説](https://business.ntt-east.co.jp/column/service/ohs/calculation-of-expenses-agency.html)\n\nSOURCE: https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba\nSOURCE: https://grove-tf.co.jp/keiri-daiko-souba/\nSOURCE: https://business.ntt-east.co.jp/column/service/ohs/calculation-of-expenses-agency.html\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba",
+     "https://accounting.cast-er.com/tips/accounting-outsourcing-costs/",
+     "https://www.keihi.com/column/46260/",
+     "https://www.freee.co.jp/kb/kb-accounting/accounting-agency-service/",
+     "https://crowdworks.jp/times/efficiency/5627/",
+     "https://assistant.chatwork.com/column/accounting129/",
+     "https://craudia-assistant.com/archives/588"
+    ],
+    "text": "## 経理外注の費用相場(依頼先4タイプ)\n\n検索結果のうち、セブンセンシズの記事(2026年版)が依頼先を4タイプに分けています。そこで、その4タイプを軸にまとめました。他の記事の数字も併記します。\n\n| 依頼先 | 料金の目安 |\n|---|---|\n| フリーランス | 時給1,000〜3,000円 |\n| 記帳代行会社 | 1仕訳あたり50〜100円(100仕訳までなら月1万円程度) |\n| 経理BPO会社 | 月5万〜20万円 |\n| 税理士事務所 | 顧問料込みで月2万円台〜 |\n\n給与計算を頼む場合は、上の料金に1人あたり1,000〜2,000円が加算される料金体系です。\n\n### 業務範囲別の相場\n- **記帳代行のみ**:月1万〜3万円。\n- **請求書や給与計算まで含めた丸ごと代行**:月5万〜15万円。\n- **月次の経営レポートまで作成**:月15万〜20万円。\n- **決算業務**:5万〜20万円程度。\n- **税務申告代行**:小規模な会社で5万〜20万円程度。\n\n### 依頼先別の補足\n- **税理士・会計事務所**(freeeの記事)\n  - 決算は20万円前後、記帳代行は3万円前後、給与計算は1人あたり1,500円前後です。\n  - 税務申告まで頼めるのは税理士だけです。\n- **経理代行会社・BPO**(freeeの記事)\n  - 決算は10万円前後、記帳代行は2万円程度です。\n  - 丸ごと任せる場合は、個人事業主が月2万〜5万円、中小企業が月10万〜20万円、大企業が月20万〜60万円です。\n- **クラウドソーシング**\n  - 仕訳・記帳・経費精算の代行は時給1,000〜1,500円の事例があります。\n  - 有資格者による税務申告処理は10万円の例もあります。\n- **オンラインアシスタント型**\n  - 各社の最も安いプランは月2.75万〜10万円程度(月10〜30時間)です。\n\n### 注意点\n- 4タイプの分け方は記事によって違います。クラウドソーシング、オンラインアシスタント、経理代行業者、税理士事務所と分ける記事もあります。\n- 金額は会社の規模、仕訳数、業務範囲で大きく変わります。複数社から見積もりを取るのが確実です。\n- 検索結果に、派遣の料金を載せた記事はありませんでした。\n\nSOURCE: https://corp.7senses.co.jp/blog/keiri-gaichuu-hiyou-souba\nSOURCE: https://accounting.cast-er.com/tips/accounting-outsourcing-costs/\nSOURCE: https://www.keihi.com/column/46260/\nSOURCE: https://www.freee.co.jp/kb/kb-accounting/accounting-agency-service/\nSOURCE: https://crowdworks.jp/times/efficiency/5627/\nSOURCE: https://assistant.chatwork.com/column/accounting129/\nSOURCE: https://craudia-assistant.com/archives/588\n",
+    "error": ""
+   }
+  },
+  "税務申告まで経理代行会社に頼めますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9204.htm",
+     "https://www.nichizeiren.or.jp/cpta/about/"
+    ],
+    "text": "はい、**税務申告まで一括して依頼できる場合があります**。ただし、経理代行会社が提携する税理士・税理士法人などが申告を担当する体制かどうかを確認してください。\n\n一般的に、記帳などの日常経理は経理代行会社に依頼できます。一方、他人の依頼を受けて申告書を作成したり、申告を代理したり、個別の税務相談に応じたりする業務は、原則として税理士または税理士法人などに限られます。経理代行会社であっても、資格のない事業者がこれらの業務を行うことはできません。［[国税庁：にせ税理士にご注意](https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9204.htm)、[日本税理士会連合会：税理士とは](https://www.nichizeiren.or.jp/cpta/about/)］\n\n契約前に、次の点を確認するとよいでしょう。\n\n- **誰が申告を担当するか**：担当する税理士・税理士法人の名前と登録状況\n- **料金に何が含まれるか**：記帳、決算、申告、税務相談の範囲と追加料金\n- **契約先と連携方法**：税理士との契約が別途必要か、資料をいつまでに渡すか\n\n税理士の登録状況は、税理士証票や日本税理士会連合会の税理士情報検索サイトで確認できます。［[国税庁：にせ税理士にご注意](https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9204.htm)］\n\nSOURCE: https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9204.htm\nSOURCE: https://www.nichizeiren.or.jp/cpta/about/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://marugotoinc.jp/blog/keiri-kicho-iho/",
+     "https://note.com/oneuni_union/n/n080b1667d956",
+     "https://012cloud.jp/article/receiptagency-license",
+     "https://b-pos.jp/j022/",
+     "https://bizneko.jp/column/certified-public-accountants-act/",
+     "https://shimego.jp/column/kichou-daiko-zeirishiho-ihan.html",
+     "https://keiri.cwm.co.jp/keiridaikou/about/",
+     "https://www.kanri-pro.com/blog/accounting-outsourcing-illegal",
+     "https://nakamura-tax.net/blog/jimusho/kicho-daiko-zeirishiho/"
+    ],
+    "text": "**結論:** 税務申告まで頼めますが、頼む相手は税理士(税理士事務所、または税理士が所属・提携している経理代行サービス)に限られます。税理士資格のない経理代行会社が申告書を作成したり税務署に提出したりすると、税理士法違反になります。\n\n**税理士資格がなくてもできる業務**\n- 領収書や請求書の整理\n- 会計ソフトへの仕訳入力(記帳代行)\n- 請求書の発行、入金の消込、支払管理\n\nこれらは税務判断を伴わないため、経理代行会社に頼んで問題ありません。\n\n**税理士だけができる業務(独占業務)**\n- 税務代理: 税務署への提出や、税務署とのやり取りの代行\n- 税務書類の作成: 確定申告書や法人税申告書などの作成\n- 税務相談: たとえば「この支出は交際費にすべきか」といった判断を示すこと\n\n経理代行会社が交際費か会議費かを自分で判断したり、決算整理仕訳や益金・損金の判断をしたりすると、違反になる可能性があります。依頼する側の指示どおりに入力するだけなら問題ありません。\n\n**依頼するときのポイント**\n- 申告まで任せたいときは、税理士事務所に頼むか、提携税理士がいる経理代行サービスを選びます。\n- 契約前に、税理士が申告業務を担当する体制かどうかを確認してください。\n- 税理士資格のない業者が「申告まで代行します」とうたっている場合は注意が必要です。\n\nなお、今回の根拠は民間の解説記事です。国税庁や税理士会の一次情報は確認していません。正確な扱いが必要な場合は、税理士に直接確認してください。\n\nSOURCE: https://marugotoinc.jp/blog/keiri-kicho-iho/\nSOURCE: https://note.com/oneuni_union/n/n080b1667d956\nSOURCE: https://012cloud.jp/article/receiptagency-license\nSOURCE: https://b-pos.jp/j022/\nSOURCE: https://bizneko.jp/column/certified-public-accountants-act/\nSOURCE: https://shimego.jp/column/kichou-daiko-zeirishiho-ihan.html\nSOURCE: https://keiri.cwm.co.jp/keiridaikou/about/\nSOURCE: https://www.kanri-pro.com/blog/accounting-outsourcing-illegal\nSOURCE: https://nakamura-tax.net/blog/jimusho/kicho-daiko-zeirishiho/\n",
+    "error": ""
+   }
+  },
+  "経理の委託費用の相場は外注と同じ？": {
+   "ChatGPT": {
+    "urls": [
+     "https://catalog.monex.co.jp/article/?p=67294",
+     "https://catalog.monex.co.jp/article/?p=67169",
+     "https://www.cloudsolution.co.jp/blog/accounting-representation/accounting-outsourcing-cost/",
+     "https://leapal.jp/blog/it-cloud/accounting-outsourcing-cost/"
+    ],
+    "text": "はい。**「経理の委託」と「経理の外注」は、どちらも経理業務を社外に任せることを指すため、呼び方によって相場が分かれるわけではありません。** 実際の費用は、依頼する業務の範囲や量、依頼先によって変わります。\n\n目安としては、次のような幅があります。\n\n- **記帳のみ**：月数千円〜数万円程度。仕訳数や資料の整理状況などで変わります。\n- **記帳に加え、請求・支払・給与計算なども依頼**：月3万円程度から、業務量によっては十数万円以上が目安です。\n- **税務申告も依頼**：経理代行の月額料金とは別に、決算・申告の報酬がかかることがあります。税務申告は税理士などに依頼する必要があります。\n\n同じ「委託」「外注」という名称でも、サービスに含まれる作業は異なります。見積もりでは、**月間の仕訳数、給与計算の対象人数、請求書の件数**などを伝え、月額だけでなく決算・申告料や追加料金を含む**年間総額**で比べるとよいでしょう。\n\nSOURCE: https://catalog.monex.co.jp/article/?p=67294\nSOURCE: https://catalog.monex.co.jp/article/?p=67169\nSOURCE: https://www.cloudsolution.co.jp/blog/accounting-representation/accounting-outsourcing-cost/\nSOURCE: https://leapal.jp/blog/it-cloud/accounting-outsourcing-cost/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://invox.jp/kicho-daikou-souba",
+     "https://rstandard.co.jp/ac-bpo-contents/financial-closing-outsourcing.html",
+     "https://leapal.jp/blog/it-cloud/bookkeeping-vs-accounting-outsourcing/",
+     "https://bizneko.jp/column/the-cost-of-outsourcing-all-your-accounting-servises/",
+     "https://iroae.jp/blog/keiri-outsource/",
+     "https://content.step-base.jp/blog/keiri-hikaku",
+     "https://assistant.chatwork.com/column/accounting013/",
+     "https://cost-hikaku-lab.com/keiri/column/keiri-outsourcing-cost-guide/",
+     "https://assistant.chatwork.com/column/accounting010/"
+    ],
+    "text": "**結論：ほぼ同じと考えてかまいません。** 「経理の委託」と「経理の外注」は同じ意味で、相場も同じです。費用を左右するのは呼び方ではなく、どの業務をどこまで任せるかです。\n\n### 委託範囲ごとの月額相場\n出典によって幅があります。\n\n| 委託範囲 | 月額の目安 |\n|---|---|\n| 記帳代行のみ | 約5,000円〜3万円 |\n| 記帳に振込・請求書発行を加えたもの | 約3万〜8万円 |\n| 請求・支払・給与まで含む経理代行 | 約5万〜20万円（出典により3〜10万円） |\n| 給与計算や経費精算まで含むフル代行 | 約8万〜30万円 |\n\n### 料金体系の違い\n- **記帳代行**は仕訳数に応じた従量課金が一般的です。1仕訳あたり50〜100円程度で、月100仕訳なら月5,000〜2万円ほどです。\n- **経理代行や経理BPO**は、月額固定か時間単価が多いとされています。\n- **税理士事務所の顧問契約**に含めると、月額2万〜5万円程度です。\n\n### 注意点\n- 税務申告書の作成と税務相談は税理士の独占業務です。記帳代行業者や経理代行会社には頼めません。\n- 月300仕訳のモデルでは、記帳代行と自社補助の併用が月約5.5万円、フル外注（経理BPO）が月約10.5万円と初期費用10万円です。社員を1名専任で採用すると月約40万円です。\n\nSOURCE: https://invox.jp/kicho-daikou-souba\nSOURCE: https://rstandard.co.jp/ac-bpo-contents/financial-closing-outsourcing.html\nSOURCE: https://leapal.jp/blog/it-cloud/bookkeeping-vs-accounting-outsourcing/\nSOURCE: https://bizneko.jp/column/the-cost-of-outsourcing-all-your-accounting-servises/\nSOURCE: https://iroae.jp/blog/keiri-outsource/\nSOURCE: https://content.step-base.jp/blog/keiri-hikaku\nSOURCE: https://assistant.chatwork.com/column/accounting013/\nSOURCE: https://cost-hikaku-lab.com/keiri/column/keiri-outsourcing-cost-guide/\nSOURCE: https://assistant.chatwork.com/column/accounting010/\n",
+    "error": ""
+   }
+  },
+  "月の仕訳数で試算すると経理の外注費用はいくら？": {
+   "ChatGPT": {
+    "urls": [
+     "https://grip-space.co.jp/tax-db/column/bookkeeping-fee",
+     "https://ascendajapan.com/price/"
+    ],
+    "text": "月の仕訳数から試算する場合、**記帳代行の費用は、月100仕訳なら1万〜2万円、月300仕訳なら2.5万〜4万円程度**が目安です。いずれも税別で、税理士の顧問料は含みません。［[記帳代行の費用相場](https://grip-space.co.jp/tax-db/column/bookkeeping-fee)］\n\n| 月の仕訳数 | 月額の目安（税別） |\n|---|---:|\n| 50仕訳まで | 5,000〜10,000円 |\n| 51〜100仕訳 | 10,000〜20,000円 |\n| 101〜200仕訳 | 15,000〜30,000円 |\n| 201〜300仕訳 | 25,000〜40,000円 |\n| 301〜500仕訳 | 40,000〜60,000円 |\n| 501仕訳以上 | 60,000円〜、個別見積もり |\n\n実際の料金例では、Ascendaの記帳代行は月100仕訳までが1万〜1.2万円、300仕訳までが2.5万〜2.8万円です。免税事業者か課税事業者かで料金が異なり、紙資料や初期整理などには追加費用が生じる場合があります。［[Ascendaの料金表](https://ascendajapan.com/price/)］\n\nこの試算は**仕訳入力などの記帳代行**が中心です。給与計算、請求書発行、支払業務、税務申告まで外注する場合は別途費用がかかるため、依頼範囲を決めて見積もりを取る必要があります。仕訳数が分からなければ、通帳の入出金、領収書、カード明細の件数から概算できます。\n\nSOURCE: https://grip-space.co.jp/tax-db/column/bookkeeping-fee\nSOURCE: https://ascendajapan.com/price/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://help-you.me/blog/accounting_market/",
+     "https://grove-tf.co.jp/keiri-daiko-souba/",
+     "https://leapal.jp/blog/corporate/accounting-outsourcing-costs/",
+     "https://assistant.chatwork.com/column/accounting072/"
+    ],
+    "text": "月の仕訳数で試算すると、記帳代行の外注費用は月1万〜5万円前後が目安です。1仕訳あたりの相場は50〜100円で、仕訳数に応じた従量課金が主流です。\n\n**月の仕訳数ごとの目安(月額)**\n\n| 月の仕訳数 | 月額の目安 |\n|---|---|\n| 〜100仕訳 | 5,000円〜1万円 |\n| 101〜200仕訳 | 1万〜2万円 |\n| 201〜300仕訳 | 2万〜3万円 |\n| 301〜400仕訳 | 2.5万〜4万円 |\n| 401仕訳以上 | 3万円〜(件数に応じて加算) |\n\n- 別のサイトでは、もう少し高めの料金表も出ていました。100仕訳まで1万円、200仕訳まで1.5万円、300仕訳まで2万円、400仕訳まで2.5万円、401仕訳以上は3万円〜です。ただし、この記事は約2年前のものです。\n- 月100仕訳以内を基本料金とし、超えた分を1仕訳あたり30〜100円で加算する形も一般的です。\n- 公開されている料金の例として、記帳代行の専門業者では法人で月16,500円(50仕訳)〜25,520円(100仕訳)(税込)というものがありました。\n\n**試算の例**\n- 月100仕訳:約5,000〜1万円(1仕訳50〜100円なら5,000〜1万円)\n- 月200仕訳:約1万〜2万円\n- 月300仕訳:約2万〜3万円\n\n**記帳代行以外を含めた場合の目安**\n- 記帳代行のみは月1万〜3万円です。\n- 経理を丸ごと代行すると月5万〜15万円、財務相談まで含めると月20万円〜です。\n- 給与計算は従業員1人あたり月2,000円程度です。\n- 決算と法人税申告は15〜30万円程度です。\n\nクラウド会計との連携の有無や資料の渡し方でも料金は変わります。上の数字は相場なので、実際の料金は各社の公式サイトで確認してください。\n\nSOURCE: https://help-you.me/blog/accounting_market/\nSOURCE: https://grove-tf.co.jp/keiri-daiko-souba/\nSOURCE: https://leapal.jp/blog/corporate/accounting-outsourcing-costs/\nSOURCE: https://assistant.chatwork.com/column/accounting072/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "経理外注の費用相場 依頼先4タイプの料金": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "経理外注の費用は、依頼先の種類と、任せる業務・件数によって変わります。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "検索結果のうち、セブンセンシズの記事(2026年版)が依頼先を4タイプに分けています。"
+   }
+  },
+  "税務申告まで経理代行会社に頼めますか？": {
+   "ChatGPT": {
+    "label": "cond",
+    "quote": "はい、**税務申告まで一括して依頼できる場合があります**。ただし、経理代行会社が提携する税理士・税理士法人などが申告を担当する体制かどうかを確認してください。"
+   },
+   "Claude": {
+    "label": "cond",
+    "quote": "**結論:** 税務申告まで頼めますが、頼む相手は税理士(税理士事務所、または税理士が所属・提携している経理代行サービス)に限られます。"
+   }
+  },
+  "経理の委託費用の相場は外注と同じ？": {
+   "ChatGPT": {
+    "label": "yes",
+    "quote": "はい。**「経理の委託」と「経理の外注」は、どちらも経理業務を社外に任せることを指すため、呼び方によって相場が分かれるわけではありません。**"
+   },
+   "Claude": {
+    "label": "yes",
+    "quote": "**結論：ほぼ同じと考えてかまいません。** 「経理の委託」と「経理の外注」は同じ意味で、相場も同じです。"
+   }
+  },
+  "月の仕訳数で試算すると経理の外注費用はいくら？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "月の仕訳数から試算する場合、**記帳代行の費用は、月100仕訳なら1万〜2万円、月300仕訳なら2.5万〜4万円程度**が目安です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "月の仕訳数で試算すると、記帳代行の外注費用は月1万〜5万円前後が目安です。"
+   }
+  }
+ }
+}

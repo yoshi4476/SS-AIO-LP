@@ -1,0 +1,192 @@
+{
+ "slug": "aio-kotoba",
+ "site": "ai-lab",
+ "date": "2027-01-02",
+ "engines": [
+  "ChatGPT",
+  "Claude"
+ ],
+ "questions": [
+  "AIOという言葉の意味は？",
+  "aio AIOとLLMOは別々に契約する必要がありますか？",
+  "aio AIOという言葉はWeb集客では何を指す？",
+  "aio AIO・LLMO・GEO・AEOは何が違う？"
+ ],
+ "answers": {
+  "AIOという言葉の意味は？": {
+   "ChatGPT": {
+    "urls": [
+     "https://glossary.surfacetip.com/definition/aio/",
+     "https://www.guiderunner.co.jp/marketing-guide/037"
+    ],
+    "text": "**AIOは、使われる分野によって意味が異なる略語です。** 主な用法には次のものがあります。\n\n- **All-in-One（オールインワン）**：複数の機能や部品を一つにまとめたもの。たとえば「AIOパソコン」は、本体と画面が一体になったパソコンを指します。\n- **AI Optimization（AI最適化）**：Webマーケティングでは、生成AIの回答で自社の情報が理解され、引用・紹介されやすくなるよう、情報を整える取り組みを指します。この分野では、使う人や企業によって定義が異なる場合があります。\n\n「AIO対策」という話題なら後者、パソコンや製品の話題なら前者を指す可能性が高いです。\n\nSOURCE: https://glossary.surfacetip.com/definition/aio/  \nSOURCE: https://www.guiderunner.co.jp/marketing-guide/037\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://expact.jp/aio/",
+     "https://webanalytics.speee.jp/media/article/what-is-aio/",
+     "https://www.leadplus.co.jp/blog/what-is-aio",
+     "https://rebranding.co.jp/media/aio-basics/",
+     "https://kyodonewsprwire.jp/corp/glossary/8936/",
+     "https://www.saixaid.com/aio/article-19-aio-towa.html",
+     "https://jp.listeningmind.com/knowledge/what-is-aio/",
+     "https://ai-search.techsuite.co.jp/85/",
+     "https://ai-search.techsuite.co.jp/5773/",
+     "https://en.wikipedia.org/wiki/AIO",
+     "https://www.voctos.com/blog/what-is-aio/",
+     "https://www.theaiseoagency.io/services/aio-seo/what-is-aio/",
+     "https://scalableloops.ai/en/ai-glossary/aio/",
+     "https://11marketing.com/services/ai-search-optimization/ai-overview-optimization",
+     "https://brandstardigital.com/blog/what-is-aio-and-why-everyone-also-calls-it-aeo-geo-or-llmo/",
+     "https://aioclicks.com/aio-agency-what-is-aio/",
+     "https://aiseousa.com/what-is-ai-optimization-aio"
+    ],
+    "text": "**AIO（エーアイオー）**は文脈によって意味が変わる言葉です。統一された定義はありません。\n\n1. **AI Optimization（AI最適化、AI検索最適化）**\n Web集客や広報の文脈で、いちばんよく使われる意味です。Googleの「AIによる概要」、ChatGPT、Perplexityなどの回答に、自社の情報が適切に参照・引用されるようにする取り組みを指します。LLMO、GEO、AEO、AI SEOといった用語とも近く、同じ目的を別の名前で呼んでいる場合があります。従来のSEOは検索順位やクリックを競います。AIOはAIに「推奨される」ことに重点があります。ただし、対策をしても引用が保証されるわけではありません。\n\n2. **AI Overview(s)（AIによる概要）**\n Google検索の、結果の上部に出るAI要約機能の略称としても使われます。この場合は「AI Overview Optimization」、つまりその機能に引用されるための対策を指すこともあります。解説によっては、AIOを企業側の「対策」、AI Overviewを対策の対象となる「機能」と区別しています。\n\n3. **その他**\n - All-in-One：一体型PCや簡易水冷CPUクーラー（AIOクーラー）など。\n - Asynchronous I/O：非同期I/O（IT分野）。\n - Activities, Interests and Opinions：消費者調査で使われる心理学的な分析モデル。\n - Atlantic Municipal Airportの空港コード。\n\nAIO関連のサービスを検討するときは、相手がどの意味で使っているかを先に確認すると安全です。Google AI Overviewだけを対象にするのか、複数のAI検索を対象にするのかで、作業範囲が変わります。\n\nSOURCE: https://expact.jp/aio/\nSOURCE: https://webanalytics.speee.jp/media/article/what-is-aio/\nSOURCE: https://www.leadplus.co.jp/blog/what-is-aio\nSOURCE: https://rebranding.co.jp/media/aio-basics/\nSOURCE: https://kyodonewsprwire.jp/corp/glossary/8936/\nSOURCE: https://www.saixaid.com/aio/article-19-aio-towa.html\nSOURCE: https://jp.listeningmind.com/knowledge/what-is-aio/\nSOURCE: https://ai-search.techsuite.co.jp/85/\nSOURCE: https://ai-search.techsuite.co.jp/5773/\nSOURCE: https://en.wikipedia.org/wiki/AIO\nSOURCE: https://www.voctos.com/blog/what-is-aio/\nSOURCE: https://www.theaiseoagency.io/services/aio-seo/what-is-aio/\nSOURCE: https://scalableloops.ai/en/ai-glossary/aio/\nSOURCE: https://11marketing.com/services/ai-search-optimization/ai-overview-optimization\nSOURCE: https://brandstardigital.com/blog/what-is-aio-and-why-everyone-also-calls-it-aeo-geo-or-llmo/\nSOURCE: https://aioclicks.com/aio-agency-what-is-aio/\nSOURCE: https://aiseousa.com/what-is-ai-optimization-aio\n",
+    "error": ""
+   }
+  },
+  "aio AIOとLLMOは別々に契約する必要がありますか？": {
+   "ChatGPT": {
+    "urls": [
+     "https://orangesoftware.co.jp/llmo"
+    ],
+    "text": "**オレンジソフトウェアのAIO対策・LLMO対策については、別々に契約する必要はありません。** 同社は両方を同じAI検索対策として扱っており、AIOページとLLMOページのパッケージは内容・料金ともに同じで、二重契約は不要と案内しています。\n\nなお、既存のSEOプランにAI検索対策を追加する場合は、月額20,000円（税別）の追加オプションです。契約条件は提供会社によって異なるため、別の会社のサービスを検討している場合は、その会社のプランを確認してください。\n\nSOURCE: https://orangesoftware.co.jp/llmo\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://lichtos.co.jp/aio-llmo-chigai/",
+     "https://rebranding.co.jp/media/aio-basics/",
+     "https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/",
+     "https://note.com/7ironote/n/n5fa68fa038b2",
+     "https://seeknext.co.jp/media/llmo-aio-guide",
+     "https://crescents.jp/blog/5584/",
+     "https://ces-up.co.jp/news/llmo-geo-aio-chigai/",
+     "https://www.sinceed.co.jp/column/aio-llmo-difference/",
+     "https://ai.7senses.co.jp/aio/aio-kotoba/",
+     "https://digi-mado.jp/articles/a818e024-d593-4c2f-853b-bf15300e3021/",
+     "https://stellagent.ai/ja/ai-search-dock/blog/ai-search-cost",
+     "https://www.ad-market.jp/blog/seo/llmo/aio-cost/",
+     "https://note.com/taichi_webpro/n/n0001be827b76",
+     "https://0120.co.jp/blog/aio-37/",
+     "https://snac-marketing.co.jp/aio-taisaku-company/2806/",
+     "https://snac-marketing.co.jp/aio-taisaku-hiyou/1764/",
+     "https://fizjapan.com/column/detail/aio-taisaku-hiyou/",
+     "https://owned.co.jp/column/aio/aio-consulting-firm/"
+    ],
+    "text": "**結論：基本的に、AIOとLLMOを別々に契約する必要はありません。**\n\n**理由**\n- 複数の解説記事が、AIOとLLMOで実務の中身はほぼ同じとしています。どちらも、自社にしかない情報をAIが引用しやすい形で整える作業が中心です。\n- 違いは対象とするAIの範囲です。\n  - AIOは、Google検索の「AI による概要」への対策（狭い意味）、またはAI全般への対策（広い意味）を指します。\n  - LLMOは、ChatGPTやGeminiなどの生成AIの回答で自社情報が正しく使われるようにする取り組みです。\n- 用語の定義は統一されていません。どちらが広い意味かは、書き手によって逆になることもあります。\n- 名称だけで別々に発注すると、同じ作業を二重に契約する恐れがあります。\n\n**別契約に合理性があるケース**\n- 検索ブランド相談室によると、対象サービス、対象ページ、具体的な作業、成果指標、検証期間の5点が明確に異なる場合です。\n- 効果の確認方法は異なります。AIOはSearch Consoleの「検索の生成AI機能」レポート、LLMOはGA4の参照元やAIへの実際の質問記録で確認します。\n\n**契約時の注意**\n- 見積もりでは、名称よりも作業内容に重複がないかを確認してください。\n- GEOとLLMOを別サービスとして売っている会社には、対象のAIと作業範囲が本当に違うのかを確認するとよいです。\n- 料金は、月額20万〜70万円程度が一般的な目安で、最低契約期間は6か月が多いです。ただし月1万円から70万円まで幅があります。\n- SEOとのセットプランを用意している会社もあります。例として、ナイルはLLMOコンサルが単体で月30万円〜、SEOコンサルとのセットで月60万円〜です。\n\nSOURCE: https://lichtos.co.jp/aio-llmo-chigai/\nSOURCE: https://rebranding.co.jp/media/aio-basics/\nSOURCE: https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/\nSOURCE: https://note.com/7ironote/n/n5fa68fa038b2\nSOURCE: https://seeknext.co.jp/media/llmo-aio-guide\nSOURCE: https://crescents.jp/blog/5584/\nSOURCE: https://ces-up.co.jp/news/llmo-geo-aio-chigai/\nSOURCE: https://www.sinceed.co.jp/column/aio-llmo-difference/\nSOURCE: https://ai.7senses.co.jp/aio/aio-kotoba/\nSOURCE: https://digi-mado.jp/articles/a818e024-d593-4c2f-853b-bf15300e3021/\nSOURCE: https://stellagent.ai/ja/ai-search-dock/blog/ai-search-cost\nSOURCE: https://www.ad-market.jp/blog/seo/llmo/aio-cost/\nSOURCE: https://note.com/taichi_webpro/n/n0001be827b76\nSOURCE: https://0120.co.jp/blog/aio-37/\nSOURCE: https://snac-marketing.co.jp/aio-taisaku-company/2806/\nSOURCE: https://snac-marketing.co.jp/aio-taisaku-hiyou/1764/\nSOURCE: https://fizjapan.com/column/detail/aio-taisaku-hiyou/\nSOURCE: https://owned.co.jp/column/aio/aio-consulting-firm/\n",
+    "error": ""
+   }
+  },
+  "aio AIOという言葉はWeb集客では何を指す？": {
+   "ChatGPT": {
+    "urls": [
+     "https://www.ama-tec.jp/tech/what-is-aio/",
+     "https://gmotech.jp/semlabo/seo/blog/aio/"
+    ],
+    "text": "Web集客でいう **AIO** は、主に **AI Optimization（AI最適化）** の略です。ChatGPTやGoogleのAI検索などに、自社の商品・サービスやWebサイトの情報を正しく理解してもらい、AIの回答で紹介・引用されやすくする取り組みを指します。認知やサイトへの訪問、問い合わせにつなげることが狙いです。［[アマテック](https://www.ama-tec.jp/tech/what-is-aio/)］\n\nたとえば、顧客の質問に明確に答える、独自の調査や実績など根拠のある情報を載せる、サイトの情報を整理して読み取りやすくする、といった施策があります。従来のSEOと重なる部分が多く、質の高いコンテンツづくりが共通の土台になります。ただし、対策してもAIに引用されることや集客効果が保証されるわけではありません。\n\n**「AIO」は文脈によって別の意味でも使われます。** Google検索にAIが作った概要を表示する機能「AI Overviews」自体を指す場合や、その機能への表示を目指す対策を指す場合もあります。用語の定義は統一されていないため、「AIO対策」と言われたら、Googleの機能に絞った話か、ChatGPTなども含むAI検索全般の話かを確認すると確実です。［[GMO TECH](https://gmotech.jp/semlabo/seo/blog/aio/)］\n\nSOURCE: https://www.ama-tec.jp/tech/what-is-aio/\nSOURCE: https://gmotech.jp/semlabo/seo/blog/aio/\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://coosy.co.jp/blog/two-aio/",
+     "https://www.koukoku.jp/service/suketto/marketer/aio/aio%E3%81%A8%E3%81%AF%EF%BC%9A%E6%84%8F%E5%91%B3%E3%83%BBseo%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E5%A7%8B%E3%82%81%E6%96%B9%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%82%92%E3%82%8F%E3%81%8B/",
+     "https://jp.linkshare.com/knowledge/column/what-is-aio-guide",
+     "https://seo-best.jp/topics/web/aio/aio/",
+     "https://media-growth.co.jp/aio/",
+     "https://digitaldrop.co.jp/blog/aio-seo-difference/",
+     "https://enhanceit.jp/aio-toha/",
+     "https://tsa-sp.co.jp/aio/",
+     "https://www.adcal-inc.com/column/aio-complete-guide/",
+     "https://digitalidentity.co.jp/blog/generative-ai/about-llmo.html",
+     "https://www.aspicjapan.org/asu/article/73994",
+     "https://note.com/frank_pr/n/n6b2d214d3ed2",
+     "https://medi-cro.jp/seo-blog/11379/",
+     "https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/",
+     "https://jinrai.co.jp/blog/2026/04/17/llmo-aio-geo-seo-chigai/",
+     "https://llmo-master.com/llmo-aio-geo/",
+     "https://codequest.work/aio-aeo-geo-llmo/",
+     "https://solution.brandcloud.co.jp/column/aio-llmo/aio-llmo-geo-difference"
+    ],
+    "text": "Web集客でのAIOは、AI検索向けの最適化を指します。日本語の解説記事を見ると、意味は2通りあります。\n\n## AIOの意味\n- **広義（AI Optimization）**: GoogleのAI OverviewsやAIモード、ChatGPT、Gemini、Perplexityなどの生成AIに、自社の情報を正しく理解してもらう施策です。AIの回答の中で、自社が引用・参照・紹介されやすい状態をつくります。\n- **狭義（AI Overview Optimization）**: Google検索結果の上部に出るAI生成の要約（AI Overview）に、自社コンテンツが引用されるよう最適化する施策です。\n\n## SEOとの違い\n- SEOの目的は、検索結果での順位向上です。\n- AIOの目的は、AI回答の中で自社サイトが引用元になったり、ブランドが言及されたりすることです。\n- AIOはSEOを置き換えるものではありません。SEOを土台にして、AI検索時代に対応する施策と位置づけられています。\n\n## LLMO・GEO・AEOとの関係\n- 日本ではAIO、LLMO（大規模言語モデル最適化）、GEO（生成エンジン最適化）、AEO（回答エンジン最適化）は、ほぼ同じ取り組みを指します。違いは呼び方のニュアンスです。\n- 記事によると、マーケティングや制作の現場ではAIOが多く、技術系ではLLMOが多く使われます。\n- AIOをこれらの総称に近い言葉として扱う記事もあります。\n\n## Web集客での意義と主な施策\nAI検索が普及して、情報収集の行動が変わってきました。AIに引用・言及されると、認知から指名検索、コンバージョンへとつながる新しい集客経路が生まれます。\n\n主な施策は次のとおりです。\n- 公式情報の整備\n- 表記の統一\n- 第三者サイトへの掲載\n- 構造化データの設定\n- FAQの充実\n- 引用状況の定点観測\n\n参照した記事の多くは、対策サービスを提供する企業が書いたものです。そのため、効果の書き方には販売上の意図が含まれている可能性があります。\n\nSOURCE: https://coosy.co.jp/blog/two-aio/\nSOURCE: https://www.koukoku.jp/service/suketto/marketer/aio/aio%E3%81%A8%E3%81%AF%EF%BC%9A%E6%84%8F%E5%91%B3%E3%83%BBseo%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%83%BB%E5%A7%8B%E3%82%81%E6%96%B9%E3%81%AE%E5%85%A8%E4%BD%93%E5%83%8F%E3%82%92%E3%82%8F%E3%81%8B/\nSOURCE: https://jp.linkshare.com/knowledge/column/what-is-aio-guide\nSOURCE: https://seo-best.jp/topics/web/aio/aio/\nSOURCE: https://media-growth.co.jp/aio/\nSOURCE: https://digitaldrop.co.jp/blog/aio-seo-difference/\nSOURCE: https://enhanceit.jp/aio-toha/\nSOURCE: https://tsa-sp.co.jp/aio/\nSOURCE: https://www.adcal-inc.com/column/aio-complete-guide/\nSOURCE: https://digitalidentity.co.jp/blog/generative-ai/about-llmo.html\nSOURCE: https://www.aspicjapan.org/asu/article/73994\nSOURCE: https://note.com/frank_pr/n/n6b2d214d3ed2\nSOURCE: https://medi-cro.jp/seo-blog/11379/\nSOURCE: https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/\nSOURCE: https://jinrai.co.jp/blog/2026/04/17/llmo-aio-geo-seo-chigai/\nSOURCE: https://llmo-master.com/llmo-aio-geo/\nSOURCE: https://codequest.work/aio-aeo-geo-llmo/\nSOURCE: https://solution.brandcloud.co.jp/column/aio-llmo/aio-llmo-geo-difference\n",
+    "error": ""
+   }
+  },
+  "aio AIO・LLMO・GEO・AEOは何が違う？": {
+   "ChatGPT": {
+    "urls": [
+     "https://sender.works/blog/llmo-aio-geo-difference/",
+     "https://arxiv.org/abs/2311.09735",
+     "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    ],
+    "text": "**AIO・LLMO・GEO・AEOは、いずれもAIや回答サービスを通じて、自社の情報を見つけてもらいやすくするための言葉です。** 違いは主に「何に着目するか」ですが、定義は統一されておらず、同じ意味で使われることも多くあります。 [用語の比較](https://sender.works/blog/llmo-aio-geo-difference/)\n\n| 用語 | 一般的な展開 | 主な着眼点 |\n|---|---|---|\n| **AIO** | AI Optimization | AIに関する最適化の総称として使われることが多い。Googleの「AI Overviews」への対策を指す場合もあるため、文脈の確認が必要。 |\n| **LLMO** | Large Language Model Optimization | 大規模言語モデル（LLM）に着目し、ChatGPTなどの回答で自社情報が正しく言及・参照されやすくなることを目指す。 |\n| **GEO** | Generative Engine Optimization | 生成AIを使った検索・回答サービスに着目し、生成された回答の中で自社コンテンツの可視性を高めることを目指す。 |\n| **AEO** | Answer Engine Optimization | ユーザーの質問に直接答える仕組みに着目する。生成AI以前から、強調スニペットや音声検索への対策にも使われてきた言葉。 |\n\nGEOという言葉を扱った[研究論文](https://arxiv.org/abs/2311.09735)では、生成エンジンの回答におけるコンテンツの可視性向上が主題です。一方、実務ではGEOとLLMOをほぼ同義で使う例もあり、**4つを明確な上下関係に分けることはできません**。特にAIOは意味が揺れやすい言葉です。 [用語の使い分け](https://sender.works/blog/llmo-aio-geo-difference/)\n\nたとえば外部業者の「AIO対策」を比較するなら、名称よりも、**対象サービス**（Googleだけか、ChatGPTなども含むか）、**目標**（引用・言及・推薦・流入のどれか）、**実施内容と測定方法**を確認すると違いが分かります。\n\nなお、Googleは、自社の生成AI検索機能で表示されるために、`llms.txt`やAI向けの特別なマークアップを新たに作る必要はないと説明しています。まずは、ユーザーに役立つ情報を用意し、検索エンジンがアクセスできる状態にするなど、SEOの基本が土台です。これはGoogleについての案内であり、すべてのAIサービスに同じ仕様が当てはまるという意味ではありません。 [Google公式ガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)\n\nSOURCE: https://sender.works/blog/llmo-aio-geo-difference/  \nSOURCE: https://arxiv.org/abs/2311.09735  \nSOURCE: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\n",
+    "error": ""
+   },
+   "Claude": {
+    "urls": [
+     "https://coomil.co.jp/column/aio-llmoaio-aeo-geo/",
+     "https://curumi.co.jp/blog/llmo-vs-aio",
+     "https://jinrai.co.jp/blog/2026/04/17/llmo-aio-geo-seo-chigai/",
+     "https://0120.co.jp/blog/aio-135/",
+     "https://snac-marketing.co.jp/aio-llmo-geo-difference/1831/",
+     "https://ces-up.co.jp/news/llmo-geo-aio-chigai/",
+     "https://llmo.devstories.me/guide/aeo-geo-chigai/",
+     "https://solution.brandcloud.co.jp/column/aio-llmo/aio-llmo-geo-difference",
+     "https://ai-search.techsuite.co.jp/91/",
+     "https://coosy.co.jp/blog/ai-optimization/",
+     "https://omosan.innovator.jp.net/llmo-geo-aeo-aio/",
+     "https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/",
+     "https://newpress.co.jp/blog/geo-aio-aeo-llmo-difference/",
+     "https://connected-one.world/blog/aeo-llmo-geo-aio-difference",
+     "https://aio-geo.com/2026/03/24/llmo-aeo-gaio-ai-search-terms/",
+     "https://codequest.work/aio-aeo-geo-llmo/"
+    ],
+    "text": "## AIO・LLMO・GEO・AEOの違い\n\n結論から言うと、4つはほぼ同じ取り組みを指します。どれも、AIの回答の中で自社の情報が引用・言及・推薦されるようにすることです。違いは、注目する対象と用語の出どころにあります。検索結果の順位やクリックを狙うSEOとは、この点で目的が異なります。\n\n| 用語 | 正式名称 | 主な焦点 | 特徴・由来 |\n|---|---|---|---|\n| **AIO** | AI Optimization(文脈によってはAI Overviews) | AI時代の検索最適化全般。GoogleのAI Overviewsを指す場合もあります。 | 総称として使われることが多い用語です。意味が2通りあり、混在しています。 |\n| **LLMO** | Large Language Model Optimization | ChatGPT、Gemini、Claude、Perplexityなど、LLMに引用・言及されること。 | 日本で広まった呼び方です。GEOに近い意味ですが、JSON-LDや意味構造といった技術面をやや重視します。海外ではあまり使われません。 |\n| **GEO** | Generative Engine Optimization | 生成AI検索全般で、引用・推薦されること。 | 2023年の学術論文が由来です。4つの中で唯一、学術的な定義があります。今後はGEOに収れんするという見方もあります。 |\n| **AEO** | Answer Engine Optimization | 質問に対する直接的で簡潔な「答え」として選ばれること。 | 生成AI以前からある考え方です。フィーチャードスニペット、音声アシスタント、Q&Aボックスなどが対象です。 |\n\n### 整理のポイント\n- **階層で見る立場:** AIOを傘(総称)とし、その下にAEO・GEO・LLMOなどを置く整理があります。\n- **重なりで見る立場:** LLMOは、GEOをAIモデル側から見た言い方にすぎないとする整理もあります。\n- **実務上の違い:** 施策の7〜8割は共通するという見方があります。強いて言えば次のような重点の違いです。\n  - AEOは、回答しやすいようにコンテンツを構造化すること。\n  - GEOは、引用元としての情報設計。\n  - AIOは、SEOの土台づくり。\n  - LLMOは、想定される質問の設計。\n- **使い分け:** 呼び方は相手しだいで、施策そのものはほぼ同じです。日本の市場ではAIOやLLMOも通じますが、国際的にはGEOが標準になりつつあります。\n\nSOURCE: https://coomil.co.jp/column/aio-llmoaio-aeo-geo/\nSOURCE: https://curumi.co.jp/blog/llmo-vs-aio\nSOURCE: https://jinrai.co.jp/blog/2026/04/17/llmo-aio-geo-seo-chigai/\nSOURCE: https://0120.co.jp/blog/aio-135/\nSOURCE: https://snac-marketing.co.jp/aio-llmo-geo-difference/1831/\nSOURCE: https://ces-up.co.jp/news/llmo-geo-aio-chigai/\nSOURCE: https://llmo.devstories.me/guide/aeo-geo-chigai/\nSOURCE: https://solution.brandcloud.co.jp/column/aio-llmo/aio-llmo-geo-difference\nSOURCE: https://ai-search.techsuite.co.jp/91/\nSOURCE: https://coosy.co.jp/blog/ai-optimization/\nSOURCE: https://omosan.innovator.jp.net/llmo-geo-aeo-aio/\nSOURCE: https://envydesign.jp/blog/2026/04/aio-geo-llmo-difference/\nSOURCE: https://newpress.co.jp/blog/geo-aio-aeo-llmo-difference/\nSOURCE: https://connected-one.world/blog/aeo-llmo-geo-aio-difference\nSOURCE: https://aio-geo.com/2026/03/24/llmo-aeo-gaio-ai-search-terms/\nSOURCE: https://codequest.work/aio-aeo-geo-llmo/\n",
+    "error": ""
+   }
+  }
+ },
+ "stance": {
+  "AIOという言葉の意味は？": {
+   "ChatGPT": {
+    "label": "split",
+    "quote": ""
+   },
+   "Claude": {
+    "label": "split",
+    "quote": ""
+   }
+  },
+  "aio AIOとLLMOは別々に契約する必要がありますか？": {
+   "ChatGPT": {
+    "label": "no",
+    "quote": "**オレンジソフトウェアのAIO対策・LLMO対策については、別々に契約する必要はありません。**"
+   },
+   "Claude": {
+    "label": "no",
+    "quote": "**結論：基本的に、AIOとLLMOを別々に契約する必要はありません。**"
+   }
+  },
+  "aio AIOという言葉はWeb集客では何を指す？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "Web集客でいう **AIO** は、主に **AI Optimization（AI最適化）** の略です。"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "Web集客でのAIOは、AI検索向けの最適化を指します。"
+   }
+  },
+  "aio AIO・LLMO・GEO・AEOは何が違う？": {
+   "ChatGPT": {
+    "label": "none",
+    "quote": "**AIO・LLMO・GEO・AEOは、いずれもAIや回答サービスを通じて、自社の情報を見つけてもらいやすくするための言葉です。**"
+   },
+   "Claude": {
+    "label": "none",
+    "quote": "結論から言うと、4つはほぼ同じ取り組みを指します。"
+   }
+  }
+ }
+}
